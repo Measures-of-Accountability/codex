@@ -19,4 +19,14 @@ Gemfile.lock
 
 # Misc to ignore
 /Old
+Old/
+old/
+
+# Local editor, workspace, linter & agent configs
+.vscode/
+.agents/
+*.code-workspace
+.hintrc
+.stylelintrc.json
+OldDirectives.md
 
