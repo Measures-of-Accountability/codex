@@ -84,10 +84,7 @@ To provide an interactive, encyclopedic reference portal and subspace terminal f
 │   │   ├── lore-metadata.json          # AUTO-GENERATED combined canonical JSON payload (core.js)
 │   │   ├── rihannsu-lexicon.json       # AUTO-GENERATED lexicon handbook compatibility target (lexicon.js)
 │   │   ├── rihan-dictionary.json       # Supplementary Rihan lexical dataset
-│   │   ├── rihannsu_lexicon_handbook.html # Standalone lexicon handbook edition
-│   │   ├── deep-research-report.md     # Archival research notes
-│   │   ├── Rihan-Wiki.html             # Reference wiki source
-│   │   └── STO-Archive.html            # Reference Star Trek Online archive source
+│   │   └── rihannsu_lexicon_handbook.html # Standalone lexicon handbook edition
 │   └── images/                         # SVG crests, insignia, Warbird plates, Ki Baratan & panoramic artwork
 ├── tools/
 │   └── build-lore.mjs                  # Zero-dependency compiler: assets/data/lore/ -> lore-*.json & lore-data.js
