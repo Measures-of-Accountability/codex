@@ -1,0 +1,102 @@
+{
+  "categories": [
+    {
+      "id": "galae",
+      "title": "Galae'Rihan (Star Navy)"
+    },
+    {
+      "id": "talshiar",
+      "title": "Tal Shiar & Zhat Vash"
+    },
+    {
+      "id": "senate",
+      "title": "Imperial Senate & Nobility"
+    }
+  ],
+  "ranks": {
+    "galae": [
+      {
+        "rank": "Uhlan",
+        "eq": "Enlisted Crewman / Specialist",
+        "role": "Junior enlisted infantry and shipboard rating",
+        "source": "Duane Corpus"
+      },
+      {
+        "rank": "Erein",
+        "eq": "Sub-Lieutenant / Ensign",
+        "role": "Ante-centurion junior line officer",
+        "source": "Duane Corpus"
+      },
+      {
+        "rank": "Arrain / Enarrain",
+        "eq": "Lieutenant / Centurion",
+        "role": "Senior line officer / Department head",
+        "source": "Duane Corpus"
+      },
+      {
+        "rank": "Erei'Riov",
+        "eq": "Commander / Executive Officer",
+        "role": "Subcommander (First Officer of warbird)",
+        "source": "Duane Corpus"
+      },
+      {
+        "rank": "Riov / Rh'iov",
+        "eq": "Captain / Commanding Officer",
+        "role": "Starship Commanding Officer",
+        "source": "Duane Corpus"
+      },
+      {
+        "rank": "Khre'Riov",
+        "eq": "Commodore / Fleet Captain",
+        "role": "Commander-General / Sector Fleet Commander",
+        "source": "Duane Corpus"
+      },
+      {
+        "rank": "Khre'rior",
+        "eq": "Vice Admiral / Fleet Admiral",
+        "role": "High Naval Command flag officer",
+        "source": "Litverse (ENT Era)"
+      }
+    ],
+    "talshiar": [
+      {
+        "rank": "Agent / Operative",
+        "eq": "Intelligence Operative",
+        "role": "Covert field operative and investigator",
+        "source": "Screen Canon"
+      },
+      {
+        "rank": "Centurion (Tal Shiar)",
+        "eq": "Security Commander",
+        "role": "Tactical unit leader within intelligence directorate",
+        "source": "TNG"
+      },
+      {
+        "rank": "Chairman / Director",
+        "eq": "Director of Intelligence",
+        "role": "Head of the Tal Shiar or Zhat Vash shadow cabal",
+        "source": "PIC / TNG"
+      }
+    ],
+    "senate": [
+      {
+        "rank": "Deihu (Senator)",
+        "eq": "Senator / Legislator",
+        "role": "Representative of a provincial or noble House in the Imperial Senate",
+        "source": "DS9 / Duane Corpus"
+      },
+      {
+        "rank": "Praetor (Fvillha)",
+        "eq": "President / Head of State",
+        "role": "Supreme executive magistrate of the Romulan Star Empire",
+        "source": "Screen Canon & Duane Corpus"
+      },
+      {
+        "rank": "Proconsul",
+        "eq": "Vice President / Second-in-Command",
+        "role": "Deputized head of state and senate president",
+        "source": "TNG / DS9"
+      }
+    ]
+  }
+}

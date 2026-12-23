@@ -1,0 +1,146 @@
+[
+  {
+    "id": "irli-disappear",
+    "term": "Waenhu",
+    "pos": "Verb",
+    "translation": "disappear: (v) waenhu",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-mess",
+    "term": "Waes",
+    "pos": "Noun, Verb",
+    "translation": "mess: (n) waes ; make a mess (v) moswaes ; mess up (v) whoi",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-sloppy",
+    "term": "Waes",
+    "pos": "Adjective",
+    "translation": "sloppy: (adj) waes",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-messy",
+    "term": "Waeshkh",
+    "pos": "Adjective",
+    "translation": "messy: (adj) waeshkh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-brush",
+    "term": "Wagi",
+    "pos": "Noun",
+    "translation": "brush: (n) type of dense, prickly bush; also, fig. , wagi",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-lymph",
+    "term": "Wahkir",
+    "pos": "Noun",
+    "translation": "lymph: organ (n) wahkir",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-decay",
+    "term": "Wahnaek",
+    "pos": "Noun, Verb",
+    "translation": "decay: (v) wahnaek ; (n) temwahnaek",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-farmland",
+    "term": "Waith",
+    "pos": "Noun",
+    "translation": "farmland: (n) waith",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-counterfeit",
+    "term": "Wanae",
+    "pos": "Adjective, Verb",
+    "translation": "counterfeit: (adj) wanae . counterfeit (v) wanae",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-counterfeiter",
+    "term": "Wanaenen",
+    "pos": "Noun",
+    "translation": "counterfeiter: (n) wanaenen",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-damage",
+    "term": "Wanarae",
+    "pos": "Noun, Verb",
+    "translation": "damage: (n) wanarae ; to inanimate object (n) etrakhi ; (v) wanarae",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-credit",
+    "term": "Whaenra",
+    "pos": "Noun",
+    "translation": "credit: (n) monetary unit , whaenra",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-distressed",
+    "term": "Whaimn",
+    "pos": "Adjective",
+    "translation": "distressed: in distress (adj) whaimn",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-distress",
+    "term": "Whaimn'le",
+    "pos": "Noun",
+    "translation": "distress: (n) whaimn'le",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-distressing",
+    "term": "Whaimnanh",
+    "pos": "Adjective",
+    "translation": "distressing: (adj) whaimnanh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-tickle",
+    "term": "Whhea",
+    "pos": "Verb",
+    "translation": "tickle: (v) whhea",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-bastard",
+    "term": "Wort",
+    "pos": "Noun",
+    "translation": "bastard: (n) figurative , wort",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-wr-t",
+    "term": "Wræt",
+    "pos": "Noun",
+    "translation": "Wræt: (n) Romulan given name (male)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI) — Given Names"
+  }
+]

@@ -1,0 +1,738 @@
+[
+  {
+    "id": "irli-bandage",
+    "term": "Oaht",
+    "pos": "Noun",
+    "translation": "bandage: (n) oaht",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-reject",
+    "term": "Oaifv",
+    "pos": "Verb",
+    "translation": "reject: (v) oaifv",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-rejected",
+    "term": "Oaifveri",
+    "pos": "Adjective",
+    "translation": "rejected: (adj) oaifveri",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-circumspect",
+    "term": "Oailra",
+    "pos": "Adjective",
+    "translation": "circumspect: (adj) oailra",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-harsh",
+    "term": "Oaish",
+    "pos": "Adjective",
+    "translation": "harsh: (adj) oaish",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-severe",
+    "term": "Oaish",
+    "pos": "Adjective",
+    "translation": "severe: (adj) oaish",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-harshness",
+    "term": "Oaish'le",
+    "pos": "Noun",
+    "translation": "harshness: (n) oaish'le",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-harshly",
+    "term": "Oaishev",
+    "pos": "Adverb",
+    "translation": "harshly: (adv) oaishev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-severely",
+    "term": "Oaishev",
+    "pos": "Adverb",
+    "translation": "severely: (adv) oaishev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-severity",
+    "term": "Oaishno",
+    "pos": "Noun",
+    "translation": "severity: (n) oaishno",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-arrival",
+    "term": "Oali",
+    "pos": "Noun",
+    "translation": "arrival: (n) oali , temhilai",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-bite",
+    "term": "Oallea",
+    "pos": "Noun, Verb",
+    "translation": "bite: (n) oallea . (v) oallea",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-biting",
+    "term": "Oallea'enh",
+    "pos": "Adjective",
+    "translation": "biting: (adj) oallea'enh (CSDR spelling: oalleaanh)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-cape",
+    "term": "Oasllra",
+    "pos": "Noun",
+    "translation": "cape: (n) clothing , oasllra",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-corridor",
+    "term": "Ochei",
+    "pos": "Noun",
+    "translation": "corridor: (n) ochei",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-odirne",
+    "term": "Odirne",
+    "pos": "Noun",
+    "translation": "Odirne: (n) Romulan given name (female)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI) — Given Names"
+  },
+  {
+    "id": "irli-exhilarated",
+    "term": "Oelh",
+    "pos": "Adjective",
+    "translation": "exhilarated: (adj) oelh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-glad",
+    "term": "Oelh",
+    "pos": "Adjective",
+    "translation": "glad: (adj) oelh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-joyful",
+    "term": "Oelh",
+    "pos": "Adjective",
+    "translation": "joyful: (adj) oelh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-joy",
+    "term": "Oelh'le",
+    "pos": "Noun",
+    "translation": "joy: (n) oelh'le",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-gladly",
+    "term": "Oelhev",
+    "pos": "Adverb",
+    "translation": "gladly: (adv) oelhev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-journal",
+    "term": "Ohrain",
+    "pos": "Noun",
+    "translation": "journal: (n) ohrain",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-log",
+    "term": "Ohrain",
+    "pos": "Noun, Verb",
+    "translation": "log: (n) ohrain ; (v) mosohrain",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-dusty",
+    "term": "Ohrehkh",
+    "pos": "Adjective",
+    "translation": "dusty: (adj) ohrehkh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-dust",
+    "term": "Ohreth",
+    "pos": "Noun",
+    "translation": "dust: (n) ohreth",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-command",
+    "term": "Ohrie",
+    "pos": "Noun, Verb",
+    "translation": "command: (v) ohrie . (n) order to a subordinate , tlhei",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-order",
+    "term": "Ohrie",
+    "pos": "Noun, Verb",
+    "translation": "order: (v) ohrie ; (n) temohrie",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-also",
+    "term": "Oi",
+    "pos": "Conjunction",
+    "translation": "also: (conj) oi",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-uninteresting",
+    "term": "Oiaekh",
+    "pos": "Adjective",
+    "translation": "uninteresting: (adj) oiaekh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-relative",
+    "term": "Oielh",
+    "pos": "Adjective",
+    "translation": "relative: (adj; n) oielh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-relatively",
+    "term": "Oielhev",
+    "pos": "Adverb",
+    "translation": "relatively: (adv) oielhev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-correlate",
+    "term": "Oii",
+    "pos": "Verb",
+    "translation": "correlate: (v) oii",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-match",
+    "term": "Oii",
+    "pos": "Verb",
+    "translation": "match: correlate (v) oii ; agree (v) aekhra",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-relate",
+    "term": "Oii",
+    "pos": "Verb",
+    "translation": "relate: (v) oii",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-correlative",
+    "term": "Oii'elh",
+    "pos": "Adjective",
+    "translation": "correlative: (adj) oii'elh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-accident",
+    "term": "Oiidh",
+    "pos": "Noun",
+    "translation": "accident: (n) oiidh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-matching",
+    "term": "Oiienh",
+    "pos": "Adjective",
+    "translation": "matching: (adj) oiienh ; aehkra'enh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-unusual",
+    "term": "Oiimna",
+    "pos": "Adjective",
+    "translation": "unusual: (adj) oiimna",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-toilet",
+    "term": "Oiius",
+    "pos": "Noun",
+    "translation": "toilet: (n) oiius",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-edge",
+    "term": "Oikoumene",
+    "pos": "Noun",
+    "translation": "edge: (n) oikoumene",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-solve",
+    "term": "Oinna",
+    "pos": "Verb",
+    "translation": "solve: (v) oinna",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-contradict",
+    "term": "Oirhie",
+    "pos": "Verb",
+    "translation": "contradict: (v) oirhie",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-contradictory",
+    "term": "Oirhie'anh",
+    "pos": "Adjective",
+    "translation": "contradictory: (adj) oirhie'anh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-dregs",
+    "term": "Oiru",
+    "pos": "Noun",
+    "translation": "dregs: (n) oiru",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-plain",
+    "term": "Ojmhi",
+    "pos": "Adjective",
+    "translation": "plain: (adj) ojmhi",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-simple",
+    "term": "Ojmhi",
+    "pos": "Adjective",
+    "translation": "simple: (adj) ojmhi",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-plainness",
+    "term": "Ojmhi'le",
+    "pos": "Noun",
+    "translation": "plainness: (n) ojmhi'le",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-plainly",
+    "term": "Ojmhiev",
+    "pos": "Adverb",
+    "translation": "plainly: (adv) ojmhiev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-simply",
+    "term": "Ojmhiev",
+    "pos": "Adverb",
+    "translation": "simply: (adv) ojmhiev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-simpleton",
+    "term": "Ojmhinen",
+    "pos": "Noun",
+    "translation": "simpleton: (n) ojmhinen",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-simplicity",
+    "term": "Ojmhino",
+    "pos": "Noun",
+    "translation": "simplicity: (n) ojmhino",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-element-4",
+    "term": "Okhala",
+    "pos": "Noun",
+    "translation": "Element: of Fire (n) Okhala",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-respect",
+    "term": "Olhao",
+    "pos": "Noun, Verb",
+    "translation": "respect: (n) olhao ; (v) olhao",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-respectable",
+    "term": "Olhaolho",
+    "pos": "Adjective",
+    "translation": "respectable: (adj) olhaolho",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-respectful",
+    "term": "Olhaonhe",
+    "pos": "Adjective",
+    "translation": "respectful: (adj) olhaonhe",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-respectfully",
+    "term": "Olhaonhe'ev",
+    "pos": "Adverb",
+    "translation": "respectfully: (adv) olhaonhe'ev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-unit-2",
+    "term": "Onkian",
+    "pos": "Noun",
+    "translation": "unit: used to measure temperature (12 onkians is roughly equivalent to 35 F) (n) onkian",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-advance",
+    "term": "Onnta",
+    "pos": "Noun, Verb",
+    "translation": "advance: (v) onnta . (n) a move forwards, lit or fig, ontaelh (Alt. spelling: onta'elh)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-advanced",
+    "term": "Onnta'eri",
+    "pos": "Adjective",
+    "translation": "advanced: (adj) progressed , onnta'eri ; highly developed , duimn",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-connect",
+    "term": "Onra",
+    "pos": "Verb",
+    "translation": "connect: (v) onra",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-connected",
+    "term": "Onra'eri",
+    "pos": "Adjective",
+    "translation": "connected: (adj) onra'eri",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-conjunction",
+    "term": "Onranen",
+    "pos": "Noun",
+    "translation": "conjunction: (n) onranen",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-connector",
+    "term": "Onranen",
+    "pos": "Noun",
+    "translation": "connector: (n) onranen",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-next",
+    "term": "Onre",
+    "pos": "Adjective, Preposition",
+    "translation": "next: (adj) onre ; next to (prep, adv) hhaehh-ahi",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-fair",
+    "term": "Optaere",
+    "pos": "Adjective",
+    "translation": "fair: (adj) optaere",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-fairly",
+    "term": "Optaere'ev",
+    "pos": "Adverb",
+    "translation": "fairly: (adv) optaere'ev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-fairness",
+    "term": "Optaere'le",
+    "pos": "Noun",
+    "translation": "fairness: (n) optaere'le",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-impulse",
+    "term": "Optrao",
+    "pos": "Noun",
+    "translation": "impulse: drive/power (n) optrao",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-rescue",
+    "term": "Orhae",
+    "pos": "Noun, Verb",
+    "translation": "rescue: (n) orhae ; (v) orhae",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-rescuer",
+    "term": "Orhaenen",
+    "pos": "Noun",
+    "translation": "rescuer: (n) orhaenen",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-decree",
+    "term": "Orhain",
+    "pos": "Noun, Verb",
+    "translation": "decree: (v) orhain ; (n) temorhain",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-ancestor",
+    "term": "Orheika",
+    "pos": "Noun",
+    "translation": "ancestor: (n) orheika",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-ancestry",
+    "term": "Orheika'dænn",
+    "pos": "Noun",
+    "translation": "ancestry: (n) orheika'dænn (Alt. spelling: orheika'daenn)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-produce",
+    "term": "Orho",
+    "pos": "Verb",
+    "translation": "produce: (v) orho",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-productive",
+    "term": "Orholho",
+    "pos": "Adjective",
+    "translation": "productive: (adj) orholho",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-productively",
+    "term": "Orholhoev",
+    "pos": "Adverb",
+    "translation": "productively: (adv) orholhoev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-productivity",
+    "term": "Orholhono",
+    "pos": "Noun",
+    "translation": "productivity: (n) orholhono",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-producer",
+    "term": "Orhonen",
+    "pos": "Noun",
+    "translation": "producer: (n) orhonen",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-direct",
+    "term": "Orrha",
+    "pos": "Verb",
+    "translation": "direct: (v) orrha",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-directive",
+    "term": "Orrha'elh",
+    "pos": "Adjective",
+    "translation": "directive: (adj, n) orrha'elh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-director",
+    "term": "Orrhanen",
+    "pos": "Noun",
+    "translation": "director: (n) orrhanen",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-just",
+    "term": "Ortaihkh",
+    "pos": "Adjective, Adverb",
+    "translation": "just: (adj) ortaihkh ; merely (adv) duhaen",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-justice",
+    "term": "Ortaim",
+    "pos": "Noun",
+    "translation": "justice: (n) ortaim",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-desert-2",
+    "term": "Osehra",
+    "pos": "Verb",
+    "translation": "desert: (v) osehra",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-deserted",
+    "term": "Osehra'eri",
+    "pos": "Adjective",
+    "translation": "deserted: (adj) osehra'eri",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-plastic",
+    "term": "Ouwefvh",
+    "pos": "Noun",
+    "translation": "plastic: (n) ouwefvh , rhuhm (depending on its chemical competition)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-beautiful",
+    "term": "Ouye",
+    "pos": "Adjective",
+    "translation": "beautiful: (adj) ouye",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-beautifully",
+    "term": "Ouye'ev",
+    "pos": "Adverb",
+    "translation": "beautifully: (adv) ouye'ev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-beauty",
+    "term": "Ouye'le",
+    "pos": "Noun",
+    "translation": "beauty: (n) ouye'le",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-serious",
+    "term": "Ouyyir",
+    "pos": "Adjective",
+    "translation": "serious: (adj) ouyyir",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-seriously",
+    "term": "Ouyyirev",
+    "pos": "Adverb",
+    "translation": "seriously: (adv) ouyyirev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-write",
+    "term": "Ovhshau",
+    "pos": "Verb",
+    "translation": "write: (v) ovhshau",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  }
+]

@@ -1,0 +1,2488 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CH'RIHAN CODEX TERMINAL // GALA'E COMPENDIUM LAUNCHPAD</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Orbitron & JetBrains Mono for crisp geometric sci-fi typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,600;0,700;1,400&family=Orbitron:wght@500;700;800;900&display=swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#0B0D0A',
+            imperial: '#142410',
+            metallic: '#5F5541',
+            bronze: '#906824',
+            gold: '#C0A36A',
+            parchment: '#D8D5CA',
+            foundation: '#142410',
+            accent: '#0B0D0A',
+            trends: '#906824',
+            critical: '#C0A36A',
+          },
+          fontFamily: {
+            display: ['Orbitron', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    :root {
+      --imperial-green: #142410;
+      --deep-bg: #0B0D0A;
+      --antique-gold: #C0A36A;
+      --parchment: #D8D5CA;
+      --antique-metallic: #5F5541;
+      --imperial-bronze: #906824;
+    }
+
+    * {
+      box-sizing: border-box;
+      scrollbar-width: thin;
+      scrollbar-color: var(--imperial-bronze) var(--deep-bg);
+    }
+
+    body {
+      background-color: var(--deep-bg);
+      color: var(--parchment);
+      font-family: 'JetBrains Mono', monospace;
+      overflow-x: hidden;
+      background-image:
+        radial-gradient(circle at 50% 15%, rgba(20, 36, 16, 0.58) 0%, transparent 62%),
+        radial-gradient(circle at 80% 80%, rgba(144, 104, 36, 0.12) 0%, transparent 50%),
+        linear-gradient(to bottom, rgba(95, 85, 65, 0.14) 1px, transparent 1px),
+        linear-gradient(to right, rgba(95, 85, 65, 0.14) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 32px 32px, 32px 32px;
+    }
+
+    /* Subtle CRT scanline overlay that respects physical high-contrast legibility */
+    .scanline-overlay {
+      background: linear-gradient(
+        to bottom,
+        rgba(11, 13, 10, 0),
+        rgba(11, 13, 10, 0) 50%,
+        rgba(192, 163, 106, 0.03) 50%,
+        rgba(11, 13, 10, 0.22)
+      );
+      background-size: 100% 4px;
+      pointer-events: none;
+    }
+
+    /* Skewed Parallelogram Keypad Geometries extracted from Video 1 & 2 */
+    .rihan-key-left {
+      transform: skewX(26deg);
+      transition: all 160ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .rihan-key-left > .rihan-key-inner {
+      transform: skewX(-26deg);
+    }
+
+    .rihan-key-right {
+      transform: skewX(-26deg);
+      transition: all 160ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .rihan-key-right > .rihan-key-inner {
+      transform: skewX(26deg);
+    }
+
+    /* Key State Themes bound to the 6-color Imperial Rihan palette */
+    .key-state-foundation {
+      background-color: #142410;
+      border: 1.5px solid #5F5541;
+      color: #C0A36A;
+      box-shadow: inset 0 0 8px rgba(11, 13, 10, 0.85);
+    }
+    .key-state-trends {
+      background-color: rgba(95, 85, 65, 0.35);
+      border: 1.5px solid #906824;
+      color: #D8D5CA;
+      box-shadow: 0 0 10px rgba(144, 104, 36, 0.28), inset 0 0 10px rgba(20, 36, 16, 0.7);
+    }
+    .key-state-trends-bright {
+      background-color: #906824;
+      border: 1.5px solid #C0A36A;
+      color: #0B0D0A;
+      font-weight: 700;
+      box-shadow: 0 0 14px rgba(144, 104, 36, 0.65);
+    }
+    .key-state-critical {
+      background-color: rgba(144, 104, 36, 0.25);
+      border: 1.5px solid #C0A36A;
+      color: #D8D5CA;
+      box-shadow: 0 0 12px rgba(192, 163, 106, 0.32), inset 0 0 10px rgba(144, 104, 36, 0.28);
+    }
+    .key-state-selected {
+      background-color: #C0A36A !important;
+      border: 2px solid #D8D5CA !important;
+      color: #0B0D0A !important;
+      font-weight: 800;
+      box-shadow: 0 0 22px rgba(192, 163, 106, 0.85), inset 0 0 8px rgba(216, 213, 202, 0.55) !important;
+      z-index: 10;
+    }
+
+    .rihan-key-left:hover,
+    .rihan-key-right:hover,
+    .rihan-key-left:focus-visible,
+    .rihan-key-right:focus-visible {
+      filter: brightness(1.22);
+      transform: skewX(26deg) translateY(-2px);
+      outline: none;
+    }
+    .rihan-key-right:hover,
+    .rihan-key-right:focus-visible {
+      transform: skewX(-26deg) translateY(-2px);
+    }
+
+    /* Glowing SVG strokes */
+    .glow-trends {
+      filter: drop-shadow(0 0 6px rgba(144, 104, 36, 0.65));
+    }
+    .glow-critical {
+      filter: drop-shadow(0 0 8px rgba(192, 163, 106, 0.78));
+    }
+
+    /* Animated telemetry dashed stroke */
+    @keyframes dashFlow {
+      to {
+        stroke-dashoffset: -40;
+      }
+    }
+    .telemetry-dash {
+      stroke-dasharray: 6 4;
+      animation: dashFlow 2.2s linear infinite;
+    }
+
+    /* Pulse ring for selected schematic nodes */
+    @keyframes reticlePulse {
+      0%, 100% {
+        transform: scale(1);
+        opacity: 0.95;
+      }
+      50% {
+        transform: scale(1.14);
+        opacity: 0.55;
+      }
+    }
+    .reticle-pulse {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: reticlePulse 2s ease-in-out infinite;
+    }
+
+    /* Custom clip-pathchamfers for terminal cards */
+    .chamfer-box {
+      clip-path: polygon(
+        0 10px,
+        10px 0,
+        calc(100% - 10px) 0,
+        100% 10px,
+        100% calc(100% - 10px),
+        calc(100% - 10px) 100%,
+        10px 100%,
+        0 calc(100% - 10px)
+      );
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-bronze selection:text-parchment relative">
+  <!-- Subtle scanline overlay -->
+  <div class="fixed inset-0 scanline-overlay z-50"></div>
+
+  <!-- =====================================================================
+       TOP COMMAND HEADER & CONSOLE ARCHITECTURE SWITCHER
+       ===================================================================== -->
+  <header class="sticky top-0 z-40 bg-obsidian/95 backdrop-blur-md border-b-2 border-bronze/70 px-3 py-2.5 lg:px-6">
+    <div class="max-w-[1600px] mx-auto flex flex-wrap items-center justify-between gap-3">
+      <!-- Brand / Rihan Emblem & Title -->
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded bg-imperial border border-gold flex items-center justify-center shadow-[0_0_12px_rgba(192,163,106,0.3)]">
+          <!-- Mini Rihan Raptor Crest SVG -->
+          <svg viewBox="0 0 40 40" class="w-7 h-7">
+            <polygon points="20,4 36,16 29,35 20,27 11,35 4,16" fill="#0B0D0A" stroke="#C0A36A" stroke-width="2"/>
+            <polygon points="20,8 30,17 20,33 10,17" fill="none" stroke="#906824" stroke-width="1.5"/>
+            <line x1="20" y1="6" x2="20" y2="34" stroke="#C0A36A" stroke-width="2"/>
+            <circle cx="20" cy="17" r="3" fill="#D8D5CA"/>
+          </svg>
+        </div>
+        <div>
+          <div class="flex items-center gap-2">
+            <span class="font-display font-bold text-sm sm:text-base tracking-wider text-parchment">
+              RIHAN GALA'E CODEX LAUNCHPAD
+            </span>
+            <span class="hidden sm:inline-block text-[10px] font-mono px-2 py-0.5 rounded bg-imperial border border-bronze text-gold font-semibold">
+              TAL'SHAYA DB v4.8
+            </span>
+          </div>
+          <p class="text-[11px] text-gold/85 font-mono tracking-widest uppercase">
+            IMPERIAL INTELLIGENCE MATRIX // TERMINAL INTERFACE
+          </p>
+        </div>
+      </div>
+
+      <!-- Mode Switcher: The 3 Video Interface Patterns -->
+      <nav aria-label="Console Matrix Pattern" class="flex flex-wrap items-center gap-1.5 bg-imperial/80 p-1 rounded border border-metallic">
+        <button
+          type="button"
+          id="mode-btn-astrometric"
+          onclick="setViewportMode('astrometric')"
+          class="mode-tab px-3 py-1.5 rounded text-xs font-display tracking-wider transition-all flex items-center gap-1.5"
+          title="Video Pattern 1: Astrometric Sector Grid & Sweeping Reticle (Hotkey: 1)"
+        >
+          <span class="mode-dot w-2 h-2 rounded-full bg-bronze"></span>
+          <span>[1] ASTROMETRIC GRID</span>
+        </button>
+        <button
+          type="button"
+          id="mode-btn-schematic"
+          onclick="setViewportMode('schematic')"
+          class="mode-tab px-3 py-1.5 rounded text-xs font-display tracking-wider transition-all flex items-center gap-1.5"
+          title="Video Pattern 2: Lateral Warbird Cutaway Schematic (Hotkey: 2)"
+        >
+          <span class="mode-dot w-2 h-2 rounded-full bg-gold"></span>
+          <span>[2] WARBIRD SCHEMATIC</span>
+        </button>
+        <button
+          type="button"
+          id="mode-btn-dorsal"
+          onclick="setViewportMode('dorsal')"
+          class="mode-tab px-3 py-1.5 rounded text-xs font-display tracking-wider transition-all flex items-center gap-1.5"
+          title="Video Pattern 3: Crenellated V-Wing Dorsal Node Matrix (Hotkey: 3)"
+        >
+          <span class="mode-dot w-2 h-2 rounded-full bg-gold"></span>
+          <span>[3] V-WING DORSAL MATRIX</span>
+        </button>
+      </nav>
+
+      <!-- Right Controls: Telemetry Pulse Toggle, JSON DB Hook & Standard Compendium Switch -->
+      <div class="flex items-center gap-2">
+        <button
+          type="button"
+          id="btn-pulse-toggle"
+          onclick="toggleTelemetryPulse()"
+          class="px-2.5 py-1.5 rounded text-xs font-mono border border-bronze bg-imperial text-parchment hover:border-gold hover:bg-imperial/80 transition flex items-center gap-1.5"
+          title="Toggle autonomous Rihan console key cycling and scanner sweep (Hotkey: Space)"
+        >
+          <span id="pulse-indicator" class="w-2 h-2 rounded-full bg-gold animate-ping"></span>
+          <span id="pulse-label">CYCLE: ACTIVE</span>
+        </button>
+
+        <button
+          type="button"
+          onclick="openDatabaseModal()"
+          class="px-2.5 py-1.5 rounded text-xs font-mono border border-metallic bg-imperial/80 text-parchment hover:border-gold transition"
+          title="Inspect or plug in custom Codex Database JSON"
+        >
+          DB PAYLOAD
+        </button>
+
+        <button
+          type="button"
+          id="btn-view-switch"
+          onclick="toggleCompendiumView()"
+          class="px-3 py-1.5 rounded text-xs font-display font-bold tracking-wider border-2 border-parchment/80 bg-gold text-obsidian hover:bg-parchment transition shadow-[0_0_12px_rgba(192,163,106,0.35)]"
+        >
+          STANDARD COMPENDIUM ⇄
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- =====================================================================
+       SUB-BAR: SEARCH, CATEGORY FILTER & LIVE TELEMETRY TICKER
+       ===================================================================== -->
+  <section class="bg-imperial/55 border-b border-metallic/70 px-3 py-2 lg:px-6">
+    <div class="max-w-[1600px] mx-auto flex flex-wrap items-center justify-between gap-3">
+      <!-- Search Input -->
+      <div class="flex items-center gap-2 flex-1 min-w-[240px] max-w-md bg-obsidian border border-metallic rounded px-3 py-1 focus-within:border-gold focus-within:shadow-[0_0_10px_rgba(192,163,106,0.3)]">
+        <span class="text-gold font-bold text-xs">⌕</span>
+        <input
+          id="codex-search"
+          type="text"
+          aria-label="Query Codex Database"
+          title="Query Codex Database"
+          placeholder="QUERY CODEX (e.g. D'deridex, Singularity, Ch'Rihan, Tal Shiar)..."
+          oninput="handleSearchAndFilter()"
+          class="w-full bg-transparent text-xs font-mono text-parchment placeholder-parchment/50 focus:outline-none"
+        />
+        <kbd class="text-[10px] px-1.5 py-0.5 bg-imperial text-gold rounded border border-metallic">/</kbd>
+      </div>
+
+      <!-- Category Filter Pills -->
+      <div id="category-pills" class="flex flex-wrap items-center gap-1.5">
+        <button type="button" onclick="setCategoryFilter('ALL')" data-cat="ALL" class="cat-pill px-2.5 py-1 rounded text-[11px] font-mono border border-gold bg-gold text-obsidian font-bold">
+          ALL RECORDS (18)
+        </button>
+        <button type="button" onclick="setCategoryFilter('ASTROMETRICS')" data-cat="ASTROMETRICS" class="cat-pill px-2.5 py-1 rounded text-[11px] font-mono border border-metallic bg-obsidian text-parchment hover:border-gold">
+          ASTROMETRICS
+        </button>
+        <button type="button" onclick="setCategoryFilter('GALAE VESSELS')" data-cat="GALAE VESSELS" class="cat-pill px-2.5 py-1 rounded text-[11px] font-mono border border-metallic bg-obsidian text-parchment hover:border-gold">
+          GALA'E VESSELS
+        </button>
+        <button type="button" onclick="setCategoryFilter('SINGULARITY TECH')" data-cat="SINGULARITY TECH" class="cat-pill px-2.5 py-1 rounded text-[11px] font-mono border border-metallic bg-obsidian text-parchment hover:border-gold">
+          SINGULARITY TECH
+        </button>
+        <button type="button" onclick="setCategoryFilter('FACTIONS & LORE')" data-cat="FACTIONS & LORE" class="cat-pill px-2.5 py-1 rounded text-[11px] font-mono border border-metallic bg-obsidian text-parchment hover:border-gold">
+          FACTIONS &amp; LORE
+        </button>
+      </div>
+
+      <!-- Keyboard Navigation Status Readout -->
+      <div class="hidden xl:flex items-center gap-3 text-[11px] font-mono text-parchment/80">
+        <span>KEYS: <strong class="text-gold">[← ↑ ↓ →]</strong> NAVIGATE PADS</span>
+        <span><strong class="text-parchment">[1-3]</strong> MATRIX MODE</span>
+        <span><strong class="text-gold">[ENTER]</strong> OPEN DOSSIER</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       PRIMARY WORKSPACE: RIHAN TERMINAL LAUNCHPAD VIEW
+       ===================================================================== -->
+  <main id="terminal-launchpad-view" class="flex-1 max-w-[1600px] w-full mx-auto px-3 py-4 lg:px-6 grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+    
+    <!-- LEFT / CENTER COLUMN (7 COLS): INTERACTIVE RIHAN DUAL-CONSOLE STACK -->
+    <div class="lg:col-span-7 flex flex-col gap-3 items-center w-full">
+      
+      <!-- =================================================================
+           PATTERN A & B UPPER VIEWPORT (Video 1 Astrometric & Video 2 Warbird)
+           ================================================================= -->
+      <div id="upper-trapezoid-container" class="w-full bg-obsidian/90 border border-metallic rounded-lg p-2 sm:p-3 shadow-[0_0_30px_rgba(20,36,16,0.5)] relative">
+        <!-- Top corner status micro-labels -->
+        <div class="flex items-center justify-between text-[10px] font-mono text-gold mb-1 px-1">
+          <span id="viewport-mode-tag">UPPER MATRIX // 01-ASTROMETRIC SECTOR GRID</span>
+          <span id="viewport-coords-tag" class="text-parchment font-semibold">LOCK: SECTOR 004-CH'RIHAN // [X:310 Y:152]</span>
+        </div>
+
+        <!-- SVG UPPER INVERTED-TRAPEZOID VIEWPORT (Extracted 1:1 from Video 1 & Video 2) -->
+        <div class="w-full overflow-hidden">
+          <svg
+            id="upper-trapezoid-svg"
+            viewBox="0 0 1000 440"
+            class="w-full h-auto select-none"
+            role="img"
+            aria-label="Rihan Upper Tactical Viewport"
+          >
+            <defs>
+              <!-- Angled scanner beam gradients from Video 1 -->
+              <linearGradient id="scannerBeamGradLeft" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#142410" stop-opacity="0.18" />
+                <stop offset="50%" stop-color="#906824" stop-opacity="0.42" />
+                <stop offset="100%" stop-color="#C0A36A" stop-opacity="0.78" />
+              </linearGradient>
+              <linearGradient id="scannerBeamGradRight" x1="0%" y1="100%" x2="0%" y2="0%">
+                <stop offset="0%" stop-color="#142410" stop-opacity="0.18" />
+                <stop offset="50%" stop-color="#906824" stop-opacity="0.42" />
+                <stop offset="100%" stop-color="#C0A36A" stop-opacity="0.78" />
+              </linearGradient>
+              <!-- Ship hologram fill gradient for Video 2 -->
+              <linearGradient id="warbirdHullGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#142410" stop-opacity="0.72" />
+                <stop offset="60%" stop-color="#5F5541" stop-opacity="0.32" />
+                <stop offset="100%" stop-color="#906824" stop-opacity="0.42" />
+              </linearGradient>
+              <!-- Clip path for inner trapezoid screen -->
+              <clipPath id="innerTrapezoidClip">
+                <polygon points="122,94 878,94 804,344 196,344" />
+              </clipPath>
+            </defs>
+
+            <!-- 1. OUTER STEPPED HEXAGONAL / TRAPEZOID CHASSIS FRAME (Video 1 & 2 Outer Bezel) -->
+            <polygon
+              points="70,36 410,36 425,12 575,12 590,36 930,36 968,148 925,162 965,260 905,406 580,406 560,428 440,428 420,406 95,406 35,260 75,162 32,148"
+              fill="#0B0D0A"
+              stroke="#906824"
+              stroke-width="4"
+            />
+            <!-- Secondary inner structural bevel -->
+            <polygon
+              points="84,48 416,48 432,22 568,22 584,48 916,48 952,144 904,160 946,256 892,394 574,394 554,418 446,418 426,394 108,394 54,256 96,160 48,144"
+              fill="#142410"
+              fill-opacity="0.72"
+              stroke="#5F5541"
+              stroke-width="2"
+            />
+
+            <!-- 2. TOP BRIDGE 3-CELL CRITICAL CREST (Seen at top center of Video 1 & 2) -->
+            <g id="top-bridge-crest">
+              <rect x="436" y="24" width="128" height="44" fill="#0B0D0A" stroke="#C0A36A" stroke-width="3" />
+              <rect id="crest-cell-1" x="444" y="31" width="32" height="30" fill="#906824" />
+              <rect id="crest-cell-2" x="484" y="31" width="32" height="30" fill="#142410" stroke="#C0A36A" stroke-width="1.5" />
+              <rect id="crest-cell-3" x="524" y="31" width="32" height="30" fill="#906824" />
+              <!-- Lower U-brackets under top crest -->
+              <rect x="442" y="72" width="24" height="16" fill="#906824" />
+              <path d="M486,72 L486,88 L514,88 L514,72" fill="none" stroke="#C0A36A" stroke-width="3" />
+              <rect x="534" y="72" width="24" height="16" fill="#906824" />
+            </g>
+
+            <!-- 3. PERIPHERAL MICRO-TELEMETRY BLOCKS & RIHAN GLYPH CLUSTERS (Top & Bottom Bezels) -->
+            <g id="peripheral-telemetry-blocks" font-family="JetBrains Mono" font-size="11" font-weight="bold">
+              <!-- Top-Left Bezel Blocks -->
+              <rect class="tele-block" x="102" y="54" width="22" height="14" fill="#C0A36A" />
+              <rect class="tele-block" x="130" y="54" width="38" height="14" fill="#142410" stroke="#5F5541" stroke-width="1" />
+              <rect class="tele-block" x="195" y="54" width="28" height="28" fill="#0B0D0A" stroke="#906824" stroke-width="2" />
+              <text x="202" y="72" fill="#C0A36A">T</text>
+              <text x="245" y="66" fill="#C0A36A">⌠ ⌡</text>
+              <text x="245" y="82" fill="#906824">⌠⌡ ⌠</text>
+              <text x="325" y="72" fill="#C0A36A">⌡⌠ ⌡</text>
+              <rect class="tele-block" x="392" y="52" width="28" height="32" fill="#142410" stroke="#906824" stroke-width="1.5" />
+
+              <!-- Top-Right Bezel Blocks -->
+              <rect class="tele-block" x="580" y="52" width="28" height="32" fill="#142410" stroke="#906824" stroke-width="1.5" />
+              <text x="630" y="78" fill="#C0A36A">⌠</text>
+              <text x="720" y="66" fill="#C0A36A">⌠⌡</text>
+              <text x="720" y="82" fill="#906824">⌡ ⌠⌡</text>
+              <rect class="tele-block" x="802" y="54" width="34" height="28" fill="#906824" fill-opacity="0.85" />
+              <rect class="tele-block" x="844" y="54" width="24" height="14" fill="#C0A36A" />
+              <rect class="tele-block" x="874" y="54" width="20" height="14" fill="#142410" stroke="#5F5541" stroke-width="1" />
+
+              <!-- Bottom-Left Bezel Telemetry -->
+              <rect class="tele-block" x="112" y="356" width="34" height="24" fill="#142410" stroke="#906824" stroke-width="1.5" />
+              <rect class="tele-block" x="152" y="362" width="18" height="18" fill="#C0A36A" />
+              <rect class="tele-block" x="186" y="354" width="26" height="30" fill="#D8D5CA" />
+              <rect class="tele-block" x="218" y="354" width="26" height="30" fill="#906824" />
+              <text x="270" y="368" fill="#C0A36A">⌠⌡⌠ ⌡⌠ ⌡⌠⌡</text>
+              <text x="270" y="384" fill="#906824">⌡⌠ ⌠⌡⌠ ⌡⌠</text>
+              <path d="M256,350 L435,350 L435,390 L256,390 Z" fill="none" stroke="#5F5541" stroke-width="1.5" />
+
+              <!-- Bottom-Right Bezel Telemetry -->
+              <path d="M565,350 L744,350 L744,390 L565,390 Z" fill="none" stroke="#5F5541" stroke-width="1.5" />
+              <text x="580" y="368" fill="#C0A36A">⌠⌡⌠ ⌡⌠⌡ ⌠⌡</text>
+              <text x="580" y="384" fill="#906824">⌡⌠ ⌠⌡ ⌡⌠⌡</text>
+              <rect class="tele-block" x="760" y="356" width="38" height="28" fill="#906824" />
+              <rect class="tele-block" x="806" y="356" width="32" height="28" fill="#C0A36A" />
+              <rect class="tele-block" x="846" y="362" width="28" height="18" fill="#142410" stroke="#906824" stroke-width="1.5" />
+
+              <!-- Bottom Center Core Conduit Grill -->
+              <g stroke="#906824" stroke-width="2" fill="#0B0D0A">
+                <rect x="448" y="350" width="104" height="64" stroke="#C0A36A" />
+                <line x1="468" y1="350" x2="468" y2="414" />
+                <line x1="488" y1="350" x2="488" y2="414" />
+                <line x1="512" y1="350" x2="512" y2="414" />
+                <line x1="532" y1="350" x2="532" y2="414" />
+                <line x1="448" y1="378" x2="552" y2="378" stroke="#C0A36A" />
+              </g>
+            </g>
+
+            <!-- 4. INNER CRITICAL TRAPEZOID VIEWPORT FRAME (#C0A36A Antique Gold frame) -->
+            <polygon
+              points="116,88 884,88 810,350 190,350"
+              fill="#0B0D0A"
+              stroke="#C0A36A"
+              stroke-width="5"
+            />
+
+            <!-- ===============================================================
+                 CLIPPED VIEWPORT INTERIOR: ASTROMETRIC (MODE 1) OR WARBIRD (MODE 2)
+                 =============================================================== -->
+            <g clip-path="url(#innerTrapezoidClip)">
+              
+              <!-- >>> MODE 1 LAYER: ASTROMETRIC SECTOR GRID (Video 1) <<< -->
+              <g id="layer-astrometric">
+                <!-- Subtle rectangular astrometric coordinate grid -->
+                <g stroke="#5F5541" stroke-width="1.1" opacity="0.45">
+                  <line x1="120" y1="140" x2="880" y2="140" />
+                  <line x1="120" y1="192" x2="880" y2="192" />
+                  <line x1="120" y1="244" x2="880" y2="244" />
+                  <line x1="120" y1="296" x2="880" y2="296" />
+                  <line x1="260" y1="90" x2="260" y2="350" />
+                  <line x1="380" y1="90" x2="380" y2="350" />
+                  <line x1="500" y1="90" x2="500" y2="350" />
+                  <line x1="620" y1="90" x2="620" y2="350" />
+                  <line x1="740" y1="90" x2="740" y2="350" />
+                </g>
+
+                <!-- Angled Flank Scanner Cones (Signature Diagonal Beams from Video 1) -->
+                <polygon points="205,94 235,94 318,344 268,344" fill="url(#scannerBeamGradLeft)" />
+                <polygon points="795,94 765,94 682,344 732,344" fill="url(#scannerBeamGradRight)" />
+                <line x1="205" y1="94" x2="268" y2="344" stroke="#C0A36A" stroke-width="2" />
+                <line x1="795" y1="94" x2="732" y2="344" stroke="#C0A36A" stroke-width="2" />
+
+                <!-- Central Vertical Double-Dashed Meridian Bus (Video 1 center axis) -->
+                <rect x="462" y="94" width="76" height="250" fill="#142410" fill-opacity="0.45" stroke="#5F5541" stroke-width="1" />
+                <line x1="496" y1="94" x2="496" y2="344" stroke="#906824" stroke-width="2" stroke-dasharray="5,5" />
+                <line x1="504" y1="94" x2="504" y2="344" stroke="#C0A36A" stroke-width="2" stroke-dasharray="5,5" />
+
+                <!-- Background Starfield & Sector Nebula Dust -->
+                <g id="astrometric-stars" fill="#C0A36A">
+                  <circle cx="245" cy="130" r="1.8" opacity="0.7" />
+                  <circle cx="310" cy="280" r="2.2" fill="#D8D5CA" />
+                  <circle cx="342" cy="168" r="1.5" opacity="0.8" />
+                  <circle cx="425" cy="220" r="2" fill="#906824" />
+                  <circle cx="452" cy="122" r="1.5" />
+                  <circle cx="555" cy="164" r="2.2" fill="#D8D5CA" />
+                  <circle cx="590" cy="290" r="1.6" />
+                  <circle cx="670" cy="135" r="2" fill="#906824" />
+                  <circle cx="712" cy="255" r="1.8" fill="#D8D5CA" />
+                  <circle cx="635" cy="212" r="1.4" />
+                </g>
+
+                <!-- Interactive Plotted Codex Nodes in Astrometric Space -->
+                <g id="astrometric-codex-nodes"></g>
+
+                <!-- Moving Circular Sensor Reticle (Video 1 Sweeping Circle) -->
+                <g id="astrometric-reticle" transform="translate(610, 210)" class="cursor-pointer">
+                  <circle r="44" fill="#142410" fill-opacity="0.35" stroke="#906824" stroke-width="2" />
+                  <circle r="34" fill="none" stroke="#C0A36A" stroke-width="1.5" stroke-dasharray="8 6" class="reticle-pulse" />
+                  <line x1="-52" y1="0" x2="-36" y2="0" stroke="#C0A36A" stroke-width="2" />
+                  <line x1="36" y1="0" x2="52" y2="0" stroke="#C0A36A" stroke-width="2" />
+                  <line x1="0" y1="-52" x2="0" y2="-36" stroke="#C0A36A" stroke-width="2" />
+                  <line x1="0" y1="36" x2="0" y2="52" stroke="#C0A36A" stroke-width="2" />
+                  <circle r="4" fill="#D8D5CA" />
+                  <text id="reticle-code-label" x="0" y="60" text-anchor="middle" fill="#C0A36A" font-family="JetBrains Mono" font-size="11" font-weight="bold">
+                    LOCK // SYS-01
+                  </text>
+                </g>
+              </g>
+
+              <!-- >>> MODE 2 LAYER: LATERAL WARBIRD CUTAWAY SCHEMATIC (Video 2) <<< -->
+              <g id="layer-schematic" class="hidden">
+                <!-- Background technical grid -->
+                <g stroke="#5F5541" stroke-width="0.9" opacity="0.45">
+                  <line x1="120" y1="150" x2="880" y2="150" />
+                  <line x1="120" y1="220" x2="880" y2="220" />
+                  <line x1="120" y1="290" x2="880" y2="290" />
+                  <line x1="300" y1="94" x2="300" y2="344" />
+                  <line x1="500" y1="94" x2="500" y2="344" />
+                  <line x1="700" y1="94" x2="700" y2="344" />
+                </g>
+
+                <!-- D'deridex-class Lateral Cutaway Hull Wireframe (Extracted from Video 2) -->
+                <g id="warbird-lateral-wireframe" class="glow-critical">
+                  <!-- Outer Warbird Dorsal & Ventral Double-Hull Profile -->
+                  <path
+                    d="M 210,222
+                       C 235,175 315,134 455,126
+                       C 575,120 695,142 775,176
+                       L 790,262
+                       C 710,295 570,312 455,308
+                       C 320,302 240,265 210,222 Z"
+                    fill="url(#warbirdHullGrad)"
+                    stroke="#C0A36A"
+                    stroke-width="2.5"
+                  />
+                  <!-- Inner Open Split-Hull Cavity Contour -->
+                  <path
+                    d="M 248,220
+                       C 285,186 365,162 480,158
+                       C 590,156 675,172 738,195
+                       L 745,244
+                       C 675,266 585,278 480,276
+                       C 365,274 285,252 248,220 Z"
+                    fill="#0B0D0A"
+                    fill-opacity="0.78"
+                    stroke="#906824"
+                    stroke-width="1.6"
+                  />
+                  <!-- Internal Horizontal Deck Striations -->
+                  <g stroke="#C0A36A" stroke-width="1.1" opacity="0.55">
+                    <line x1="255" y1="202" x2="735" y2="202" />
+                    <line x1="242" y1="220" x2="758" y2="220" stroke-width="1.8" />
+                    <line x1="255" y1="238" x2="735" y2="238" />
+                    <line x1="320" y1="176" x2="690" y2="176" />
+                    <line x1="320" y1="262" x2="690" y2="262" />
+                  </g>
+                  <!-- Vertical Structural Ribs & Singularity Containment Rings -->
+                  <g stroke="#906824" stroke-width="1.5" fill="#0B0D0A">
+                    <ellipse cx="445" cy="220" rx="18" ry="34" stroke="#C0A36A" stroke-width="2" />
+                    <ellipse cx="445" cy="220" rx="9" ry="18" fill="#906824" fill-opacity="0.45" stroke="#D8D5CA" />
+                    <!-- Core chamber modules -->
+                    <rect x="480" y="206" width="95" height="28" rx="6" fill="#142410" stroke="#C0A36A" stroke-width="1.6" />
+                    <circle cx="496" cy="220" r="6" fill="#C0A36A" />
+                    <circle cx="516" cy="220" r="6" fill="#D8D5CA" />
+                    <circle cx="536" cy="220" r="6" fill="#906824" />
+                    <circle cx="556" cy="220" r="6" fill="#5F5541" />
+                    <!-- Aft Warp Nacelle / Thruster Fin Grille -->
+                    <line x1="680" y1="185" x2="765" y2="185" />
+                    <line x1="685" y1="198" x2="772" y2="198" />
+                    <line x1="688" y1="212" x2="778" y2="212" />
+                    <line x1="688" y1="228" x2="780" y2="228" />
+                    <line x1="685" y1="242" x2="776" y2="242" />
+                    <line x1="680" y1="255" x2="768" y2="255" />
+                  </g>
+
+                  <!-- Orthogonal Leader Callout Lines from Video 2 -->
+                  <g stroke="#906824" stroke-width="2" fill="none">
+                    <!-- Top-left forward sensor array leader -->
+                    <polyline points="355,212 355,108 260,108" />
+                    <!-- Top-right singularity core leader -->
+                    <polyline points="445,186 445,124 628,124 628,96" />
+                    <!-- Bottom-center cloak matrix leader -->
+                    <polyline points="525,234 525,332 455,332" />
+                    <!-- Aft nacelle plasma leader -->
+                    <polyline points="718,218 718,325 785,325" />
+                  </g>
+                </g>
+
+                <!-- Interactive Subsystem Hotspots on the Lateral Warbird -->
+                <g id="schematic-codex-nodes"></g>
+              </g>
+            </g>
+
+            <!-- 5. LATERAL 3-BAR EMITTER WINGS (Left & Right Flank Bars in Video 1 & 2) -->
+            <!-- Left 3-Bar Wing -->
+            <g id="left-emitter-bars">
+              <polygon points="36,168 188,168 196,192 44,192" fill="#142410" stroke="#5F5541" stroke-width="2.5" />
+              <polygon points="44,198 198,198 206,222 52,222" fill="#906824" fill-opacity="0.48" stroke="#C0A36A" stroke-width="2.5" />
+              <polygon points="52,228 208,228 216,252 60,252" fill="#142410" stroke="#906824" stroke-width="2.5" />
+            </g>
+            <!-- Right 3-Bar Wing -->
+            <g id="right-emitter-bars">
+              <polygon points="964,168 812,168 804,192 956,192" fill="#142410" stroke="#5F5541" stroke-width="2.5" />
+              <polygon points="956,198 802,198 794,222 948,222" fill="#906824" fill-opacity="0.48" stroke="#C0A36A" stroke-width="2.5" />
+              <polygon points="948,228 792,228 784,252 940,252" fill="#142410" stroke="#906824" stroke-width="2.5" />
+            </g>
+          </svg>
+        </div>
+      </div>
+
+      <!-- =================================================================
+           PATTERN C: DORSAL V-WING NODE CONSOLE (Extracted 1:1 from Video 3)
+           ================================================================= -->
+      <div id="dorsal-vwing-container" class="hidden w-full bg-obsidian/90 border border-metallic rounded-lg p-2 sm:p-3 shadow-[0_0_30px_rgba(20,36,16,0.5)]">
+        <div class="flex items-center justify-between text-[10px] font-mono text-gold mb-1 px-1">
+          <span>DORSAL V-WING MATRIX // 03-CRENELLATED CIRCUIT CONSOLE</span>
+          <span class="text-parchment font-semibold">SINGULARITY BUS: SYNCHRONIZED</span>
+        </div>
+
+        <div class="w-full overflow-hidden">
+          <svg
+            id="dorsal-vwing-svg"
+            viewBox="0 0 1000 760"
+            class="w-full h-auto select-none"
+            role="img"
+            aria-label="Rihan Dorsal V-Wing Node Matrix Console"
+          >
+            <!-- 1. TOP 5-CELL VERTICAL TELEMETRY ARRAY (Video 3 Top Indicator Box) -->
+            <g id="vwing-top-5bar">
+              <rect x="405" y="10" width="190" height="22" fill="#0B0D0A" stroke="#906824" stroke-width="2" />
+              <!-- 5 vertical indicator columns that cycle like Video 3 -->
+              <g id="vwing-top-slots">
+                <rect x="405" y="34" width="34" height="72" fill="#0B0D0A" stroke="#906824" stroke-width="2" />
+                <circle cx="422" cy="70" r="5" fill="#906824" />
+
+                <rect x="444" y="34" width="34" height="72" fill="#0B0D0A" stroke="#906824" stroke-width="2" />
+                <circle cx="461" cy="70" r="5" fill="#C0A36A" />
+
+                <rect x="483" y="34" width="34" height="72" fill="#0B0D0A" stroke="#C0A36A" stroke-width="2" />
+                <circle cx="500" cy="70" r="5" fill="#D8D5CA" />
+
+                <rect id="vwing-slot-4" x="522" y="34" width="34" height="72" fill="#0B0D0A" stroke="#906824" stroke-width="2" />
+                <circle id="vwing-dot-4" cx="539" cy="70" r="5" fill="#C0A36A" />
+
+                <rect id="vwing-slot-5" x="561" y="34" width="34" height="72" fill="#0B0D0A" stroke="#906824" stroke-width="2" />
+                <circle id="vwing-dot-5" cx="578" cy="70" r="5" fill="#906824" />
+              </g>
+            </g>
+
+            <!-- 2. CRENELLATED V-SHAPED OUTER TURRET / WING FRAME (Video 3) -->
+            <path
+              d="M 40,210
+                 L 215,210 L 215,172 L 258,172 L 258,210
+                 L 345,210 L 345,142 L 388,142 L 388,210
+                 L 442,210 L 442,118 L 558,118 L 558,210
+                 L 612,210 L 612,142 L 655,142 L 655,210
+                 L 742,210 L 742,172 L 785,172 L 785,210
+                 L 960,210
+                 L 715,645
+                 L 575,645 L 545,595 L 455,595 L 425,645
+                 L 285,645 Z"
+              fill="#0B0D0A"
+              stroke="#C0A36A"
+              stroke-width="10"
+              stroke-linejoin="miter"
+            />
+
+            <!-- 3. ORTHOGONAL CIRCUIT BUS TRACES & RIHAN GLYPH LABELS (Video 3 Interior Grid) -->
+            <g id="vwing-circuit-traces" stroke="#5F5541" stroke-width="3.5" fill="none">
+              <polyline points="195,245 195,435 795,435 795,245" />
+              <polyline points="235,255 235,410 765,410 765,255" stroke="#906824" stroke-width="2" />
+              <polyline points="280,220 280,475 720,475 720,220" />
+              <line x1="365" y1="160" x2="365" y2="545" stroke="#906824" stroke-width="2" />
+              <line x1="635" y1="160" x2="635" y2="545" stroke="#906824" stroke-width="2" />
+              <line x1="280" y1="475" x2="720" y2="475" stroke="#906824" stroke-width="2" />
+              <line x1="315" y1="535" x2="685" y2="535" stroke="#5F5541" stroke-width="3" />
+            </g>
+
+            <!-- Rihan Glyph Callouts inside the Circuit Matrix -->
+            <g font-family="JetBrains Mono" font-size="15" font-weight="bold" fill="#C0A36A">
+              <text x="448" y="196">⌠⌡⌠</text>
+              <text x="518" y="196">⌡⌠⌡</text>
+              <text x="295" y="248">⌠ ⌡⌠⌡</text>
+              <text x="415" y="254">⌡⌠</text>
+              <text x="672" y="248">⌠⌡⌠</text>
+              <text x="672" y="266" fill="#906824">⌡⌠</text>
+              <text x="372" y="294">⌠⌡</text>
+              <text x="325" y="458">⌡⌠</text>
+              <text x="542" y="458">⌠⌡⌠⌡</text>
+              <text x="480" y="514" fill="#906824">⌠⌡⌠</text>
+              <text x="480" y="532">⌡⌠</text>
+            </g>
+
+            <!-- 4. DORSAL RIHAN BIRD-OF-PREY / WARBIRD SCHEMATIC (Video 3 Center Ship) -->
+            <g id="dorsal-warbird-art" class="glow-critical">
+              <!-- Port & Starboard Warp Nacelles -->
+              <path d="M 244,215 L 254,190 L 264,215 L 264,395 L 244,395 Z" fill="#142410" stroke="#C0A36A" stroke-width="2.5" />
+              <path d="M 736,215 L 746,190 L 756,215 L 756,395 L 736,395 Z" fill="#142410" stroke="#C0A36A" stroke-width="2.5" />
+
+              <!-- Feathered Swept Bird-of-Prey Wings -->
+              <path
+                d="M 500,265
+                   C 430,295 340,315 205,270
+                   C 215,335 265,380 355,392
+                   C 415,400 455,418 500,442
+                   C 545,418 585,400 645,392
+                   C 735,380 785,335 795,270
+                   C 660,315 570,295 500,265 Z"
+                fill="#142410"
+                fill-opacity="0.88"
+                stroke="#C0A36A"
+                stroke-width="3"
+              />
+              <!-- Wing Feather Segmentation Lines -->
+              <g stroke="#906824" stroke-width="1.8" opacity="0.85">
+                <line x1="245" y1="300" x2="225" y2="342" />
+                <line x1="290" y1="315" x2="268" y2="368" />
+                <line x1="340" y1="325" x2="320" y2="384" />
+                <line x1="390" y1="330" x2="375" y2="395" />
+                <line x1="440" y1="332" x2="430" y2="408" />
+                <line x1="755" y1="300" x2="775" y2="342" />
+                <line x1="710" y1="315" x2="732" y2="368" />
+                <line x1="660" y1="325" x2="680" y2="384" />
+                <line x1="610" y1="330" x2="625" y2="395" />
+                <line x1="560" y1="332" x2="570" y2="408" />
+              </g>
+
+              <!-- Central Fuselage & Forward Raptor Command Neck -->
+              <path
+                d="M 500,145
+                   C 482,165 476,215 474,275
+                   L 462,385
+                   L 500,445
+                   L 538,385
+                   L 526,275
+                   C 524,215 518,165 500,145 Z"
+                fill="#5F5541"
+                stroke="#C0A36A"
+                stroke-width="3"
+              />
+              <ellipse cx="500" cy="235" rx="14" ry="32" fill="#0B0D0A" stroke="#906824" stroke-width="2" />
+            </g>
+
+            <!-- 5. INTERACTIVE HULL NODES (Square critical nodes on the ship from Video 3) -->
+            <g id="dorsal-hull-nodes"></g>
+
+            <!-- 6. ANGLED V-WING CHEVRON TOUCHPADS (Flanking the lower V-frame in Video 3) -->
+            <g id="dorsal-chevron-pads"></g>
+
+            <!-- 7. BOTTOM ROW SKEWED PARALLELOGRAM KEYS (Bottom of Video 3) -->
+            <g id="dorsal-bottom-keys"></g>
+          </svg>
+        </div>
+      </div>
+
+      <!-- =================================================================
+           LOWER UPRIGHT-TRAPEZOID CONTROL DECK (Shared by Mode 1 & Mode 2)
+           Features the Central Inverted-Triangle Rihan Raptor Core Emblem
+           and 3 Tiers of Oppositely Skewed Parallelogram Codex Keys
+           ================================================================= -->
+      <div id="lower-control-deck" class="w-full relative mt-1">
+        <!-- Outer Trapezoid Bezel Frame -->
+        <div class="relative bg-obsidian border-[3px] border-bronze rounded-lg p-3 sm:p-4 shadow-[0_0_25px_rgba(20,36,16,0.55)]">
+          
+          <!-- Top Status Telemetry Header Row inside Lower Console -->
+          <div class="grid grid-cols-12 items-center gap-2 mb-3 pb-2 border-b border-metallic">
+            <!-- Left Telemetry Glyph Matrix -->
+            <div class="col-span-4 flex flex-col items-start pl-2">
+              <div class="flex items-center gap-2 text-[11px] font-mono text-gold font-bold tracking-widest">
+                <span>⌠ ⌡⌠⌡</span>
+                <span class="text-bronze">⌡⌠⌡</span>
+                <span>⌠⌡</span>
+              </div>
+              <div class="text-[10px] font-mono text-parchment/70">
+                WING-L // ASTRO &amp; VESSEL MATRIX
+              </div>
+            </div>
+
+            <!-- Center Rihan Raptor Core Crest Header -->
+            <div class="col-span-4 flex flex-col items-center justify-center">
+              <span class="text-[10px] font-display tracking-widest text-gold font-bold uppercase">
+                IMPERIAL CORE
+              </span>
+              <span id="active-pad-indicator" class="text-[11px] font-mono text-parchment font-semibold">
+                PAD [L1-01] LOCKED
+              </span>
+            </div>
+
+            <!-- Right Telemetry Glyph Matrix -->
+            <div class="col-span-4 flex flex-col items-end pr-2">
+              <div class="flex items-center gap-2 text-[11px] font-mono text-bronze font-bold tracking-widest">
+                <span>⌠ ⌡ ⌠⌡⌠</span>
+                <span class="text-gold">⌡⌠ ⌡</span>
+              </div>
+              <div class="text-[10px] font-mono text-parchment/70">
+                WING-R // TECH &amp; FACTION MATRIX
+              </div>
+            </div>
+          </div>
+
+          <!-- 3 TIERS OF SKEWED PARALLELOGRAM KEYS FLANKING THE RAPTOR EMBLEM -->
+          <div class="grid grid-cols-1 md:grid-cols-11 gap-3 items-center">
+            
+            <!-- LEFT WING KEYS (Skewed +26deg like Video 1 & 2 left bank) -->
+            <div class="md:col-span-4 flex flex-col gap-2.5 px-2" id="left-keypad-bank">
+              <!-- Populated dynamically by renderControlDeckKeys() -->
+            </div>
+
+            <!-- CENTER INVERTED-TRIANGLE RIHAN RAPTOR / WARBIRD EMBLEM (Video 1 & 2 Centerpiece) -->
+            <div class="md:col-span-3 flex flex-col items-center justify-center py-1">
+              <svg viewBox="0 0 220 210" class="w-40 sm:w-44 h-auto select-none">
+                <!-- Outer Inverted Triangle Frame -->
+                <polygon
+                  points="8,14 212,14 110,198"
+                  fill="#0B0D0A"
+                  stroke="#C0A36A"
+                  stroke-width="4"
+                />
+                <polygon
+                  points="20,22 200,22 110,184"
+                  fill="#142410"
+                  fill-opacity="0.75"
+                  stroke="#5F5541"
+                  stroke-width="2"
+                />
+                <!-- Top Crown Micro-Pads -->
+                <rect x="78" y="2" width="64" height="16" fill="#0B0D0A" stroke="#C0A36A" stroke-width="2" />
+                <rect x="84" y="6" width="14" height="8" fill="#906824" />
+                <rect x="103" y="6" width="14" height="8" fill="#142410" stroke="#C0A36A" stroke-width="1" />
+                <rect x="122" y="6" width="14" height="8" fill="#906824" />
+
+                <!-- Intricate Geometric Rihan Raptor / Bird-of-Prey Emblem inside Triangle -->
+                <g stroke="#906824" stroke-width="1.8" fill="none">
+                  <!-- Raptor Outstretched Wings -->
+                  <polygon points="110,42 38,56 68,118 110,96 152,118 182,56" fill="#0B0D0A" stroke="#C0A36A" stroke-width="2" />
+                  <!-- Inner Wing Feather Geometry -->
+                  <line x1="110" y1="30" x2="110" y2="178" stroke="#C0A36A" stroke-width="2.5" />
+                  <polyline points="52,66 110,84 168,66" />
+                  <polyline points="64,92 110,110 156,92" stroke="#C0A36A" />
+                  <polyline points="80,118 110,142 140,118" />
+                  <!-- Central Singularity Core Diamond -->
+                  <polygon id="raptor-core-diamond" points="110,60 124,82 110,104 96,82" fill="#C0A36A" stroke="#D8D5CA" stroke-width="1.5" />
+                </g>
+              </svg>
+              <span class="text-[9px] font-mono text-parchment/70 tracking-widest uppercase -mt-1">
+                CH'RIHAN RAPTOR NEXUS
+              </span>
+            </div>
+
+            <!-- RIGHT WING KEYS (Skewed -26deg like Video 1 & 2 right bank) -->
+            <div class="md:col-span-4 flex flex-col gap-2.5 px-2" id="right-keypad-bank">
+              <!-- Populated dynamically by renderControlDeckKeys() -->
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- ===================================================================
+         RIGHT COLUMN (5 COLS): CODEX DATABASE TERMINAL READOUT PANEL
+         =================================================================== -->
+    <aside class="lg:col-span-5 w-full flex flex-col gap-4 lg:sticky lg:top-20">
+      
+      <!-- Codex Record Container Card -->
+      <div class="bg-obsidian border-2 border-gold/85 rounded-lg overflow-hidden shadow-[0_0_35px_rgba(20,36,16,0.6)]">
+        
+        <!-- Top Classification Banner -->
+        <div class="bg-imperial border-b-2 border-bronze px-4 py-3 flex items-center justify-between gap-2">
+          <div class="flex items-center gap-2.5">
+            <span id="codex-badge-id" class="px-2 py-0.5 rounded bg-gold text-obsidian font-display font-extrabold text-xs tracking-wider">
+              CDX-01
+            </span>
+            <span id="codex-badge-category" class="text-xs font-mono text-parchment font-bold tracking-wider uppercase">
+              ASTROMETRICS
+            </span>
+          </div>
+          <div class="flex items-center gap-2">
+            <span id="codex-clearance" class="text-[10px] font-mono px-2 py-0.5 rounded border border-bronze text-gold bg-obsidian">
+              CLEARANCE: ENRIH'VAI
+            </span>
+          </div>
+        </div>
+
+        <!-- Primary Entry Header & Rihan Script Subtitle -->
+        <div class="p-4 sm:p-5 space-y-4">
+          <div class="border-l-4 border-bronze pl-3 py-0.5">
+            <div class="flex items-center justify-between">
+              <span id="codex-rihan-script" class="text-xs font-mono text-gold tracking-[0.25em] font-bold">
+                ⌠⌡⌠ ⌡⌠ ⌠⌡⌠⌡ // CH'RIHAN PRIME
+              </span>
+              <span id="codex-pad-coord" class="text-[11px] font-mono text-parchment/80">
+                KEY: [L1-01]
+              </span>
+            </div>
+            <h1 id="codex-title" class="font-display font-extrabold text-xl sm:text-2xl text-parchment tracking-wide mt-1">
+              Ch'Rihan &amp; Ch'Havran Binary System
+            </h1>
+            <p id="codex-subtitle" class="text-xs font-mono text-gold/85 mt-0.5">
+              Imperial Throneworld Sector // Eisn Star Cluster
+            </p>
+          </div>
+
+          <!-- Live Subsystem Resonance Waveform / Telemetry Graphic -->
+          <div class="bg-imperial/60 border border-metallic rounded p-2.5 flex items-center justify-between gap-3">
+            <div class="flex-1">
+              <div class="flex items-center justify-between text-[10px] font-mono text-parchment/80 mb-1">
+                <span>SUBSPACE TELEMETRY SIGNATURE</span>
+                <span id="codex-resonance" class="text-gold font-bold">99.4% LOCK</span>
+              </div>
+              <!-- Animated SVG Telemetry Bars -->
+              <svg viewBox="0 0 320 26" class="w-full h-6">
+                <g id="dossier-waveform">
+                  <rect x="2" y="6" width="12" height="14" fill="#906824" />
+                  <rect x="18" y="3" width="12" height="20" fill="#906824" />
+                  <rect x="34" y="8" width="12" height="10" fill="#5F5541" />
+                  <rect x="50" y="2" width="12" height="22" fill="#C0A36A" />
+                  <rect x="66" y="5" width="12" height="16" fill="#906824" />
+                  <rect x="82" y="9" width="12" height="8" fill="#5F5541" />
+                  <rect x="98" y="4" width="12" height="18" fill="#906824" />
+                  <rect x="114" y="1" width="12" height="24" fill="#C0A36A" />
+                  <rect x="130" y="6" width="12" height="14" fill="#906824" />
+                  <rect x="146" y="4" width="12" height="18" fill="#906824" />
+                  <rect x="162" y="8" width="12" height="10" fill="#5F5541" />
+                  <rect x="178" y="3" width="12" height="20" fill="#C0A36A" />
+                  <rect x="194" y="6" width="12" height="14" fill="#906824" />
+                  <rect x="210" y="2" width="12" height="22" fill="#906824" />
+                  <rect x="226" y="7" width="12" height="12" fill="#5F5541" />
+                  <rect x="242" y="4" width="12" height="18" fill="#C0A36A" />
+                  <rect x="258" y="6" width="12" height="14" fill="#906824" />
+                  <rect x="274" y="3" width="12" height="20" fill="#906824" />
+                  <rect x="290" y="5" width="12" height="16" fill="#C0A36A" />
+                  <rect x="306" y="8" width="12" height="10" fill="#906824" />
+                </g>
+              </svg>
+            </div>
+          </div>
+
+          <!-- Technical Specifications 2x2 Matrix -->
+          <div id="codex-specs-grid" class="grid grid-cols-2 gap-2">
+            <!-- Populated dynamically -->
+          </div>
+
+          <!-- Lore Dossier Body Text -->
+          <div class="space-y-2.5 bg-imperial/40 border border-metallic rounded p-3.5 max-h-[260px] overflow-y-auto">
+            <div class="text-[10px] font-mono uppercase tracking-widest text-gold font-bold flex items-center justify-between">
+              <span>IMPERIAL CODEX TRANSCRIPT</span>
+              <span>ARCHIVE // VERIFIED</span>
+            </div>
+            <div id="codex-lore-body" class="text-xs sm:text-sm font-mono text-parchment leading-relaxed space-y-2.5">
+              <!-- Populated dynamically -->
+            </div>
+          </div>
+
+          <!-- Cross-Referenced Codex Entries -->
+          <div>
+            <div class="text-[10px] font-mono uppercase tracking-widest text-gold/80 mb-1.5">
+              CROSS-REFERENCED MATRIX NODES (CLICK TO LOCK):
+            </div>
+            <div id="codex-related-links" class="flex flex-wrap gap-1.5">
+              <!-- Populated dynamically -->
+            </div>
+          </div>
+
+          <!-- Dossier Action Bar -->
+          <div class="pt-2 border-t border-metallic/60 flex flex-wrap items-center justify-between gap-2">
+            <button
+              type="button"
+              onclick="openFullReaderModal()"
+              class="flex-1 py-2 px-3 rounded bg-gold text-obsidian font-display font-bold text-xs tracking-wider hover:bg-parchment transition shadow-[0_0_15px_rgba(192,163,106,0.3)] text-center"
+            >
+              EXPAND FULL COMPENDIUM DOSSIER ↗
+            </button>
+            <button
+              type="button"
+              onclick="copyCodexDeepLink()"
+              id="btn-copy-link"
+              class="py-2 px-3 rounded bg-imperial border border-bronze text-xs font-mono text-parchment hover:border-gold hover:bg-bronze/25 transition"
+            >
+              COPY URI
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Console Legend / Architecture Guide -->
+      <div class="bg-imperial/50 border border-metallic rounded-lg p-3 text-[11px] font-mono text-parchment flex items-center justify-between gap-2">
+        <div class="flex items-center gap-3 flex-wrap">
+          <span class="flex items-center gap-1.5">
+            <span class="w-3 h-3 inline-block rounded-sm bg-gold border border-parchment"></span>
+            <span>LOCKED TARGET (#C0A36A)</span>
+          </span>
+          <span class="flex items-center gap-1.5">
+            <span class="w-3 h-3 inline-block rounded-sm bg-bronze border border-gold"></span>
+            <span>BRONZE BUS (#906824)</span>
+          </span>
+          <span class="flex items-center gap-1.5">
+            <span class="w-3 h-3 inline-block rounded-sm bg-imperial border border-metallic"></span>
+            <span>CHASSIS (#142410)</span>
+          </span>
+        </div>
+        <span class="text-gold font-bold">18 RECORDS ONLINE</span>
+      </div>
+    </aside>
+  </main>
+
+  <!-- =====================================================================
+       ALTERNATE VIEW: STANDARD COMPENDIUM LANDING PAGE
+       (If the user toggles back from the Rihan Terminal Launchpad)
+       ===================================================================== -->
+  <section id="standard-compendium-view" class="hidden flex-1 max-w-[1600px] w-full mx-auto px-3 py-6 lg:px-6">
+    <div class="mb-6 flex flex-wrap items-center justify-between gap-4 border-b border-metallic/70 pb-4">
+      <div>
+        <span class="text-xs font-mono text-gold uppercase tracking-widest">STANDARD LORE ARCHIVE MODE</span>
+        <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-parchment mt-0.5">
+          Ch'Rihan Compendium Database Directory
+        </h2>
+        <p class="text-xs font-mono text-parchment/75 mt-1">
+          Browsing standard card index. Return to the Rihan Terminal Launchpad at any time for tactical console navigation.
+        </p>
+      </div>
+      <button
+        type="button"
+        onclick="toggleCompendiumView()"
+        class="px-4 py-2.5 rounded border-2 border-gold bg-imperial text-parchment font-display font-bold text-xs tracking-wider hover:bg-gold hover:text-obsidian transition shadow-[0_0_16px_rgba(192,163,106,0.28)]"
+      >
+        ← LAUNCH RIHAN TACTICAL TERMINAL
+      </button>
+    </div>
+
+    <!-- Standard Compendium Card Grid -->
+    <div id="compendium-cards-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+      <!-- Populated dynamically from the exact same CODEX_DATABASE -->
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       MODAL 1: FULL COMPENDIUM DOSSIER READER
+       ===================================================================== -->
+  <div id="modal-full-reader" class="fixed inset-0 z-50 hidden bg-obsidian/90 backdrop-blur-md flex items-center justify-center p-4">
+    <div class="bg-obsidian border-2 border-gold rounded-lg max-w-3xl w-full max-h-[88vh] flex flex-col shadow-[0_0_50px_rgba(192,163,106,0.25)] overflow-hidden">
+      <div class="bg-imperial px-5 py-3.5 border-b border-bronze flex items-center justify-between">
+        <div class="flex items-center gap-2.5">
+          <span id="modal-reader-id" class="px-2 py-0.5 rounded bg-gold text-obsidian font-display font-bold text-xs">CDX-01</span>
+          <span id="modal-reader-cat" class="text-xs font-mono text-parchment font-bold uppercase">ASTROMETRICS</span>
+        </div>
+        <button type="button" onclick="closeFullReaderModal()" class="text-xs font-mono px-2.5 py-1 rounded bg-obsidian border border-metallic text-parchment hover:border-gold">
+          CLOSE [ESC]
+        </button>
+      </div>
+      <div class="p-6 overflow-y-auto space-y-5">
+        <div>
+          <div id="modal-reader-glyph" class="text-xs font-mono text-gold tracking-widest font-bold"></div>
+          <h2 id="modal-reader-title" class="font-display font-extrabold text-2xl sm:text-3xl text-parchment mt-1"></h2>
+          <p id="modal-reader-subtitle" class="text-xs font-mono text-gold/85 mt-1"></p>
+        </div>
+        <div id="modal-reader-specs" class="grid grid-cols-2 sm:grid-cols-4 gap-2.5"></div>
+        <div id="modal-reader-body" class="space-y-3 text-sm font-mono text-parchment leading-relaxed border-t border-b border-metallic py-4"></div>
+        <div class="flex items-center justify-between text-xs font-mono text-parchment/70">
+          <span id="modal-reader-uri">URI: /codex/ch-rihan-prime</span>
+          <button type="button" onclick="closeFullReaderModal()" class="px-4 py-1.5 rounded bg-gold text-obsidian font-bold hover:bg-parchment transition">
+            RETURN TO CONSOLE
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       MODAL 2: MODULAR CODEX DATABASE JSON CONNECTOR / INSPECTOR
+       ===================================================================== -->
+  <div id="modal-db-payload" class="fixed inset-0 z-50 hidden bg-obsidian/90 backdrop-blur-md flex items-center justify-center p-4">
+    <div class="bg-obsidian border-2 border-gold rounded-lg max-w-4xl w-full max-h-[88vh] flex flex-col shadow-[0_0_50px_rgba(192,163,106,0.25)] overflow-hidden">
+      <div class="bg-imperial px-5 py-3.5 border-b border-bronze flex items-center justify-between">
+        <div>
+          <h3 class="font-display font-bold text-sm text-parchment tracking-wider">
+            MODULAR CODEX DATABASE CONNECTOR (JSON API)
+          </h3>
+          <p class="text-[11px] font-mono text-parchment/80">
+            Edit or paste your website's Codex JSON array below to dynamically hot-reload all 3 Rihan Console patterns.
+          </p>
+        </div>
+        <button type="button" onclick="closeDatabaseModal()" class="text-xs font-mono px-2.5 py-1 rounded bg-obsidian border border-metallic text-parchment hover:border-gold">
+          CLOSE [ESC]
+        </button>
+      </div>
+      <div class="p-4 flex-1 flex flex-col gap-3 overflow-hidden">
+        <textarea
+          id="db-json-textarea"
+          aria-label="Codex Database JSON Payload"
+          title="Codex Database JSON Payload"
+          placeholder="Paste Codex Database JSON array here..."
+          class="w-full flex-1 min-h-[340px] bg-imperial/45 border border-metallic rounded p-3 text-xs font-mono text-parchment focus:outline-none focus:border-gold"
+          spellcheck="false"
+        ></textarea>
+        <div id="db-json-status" class="text-xs font-mono text-gold">
+          STATUS: READY — Plug into `window.RIHAN_CODEX.loadDatabase(entries)` or apply changes directly.
+        </div>
+        <div class="flex items-center justify-end gap-2">
+          <button type="button" onclick="resetDatabaseToDefault()" class="px-3 py-1.5 rounded border border-metallic bg-imperial text-xs font-mono text-parchment hover:border-gold">
+            RESET DEFAULT LORE DB
+          </button>
+          <button type="button" onclick="applyCustomDatabaseJson()" class="px-4 py-1.5 rounded bg-gold text-obsidian font-display font-bold text-xs tracking-wider hover:bg-parchment transition">
+            HOT-RELOAD CODEX DATABASE
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       APPLICATION LOGIC & MODULAR CODEX DATABASE
+       ===================================================================== -->
+  <script>
+    /**
+     * =====================================================================
+     * 1. MODULAR RIHAN CODEX DATABASE
+     * Each record maps simultaneously to:
+     *  - Lower Control Deck Skewed Parallelogram Key (`padId`, `wing`, `row`, `col`)
+     *  - Video 1 Astrometric Sector Grid (`astroCoords`: {x, y})
+     *  - Video 2 Lateral Warbird Schematic (`schematicCoords`: {x, y, subsystem})
+     *  - Video 3 Dorsal V-Wing Matrix (`dorsalCoords`: {x, y, nodeType})
+     * =====================================================================
+     */
+    const DEFAULT_CODEX_DATABASE = [
+      // ---------------- LEFT WING: ROW 1 (3 Skewed Keys) ----------------
+      {
+        id: 'CDX-01',
+        slug: 'ch-rihan-prime',
+        padId: 'L1-01',
+        wing: 'left',
+        row: 0,
+        rihanGlyph: '⌠ ⌡⌠',
+        shortLabel: "CH'RIHAN",
+        title: "Ch'Rihan & Ch'Havran Binary System",
+        subtitle: 'Imperial Throneworld Sector // Eisn Star Cluster',
+        category: 'ASTROMETRICS',
+        clearance: "ENRIH'VAI",
+        resonance: '99.8% LOCK',
+        baseState: 'critical',
+        astroCoords: { x: 610, y: 210 },
+        schematicCoords: { x: 295, y: 215 },
+        dorsalCoords: { x: 500, y: 235, type: 'hull' },
+        specs: [
+          { label: 'STAR SYSTEM', value: 'Eisn (Binary Planet)' },
+          { label: 'GRID VECTOR', value: '004-Alpha-Eisn' },
+          { label: 'CAPITAL SEAT', value: "Ra'tleihfi" },
+          { label: 'DEFENSE GRID', value: '12 Orbital Bastions' }
+        ],
+        lore: [
+          "Known to outworlders as Romulus and Remus, the tidally locked sister worlds of Ch'Rihan ('Of the Declared') and Ch'Havran ('Of the Traveler') form the political and spiritual heart of the Rihan Star Empire.",
+          "Following the Great Awakening and the centuries-long exodus from T'Khasi (Vulcan), the fledgling fleet settled the emerald valleys of Ch'Rihan, constructing the Hall of State at Ra'tleihfi overlooking the Apnex Sea.",
+          "Orbital approaches are strictly regulated by the Imperial Gala'e astrometric perimeter network, requiring encrypted transponder handshakes renewed every 14 siuren."
+        ],
+        related: ['CDX-02', 'CDX-07', 'CDX-10']
+      },
+      {
+        id: 'CDX-02',
+        slug: 'neutral-zone-array',
+        padId: 'L1-02',
+        wing: 'left',
+        row: 0,
+        rihanGlyph: '⌡⌠ ⌡',
+        shortLabel: 'ZVR-LINE',
+        title: 'Treaty Zone Tachyon Listening Posts',
+        subtitle: 'Outpost Sector Z-6 // Border Surveillance Chain',
+        category: 'ASTROMETRICS',
+        clearance: 'TAL SHIAR-3',
+        resonance: '94.2% LOCK',
+        baseState: 'trends',
+        astroCoords: { x: 365, y: 155 },
+        schematicCoords: { x: 355, y: 212 },
+        dorsalCoords: { x: 465, y: 290, type: 'hull' },
+        specs: [
+          { label: 'ARRAY SPAN', value: '140 Light-Years' },
+          { label: 'SENSOR MODE', value: 'Gravititic / Tachyon' },
+          { label: 'GARRISON', value: '42 Listening Posts' },
+          { label: 'CLOAK STATUS', value: 'Phase-Shielded' }
+        ],
+        lore: [
+          "Stretching along the buffer boundary between the Rihan Star Empire and the United Federation of Planets, the ZVR-Line comprises forty-two deep-asteroid listening stations.",
+          "Each station projects an overlapping subspace interferometry web capable of detecting warp field distortions up to six sectors inside adjacent territory while remaining masked inside carbonaceous planetoids."
+        ],
+        related: ['CDX-01', 'CDX-03', 'CDX-11']
+      },
+      {
+        id: 'CDX-03',
+        slug: 'galorndon-passage',
+        padId: 'L1-03',
+        wing: 'left',
+        row: 0,
+        rihanGlyph: '⌠ ⌠⌡',
+        shortLabel: 'VORTEX-9',
+        title: "Kestrel's Eye Ion Storm Corridor",
+        subtitle: 'Electromagnetic Badlands // Patrol Vector 9',
+        category: 'ASTROMETRICS',
+        clearance: 'GALAE-2',
+        resonance: '88.6% LOCK',
+        baseState: 'critical',
+        astroCoords: { x: 280, y: 270 },
+        schematicCoords: { x: 390, y: 185 },
+        dorsalCoords: { x: 535, y: 290, type: 'hull' },
+        specs: [
+          { label: 'INTERFERENCE', value: 'Class-7 Ionic' },
+          { label: 'CLOAK DRIFT', value: '+0.04% Variance' },
+          { label: 'WAYPOINT', value: 'Beacon E-44' },
+          { label: 'HAZARD TIER', value: 'Critical (Imperial Bronze)' }
+        ],
+        lore: [
+          "A dense ribbon of magnetospheric turbulence used by Gala'e strike flotillas to mask high-warp staging movements. Standard deflectors suffer severe harmonic feedback without Rihan multiphasic grid modulation.",
+          "Astrometric consoles continuously sweep the corridor's shifting gravimetric shear lines to maintain safe transit lanes for D'deridex warbirds."
+        ],
+        related: ['CDX-02', 'CDX-04', 'CDX-09']
+      },
+
+      // ---------------- LEFT WING: ROW 2 (4 Skewed Keys) ----------------
+      {
+        id: 'CDX-04',
+        slug: 'dderidex-warbird',
+        padId: 'L2-01',
+        wing: 'left',
+        row: 1,
+        rihanGlyph: '⌡ ⌠⌡',
+        shortLabel: "D'DERIDEX",
+        title: "D'deridex-Class Heavy Warbird (B-Type)",
+        subtitle: "Ch'Rihan Gala'e Flagship Line // Double-Hull Cruiser",
+        category: 'GALAE VESSELS',
+        clearance: 'GALAE-1',
+        resonance: '100.0% LOCK',
+        baseState: 'trends',
+        astroCoords: { x: 515, y: 165 },
+        schematicCoords: { x: 480, y: 168 },
+        dorsalCoords: { x: 395, y: 342, type: 'hull' },
+        specs: [
+          { label: 'LENGTH', value: '1,041.6 Meters' },
+          { label: 'MASS', value: '4,320,000 Metric Tons' },
+          { label: 'PROPULSION', value: 'Quantum Singularity' },
+          { label: 'CREW COMPLEMENT', value: '1,500 Officers & Troops' }
+        ],
+        lore: [
+          "The unmistakable silhouette of Imperial might: the D'deridex-class Warbird features a sweeping split-hull architecture that cradles the magnetic plasma conduits of its forced artificial quantum singularity.",
+          "With a wingspan exceeding 770 meters and forward raptor-beak disruptor arrays capable of vaporizing planetary shields, a single D'deridex commands entire border sectors."
+        ],
+        related: ['CDX-05', 'CDX-06', 'CDX-10']
+      },
+      {
+        id: 'CDX-05',
+        slug: 'tleihtan-bird-of-prey',
+        padId: 'L2-02',
+        wing: 'left',
+        row: 1,
+        rihanGlyph: '⌠⌡ ⌠',
+        shortLabel: "V'TERIDEX",
+        title: "V'Teridex Scout & Escort Bird-of-Prey",
+        subtitle: 'Rapid Strike Wing // Dorsal Feathered Hull',
+        category: 'GALAE VESSELS',
+        clearance: 'GALAE-1',
+        resonance: '96.1% LOCK',
+        baseState: 'foundation',
+        astroCoords: { x: 430, y: 245 },
+        schematicCoords: { x: 605, y: 190 },
+        dorsalCoords: { x: 605, y: 342, type: 'hull' },
+        specs: [
+          { label: 'LENGTH', value: '245 Meters' },
+          { label: 'ROLE', value: 'Cloaked Recon / Raider' },
+          { label: 'ARMAMENT', value: 'Twin Plasma Torpedoes' },
+          { label: 'WING GEOMETRY', value: 'Variable Raptor Sweep' }
+        ],
+        lore: [
+          "Descended from the storied Birds-of-Prey of the First Earth-Rihan War, the V'Teridex escort pairs agile atmospheric capability with a third-generation null-signature cloak.",
+          "Its dorsal node matrix distributes warp field stress across fourteen feathered hull plates, visible in Console Pattern 03."
+        ],
+        related: ['CDX-04', 'CDX-06', 'CDX-12']
+      },
+      {
+        id: 'CDX-06',
+        slug: 'valdore-strike-cruiser',
+        padId: 'L2-03',
+        wing: 'left',
+        row: 1,
+        rihanGlyph: '⌡ ⌡⌠',
+        shortLabel: 'VALDORE',
+        title: 'Mogai / Valdore-Type Tactical Warbird',
+        subtitle: 'Next-Generation Wide-Wing Assault Cruiser',
+        category: 'GALAE VESSELS',
+        clearance: 'GALAE-2',
+        resonance: '95.4% LOCK',
+        baseState: 'trends-bright',
+        astroCoords: { x: 685, y: 145 },
+        schematicCoords: { x: 685, y: 230 },
+        dorsalCoords: { x: 500, y: 365, type: 'hull' },
+        specs: [
+          { label: 'LENGTH', value: '603.5 Meters' },
+          { label: 'BEAM SPAN', value: '914.4 Meters' },
+          { label: 'SHIELDS', value: 'Regenerative Covariant' },
+          { label: 'WEAPONS', value: '12 Heavy Disruptor Banks' }
+        ],
+        lore: [
+          "Engineered to favor rapid maneuverability and concentrated forward firepower over sheer internal volume, the Valdore-type Warbird sacrifices the hollow double-hull of the D'deridex for a razor-thin bi-wing profile.",
+          "Its dorsal node network links directly into the tactical command launchpad for instantaneous target handoffs across wolfpack formations."
+        ],
+        related: ['CDX-04', 'CDX-11', 'CDX-13']
+      },
+      {
+        id: 'CDX-07',
+        slug: 'imperial-flagship-fleet',
+        padId: 'L2-04',
+        wing: 'left',
+        row: 1,
+        rihanGlyph: '⌠ ⌡',
+        shortLabel: "RA'KFEIR",
+        title: "First Imperial Fleet (Gala'e Ra'tleihfi)",
+        subtitle: 'Homeworld Defense Armada & Command Bastion',
+        category: 'GALAE VESSELS',
+        clearance: "ENRIH'VAI",
+        resonance: '97.9% LOCK',
+        baseState: 'foundation',
+        astroCoords: { x: 565, y: 285 },
+        schematicCoords: { x: 540, y: 260 },
+        dorsalCoords: { x: 465, y: 405, type: 'hull' },
+        specs: [
+          { label: 'STRENGTH', value: '84 Capital Warbirds' },
+          { label: 'FLAGSHIP', value: "IRW Haakona / Belak" },
+          { label: 'READINESS', value: 'Condition Enrih' },
+          { label: 'ANCHORAGE', value: 'Ch’Havran Shipyards' }
+        ],
+        lore: [
+          "Tasked with the inviolable defense of the Eisn core worlds, the First Imperial Fleet maintains continuous synchronized telemetry with the Senate War Room and the Praetor's tactical nexus."
+        ],
+        related: ['CDX-01', 'CDX-04', 'CDX-16']
+      },
+
+      // ---------------- LEFT WING: ROW 3 (3 Skewed Keys) ----------------
+      {
+        id: 'CDX-08',
+        slug: 'glintara-shipyards',
+        padId: 'L3-01',
+        wing: 'left',
+        row: 2,
+        rihanGlyph: '⌠⌡ ⌡',
+        shortLabel: 'GLINTARA',
+        title: 'Glintara Orbital Singularity Yards',
+        subtitle: 'Deep-Core Assembly & Quantum Forging Complex',
+        category: 'ASTROMETRICS',
+        clearance: 'GALAE-3',
+        resonance: '91.0% LOCK',
+        baseState: 'trends',
+        astroCoords: { x: 735, y: 265 },
+        schematicCoords: { x: 745, y: 215 },
+        dorsalCoords: { x: 535, y: 405, type: 'hull' },
+        specs: [
+          { label: 'SLIPWAYS', value: '28 Capital Cradles' },
+          { label: 'OUTPUT', value: '6 Warbirds / Cycle' },
+          { label: 'FORGE TYPE', value: 'Graviton Compression' },
+          { label: 'SECURITY', value: 'Zero-Transponder Zone' }
+        ],
+        lore: [
+          "Suspended above the gas giant Glintara IV, these orbital slipways forge the trilithium-reinforced keels of the Empire's heavy cruisers and ignite new artificial singularities prior to core installation."
+        ],
+        related: ['CDX-04', 'CDX-10', 'CDX-14']
+      },
+      {
+        id: 'CDX-09',
+        slug: 'nelvana-sector',
+        padId: 'L3-02',
+        wing: 'left',
+        row: 2,
+        rihanGlyph: '⌡⌠ ⌠',
+        shortLabel: 'NELVANA',
+        title: 'Nelvana III Defector & Trap Sector',
+        subtitle: 'Counter-Intelligence Staging Grounds',
+        category: 'ASTROMETRICS',
+        clearance: 'TAL SHIAR-1',
+        resonance: '93.7% LOCK',
+        baseState: 'trends',
+        astroCoords: { x: 335, y: 215 },
+        schematicCoords: { x: 330, y: 255 },
+        dorsalCoords: { x: 165, y: 485, type: 'chevron-left-1' },
+        specs: [
+          { label: 'SECTOR ID', value: 'Nelvana-039' },
+          { label: 'DECOY TYPE', value: 'Subspace Polaron Emitters' },
+          { label: 'INCIDENT LOG', value: 'Operation Jarok' },
+          { label: 'STATUS', value: 'Monitored Quarantine' }
+        ],
+        lore: [
+          "A barren border world utilized by Imperial Intelligence as a controlled disinformation theatre to test foreign treaty compliance and expose compromised fleet officers."
+        ],
+        related: ['CDX-02', 'CDX-15', 'CDX-17']
+      },
+
+      // ---------------- RIGHT WING: ROW 1 (4 Skewed Keys) ----------------
+      {
+        id: 'CDX-10',
+        slug: 'quantum-singularity-core',
+        padId: 'R1-01',
+        wing: 'right',
+        row: 0,
+        rihanGlyph: '⌠ ⌡',
+        shortLabel: 'SINGULARITY',
+        title: 'Forced Artificial Quantum Singularity Core',
+        subtitle: 'Kerr-Metric Micro-Black Hole Power Plant',
+        category: 'SINGULARITY TECH',
+        clearance: 'GALAE-3',
+        resonance: '99.9% LOCK',
+        baseState: 'critical',
+        astroCoords: { x: 500, y: 220 },
+        schematicCoords: { x: 445, y: 220 },
+        dorsalCoords: { x: 335, y: 495, type: 'chevron-left-2' },
+        specs: [
+          { label: 'CORE MASS', value: '1.4×10¹⁴ kg Point-Source' },
+          { label: 'CONTAINMENT', value: '12-Ring Magnetic Cage' },
+          { label: 'HAWKING TAP', value: '4.8 Terawatts / Ring' },
+          { label: 'FAILSAFE', value: 'NON-REVERSIBLE IGNITION' }
+        ],
+        lore: [
+          "Unlike foreign matter/antimatter reactors, Rihan capital ships harness a nested magnetic cage enclosing a rotating Kerr micro-singularity.",
+          "Once ignited at the orbital forge, a singularity core cannot be shut down; power output is modulated by adjusting the rotational dilation of the twelve gravimetric induction rings visible in Console Pattern 02."
+        ],
+        related: ['CDX-04', 'CDX-11', 'CDX-12']
+      },
+      {
+        id: 'CDX-11',
+        slug: 'null-signature-cloak',
+        padId: 'R1-02',
+        wing: 'right',
+        row: 0,
+        rihanGlyph: '⌡ ⌠⌡',
+        shortLabel: 'CLOAK-VII',
+        title: 'Sarium Krellide Null-Signature Cloaking Device',
+        subtitle: 'Selective Light & Subspace Bending Matrix',
+        category: 'SINGULARITY TECH',
+        clearance: 'TAL SHIAR-2',
+        resonance: '98.5% LOCK',
+        baseState: 'critical',
+        astroCoords: { x: 645, y: 295 },
+        schematicCoords: { x: 525, y: 220 },
+        dorsalCoords: { x: 645, y: 495, type: 'chevron-right-1' },
+        specs: [
+          { label: 'WAVEBAND', value: 'EM + Subspace Null' },
+          { label: 'ENGAGE TIME', value: '1.4 Seconds' },
+          { label: 'TACHYON LEAK', value: '< 0.002 Millicochranes' },
+          { label: 'INTERPHASE', value: 'Experimental (Treaty Ban)' }
+        ],
+        lore: [
+          "The cornerstone of Rihan tactical doctrine. By routing gravitons from the singularity core through outboard wing emitters, the vessel wraps itself in a localized spatial distortion that routes photons and sensor beams seamlessly around the hull."
+        ],
+        related: ['CDX-04', 'CDX-10', 'CDX-13']
+      },
+      {
+        id: 'CDX-12',
+        slug: 'plasma-disruptor-arrays',
+        padId: 'R1-03',
+        wing: 'right',
+        row: 0,
+        rihanGlyph: '⌠⌡ ⌠',
+        shortLabel: 'DISRUPTOR',
+        title: 'Heavy Emerald Plasma & Disruptor Arrays',
+        subtitle: 'Directed Antiproton & Enveloping Plasma Torpedoes',
+        category: 'SINGULARITY TECH',
+        clearance: 'GALAE-1',
+        resonance: '96.8% LOCK',
+        baseState: 'critical',
+        astroCoords: { x: 245, y: 185 },
+        schematicCoords: { x: 235, y: 220 },
+        dorsalCoords: { x: 835, y: 485, type: 'chevron-right-2' },
+        specs: [
+          { label: 'DISRUPTOR YIELD', value: '42,000 Terajoules' },
+          { label: 'TORPEDO TYPE', value: 'High-Yield Enveloping' },
+          { label: 'EMITTER LOCUS', value: 'Forward Raptor Prow' },
+          { label: 'THERMAL SHEAR', value: 'Molecular Bond Dissolve' }
+        ],
+        lore: [
+          "Mounted in the prow beak and wingtips, Rihan heavy disruptors fire coherent green antiproton beams tuned to shatter crystalline hull lattices.",
+          "For siege engagements, the central prow tube launches enveloping plasma torpedoes that wrap target shields in superheated verteron fire."
+        ],
+        related: ['CDX-04', 'CDX-06', 'CDX-10']
+      },
+      {
+        id: 'CDX-13',
+        slug: 'thalaron-research-directive',
+        padId: 'R1-04',
+        wing: 'right',
+        row: 0,
+        rihanGlyph: '⌡⌠ ⌡',
+        shortLabel: 'THALARON',
+        title: 'Biogenic Wave & Subspace Matrix Directive',
+        subtitle: 'Restricted Imperial Weapons Vault // Sealed Protocol',
+        category: 'SINGULARITY TECH',
+        clearance: 'OMEGA-RIHAN',
+        resonance: '92.1% LOCK',
+        baseState: 'trends-bright',
+        astroCoords: { x: 755, y: 195 },
+        schematicCoords: { x: 645, y: 165 },
+        dorsalCoords: { x: 235, y: 585, type: 'chevron-left-3' },
+        specs: [
+          { label: 'RADIATION', value: 'Thalaron / Cascade' },
+          { label: 'SEAL LEVEL', value: 'Praetorian Edict IX' },
+          { label: 'VAULT SITE', value: 'Hobus / Reman Deep' },
+          { label: 'STATUS', value: 'Proscribed Archive' }
+        ],
+        lore: [
+          "Classified theoretical research into controllable biogenic radiation matrices. Access to full schematic blueprints is restricted to the Praetor and Chair of the Tal Shiar."
+        ],
+        related: ['CDX-10', 'CDX-11', 'CDX-15']
+      },
+
+      // ---------------- RIGHT WING: ROW 2 (4 Skewed Keys) ----------------
+      {
+        id: 'CDX-14',
+        slug: 'rihan-senate-continuing-committee',
+        padId: 'R2-01',
+        wing: 'right',
+        row: 1,
+        rihanGlyph: '⌠ ⌡⌠',
+        shortLabel: 'SENATE',
+        title: 'Imperial Senate & Continuing Committee',
+        subtitle: "Ra'tleihfi Hall of State // Governance Architecture",
+        category: 'FACTIONS & LORE',
+        clearance: 'PUBLIC-IMPERIAL',
+        resonance: '99.1% LOCK',
+        baseState: 'critical',
+        astroCoords: { x: 580, y: 125 },
+        schematicCoords: { x: 410, y: 148 },
+        dorsalCoords: { x: 385, y: 600, type: 'chevron-left-4' },
+        specs: [
+          { label: 'EXECUTIVE', value: 'Praetor & Proconsuls' },
+          { label: 'HIGH COUNCIL', value: 'Continuing Committee' },
+          { label: 'NOBLE SEATS', value: 'Great Houses (Hru’hfir)' },
+          { label: 'ETHOS', value: "Mnhei'sahe (Rulership/Honor)" }
+        ],
+        lore: [
+          "Governed through a delicate balance between the Praetor, the aristocratic Senators of the Great Houses, and the Continuing Committee, the Rihan state prizes cunning diplomacy alongside martial resolve.",
+          "Above all stands the unspoken code of Mnhei'sahe—the ruling passion of personal and imperial dignity."
+        ],
+        related: ['CDX-01', 'CDX-15', 'CDX-16']
+      },
+      {
+        id: 'CDX-15',
+        slug: 'tal-shiar-intelligence',
+        padId: 'R2-02',
+        wing: 'right',
+        row: 1,
+        rihanGlyph: '⌡ ⌠',
+        shortLabel: 'TAL SHIAR',
+        title: 'Tal Shiar Imperial Intelligence Directorate',
+        subtitle: "Silent Blade of the Throne // Internal & External Security",
+        category: 'FACTIONS & LORE',
+        clearance: 'TAL SHIAR-1',
+        resonance: '99.7% LOCK',
+        baseState: 'trends',
+        astroCoords: { x: 465, y: 135 },
+        schematicCoords: { x: 575, y: 148 },
+        dorsalCoords: { x: 615, y: 600, type: 'chevron-right-3' },
+        specs: [
+          { label: 'DERIVATION', value: "Tal'Shaya (Merciful Execution)" },
+          { label: 'AUTHORITY', value: 'Supersedes Fleet Command' },
+          { label: 'OPERATIVES', value: 'Political Officers & Shadows' },
+          { label: 'ENCRYPT BUS', value: 'Quantum Polymorphic' }
+        ],
+        lore: [
+          "Named after the ancient T'Khasian neck-pinch execution technique, the Tal Shiar answers solely to the Continuing Committee. Its operatives maintain independent warbird squadrons and backdoor telemetry access across every Gala'e shipboard terminal."
+        ],
+        related: ['CDX-02', 'CDX-09', 'CDX-14']
+      },
+      {
+        id: 'CDX-16',
+        slug: 'sundered-awakening-exodus',
+        padId: 'R2-03',
+        wing: 'right',
+        row: 1,
+        rihanGlyph: '⌠⌡ ⌡',
+        shortLabel: 'EXODUS',
+        title: "The Sundered: S'task & The Long Exodus",
+        subtitle: 'Historical Chronicles of those who Refused Surak',
+        category: 'FACTIONS & LORE',
+        clearance: 'PUBLIC-IMPERIAL',
+        resonance: '95.0% LOCK',
+        baseState: 'critical',
+        astroCoords: { x: 220, y: 315 },
+        schematicCoords: { x: 295, y: 270 },
+        dorsalCoords: { x: 765, y: 585, type: 'chevron-right-4' },
+        specs: [
+          { label: 'LEADER', value: "S'task (Disciple-Turned-Admiral)" },
+          { label: 'ARK FLEET', value: '27 Generation Arks' },
+          { label: 'DURATION', value: 'Three Centuries in the Void' },
+          { label: 'VOW', value: 'Never Again Caged by Logic' }
+        ],
+        lore: [
+          "When Surak's sterile doctrine of emotional suppression swept old T'Khasi, S'task and those who refused to lobotomize their passions launched twenty-seven sublight generation arks into the unknown dark.",
+          "Forged by three centuries of piratical survival and cosmic hardship, the travelers became the Rihannsu—'The Declared.'"
+        ],
+        related: ['CDX-01', 'CDX-14', 'CDX-17']
+      },
+      {
+        id: 'CDX-17',
+        slug: 'zhat-vash-cabal',
+        padId: 'R2-04',
+        wing: 'right',
+        row: 1,
+        rihanGlyph: '⌡⌠ ⌠',
+        shortLabel: 'ZHAT VASH',
+        title: 'Zhat Vash Conclave & The Admonition',
+        subtitle: 'Ancient Anti-Synthetic Custodians of Aia',
+        category: 'FACTIONS & LORE',
+        clearance: 'OMEGA-RIHAN',
+        resonance: '89.3% LOCK',
+        baseState: 'critical',
+        astroCoords: { x: 705, y: 318 },
+        schematicCoords: { x: 645, y: 270 },
+        dorsalCoords: { x: 500, y: 495, type: 'hull' },
+        specs: [
+          { label: 'ANTIQUITY', value: 'Pre-Tal Shiar Millennia' },
+          { label: 'LOCUS', value: 'Eightfold Stars of Aia' },
+          { label: 'MANDATE', value: 'Synthetic Containment' },
+          { label: 'EXISTENCE', value: 'Officially Mythological' }
+        ],
+        lore: [
+          "A whisper behind the throne for whom the Tal Shiar itself is merely a mask. Bound by the traumatic psychic warning of the Grief-World Aia, the Zhat Vash ruthlessly suppress artificial consciousness across the quadrant."
+        ],
+        related: ['CDX-13', 'CDX-15', 'CDX-18']
+      },
+
+      // ---------------- RIGHT WING: ROW 3 (1 Extended Master Key + Left Row 3 Key) ----------------
+      {
+        id: 'CDX-18',
+        slug: 'rihannsu-lexicon-telemetry',
+        padId: 'R3-01',
+        wing: 'right',
+        row: 2,
+        rihanGlyph: '⌠⌡⌠ ⌡',
+        shortLabel: 'LEXICON',
+        title: 'Rihanha Script & Console Telemetry Grammar',
+        subtitle: 'Angular Ideographic Orthography & Terminal UX',
+        category: 'FACTIONS & LORE',
+        clearance: 'PUBLIC-IMPERIAL',
+        resonance: '100.0% LOCK',
+        baseState: 'critical',
+        astroCoords: { x: 405, y: 312 },
+        schematicCoords: { x: 718, y: 255 },
+        dorsalCoords: { x: 254, y: 295, type: 'hull' },
+        specs: [
+          { label: 'ORTHOGRAPHY', value: 'Angular Square-Hook Glyphs' },
+          { label: 'CONSOLE SKEW', value: '±26° Mirrored Wing Banks' },
+          { label: 'COLOR BUS', value: '#C0A36A / #906824 / #142410' },
+          { label: 'PULSE RATE', value: '1.2 Hz State Cycle' }
+        ],
+        lore: [
+          "Rihan shipboard terminals eschew static menus in favor of live, rhythmic state-cycling parallelogram arrays. Operators read system health at a glance from the harmonic color cadence between Imperial Green chassis (#142410), Imperial Bronze telemetry (#906824), and Antique Gold priority vectors (#C0A36A).",
+          "Each key is stamped in the upper corner with its square-hook Rihanha ideogram."
+        ],
+        related: ['CDX-01', 'CDX-04', 'CDX-10']
+      }
+    ];
+
+    // Live application state
+    let CODEX_DATABASE = JSON.parse(JSON.stringify(DEFAULT_CODEX_DATABASE));
+    let currentMode = 'astrometric'; // 'astrometric' | 'schematic' | 'dorsal'
+    let selectedEntryId = 'CDX-01';
+    let currentCategory = 'ALL';
+    let searchQuery = '';
+    let telemetryPulseActive = true;
+    let isStandardCompendiumView = false;
+    let pulseTickCount = 0;
+    let pulseIntervalId = null;
+
+    /**
+     * =====================================================================
+     * 2. INITIALIZATION & PUBLIC API FOR WEBSITE INTEGRATION
+     * =====================================================================
+     */
+    window.RIHAN_CODEX = {
+      getDatabase: () => CODEX_DATABASE,
+      loadDatabase: (customEntries) => {
+        if (Array.isArray(customEntries) && customEntries.length > 0) {
+          CODEX_DATABASE = customEntries;
+          selectedEntryId = CODEX_DATABASE[0].id;
+          renderAll();
+          return true;
+        }
+        return false;
+      },
+      selectEntry: (idOrSlug) => {
+        const found = CODEX_DATABASE.find(e => e.id === idOrSlug || e.slug === idOrSlug);
+        if (found) selectCodexEntry(found.id);
+      },
+      setMode: (mode) => setViewportMode(mode)
+    };
+
+    window.onload = function () {
+      renderAll();
+      startTelemetryPulseLoop();
+      setupKeyboardShortcuts();
+    };
+
+    function renderAll() {
+      updateModeButtonsUI();
+      renderAstrometricNodes();
+      renderSchematicNodes();
+      renderDorsalVwingConsole();
+      renderControlDeckKeys();
+      renderSelectedCodexDossier();
+      renderStandardCompendiumCards();
+      updateCategoryCounts();
+    }
+
+    /**
+     * =====================================================================
+     * 3. VIEWPORT PATTERN SWITCHER (MODES 1, 2, AND 3)
+     * =====================================================================
+     */
+    function setViewportMode(mode) {
+      currentMode = mode;
+      const upperTrap = document.getElementById('upper-trapezoid-container');
+      const dorsalContainer = document.getElementById('dorsal-vwing-container');
+      const lowerDeck = document.getElementById('lower-control-deck');
+      const layerAstro = document.getElementById('layer-astrometric');
+      const layerSchem = document.getElementById('layer-schematic');
+      const modeTag = document.getElementById('viewport-mode-tag');
+
+      if (mode === 'astrometric') {
+        upperTrap.classList.remove('hidden');
+        lowerDeck.classList.remove('hidden');
+        dorsalContainer.classList.add('hidden');
+        layerAstro.classList.remove('hidden');
+        layerSchem.classList.add('hidden');
+        modeTag.textContent = 'UPPER MATRIX // 01-ASTROMETRIC SECTOR GRID';
+      } else if (mode === 'schematic') {
+        upperTrap.classList.remove('hidden');
+        lowerDeck.classList.remove('hidden');
+        dorsalContainer.classList.add('hidden');
+        layerAstro.classList.add('hidden');
+        layerSchem.classList.remove('hidden');
+        modeTag.textContent = "UPPER MATRIX // 02-LATERAL D'DERIDEX CUTAWAY SCHEMATIC";
+      } else if (mode === 'dorsal') {
+        upperTrap.classList.add('hidden');
+        lowerDeck.classList.add('hidden');
+        dorsalContainer.classList.remove('hidden');
+      }
+
+      updateModeButtonsUI();
+      moveReticleToSelected();
+    }
+
+    function updateModeButtonsUI() {
+      const modes = [
+        { id: 'mode-btn-astrometric', key: 'astrometric', dotColor: 'bg-bronze' },
+        { id: 'mode-btn-schematic', key: 'schematic', dotColor: 'bg-gold' },
+        { id: 'mode-btn-dorsal', key: 'dorsal', dotColor: 'bg-gold' }
+      ];
+      modes.forEach(m => {
+        const btn = document.getElementById(m.id);
+        if (!btn) return;
+        const dot = btn.querySelector('.mode-dot');
+        if (currentMode === m.key) {
+          btn.className = 'mode-tab px-3 py-1.5 rounded text-xs font-display font-bold tracking-wider transition-all flex items-center gap-1.5 bg-gold text-obsidian shadow-[0_0_12px_rgba(192,163,106,0.45)]';
+          if (dot) dot.className = 'mode-dot w-2 h-2 rounded-full bg-obsidian';
+        } else {
+          btn.className = 'mode-tab px-3 py-1.5 rounded text-xs font-display tracking-wider transition-all flex items-center gap-1.5 bg-obsidian/80 text-parchment border border-metallic hover:border-gold';
+          if (dot) dot.className = `mode-dot w-2 h-2 rounded-full ${m.dotColor}`;
+        }
+      });
+    }
+
+    /**
+     * =====================================================================
+     * 4. RENDER UPPER VIEWPORT NODES (VIDEO 1 ASTROMETRIC & VIDEO 2 WARBIRD)
+     * =====================================================================
+     */
+    function getFilteredIds() {
+      const q = searchQuery.trim().toLowerCase();
+      return new Set(
+        CODEX_DATABASE.filter(entry => {
+          const catMatch = currentCategory === 'ALL' || entry.category === currentCategory;
+          const qMatch =
+            !q ||
+            entry.title.toLowerCase().includes(q) ||
+            entry.shortLabel.toLowerCase().includes(q) ||
+            entry.subtitle.toLowerCase().includes(q) ||
+            entry.id.toLowerCase().includes(q) ||
+            entry.lore.join(' ').toLowerCase().includes(q);
+          return catMatch && qMatch;
+        }).map(e => e.id)
+      );
+    }
+
+    function renderAstrometricNodes() {
+      const container = document.getElementById('astrometric-codex-nodes');
+      if (!container) return;
+      const filteredIds = getFilteredIds();
+
+      container.innerHTML = CODEX_DATABASE.map(entry => {
+        const { x, y } = entry.astroCoords || { x: 500, y: 200 };
+        const isSelected = entry.id === selectedEntryId;
+        const isVisible = filteredIds.has(entry.id);
+        const opacity = isVisible ? '1' : '0.2';
+        const color = isSelected ? '#D8D5CA' : (entry.category === 'ASTROMETRICS' ? '#C0A36A' : '#906824');
+
+        return `
+          <g class="cursor-pointer transition-opacity" style="opacity:${opacity}" onclick="selectCodexEntry('${entry.id}')">
+            <circle cx="${x}" cy="${y}" r="${isSelected ? 9 : 6}" fill="#0B0D0A" stroke="${color}" stroke-width="2" />
+            <circle cx="${x}" cy="${y}" r="${isSelected ? 4 : 2.5}" fill="${color}" />
+            <text x="${x + 11}" y="${y + 4}" fill="${isSelected ? '#D8D5CA' : color}" font-family="JetBrains Mono" font-size="10" font-weight="bold">
+              ${entry.shortLabel}
+            </text>
+          </g>
+        `;
+      }).join('');
+
+      moveReticleToSelected();
+    }
+
+    function moveReticleToSelected() {
+      const entry = CODEX_DATABASE.find(e => e.id === selectedEntryId) || CODEX_DATABASE[0];
+      if (!entry) return;
+
+      const reticle = document.getElementById('astrometric-reticle');
+      const label = document.getElementById('reticle-code-label');
+      const coordsTag = document.getElementById('viewport-coords-tag');
+
+      if (reticle && entry.astroCoords) {
+        reticle.setAttribute('transform', `translate(${entry.astroCoords.x}, ${entry.astroCoords.y})`);
+      }
+      if (label) {
+        label.textContent = `${entry.id} // ${entry.shortLabel}`;
+      }
+      if (coordsTag && entry.astroCoords) {
+        coordsTag.textContent = `LOCK: ${entry.id} (${entry.shortLabel}) // [X:${entry.astroCoords.x} Y:${entry.astroCoords.y}]`;
+      }
+    }
+
+    function renderSchematicNodes() {
+      const container = document.getElementById('schematic-codex-nodes');
+      if (!container) return;
+      const filteredIds = getFilteredIds();
+
+      container.innerHTML = CODEX_DATABASE.map(entry => {
+        const { x, y } = entry.schematicCoords || { x: 450, y: 220 };
+        const isSelected = entry.id === selectedEntryId;
+        const isVisible = filteredIds.has(entry.id);
+        const opacity = isVisible ? '1' : '0.22';
+        const strokeColor = isSelected ? '#D8D5CA' : '#C0A36A';
+        const fillColor = isSelected ? '#C0A36A' : '#142410';
+
+        return `
+          <g class="cursor-pointer" style="opacity:${opacity}" onclick="selectCodexEntry('${entry.id}')">
+            ${isSelected ? `<circle cx="${x}" cy="${y}" r="18" fill="none" stroke="#C0A36A" stroke-width="2" stroke-dasharray="4 3" class="reticle-pulse" />` : ''}
+            <rect x="${x - 7}" y="${y - 7}" width="14" height="14" rx="2" fill="${fillColor}" stroke="${strokeColor}" stroke-width="2" />
+            <text x="${x}" y="${y - 12}" text-anchor="middle" fill="${isSelected ? '#D8D5CA' : '#C0A36A'}" font-family="JetBrains Mono" font-size="9.5" font-weight="bold">
+              ${entry.shortLabel}
+            </text>
+          </g>
+        `;
+      }).join('');
+    }
+
+    /**
+     * =====================================================================
+     * 5. RENDER VIDEO 3 DORSAL V-WING NODE MATRIX CONSOLE
+     * Includes:
+     *  - Square hull nodes on the dorsal Bird-of-Prey schematic
+     *  - Left & Right V-wing angled chevron pads
+     *  - Bottom row skewed parallelogram keys
+     * =====================================================================
+     */
+    function renderDorsalVwingConsole() {
+      const hullGroup = document.getElementById('dorsal-hull-nodes');
+      const chevronGroup = document.getElementById('dorsal-chevron-pads');
+      const bottomKeysGroup = document.getElementById('dorsal-bottom-keys');
+      if (!hullGroup || !chevronGroup || !bottomKeysGroup) return;
+
+      const filteredIds = getFilteredIds();
+
+      // 1. Render 10 Square Subsystem Hull Nodes on the Dorsal Ship (gold/bronze squares)
+      const hullEntries = CODEX_DATABASE.slice(0, 10);
+      const hullPositions = [
+        { x: 500, y: 235 },
+        { x: 465, y: 295 },
+        { x: 535, y: 295 },
+        { x: 395, y: 345 },
+        { x: 605, y: 345 },
+        { x: 500, y: 365 },
+        { x: 465, y: 405 },
+        { x: 535, y: 405 },
+        { x: 254, y: 295 },
+        { x: 746, y: 295 }
+      ];
+
+      hullGroup.innerHTML = hullEntries.map((entry, idx) => {
+        const pos = hullPositions[idx];
+        const isSelected = entry.id === selectedEntryId;
+        const isVisible = filteredIds.has(entry.id);
+        const fill = isSelected ? '#C0A36A' : (idx % 2 === 0 ? '#906824' : '#142410');
+        const stroke = isSelected ? '#D8D5CA' : '#C0A36A';
+
+        return `
+          <g class="cursor-pointer" style="opacity:${isVisible ? 1 : 0.25}" onclick="selectCodexEntry('${entry.id}')">
+            ${isSelected ? `<rect x="${pos.x - 14}" y="${pos.y - 14}" width="28" height="28" fill="none" stroke="#D8D5CA" stroke-width="2.5" class="reticle-pulse" />` : ''}
+            <rect x="${pos.x - 9}" y="${pos.y - 9}" width="18" height="18" rx="2" fill="${fill}" stroke="${stroke}" stroke-width="2" />
+            <text x="${pos.x}" y="${pos.y - 14}" text-anchor="middle" fill="#D8D5CA" font-family="JetBrains Mono" font-size="10" font-weight="bold">
+              ${entry.id}
+            </text>
+          </g>
+        `;
+      }).join('');
+
+      // 2. Render 8 Angled V-Wing Chevron Touchpads along the lower V-frame (Extracted from Video 3)
+      const chevronSpecs = [
+        // Left V-wing chevrons
+        { entryIdx: 10, points: '125,455 215,455 255,520 165,520', labelX: 190, labelY: 492 },
+        { entryIdx: 11, points: '280,455 370,455 410,520 320,520', labelX: 345, labelY: 492 },
+        { entryIdx: 12, points: '65,565 155,565 195,630 105,630', labelX: 130, labelY: 602 },
+        { entryIdx: 13, points: '295,555 385,555 425,620 335,620', labelX: 360, labelY: 592 },
+        // Right V-wing chevrons
+        { entryIdx: 14, points: '630,455 720,455 680,520 590,520', labelX: 655, labelY: 492 },
+        { entryIdx: 15, points: '785,455 875,455 835,520 745,520', labelX: 810, labelY: 492 },
+        { entryIdx: 16, points: '615,555 705,555 665,620 575,620', labelX: 640, labelY: 592 },
+        { entryIdx: 17, points: '845,565 935,565 895,630 805,630', labelX: 870, labelY: 602 }
+      ];
+
+      chevronGroup.innerHTML = chevronSpecs.map((c, idx) => {
+        const entry = CODEX_DATABASE[c.entryIdx] || CODEX_DATABASE[0];
+        const isSelected = entry.id === selectedEntryId;
+        const isVisible = filteredIds.has(entry.id);
+        const cycleOffset = (pulseTickCount + idx) % 4;
+
+        let fill = '#142410';
+        let stroke = '#5F5541';
+        let textColor = '#D8D5CA';
+        if (isSelected) {
+          fill = '#C0A36A';
+          stroke = '#D8D5CA';
+          textColor = '#0B0D0A';
+        } else if (cycleOffset === 0) {
+          fill = '#906824';
+          stroke = '#C0A36A';
+          textColor = '#0B0D0A';
+        } else if (cycleOffset === 1) {
+          fill = 'rgba(95, 85, 65, 0.55)';
+          stroke = '#C0A36A';
+        }
+
+        return `
+          <g class="cursor-pointer" style="opacity:${isVisible ? 1 : 0.25}" onclick="selectCodexEntry('${entry.id}')">
+            <polygon points="${c.points}" fill="${fill}" stroke="${stroke}" stroke-width="2.5" />
+            <text x="${c.labelX}" y="${c.labelY - 6}" text-anchor="middle" fill="${textColor}" font-family="JetBrains Mono" font-size="11" font-weight="bold">
+              ${entry.rihanGlyph}
+            </text>
+            <text x="${c.labelX}" y="${c.labelY + 10}" text-anchor="middle" fill="${textColor}" font-family="Orbitron" font-size="10" font-weight="bold">
+              ${entry.shortLabel}
+            </text>
+          </g>
+        `;
+      }).join('');
+
+      // 3. Render Bottom Row of 8 Skewed Parallelogram Keys (Bottom of Video 3)
+      const bottomEntries = CODEX_DATABASE.slice(0, 8);
+      bottomKeysGroup.innerHTML = bottomEntries.map((entry, idx) => {
+        const isLeft = idx < 4;
+        const baseX = isLeft ? 145 + idx * 82 : 535 + (idx - 4) * 82;
+        const skew = isLeft ? 22 : -22;
+        const isSelected = entry.id === selectedEntryId;
+        const cycleState = (pulseTickCount + idx) % 3;
+
+        let fill = '#142410';
+        let stroke = '#5F5541';
+        let textFill = '#C0A36A';
+        if (isSelected) {
+          fill = '#C0A36A';
+          stroke = '#D8D5CA';
+          textFill = '#0B0D0A';
+        } else if (cycleState === 0) {
+          fill = '#906824';
+          stroke = '#C0A36A';
+          textFill = '#0B0D0A';
+        } else if (cycleState === 1) {
+          fill = 'rgba(95, 85, 65, 0.55)';
+          stroke = '#C0A36A';
+          textFill = '#D8D5CA';
+        }
+
+        return `
+          <g class="cursor-pointer" transform="translate(${baseX}, 675) skewX(${skew})" onclick="selectCodexEntry('${entry.id}')">
+            <rect x="0" y="0" width="68" height="62" fill="${fill}" stroke="${stroke}" stroke-width="2" />
+            <text x="34" y="35" text-anchor="middle" transform="skewX(${-skew})" fill="${textFill}" font-family="JetBrains Mono" font-size="10" font-weight="bold">
+              ${entry.id}
+            </text>
+          </g>
+        `;
+      }).join('');
+    }
+
+    /**
+     * =====================================================================
+     * 6. RENDER LOWER CONTROL DECK SKEWED PARALLELOGRAM KEYS (VIDEO 1 & 2)
+     * Left Wing: 3 rows of skewed keys (skewX(+26deg))
+     * Right Wing: 3 rows of skewed keys (skewX(-26deg))
+     * =====================================================================
+     */
+    function renderControlDeckKeys() {
+      const leftBank = document.getElementById('left-keypad-bank');
+      const rightBank = document.getElementById('right-keypad-bank');
+      if (!leftBank || !rightBank) return;
+
+      const filteredIds = getFilteredIds();
+
+      // Group entries by wing and row (0, 1, 2)
+      const renderWingRows = (wingName) => {
+        const rowsHtml = [0, 1, 2].map(rowIndex => {
+          const rowEntries = CODEX_DATABASE.filter(e => e.wing === wingName && e.row === rowIndex);
+          const keysHtml = rowEntries.map((entry, idx) => {
+            const isSelected = entry.id === selectedEntryId;
+            const isVisible = filteredIds.has(entry.id);
+            const stateClass = getKeyVisualStateClass(entry, isSelected, idx + rowIndex * 3);
+            const skewClass = wingName === 'left' ? 'rihan-key-left' : 'rihan-key-right';
+
+            return `
+              <button
+                type="button"
+                onclick="selectCodexEntry('${entry.id}')"
+                data-entry-id="${entry.id}"
+                class="${skewClass} ${stateClass} ${isVisible ? 'opacity-100' : 'opacity-25'} flex-1 min-h-[46px] px-2 py-1.5 rounded-sm relative group cursor-pointer select-none"
+                title="${entry.id}: ${entry.title} (${entry.category})"
+              >
+                <div class="rihan-key-inner flex flex-col justify-between h-full text-left">
+                  <div class="flex items-center justify-between gap-1 text-[10px] font-mono leading-none">
+                    <span class="font-bold tracking-tighter">${entry.rihanGlyph}</span>
+                    <span class="opacity-80 text-[9px]">${entry.id.replace('CDX-', '')}</span>
+                  </div>
+                  <div class="font-display font-bold text-[10px] sm:text-[11px] tracking-wider truncate mt-1">
+                    ${entry.shortLabel}
+                  </div>
+                </div>
+              </button>
+            `;
+          }).join('');
+
+          return `<div class="flex items-stretch gap-2 w-full">${keysHtml}</div>`;
+        });
+
+        return rowsHtml.join('');
+      };
+
+      leftBank.innerHTML = renderWingRows('left');
+      rightBank.innerHTML = renderWingRows('right');
+    }
+
+    function getKeyVisualStateClass(entry, isSelected, indexSeed) {
+      if (isSelected) return 'key-state-selected';
+      if (!telemetryPulseActive) {
+        if (entry.baseState === 'critical') return 'key-state-critical';
+        if (entry.baseState === 'trends-bright') return 'key-state-trends-bright';
+        if (entry.baseState === 'trends') return 'key-state-trends';
+        return 'key-state-foundation';
+      }
+
+      // Authentic rhythmic cycling pattern extracted from Video 1 & 2
+      const phase = (pulseTickCount + indexSeed) % 5;
+      if (phase === 0) return 'key-state-critical';
+      if (phase === 1) return 'key-state-trends-bright';
+      if (phase === 2) return 'key-state-trends';
+      return 'key-state-foundation';
+    }
+
+    /**
+     * =====================================================================
+     * 7. SELECT CODEX ENTRY & UPDATE DOSSIER READOUT PANEL
+     * =====================================================================
+     */
+    function selectCodexEntry(entryId) {
+      const entry = CODEX_DATABASE.find(e => e.id === entryId);
+      if (!entry) return;
+      selectedEntryId = entry.id;
+
+      // Update active pad indicator in control deck
+      const padIndicator = document.getElementById('active-pad-indicator');
+      if (padIndicator) {
+        padIndicator.textContent = `PAD [${entry.padId}] // ${entry.id}`;
+      }
+
+      // Re-render console visuals & dossier
+      renderAstrometricNodes();
+      renderSchematicNodes();
+      renderDorsalVwingConsole();
+      renderControlDeckKeys();
+      renderSelectedCodexDossier();
+    }
+
+    function renderSelectedCodexDossier() {
+      const entry = CODEX_DATABASE.find(e => e.id === selectedEntryId) || CODEX_DATABASE[0];
+      if (!entry) return;
+
+      document.getElementById('codex-badge-id').textContent = entry.id;
+      document.getElementById('codex-badge-category').textContent = entry.category;
+      document.getElementById('codex-clearance').textContent = `CLEARANCE: ${entry.clearance}`;
+      document.getElementById('codex-rihan-script').textContent = `${entry.rihanGlyph} // ${entry.shortLabel}`;
+      document.getElementById('codex-pad-coord').textContent = `KEY: [${entry.padId}]`;
+      document.getElementById('codex-title').textContent = entry.title;
+      document.getElementById('codex-subtitle').textContent = entry.subtitle;
+      document.getElementById('codex-resonance').textContent = entry.resonance;
+
+      // Specs 2x2 grid
+      const specsGrid = document.getElementById('codex-specs-grid');
+      specsGrid.innerHTML = (entry.specs || []).map(s => `
+        <div class="bg-imperial/60 border border-metallic rounded px-3 py-2">
+          <div class="text-[9px] font-mono text-gold uppercase tracking-wider">${s.label}</div>
+          <div class="text-xs font-mono font-bold text-parchment truncate mt-0.5">${s.value}</div>
+        </div>
+      `).join('');
+
+      // Lore paragraphs
+      const loreBody = document.getElementById('codex-lore-body');
+      loreBody.innerHTML = (entry.lore || []).map(p => `<p>${p}</p>`).join('');
+
+      // Related Codex links
+      const relatedContainer = document.getElementById('codex-related-links');
+      relatedContainer.innerHTML = (entry.related || []).map(relId => {
+        const relEntry = CODEX_DATABASE.find(e => e.id === relId);
+        if (!relEntry) return '';
+        return `
+          <button
+            type="button"
+            onclick="selectCodexEntry('${relEntry.id}')"
+            class="group px-2.5 py-1 rounded text-[11px] font-mono bg-imperial border border-metallic text-parchment hover:border-gold hover:bg-gold hover:text-obsidian transition flex items-center gap-1.5"
+          >
+            <span class="text-gold group-hover:text-obsidian font-bold">${relEntry.id}</span>
+            <span>${relEntry.shortLabel}</span>
+          </button>
+        `;
+      }).join('');
+
+      // Randomize telemetry waveform bars slightly to give kinetic feedback
+      const waveformRects = document.querySelectorAll('#dossier-waveform rect');
+      waveformRects.forEach((rect, idx) => {
+        const seed = (entry.id.charCodeAt(4) + idx * 7) % 18 + 4;
+        const y = Math.floor((26 - seed) / 2);
+        rect.setAttribute('y', y);
+        rect.setAttribute('height', seed);
+      });
+    }
+
+    /**
+     * =====================================================================
+     * 8. AUTONOMOUS RIHAN TELEMETRY PULSE LOOP
+     * Replicates the rhythmic key-state cycling and peripheral block blinking
+     * seen in all 3 uploaded Star Trek Romulan reference videos.
+     * =====================================================================
+     */
+    function startTelemetryPulseLoop() {
+      if (pulseIntervalId) clearInterval(pulseIntervalId);
+      pulseIntervalId = setInterval(() => {
+        if (!telemetryPulseActive) return;
+        pulseTickCount++;
+
+        // 1. Cycle skewed keypad states
+        renderControlDeckKeys();
+
+        // 2. If in Dorsal V-Wing mode, cycle chevron pads and top 5-bar indicator slots
+        if (currentMode === 'dorsal') {
+          renderDorsalVwingConsole();
+          const slot4 = document.getElementById('vwing-slot-4');
+          const slot5 = document.getElementById('vwing-slot-5');
+          const dot4 = document.getElementById('vwing-dot-4');
+          const dot5 = document.getElementById('vwing-dot-5');
+          if (slot4 && slot5) {
+            const hideRightSlots = pulseTickCount % 2 === 1;
+            slot4.setAttribute('opacity', hideRightSlots ? '0.15' : '1');
+            slot5.setAttribute('opacity', hideRightSlots ? '0.15' : '1');
+            dot4.setAttribute('opacity', hideRightSlots ? '0.15' : '1');
+            dot5.setAttribute('opacity', hideRightSlots ? '0.15' : '1');
+          }
+        }
+
+        // 3. Cycle peripheral micro-telemetry blocks in Upper Viewport
+        const teleBlocks = document.querySelectorAll('#peripheral-telemetry-blocks .tele-block');
+        teleBlocks.forEach((block, idx) => {
+          const state = (pulseTickCount + idx) % 4;
+          if (state === 0) {
+            block.setAttribute('fill', '#C0A36A');
+          } else if (state === 1) {
+            block.setAttribute('fill', '#906824');
+          } else if (state === 2) {
+            block.setAttribute('fill', '#142410');
+          } else {
+            block.setAttribute('fill', '#0B0D0A');
+          }
+        });
+
+        // 4. Pulse Top Bridge 3-Cell Crest
+        const cell2 = document.getElementById('crest-cell-2');
+        if (cell2) {
+          cell2.setAttribute('fill', pulseTickCount % 2 === 0 ? '#C0A36A' : '#0B0D0A');
+        }
+      }, 1150);
+    }
+
+    function toggleTelemetryPulse() {
+      telemetryPulseActive = !telemetryPulseActive;
+      const indicator = document.getElementById('pulse-indicator');
+      const label = document.getElementById('pulse-label');
+      if (telemetryPulseActive) {
+        indicator.className = 'w-2 h-2 rounded-full bg-gold animate-ping';
+        label.textContent = 'CYCLE: ACTIVE';
+      } else {
+        indicator.className = 'w-2 h-2 rounded-full bg-metallic';
+        label.textContent = 'CYCLE: PAUSED';
+      }
+      renderControlDeckKeys();
+    }
+
+    /**
+     * =====================================================================
+     * 9. SEARCH, CATEGORY FILTERING & COMPENDIUM VIEW SWITCHER
+     * =====================================================================
+     */
+    function handleSearchAndFilter() {
+      const input = document.getElementById('codex-search');
+      searchQuery = input ? input.value : '';
+      renderAstrometricNodes();
+      renderSchematicNodes();
+      renderDorsalVwingConsole();
+      renderControlDeckKeys();
+      renderStandardCompendiumCards();
+    }
+
+    function setCategoryFilter(category) {
+      currentCategory = category;
+      const pills = document.querySelectorAll('#category-pills .cat-pill');
+      pills.forEach(pill => {
+        const pillCat = pill.getAttribute('data-cat');
+        if (pillCat === category) {
+          pill.className = 'cat-pill px-2.5 py-1 rounded text-[11px] font-mono border border-gold bg-gold text-obsidian font-bold';
+        } else {
+          pill.className = 'cat-pill px-2.5 py-1 rounded text-[11px] font-mono border border-metallic bg-obsidian text-parchment hover:border-gold';
+        }
+      });
+
+      // Automatically lock onto first matching entry in that category
+      const firstMatch = CODEX_DATABASE.find(e => category === 'ALL' || e.category === category);
+      if (firstMatch) {
+        selectedEntryId = firstMatch.id;
+      }
+      handleSearchAndFilter();
+      renderSelectedCodexDossier();
+    }
+
+    function updateCategoryCounts() {
+      const allBtn = document.querySelector('#category-pills [data-cat="ALL"]');
+      if (allBtn) {
+        allBtn.textContent = `ALL RECORDS (${CODEX_DATABASE.length})`;
+      }
+    }
+
+    function toggleCompendiumView() {
+      isStandardCompendiumView = !isStandardCompendiumView;
+      const terminalView = document.getElementById('terminal-launchpad-view');
+      const compendiumView = document.getElementById('standard-compendium-view');
+      const switchBtn = document.getElementById('btn-view-switch');
+
+      if (isStandardCompendiumView) {
+        terminalView.classList.add('hidden');
+        compendiumView.classList.remove('hidden');
+        switchBtn.textContent = 'RIHAN TERMINAL ⇄';
+        renderStandardCompendiumCards();
+      } else {
+        compendiumView.classList.add('hidden');
+        terminalView.classList.remove('hidden');
+        switchBtn.textContent = 'STANDARD COMPENDIUM ⇄';
+      }
+    }
+
+    function renderStandardCompendiumCards() {
+      const grid = document.getElementById('compendium-cards-grid');
+      if (!grid) return;
+      const filteredIds = getFilteredIds();
+      const entries = CODEX_DATABASE.filter(e => filteredIds.has(e.id));
+
+      grid.innerHTML = entries.map(entry => {
+        const isSelected = entry.id === selectedEntryId;
+        return `
+          <article
+            onclick="selectAndOpenFromCompendium('${entry.id}')"
+            class="bg-obsidian border-2 ${isSelected ? 'border-gold shadow-[0_0_20px_rgba(192,163,106,0.28)]' : 'border-metallic hover:border-bronze'} rounded-lg p-4 flex flex-col justify-between gap-3 cursor-pointer transition"
+          >
+            <div>
+              <div class="flex items-center justify-between text-xs font-mono mb-2">
+                <span class="px-2 py-0.5 rounded bg-imperial text-gold font-bold border border-bronze">${entry.id}</span>
+                <span class="text-gold/85">${entry.category}</span>
+              </div>
+              <div class="text-[11px] font-mono text-gold tracking-widest">${entry.rihanGlyph} // PAD [${entry.padId}]</div>
+              <h3 class="font-display font-bold text-lg text-parchment mt-0.5">${entry.title}</h3>
+              <p class="text-xs font-mono text-parchment/70 mt-0.5">${entry.subtitle}</p>
+              <p class="text-xs font-mono text-parchment/85 mt-3 line-clamp-3">${entry.lore[0]}</p>
+            </div>
+            <div class="pt-3 border-t border-metallic/60 flex items-center justify-between text-[11px] font-mono">
+              <span class="text-parchment/65">${entry.clearance}</span>
+              <span class="text-gold font-bold">OPEN IN TERMINAL →</span>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function selectAndOpenFromCompendium(entryId) {
+      selectCodexEntry(entryId);
+      if (isStandardCompendiumView) {
+        toggleCompendiumView();
+      }
+    }
+
+    /**
+     * =====================================================================
+     * 10. MODALS (FULL DOSSIER READER & JSON DATABASE CONNECTOR)
+     * =====================================================================
+     */
+    function openFullReaderModal() {
+      const entry = CODEX_DATABASE.find(e => e.id === selectedEntryId) || CODEX_DATABASE[0];
+      if (!entry) return;
+
+      document.getElementById('modal-reader-id').textContent = entry.id;
+      document.getElementById('modal-reader-cat').textContent = entry.category;
+      document.getElementById('modal-reader-glyph').textContent = `${entry.rihanGlyph} // RIHAN IMPERIAL CODEX RECORD`;
+      document.getElementById('modal-reader-title').textContent = entry.title;
+      document.getElementById('modal-reader-subtitle').textContent = entry.subtitle;
+      document.getElementById('modal-reader-uri').textContent = `URI: /codex/${entry.slug}`;
+
+      document.getElementById('modal-reader-specs').innerHTML = (entry.specs || []).map(s => `
+        <div class="bg-imperial/70 border border-metallic rounded p-2.5">
+          <div class="text-[10px] font-mono text-gold uppercase">${s.label}</div>
+          <div class="text-xs font-mono font-bold text-parchment mt-0.5">${s.value}</div>
+        </div>
+      `).join('');
+
+      document.getElementById('modal-reader-body').innerHTML = (entry.lore || []).map(p => `<p>${p}</p>`).join('');
+      document.getElementById('modal-full-reader').classList.remove('hidden');
+    }
+
+    function closeFullReaderModal() {
+      document.getElementById('modal-full-reader').classList.add('hidden');
+    }
+
+    function openDatabaseModal() {
+      const textarea = document.getElementById('db-json-textarea');
+      textarea.value = JSON.stringify(CODEX_DATABASE, null, 2);
+      document.getElementById('modal-db-payload').classList.remove('hidden');
+    }
+
+    function closeDatabaseModal() {
+      document.getElementById('modal-db-payload').classList.add('hidden');
+    }
+
+    function applyCustomDatabaseJson() {
+      const textarea = document.getElementById('db-json-textarea');
+      const status = document.getElementById('db-json-status');
+      try {
+        const parsed = JSON.parse(textarea.value);
+        if (!Array.isArray(parsed) || parsed.length === 0) {
+          throw new Error('JSON must be a non-empty array of Codex entry objects.');
+        }
+        CODEX_DATABASE = parsed;
+        selectedEntryId = CODEX_DATABASE[0].id;
+        renderAll();
+        status.textContent = `SUCCESS: Loaded ${CODEX_DATABASE.length} Codex records into the Rihan Terminal.`;
+        status.className = 'text-xs font-mono text-gold font-bold';
+        setTimeout(() => closeDatabaseModal(), 650);
+      } catch (err) {
+        status.textContent = `JSON PARSE ERROR: ${err.message}`;
+        status.className = 'text-xs font-mono text-gold font-bold';
+      }
+    }
+
+    function resetDatabaseToDefault() {
+      CODEX_DATABASE = JSON.parse(JSON.stringify(DEFAULT_CODEX_DATABASE));
+      selectedEntryId = CODEX_DATABASE[0].id;
+      document.getElementById('db-json-textarea').value = JSON.stringify(CODEX_DATABASE, null, 2);
+      renderAll();
+    }
+
+    function copyCodexDeepLink() {
+      const entry = CODEX_DATABASE.find(e => e.id === selectedEntryId) || CODEX_DATABASE[0];
+      const uri = `${window.location.origin}/codex/${entry.slug}?pad=${entry.padId}&mode=${currentMode}`;
+      const tempInput = document.createElement('textarea');
+      tempInput.value = uri;
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      document.execCommand('copy');
+      document.body.removeChild(tempInput);
+
+      const btn = document.getElementById('btn-copy-link');
+      const orig = btn.textContent;
+      btn.textContent = 'COPIED!';
+      btn.classList.add('bg-gold', 'text-obsidian', 'border-parchment');
+      setTimeout(() => {
+        btn.textContent = orig;
+        btn.classList.remove('bg-gold', 'text-obsidian', 'border-parchment');
+      }, 1400);
+    }
+
+    /**
+     * =====================================================================
+     * 11. PHYSICAL KEYBOARD NAVIGATION (ARROW KEYS, 1-3 MODES, SEARCH, ESC)
+     * =====================================================================
+     */
+    function setupKeyboardShortcuts() {
+      window.addEventListener('keydown', (e) => {
+        const activeTag = document.activeElement ? document.activeElement.tagName : '';
+        const isTyping = activeTag === 'INPUT' || activeTag === 'TEXTAREA';
+
+        if (e.key === 'Escape') {
+          closeFullReaderModal();
+          closeDatabaseModal();
+          if (isTyping) document.activeElement.blur();
+          return;
+        }
+
+        if (isTyping) return;
+
+        if (e.key === '/') {
+          e.preventDefault();
+          const searchInput = document.getElementById('codex-search');
+          if (searchInput) searchInput.focus();
+        } else if (e.key === '1') {
+          setViewportMode('astrometric');
+        } else if (e.key === '2') {
+          setViewportMode('schematic');
+        } else if (e.key === '3') {
+          setViewportMode('dorsal');
+        } else if (e.key === ' ') {
+          e.preventDefault();
+          toggleTelemetryPulse();
+        } else if (e.key === 'Enter') {
+          e.preventDefault();
+          openFullReaderModal();
+        } else if (e.key === 'ArrowRight' || e.key === 'ArrowDown') {
+          e.preventDefault();
+          cycleSelectedEntry(1);
+        } else if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') {
+          e.preventDefault();
+          cycleSelectedEntry(-1);
+        }
+      });
+    }
+
+    function cycleSelectedEntry(delta) {
+      const currentIndex = CODEX_DATABASE.findIndex(e => e.id === selectedEntryId);
+      const nextIndex = (currentIndex + delta + CODEX_DATABASE.length) % CODEX_DATABASE.length;
+      selectCodexEntry(CODEX_DATABASE[nextIndex].id);
+    }
+  </script>
+</body>
+</html>

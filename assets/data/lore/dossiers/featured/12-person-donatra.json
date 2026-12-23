@@ -1,0 +1,23 @@
+{
+  "id": "person-donatra",
+  "name": "Commander Donatra (IRW Valdore)",
+  "title": "Valdore Strike Group Commander",
+  "faction": "Galae Command",
+  "era": "Era IV (2379–2380s CE)",
+  "continuity": [
+    "alpha",
+    "beta",
+    "moa"
+  ],
+  "badges": [
+    "SC",
+    "BC",
+    "MOA",
+    "Era IV"
+  ],
+  "quote": "Today we pay a debt of honor to the Enterprise.",
+  "summary": "Galae commander who broke with Shinzon's coup regime to lead IRW Valdore alongside USS Enterprise-E in the Battle of the Bassen Rift.",
+  "details": "In Star Trek Nemesis and post-2379 literature, Donatra represents the resurgence of honorable Galae leadership during the chaotic post-Senate reconstruction.",
+  "book": "Book II",
+  "bookNum": 2
+}

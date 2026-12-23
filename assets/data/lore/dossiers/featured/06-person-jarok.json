@@ -1,0 +1,18 @@
+{
+  "id": "person-jarok",
+  "name": "Admiral Alidar Jarok",
+  "title": "High Command Strategist & Conscience Defector",
+  "faction": "Galae Command",
+  "era": "Era III (2366 CE)",
+  "continuity": [
+    "alpha"
+  ],
+  "badges": [
+    "SC",
+    "Galae Command",
+    "Era III"
+  ],
+  "quote": "I am not a traitor! I did this so there would be a Romulus for my daughter to grow up in!",
+  "summary": "Decorated Imperial Admiral who sacrificed his career, home, and life by crossing the Neutral Zone in 2366 to avert what he believed was an imminent war over Nelvana III.",
+  "details": "Featured in TNG 'The Defector', Admiral Jarok proves that deep patriotic devotion to family and peace exists within the highest echelons of the Romulan military."
+}

@@ -1,0 +1,1426 @@
+[
+  {
+    "id": "irli-procrastinate",
+    "term": "Fablae",
+    "pos": "Verb",
+    "translation": "procrastinate: (v) fablae",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-dull",
+    "term": "Fadh",
+    "pos": "Adjective",
+    "translation": "dull: (adj) fadh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-dullness",
+    "term": "Fadh'le",
+    "pos": "Noun",
+    "translation": "dullness: (n) fadh'le",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-putrid",
+    "term": "Faeder",
+    "pos": "Adjective",
+    "translation": "putrid: (adj) faeder",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-project",
+    "term": "Faehe",
+    "pos": "Verb",
+    "translation": "project: (v) faehe",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-projection",
+    "term": "Faehelai",
+    "pos": "Noun",
+    "translation": "projection: (n) faehelai",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-promote",
+    "term": "Faehhn",
+    "pos": "Verb",
+    "translation": "promote: (v) faehhn",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-promotion",
+    "term": "Faehhn",
+    "pos": "Noun",
+    "translation": "promotion: (n) faehhn ; ifaehhnedh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-overhead",
+    "term": "Faehhon",
+    "pos": "Adverb",
+    "translation": "overhead: (adv) faehhon",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-secretly",
+    "term": "Faehhtev",
+    "pos": "Adverb",
+    "translation": "secretly: (adv) faehhtev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-religion",
+    "term": "Faehtan",
+    "pos": "Noun",
+    "translation": "religion: (n) faehtan",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-religious",
+    "term": "Faehtanai",
+    "pos": "Adjective",
+    "translation": "religious: (adj) faehtanai",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-radan",
+    "term": "Faehun",
+    "pos": "Noun",
+    "translation": "radan: crude dilithium crystal (n) faehun",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-receive",
+    "term": "Faekha",
+    "pos": "Verb",
+    "translation": "receive: (v) faekha",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-refuge",
+    "term": "Faelh",
+    "pos": "Noun, Verb",
+    "translation": "refuge: (n) faelh ; take refuge (v) nhraifaelh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-son",
+    "term": "Faelirh",
+    "pos": "Noun",
+    "translation": "son: (n) faelirh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-nephew",
+    "term": "Faelirh-ravsem",
+    "pos": "Noun",
+    "translation": "nephew: (n) faelirh-ravsem",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-rare",
+    "term": "Faell",
+    "pos": "Adjective",
+    "translation": "rare: (adj) faell",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-rarely",
+    "term": "Faellev",
+    "pos": "Adverb",
+    "translation": "rarely: (adv) faellev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-rarity",
+    "term": "Faellno",
+    "pos": "Noun",
+    "translation": "rarity: (n) faellno",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-punish",
+    "term": "Faema",
+    "pos": "Verb",
+    "translation": "punish: (v) faema",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-punishment",
+    "term": "Faemaifv",
+    "pos": "Noun",
+    "translation": "punishment: (n) faemaifv",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-deluge",
+    "term": "Faeoh",
+    "pos": "Noun",
+    "translation": "deluge: (n) faeoh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-precipitate",
+    "term": "Faeoh",
+    "pos": "Verb",
+    "translation": "precipitate: (v) faeoh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-recommend",
+    "term": "Faeond",
+    "pos": "Verb",
+    "translation": "recommend: (v) faeond",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-suggest",
+    "term": "Faeond",
+    "pos": "Verb",
+    "translation": "suggest: (v) faeond",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-impose",
+    "term": "Faeor",
+    "pos": "Verb",
+    "translation": "impose: (v) faeor",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-inflict",
+    "term": "Faeor",
+    "pos": "Verb",
+    "translation": "inflict: (v) faeor",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-imposing",
+    "term": "Faeorenh",
+    "pos": "Adjective",
+    "translation": "imposing: (adj) faeorenh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-imposingly",
+    "term": "Faeorenhev",
+    "pos": "Adverb",
+    "translation": "imposingly: (adv) faeorenhev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-pupil",
+    "term": "Faerh",
+    "pos": "Noun",
+    "translation": "pupil: (of eye) (n) faerh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-read",
+    "term": "Faerla",
+    "pos": "Verb",
+    "translation": "read: (v) faerla",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-legible",
+    "term": "Faerlalho",
+    "pos": "Verb",
+    "translation": "legible: (v) faerlalho",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-hit",
+    "term": "Faerre",
+    "pos": "Noun, Verb",
+    "translation": "hit: (v) faerre ; (n) temfaerre",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-saccharin",
+    "term": "Faeshan",
+    "pos": "Noun",
+    "translation": "saccharin: (n) faeshan",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-pure",
+    "term": "Faest",
+    "pos": "Adjective",
+    "translation": "pure: (adj) faest",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-purity",
+    "term": "Faest'le",
+    "pos": "Noun",
+    "translation": "purity: (n) faest'le",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-purely",
+    "term": "Faestev",
+    "pos": "Adverb",
+    "translation": "purely: (adv) faestev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-ray",
+    "term": "Faetor",
+    "pos": "Noun",
+    "translation": "ray: (n) faetor",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-collateral",
+    "term": "Faeum",
+    "pos": "Noun",
+    "translation": "collateral: (n) faeum",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-deposit",
+    "term": "Faeum",
+    "pos": "Noun",
+    "translation": "deposit: collateral (n) faeum",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-rebel",
+    "term": "Faicol",
+    "pos": "Noun, Verb",
+    "translation": "rebel: (v) faicol ; (n) ra'faicol",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-rebellion",
+    "term": "Faicollai",
+    "pos": "Noun",
+    "translation": "rebellion: (n) faicollai",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-realize",
+    "term": "Faihra",
+    "pos": "Verb",
+    "translation": "realize: (v) faihra",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-record",
+    "term": "Faiihr",
+    "pos": "Noun, Verb",
+    "translation": "record: (n) faiihr ; record (v) faiihr ; keep records (v) irrhfaiihr",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-mission",
+    "term": "Faikaru",
+    "pos": "Noun",
+    "translation": "mission: (n) faikaru",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-quest",
+    "term": "Faikaru",
+    "pos": "Noun",
+    "translation": "quest: (n) faikaru",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-receptive",
+    "term": "Fakha'elh",
+    "pos": "Adjective",
+    "translation": "receptive: (adj) fakha'elh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-dysentery",
+    "term": "Fanaesu",
+    "pos": "Noun",
+    "translation": "dysentery: (n) fanaesu",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-round",
+    "term": "Fapevha",
+    "pos": "Adjective, Verb",
+    "translation": "round: (adj) fapevha ; round up (v) eahhyu",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-raw",
+    "term": "Faramn",
+    "pos": "Adjective",
+    "translation": "raw: (adj) faramn",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-unprocessed",
+    "term": "Faramn",
+    "pos": "Adjective",
+    "translation": "unprocessed: (adj) faramn",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-cancel",
+    "term": "Farhei",
+    "pos": "Verb",
+    "translation": "cancel: (v) farhei",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-cancelled",
+    "term": "Farhei'eri",
+    "pos": "Adjective",
+    "translation": "cancelled: (adj) farhei'eri (CSDR Spelling: farheieri)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-push",
+    "term": "Fascae",
+    "pos": "Verb",
+    "translation": "push: (v) fascae",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-propel",
+    "term": "Faucon",
+    "pos": "Verb",
+    "translation": "propel: (v) faucon",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-propellant",
+    "term": "Fauconasi",
+    "pos": "Adjective",
+    "translation": "propellant: (adj, n) fauconasi",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-propelled",
+    "term": "Fauconeri",
+    "pos": "Adjective",
+    "translation": "propelled: (adj) fauconeri",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-propulsive",
+    "term": "Fauconlho",
+    "pos": "Adjective",
+    "translation": "propulsive: (adj) fauconlho",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-propeller",
+    "term": "Fauconnen",
+    "pos": "Noun",
+    "translation": "propeller: (n) fauconnen",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-raid",
+    "term": "Faumne",
+    "pos": "Noun, Verb",
+    "translation": "raid: (v) faumne ; (n) faumnelai",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-side",
+    "term": "Faurrh",
+    "pos": "Noun",
+    "translation": "side: (n) faurrh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-prove",
+    "term": "Fealh",
+    "pos": "Verb",
+    "translation": "prove: (v) fealh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-proof",
+    "term": "Fealhelh",
+    "pos": "Noun",
+    "translation": "proof: (n) fealhelh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-proud",
+    "term": "Feallan",
+    "pos": "Adjective",
+    "translation": "proud: (adj) feallan",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-idiot",
+    "term": "Feanna",
+    "pos": "Noun",
+    "translation": "idiot: (n) feanna",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-ferengi",
+    "term": "Feh'rengi",
+    "pos": "Adjective, Noun",
+    "translation": "Ferengi: (adj) Feh'rengi ; (n) Feh'rengha",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-bottom",
+    "term": "Fehill",
+    "pos": "Noun",
+    "translation": "bottom: (n) fehill",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-end",
+    "term": "Fehill",
+    "pos": "Noun, Verb",
+    "translation": "end: (n) fehill ; (v) sahhae",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-fel-n",
+    "term": "Felæn",
+    "pos": "Noun",
+    "translation": "Felæn: (n) Romulan given name (female)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI) — Given Names"
+  },
+  {
+    "id": "irli-purchase",
+    "term": "Fermae",
+    "pos": "Verb",
+    "translation": "purchase: (v) fermae",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-ffairrl",
+    "term": "Ffairrl",
+    "pos": "Noun",
+    "translation": "Ffairrl: (n) Romulan given name (male)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI) — Given Names"
+  },
+  {
+    "id": "irli-reason",
+    "term": "Fhaestu",
+    "pos": "Adverb, Noun, Verb",
+    "translation": "reason: (n) fhaestu ; thought, rather than excuse or purpose (n) afw'ein ; (v) fhaestu ; for any reason (adv) ievoi ; for some other reason (adv) votha ; for that reason (adv) mhivoi ; for this reason (adv) kivoi ; for whatever reason (adv) voiann",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-ripe",
+    "term": "Fhheihh",
+    "pos": "Adjective",
+    "translation": "ripe: (adj) fhheihh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-strand",
+    "term": "Fhuhta",
+    "pos": "Verb",
+    "translation": "strand: (v) fhuhta ; be stranded (v) ihirfhuhta",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-brouhaha",
+    "term": "Fhuihuhhru",
+    "pos": "Noun",
+    "translation": "brouhaha: (n) fhuihuhhru",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-fight",
+    "term": "Fhuihuhhru",
+    "pos": "Noun, Verb",
+    "translation": "fight: argument (n) fhuihuhhru ; (v) iyhwe",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-messenger",
+    "term": "Fhuokha",
+    "pos": "Noun",
+    "translation": "messenger: (n) fhuokha",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-runner",
+    "term": "Fhuokha",
+    "pos": "Noun",
+    "translation": "runner: messenger (n) fhuokha",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-regrettable",
+    "term": "Fhyyrlho",
+    "pos": "Adjective",
+    "translation": "regrettable: (adj) fhyyrlho",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-regret",
+    "term": "Fhyyrsem",
+    "pos": "Noun, Verb",
+    "translation": "regret: (n) fhyyrsem ; (v) fhyyr",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-recognize",
+    "term": "Fihaele",
+    "pos": "Verb",
+    "translation": "recognize: (v) fihaele",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-recognizable",
+    "term": "Fihaelelho",
+    "pos": "Adjective",
+    "translation": "recognizable: (adj) fihaelelho",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-dumbfounded",
+    "term": "Fiihma",
+    "pos": "Adjective",
+    "translation": "dumbfounded: (adj) fiihma",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-firh",
+    "term": "Firh",
+    "pos": "Noun",
+    "translation": "Firh: (n) Romulan given name (male)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI) — Given Names"
+  },
+  {
+    "id": "irli-practice",
+    "term": "Firhai",
+    "pos": "Noun, Verb",
+    "translation": "practice: observe (a custom or holiday) (v) firhai ; train (v) lohia ; (n) temfirhai ; temlohia",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-practical",
+    "term": "Firhailho",
+    "pos": "Adjective",
+    "translation": "practical: (adj) firhailho , lohialho",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-practically",
+    "term": "Firhailhoev",
+    "pos": "Adverb",
+    "translation": "practically: (adv) firhailhoev , lohialhoev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-remind",
+    "term": "Flaehe",
+    "pos": "Verb",
+    "translation": "remind: (v) flaehe",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-reminder",
+    "term": "Flaehenen",
+    "pos": "Noun",
+    "translation": "reminder: (n) flaehenen",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-remain",
+    "term": "Flaeon",
+    "pos": "Verb",
+    "translation": "remain: (v) flaeon",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-stay",
+    "term": "Flaeon",
+    "pos": "Verb",
+    "translation": "stay: (v) flaeon",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-remainder",
+    "term": "Flaeonhai",
+    "pos": "Noun",
+    "translation": "remainder: (n) flaeonhai",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-linger",
+    "term": "Flaeonri",
+    "pos": "Verb",
+    "translation": "linger: (v) flaeonri",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-rely",
+    "term": "Flaerhe",
+    "pos": "Verb",
+    "translation": "rely: (v) flaerhe",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-reliable",
+    "term": "Flaerhelho",
+    "pos": "Adjective",
+    "translation": "reliable: (adj) flaerhelho",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-reliant",
+    "term": "Flaerheolh",
+    "pos": "Adjective",
+    "translation": "reliant: (adj) flaerheolh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-remember",
+    "term": "Flaihh",
+    "pos": "Verb",
+    "translation": "remember: (v) flaihh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-remembrance",
+    "term": "Flaihhelh",
+    "pos": "Noun",
+    "translation": "remembrance: (n) flaihhelh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-memory",
+    "term": "Flaihhsam",
+    "pos": "Noun",
+    "translation": "memory: (n) flaihhsam ; memory bank (n) aikhos",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-relieve",
+    "term": "Flaiihe",
+    "pos": "Verb",
+    "translation": "relieve: (v) flaiihe",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-relief",
+    "term": "Flaiihe'elh",
+    "pos": "Noun",
+    "translation": "relief: (n) flaiihe'elh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-resent",
+    "term": "Flyyht",
+    "pos": "Verb",
+    "translation": "resent: (v) flyyht",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-resentment",
+    "term": "Flyyhtelh",
+    "pos": "Noun",
+    "translation": "resentment: (n) flyyhtelh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-genius",
+    "term": "Folium",
+    "pos": "Adjective, Noun",
+    "translation": "genius: (n) folium ; (adj) ih'folium",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-exclusive",
+    "term": "Fortnepas",
+    "pos": "Adjective",
+    "translation": "exclusive: (adj) fortnepas",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-solely",
+    "term": "Fortnepas",
+    "pos": "Adjective",
+    "translation": "solely: (adj) fortnepas",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-exclusively",
+    "term": "Fortnepasev",
+    "pos": "Adverb",
+    "translation": "exclusively: (adv) fortnepasev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-exclusivity",
+    "term": "Fortnepasno",
+    "pos": "Noun",
+    "translation": "exclusivity: (n) fortnepasno",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-wide",
+    "term": "Fothi",
+    "pos": "Adjective",
+    "translation": "wide: (adj) fothi",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-report",
+    "term": "Fraeta",
+    "pos": "Noun, Verb",
+    "translation": "report: (n) fraeta ; (v) fraeta ; \"report to me now\" hallh'na",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-rendezvous",
+    "term": "Fraire",
+    "pos": "Noun, Verb",
+    "translation": "rendezvous: (n) fraire ; (v) mosfraire",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-resign",
+    "term": "Fryylh",
+    "pos": "Verb",
+    "translation": "resign: (v) fryylh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-resemble",
+    "term": "Fuhhe",
+    "pos": "Verb",
+    "translation": "resemble: (v) fuhhe",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-resemblance",
+    "term": "Fuhhesam",
+    "pos": "Noun",
+    "translation": "resemblance: (n) fuhhesam",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-duel",
+    "term": "Fumae",
+    "pos": "Noun, Verb",
+    "translation": "duel: (n) fumae ; (v) fumae",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-dry",
+    "term": "Futaiha",
+    "pos": "Adjective, Verb",
+    "translation": "dry: (adj) futaiha ; dry out, dry up (v) nhrai'futaiha ; make dry (v) mosfutaiha",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-during",
+    "term": "Fv'r'astev",
+    "pos": "Preposition",
+    "translation": "during: (prep, adv) fv'r'astev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-pandemonium",
+    "term": "Fvaae",
+    "pos": "Noun",
+    "translation": "pandemonium: (n) fvaae",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-name",
+    "term": "Fvadni",
+    "pos": "Noun, Verb",
+    "translation": "name: truename (n) fvadni ; pseudonym used when it is too dangerous to give out real name (n) nahi ;fourth-name nickname (n) rehei ; call (v) vihroi",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-damn",
+    "term": "Fvadt",
+    "pos": "Word",
+    "translation": "damn: (vulgar int) fvadt",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-interpret",
+    "term": "Fvaeihh",
+    "pos": "Verb",
+    "translation": "interpret: (v) fvaeihh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-interpreter",
+    "term": "Fvaeihhnen",
+    "pos": "Noun",
+    "translation": "interpreter: (n) fvaeihhnen",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-combat",
+    "term": "Fvaennh",
+    "pos": "Noun",
+    "translation": "combat: (n) fvaennh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-skirmish",
+    "term": "Fvaennh",
+    "pos": "Noun",
+    "translation": "skirmish: (n) fvaennh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-what",
+    "term": "Fvah",
+    "pos": "Pronoun",
+    "translation": "what: (pron) fvah",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-separate",
+    "term": "Fvaih",
+    "pos": "Adjective, Verb",
+    "translation": "separate: (adj) fvaih ; (v) mosfvaih",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-unsatisfactory",
+    "term": "Fvakh",
+    "pos": "Adjective",
+    "translation": "unsatisfactory: (adj) fvakh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-dislike",
+    "term": "Fvakiir",
+    "pos": "Verb",
+    "translation": "dislike: (v) fvakiir ; a person (v) chohha",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-trousers",
+    "term": "Fvalo",
+    "pos": "Noun",
+    "translation": "trousers: (n) fvalo",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-six",
+    "term": "Fve",
+    "pos": "Numeral",
+    "translation": "six: (num) fve ; six hundred (num) fvhu",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-worker",
+    "term": "Fvehai",
+    "pos": "Noun",
+    "translation": "worker: (n) fvehai , dhraeunen",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-steel",
+    "term": "Fveik",
+    "pos": "Noun",
+    "translation": "steel: (n) fveik",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-steely",
+    "term": "Fveikey",
+    "pos": "Adjective",
+    "translation": "steely: (adj) fveikey",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-airlock",
+    "term": "Fveill",
+    "pos": "Noun",
+    "translation": "airlock: (n) fveill",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-perservere",
+    "term": "Fveirr",
+    "pos": "Verb",
+    "translation": "perservere: (v) fveirr",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-perserverance",
+    "term": "Fveirrelh",
+    "pos": "Noun",
+    "translation": "perserverance: (n) fveirrelh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-perserverant",
+    "term": "Fveirrolh",
+    "pos": "Adjective",
+    "translation": "perserverant: (adj) fveirrolh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-vigilant",
+    "term": "Fveirrolh",
+    "pos": "Adjective",
+    "translation": "vigilant: (adj) fveirrolh , mandukar",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-negligent",
+    "term": "Fveod",
+    "pos": "Adjective",
+    "translation": "negligent: (adj) fveod",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-negligence",
+    "term": "Fveod'le",
+    "pos": "Noun",
+    "translation": "negligence: (n) fveod'le",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-agonizer",
+    "term": "Fveolh",
+    "pos": "Noun",
+    "translation": "agonizer: (n) Klingon agonizer , fveolh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-sixty",
+    "term": "Fvha",
+    "pos": "Numeral",
+    "translation": "sixty: (num) fvha",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-year",
+    "term": "Fvheisn",
+    "pos": "Noun",
+    "translation": "year: (380 eisae) (n) fvheisn ; year, on Vulcan (n) e'ayy",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-burden",
+    "term": "Fvhess'll",
+    "pos": "Noun",
+    "translation": "burden: (n) fvhess'll",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-bitter",
+    "term": "Fvhubh",
+    "pos": "Adjective, Noun",
+    "translation": "bitter: (adj) of taste , fvhubh . (n) of emotion , ih'uerrhro",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-bitterness",
+    "term": "Fvhubh'le",
+    "pos": "Noun",
+    "translation": "bitterness: (n) taste , fvhubh'le ; emotion , uerrhro",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-root",
+    "term": "Fvhuy",
+    "pos": "Noun",
+    "translation": "root: (n) fvhuy",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-surpass",
+    "term": "Fvi'ehhedra",
+    "pos": "Verb",
+    "translation": "surpass: (v) fvi'ehhedra",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-bright",
+    "term": "Fviafv",
+    "pos": "Adjective",
+    "translation": "bright: (adj) clear, crystalline , fviafv ; light, shiny , ehhæ (Alt. spelling: ehhae)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-clear",
+    "term": "Fviafv",
+    "pos": "Adjective, Verb",
+    "translation": "clear: (adj) bright , fviafv ; not obstructed , jamnae . (v) e.g., clear a path , mos'jamnae",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-brightness",
+    "term": "Fviafv'le",
+    "pos": "Noun",
+    "translation": "brightness: (n) clarity , fviafv'le ; shininess , ehhæ'le (Alt. spelling: ehhaele)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-clearly",
+    "term": "Fviafvev",
+    "pos": "Adverb",
+    "translation": "clearly: (adv) fviafvev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-clarity",
+    "term": "Fviafvno",
+    "pos": "Noun",
+    "translation": "clarity: (n) fviafvno",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-pressure",
+    "term": "Fviarhe",
+    "pos": "Noun",
+    "translation": "pressure: (n) fviarhe ; pressure, unit of measure for (n) melakol",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-forceful",
+    "term": "Fvienhkh",
+    "pos": "Adjective",
+    "translation": "forceful: (adj) fvienhkh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-forcefully",
+    "term": "Fvienhkhev",
+    "pos": "Adverb",
+    "translation": "forcefully: (adv) fvienhkhev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-force",
+    "term": "Fvienn",
+    "pos": "Noun, Verb",
+    "translation": "force: strength (n) fvienn ; military (n) aesh ; organized unit (n) ihsein ; physical, e.g. gravity (n) domaere ; force field (n) dohtor . (v) mienn ; force upon (v) mnyiekher",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-powerful",
+    "term": "Fviennaes",
+    "pos": "Adjective",
+    "translation": "powerful: (adj) fviennaes , dhiarhenhe , caelisahi",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-land",
+    "term": "Fvil",
+    "pos": "Noun, Verb",
+    "translation": "land: soil (n) fvil ; ground, terra firma (n) khhiu ; (v) khhiu",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-soil",
+    "term": "Fvil",
+    "pos": "Noun",
+    "translation": "soil: (n) fvil",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-praetorate",
+    "term": "Fvillhaih",
+    "pos": "Noun",
+    "translation": "Praetorate: (n) fvillhaih",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-praetor",
+    "term": "Fvillhu",
+    "pos": "Noun",
+    "translation": "Praetor: (n) fvillhu",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-appease",
+    "term": "Fvin",
+    "pos": "Verb",
+    "translation": "appease: (v) fvin",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-atom",
+    "term": "Fvinnash",
+    "pos": "Noun",
+    "translation": "atom: (n) fvinnash",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-story",
+    "term": "Fviudh",
+    "pos": "Noun",
+    "translation": "story: (n) fviudh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-capital",
+    "term": "Fviurr",
+    "pos": "Noun",
+    "translation": "capital: (n) chief city , fviurr ; capital city of ch'Rihan , Ra'tleihfi",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-while",
+    "term": "Fvoir",
+    "pos": "Adverb",
+    "translation": "while: (adv) fvoir",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-essence",
+    "term": "Fvullh",
+    "pos": "Noun",
+    "translation": "essence: (n) fvullh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-substance",
+    "term": "Fvullh",
+    "pos": "Noun",
+    "translation": "substance: (n) fvullh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-substantial",
+    "term": "Fvullhai",
+    "pos": "Adjective",
+    "translation": "substantial: (adj) fvullhai",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-quantum",
+    "term": "Fvullhajun",
+    "pos": "Adjective, Noun",
+    "translation": "quantum: (n) fvullhajun ; (adj) ih'fvullhajun",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-substantive",
+    "term": "Fvullhelh",
+    "pos": "Adjective",
+    "translation": "substantive: (adj, n) fvullhelh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-moon",
+    "term": "Fvuras",
+    "pos": "Noun",
+    "translation": "moon: (n) fvuras",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-region",
+    "term": "Fyrhh",
+    "pos": "Noun",
+    "translation": "region: political/legal (n) fyrhh ; large area (n) kalanam , calanam",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-refuse",
+    "term": "Fyyhhan",
+    "pos": "Verb",
+    "translation": "refuse: (v) fyyhhan",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-represent",
+    "term": "Fyyhol",
+    "pos": "Verb",
+    "translation": "represent: (v) fyyhol",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-cheek",
+    "term": "Fæmn",
+    "pos": "Noun",
+    "translation": "cheek: (n) fæmn (Alt spelling: faemn)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "id": "leaveri-escorts",
+  "name": "ChR Battlequeen, ChR Javelin & ChR Rea's Helm",
+  "classType": "Imperial Escort Squadron (incl. K't'inga-class)",
+  "category": "galae23",
+  "era": "2275 AD",
+  "commander": "Shiar High Command Escort Officers",
+  "continuity": "Beta Canon (My Enemy, My Ally)",
+  "badge": "Levaeri V Escort Wing",
+  "desc": "Three-ship imperial escort squadron—including the Klingon-built K't'inga-class battlecruiser ChR Javelin—dispatched to accompany the Bloodwing and captured USS Enterprise to the genetic research station at Levaeri V. All three escorts were destroyed during a staged uprising orchestrated by Ael and Captain Kirk.",
+  "continuityLayers": [
+    "beta"
+  ]
+}

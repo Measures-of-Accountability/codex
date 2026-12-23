@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy | withem.co</title>
+    <meta name="description"
+        content="Privacy Policy for withem.co and associated subdomains. Minimal data collection, no ad-tracking, privacy-first technical architecture.">
+    <style>
+        :root {
+            --bg-base: #141316;
+            --bg-surface: #1E1C21;
+            --bg-surface-elevated: #28252C;
+            --border-subtle: #332F32;
+            --border-focus: #FF6D00;
+            --text-main: #E6E4E8;
+            --text-muted: #9E9BA4;
+            --text-dim: #706D76;
+            --color-brand: #FF6D00;
+            --color-trends: #0078FF;
+            --color-accent: #8B5CF6;
+            --color-deep-accent: #0D0121;
+            --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+            --font-mono: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--bg-base);
+            color: var(--text-main);
+            font-family: var(--font-sans);
+            line-height: 1.68;
+            letter-spacing: -0.01em;
+            padding: 2.5rem 1.25rem;
+            display: flex;
+            justify-content: center;
+            min-height: 100vh;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 820px;
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        header {
+            border-bottom: 1px solid var(--border-subtle);
+            padding-bottom: 1.75rem;
+        }
+
+        .brand-bar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 1.25rem;
+        }
+
+        .brand-link {
+            font-family: var(--font-mono);
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: var(--color-brand);
+            text-decoration: none;
+            letter-spacing: -0.03em;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .brand-link:hover {
+            text-decoration: underline;
+        }
+
+        .brand-badge {
+            font-family: var(--font-mono);
+            font-size: 0.75rem;
+            background: var(--bg-surface-elevated);
+            color: var(--text-muted);
+            padding: 0.2rem 0.55rem;
+            border-radius: 4px;
+            border: 1px solid var(--border-subtle);
+        }
+
+        h1 {
+            font-size: 2.15rem;
+            font-weight: 800;
+            letter-spacing: -0.03em;
+            color: #FFFFFF;
+            margin-bottom: 0.5rem;
+        }
+
+        .meta {
+            font-family: var(--font-mono);
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            display: flex;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+        }
+
+        .meta span strong {
+            color: var(--text-main);
+        }
+
+        main {
+            display: flex;
+            flex-direction: column;
+            gap: 1.75rem;
+        }
+
+        .lead-banner {
+            background: var(--bg-surface);
+            border-left: 3px solid var(--color-brand);
+            padding: 1rem 1.25rem;
+            border-radius: 0 6px 6px 0;
+            font-size: 0.95rem;
+            color: var(--text-main);
+        }
+
+        section {
+            background-color: var(--bg-surface);
+            border: 1px solid var(--border-subtle);
+            border-radius: 8px;
+            padding: 1.5rem 1.75rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        h2 {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: #FFFFFF;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            border-bottom: 1px solid rgba(51, 47, 50, 0.6);
+            padding-bottom: 0.5rem;
+        }
+
+        h2 .sec-num {
+            color: var(--color-brand);
+            font-family: var(--font-mono);
+            font-size: 1rem;
+        }
+
+        p {
+            color: var(--text-main);
+            font-size: 0.96rem;
+        }
+
+        ul {
+            list-style-type: none;
+            display: flex;
+            flex-direction: column;
+            gap: 0.65rem;
+            padding-left: 0.25rem;
+        }
+
+        li {
+            position: relative;
+            padding-left: 1.35rem;
+            font-size: 0.95rem;
+            color: var(--text-main);
+        }
+
+        li::before {
+            content: ">";
+            position: absolute;
+            left: 0.25rem;
+            color: var(--color-brand);
+            font-weight: bold;
+        }
+
+        ul ul {
+            margin-top: 0.5rem;
+            padding-left: 0.75rem;
+            gap: 0.4rem;
+        }
+
+        ul ul li::before {
+            content: "-";
+            color: var(--text-muted);
+        }
+
+        code {
+            font-family: var(--font-mono);
+            background-color: var(--bg-surface-elevated);
+            padding: 0.15rem 0.4rem;
+            border-radius: 4px;
+            font-size: 0.88em;
+            border: 1px solid var(--border-subtle);
+            color: #FFD299;
+        }
+
+        a {
+            color: var(--color-trends);
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .contact-card {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 1rem;
+            margin-top: 0.5rem;
+        }
+
+        .contact-item {
+            background: var(--bg-surface-elevated);
+            padding: 0.85rem 1rem;
+            border-radius: 6px;
+            border: 1px solid var(--border-subtle);
+        }
+
+        .contact-item span {
+            display: block;
+            font-size: 0.75rem;
+            font-family: var(--font-mono);
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-bottom: 0.25rem;
+        }
+
+        .contact-item a {
+            font-family: var(--font-mono);
+            font-size: 0.92rem;
+            word-break: break-all;
+        }
+
+        footer {
+            border-top: 1px solid var(--border-subtle);
+            padding-top: 1.5rem;
+            margin-top: 1rem;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            font-family: var(--font-mono);
+        }
+
+        footer nav {
+            display: flex;
+            gap: 1.25rem;
+        }
+
+        footer a {
+            color: var(--text-muted);
+        }
+
+        footer a:hover {
+            color: var(--text-main);
+        }
+
+        @media (max-width: 640px) {
+            body {
+                padding: 1.5rem 1rem;
+            }
+
+            h1 {
+                font-size: 1.75rem;
+            }
+
+            section {
+                padding: 1.25rem 1.25rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <div class="brand-bar">
+                <a href="https://withem.co" class="brand-link">
+                    <span>&gt; withem.co</span>
+                </a>
+                <span class="brand-badge">SYSTEM // LEGAL</span>
+            </div>
+            <h1>Privacy Policy</h1>
+            <div class="meta">
+                <span>Effective: <strong>November 10, 2026</strong></span>
+                <span>Last Updated: <strong>November 10, 2026</strong></span>
+            </div>
+        </header>
+
+        <main>
+            <div class="lead-banner">
+                Welcome to <strong>withem.co</strong> ("the Site," "we," "us," or "our"). We adhere strictly to data
+                minimization principles. We do not track visitors across the web, run invasive telemetry, or sell
+                personal data. This policy applies to <code>withem.co</code> and all subdomains, including
+                <code>lore.withem.co</code>.
+            </div>
+
+            <section id="information-collected">
+                <h2><span class="sec-num">01.</span> Information We Collect</h2>
+                <p>We only collect the minimum technical data necessary to deliver web content securely, troubleshoot
+                    infrastructure, and preserve client display preferences.</p>
+                <ul>
+                    <li>
+                        <strong>Standard Server Logs:</strong> Web servers automatically log raw HTTP request data. This
+                        includes:
+                        <ul>
+                            <li>Internet Protocol (IP) addresses</li>
+                            <li>User agent (browser engine, operating system, platform architecture)</li>
+                            <li>Requested resource URIs, referrers, and HTTP response codes</li>
+                            <li>Timestamps and bytes transferred</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Voluntary Correspondence:</strong> When you communicate directly with us via email, we
+                        retain your email address and message contents solely to process and respond to your inquiry.
+                    </li>
+                    <li>
+                        <strong>Local Storage &amp; Cookies:</strong>
+                        <ul>
+                            <li>No third-party tracking, profiling cookies, or ad beacons are used.</li>
+                            <li>We may use functional client-side storage (e.g., <code>localStorage</code>) strictly to
+                                preserve user display state (such as dark/light themes, typography toggles, or reader
+                                layouts).</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section id="how-we-use-information">
+                <h2><span class="sec-num">02.</span> How We Use Information</h2>
+                <p>Logged diagnostic and technical data is used strictly for technical operations:</p>
+                <ul>
+                    <li>Delivering, compiling, and rendering static and dynamic assets.</li>
+                    <li>Monitoring edge and server performance, latency, and uptime.</li>
+                    <li>Detecting, mitigating, and blocking malicious traffic, DDoS vectors, or automated scraping abuse.</li>
+                    <li>Responding to user-initiated support or press inquiries.</li>
+                </ul>
+            </section>
+
+            <section id="data-sharing">
+                <h2><span class="sec-num">03.</span> Data Sharing &amp; Third Parties</h2>
+                <p>We do not sell, rent, trade, or monetize personal data. Data is only processed by essential infrastructure providers:</p>
+                <ul>
+                    <li><strong>Hosting &amp; CDN Infrastructure:</strong> Static assets and DNS routing are served via GitHub Pages and Cloudflare/edge DNS providers, which process standard HTTP connection metadata to route traffic.</li>
+                    <li><strong>Typography Assets:</strong> Pages may load web fonts from Google Fonts, which logs standard asset delivery requests according to their respective privacy policies.</li>
+                    <li><strong>Legal Compliance:</strong> We may disclose records if strictly required by a valid, binding subpoena or court order.</li>
+                </ul>
+            </section>
+
+            <section id="data-retention">
+                <h2><span class="sec-num">04.</span> Data Retention &amp; Security</h2>
+                <p>Diagnostic server logs are rotated and purged automatically on a rolling schedule. Client-side <code>localStorage</code> state remains exclusively in your local browser and can be cleared at any time via your browser settings.</p>
+            </section>
+
+            <section id="contact">
+                <h2><span class="sec-num">05.</span> Contact &amp; Data Requests</h2>
+                <p>For questions regarding this Privacy Policy or data handling across <code>withem.co</code> and <code>lore.withem.co</code>, contact:</p>
+                <div class="contact-card">
+                    <div class="contact-item">
+                        <span>General &amp; Privacy</span>
+                        <a href="mailto:press@withem.co">press@withem.co</a>
+                    </div>
+                    <div class="contact-item">
+                        <span>Portal Domain</span>
+                        <a href="https://lore.withem.co">lore.withem.co</a>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <div>&copy; 2026 Tidus Phoenix // withem.co</div>
+            <nav aria-label="Footer Legal Navigation">
+                <a href="https://withem.co">Home</a>
+                <a href="https://lore.withem.co">Lore Codex</a>
+            </nav>
+        </footer>
+    </div>
+</body>
+
+</html>

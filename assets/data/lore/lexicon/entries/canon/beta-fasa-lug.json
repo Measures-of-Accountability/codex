@@ -1,0 +1,34 @@
+[
+  {
+    "id": "athrelithar",
+    "term": "Ath'rel'ithar",
+    "pos": "Noun",
+    "translation": "'Winds of frozen tears' (meteorological phenomenon)",
+    "tier": "Beta FASA/LUG",
+    "source": "LUG: The Way of D'era"
+  },
+  {
+    "id": "avastam",
+    "term": "Avastam",
+    "pos": "Noun",
+    "translation": "'Wedge' / The Triangle border region",
+    "tier": "Beta FASA/LUG",
+    "source": "FASA: Intelligence Manual"
+  },
+  {
+    "id": "dera",
+    "term": "D'era",
+    "pos": "Noun",
+    "translation": "Core cultural philosophy of manifest destiny",
+    "tier": "Beta FASA/LUG",
+    "source": "LUG: The Way of D'era"
+  },
+  {
+    "id": "romlastha",
+    "term": "Romlastha",
+    "pos": "Noun",
+    "translation": "The Romulan language (FASA nomenclature)",
+    "tier": "Beta FASA/LUG",
+    "source": "FASA: Intelligence Manual"
+  }
+]

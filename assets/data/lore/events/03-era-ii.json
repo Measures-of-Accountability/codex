@@ -1,0 +1,52 @@
+[
+  {
+    "id": "tl-era2-foundation-senate",
+    "epochId": "era-ii",
+    "epochLabel": "II. Star Empire & Earth War",
+    "year": "6th–21st Century CE",
+    "title": "Consolidation of the Praetorate, Senate & Mnhei'sahe",
+    "desc": "Evolution of the Shiar Senate, the Continuing Committee, the Great Houses (hfihrnn), and the mnhei'sahe honor system as the Rihannsu expand into a regional interstellar empire.",
+    "canon": "Alpha & Beta Canon",
+    "continuity": [
+      "alpha",
+      "beta"
+    ]
+  },
+  {
+    "id": "tl-era2-earth-romulan-war",
+    "epochId": "era-ii",
+    "epochLabel": "II. Star Empire & Earth War",
+    "year": "2156–2160 CE",
+    "title": "The Earth–Romulan War & Establishment of the Neutral Zone",
+    "desc": "Fought without visual ship-to-ship communication using early Birds-of-Prey, drone tele-presence, and atomic/spatial weaponry, culminating in the Battle of Cheron and the creation of the Romulan Neutral Zone.",
+    "canon": "Screen Canon (TOS: Balance of Terror / ENT: Minefield)",
+    "continuity": [
+      "alpha"
+    ]
+  },
+  {
+    "id": "tl-era2-balance-of-terror",
+    "epochId": "era-ii",
+    "epochLabel": "II. Star Empire & Earth War",
+    "year": "2266 CE",
+    "title": "First Visual Contact — ChR Gal Gath'thong vs. USS Enterprise",
+    "desc": "A cloaked Bird-of-Prey armed with a devastating plasma torpedo crosses the Neutral Zone, revealing to Starfleet for the first time that Romulans share biological ancestry with Vulcans.",
+    "canon": "Screen Canon (TOS: Balance of Terror)",
+    "continuity": [
+      "alpha",
+      "beta"
+    ]
+  },
+  {
+    "id": "tl-era2-bloodwing-rebellion",
+    "epochId": "era-ii",
+    "epochLabel": "II. Star Empire & Earth War",
+    "year": "2268–2270s CE (SD 2816.3)",
+    "title": "Commander Ael t'Rllaillieu & The Flight of Bloodwing",
+    "desc": "Refusing dishonorable orders during the Enterprise incident and later rescuing Dr. McCoy from Ra'tleihfi, Khre'Riov Ael seizes the Sword of S'task and leads ChR Bloodwing to found the Free Rihannsu.",
+    "canon": "Beta Canon (Diane Duane: My Enemy, My Ally / The Romulan Way)",
+    "continuity": [
+      "beta"
+    ]
+  }
+]

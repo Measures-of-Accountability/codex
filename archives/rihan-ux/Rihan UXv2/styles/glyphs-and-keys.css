@@ -1,0 +1,270 @@
+/* ==========================================================================
+   RIHAN TACTICAL UXv2 — GLYPHS & ROMULAN TOUCH KEYPADS
+   Authentic Lower Romulan Console Deck:
+   - Centered Triangle Apex with Bird-of-Prey Crest
+   - Angled Rhomboid & Trapezoidal Touch Keys with Real Romulan Script Glyphs
+   - Dynamic Capacitive Glow & Interactive Key Sweeps
+   ========================================================================== */
+
+/* Romulan Console Lower Deck Chassis */
+.romulan-deck-frame {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  width: 100%;
+  max-width: 1420px;
+  background: var(--chassis-panel);
+  border: 3px solid var(--rom-cyan);
+  border-radius: 6px;
+  padding: 10px 14px;
+  box-shadow: 0 0 16px var(--rom-cyan-glow);
+}
+
+.station-bop-bridge .romulan-deck-frame {
+  border-color: var(--rom-emerald-dark);
+  box-shadow: inset 0 0 0 1px var(--rom-pink), 0 0 16px rgba(0, 204, 102, 0.3);
+}
+
+.station-nemesis-valdore .romulan-deck-frame {
+  border-color: var(--rom-cyan);
+}
+
+/* Master Keypad Tier Layout: Left Bank - Crest Apex - Right Bank */
+.deck-main-tier {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  gap: 16px;
+  position: relative;
+}
+
+/* Central Triangular Canopy with Bird Crest */
+.deck-center-crest-canopy {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 180px;
+  height: 140px;
+  position: relative;
+  flex-shrink: 0;
+  z-index: 10;
+}
+
+.crest-apex-svg {
+  width: 100%;
+  height: 100%;
+  color: var(--rom-pink);
+  filter: drop-shadow(0 0 8px rgba(255, 42, 112, 0.6));
+  cursor: pointer;
+  transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.crest-apex-svg:hover {
+  transform: scale(1.04);
+  filter: drop-shadow(0 0 14px rgba(255, 42, 112, 0.9));
+}
+
+/* Left & Right Keypad Banks */
+.deck-key-bank {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+}
+
+.key-row {
+  display: flex;
+  gap: 6px;
+  width: 100%;
+}
+
+.deck-key-bank.left-bank .key-row {
+  justify-content: flex-end;
+}
+
+.deck-key-bank.right-bank .key-row {
+  justify-content: flex-start;
+}
+
+/* -------------------------------------------------------------
+   ANGLED ROMULAN TOUCH KEYS
+------------------------------------------------------------- */
+
+.rom-key {
+  position: relative;
+  height: 34px;
+  min-width: 58px;
+  padding: 0 8px;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.12s ease;
+  user-select: none;
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 11px;
+}
+
+/* Angled Trapezoidal Skew */
+.deck-key-bank.left-bank .rom-key {
+  transform: skewX(-14deg);
+  border-radius: 2px;
+}
+
+.deck-key-bank.right-bank .rom-key {
+  transform: skewX(14deg);
+  border-radius: 2px;
+}
+
+/* Counter-skew inner content so text and glyphs remain upright */
+.rom-key .key-content {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  pointer-events: none;
+}
+
+.deck-key-bank.left-bank .rom-key .key-content {
+  transform: skewX(14deg);
+}
+
+.deck-key-bank.right-bank .rom-key .key-content {
+  transform: skewX(-14deg);
+}
+
+/* SVG Romulan Script Glyph */
+.key-glyph {
+  width: 16px;
+  height: 16px;
+  display: inline-block;
+  color: inherit;
+  flex-shrink: 0;
+}
+
+.key-text-label {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+}
+
+/* -------------------------------------------------------------
+   KEY COLOR PIGMENTS (Matching Screen Videos)
+------------------------------------------------------------- */
+
+/* Mint Green Key */
+.rom-key.key-mint {
+  background: var(--rom-mint);
+  color: #031508;
+}
+.rom-key.key-mint:hover {
+  background: #6fe09f;
+  box-shadow: 0 0 10px rgba(82, 195, 128, 0.7);
+}
+
+/* Dark Emerald Key */
+.rom-key.key-darkgreen {
+  background: var(--rom-emerald-dark);
+  color: var(--rom-mint);
+  border: 1px solid var(--rom-mint);
+}
+.rom-key.key-darkgreen:hover {
+  background: var(--rom-forest);
+  color: var(--rom-white);
+  box-shadow: 0 0 10px rgba(0, 204, 102, 0.5);
+}
+
+/* Pure White Key */
+.rom-key.key-white {
+  background: var(--rom-white);
+  color: #000000;
+}
+.rom-key.key-white:hover {
+  background: #ffffff;
+  box-shadow: 0 0 12px rgba(255, 255, 255, 0.85);
+}
+
+/* Salmon / Coral Pink Key */
+.rom-key.key-pink {
+  background: var(--rom-magenta);
+  color: #ffffff;
+}
+.rom-key.key-pink:hover {
+  background: var(--rom-pink);
+  box-shadow: 0 0 12px rgba(255, 42, 112, 0.8);
+}
+
+/* Cyan Key */
+.rom-key.key-cyan {
+  background: var(--rom-cyan);
+  color: #000000;
+}
+.rom-key.key-cyan:hover {
+  background: #33eeff;
+  box-shadow: 0 0 12px var(--rom-cyan-glow);
+}
+
+/* Ochre / Gold Key */
+.rom-key.key-gold {
+  background: var(--rom-gold);
+  color: #1a1200;
+}
+.rom-key.key-gold:hover {
+  background: #ffd666;
+  box-shadow: 0 0 10px rgba(224, 187, 80, 0.7);
+}
+
+/* Olive Green Key */
+.rom-key.key-olive {
+  background: var(--rom-olive);
+  color: var(--rom-gold);
+}
+.rom-key.key-olive:hover {
+  background: #4d9933;
+  color: var(--rom-white);
+  box-shadow: 0 0 8px rgba(61, 122, 40, 0.6);
+}
+
+/* Lime Green Key */
+.rom-key.key-lime {
+  background: var(--rom-lime);
+  color: #0a2005;
+}
+.rom-key.key-lime:hover {
+  background: #80e64c;
+  box-shadow: 0 0 10px rgba(102, 204, 51, 0.7);
+}
+
+/* Active Pressed Effect */
+.rom-key:active, .rom-key.key-active {
+  transform: scale(0.96) !important;
+  filter: brightness(1.3);
+}
+
+/* Stepped Lower Deck Base Strip */
+.deck-bottom-strip {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 2px solid var(--rom-cyan);
+  gap: 10px;
+}
+
+.station-bop-bridge .deck-bottom-strip {
+  border-color: var(--rom-emerald-dark);
+}
+
+.strip-bank {
+  display: flex;
+  gap: 6px;
+}
+

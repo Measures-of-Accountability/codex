@@ -1,0 +1,14 @@
+{
+  "id": "free-state-warbird",
+  "name": "Romulan Free State Warbird / Fighter (2399)",
+  "classType": "76.2m Late-24th C. Warbird / Fighter",
+  "category": "modern",
+  "era": "2399 AD",
+  "commander": "General Nedar / Narek (Tal Shiar)",
+  "continuity": "Alpha Canon (Picard)",
+  "badge": "Romulan Free State / Tal Shiar",
+  "desc": "Sleek, avian vessel operated by the Romulan Free State and the Tal Shiar in 2399 (designed by John Eaves in two size variants, with the 76.2-meter fighter variant docking inside the Artifact). A massive fleet of Free State warbirds under Tal Shiar General Nedar confronted Captain Riker's USS Zheng He task force at Coppelius.",
+  "continuityLayers": [
+    "alpha"
+  ]
+}

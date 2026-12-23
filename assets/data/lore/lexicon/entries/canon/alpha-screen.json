@@ -1,0 +1,258 @@
+[
+  {
+    "id": "apnex",
+    "term": "Apnex",
+    "pos": "Noun",
+    "translation": "Major sea on Romulus",
+    "tier": "Alpha Screen",
+    "source": "TNG: 'The Defector'"
+  },
+  {
+    "id": "chula",
+    "term": "Chula",
+    "pos": "Noun",
+    "translation": "Valley on Romulus; traditional snare/trick",
+    "tier": "Alpha Screen",
+    "source": "TNG: 'The Defector'"
+  },
+  {
+    "id": "dderidex",
+    "term": "D'deridex",
+    "pos": "Noun",
+    "translation": "Warbird class designation",
+    "tier": "Alpha Screen",
+    "source": "TNG: 'Tin Man'"
+  },
+  {
+    "id": "gal-gaththong",
+    "term": "Gal Gath'thong",
+    "pos": "Noun",
+    "translation": "Firefalls on Romulus",
+    "tier": "Alpha Screen",
+    "source": "TNG: 'The Defector'"
+  },
+  {
+    "id": "ganmadan",
+    "term": "Ganmadan",
+    "pos": "Noun",
+    "translation": "'Day of Annihilation' (ancient apocalyptic prophecy)",
+    "tier": "Alpha Screen",
+    "source": "PIC: 'The End is the Beginning'"
+  },
+  {
+    "id": "hrai-yan",
+    "term": "Hrai Yan",
+    "pos": "Noun",
+    "translation": "Example of an inner/secret 'True Name'",
+    "tier": "Alpha Screen",
+    "source": "PIC: 'The Impossible Box'"
+  },
+  {
+    "id": "jolan-tru",
+    "term": "Jolan tru",
+    "pos": "Interjection",
+    "translation": "Standard greeting and farewell ('Hello' / 'Goodbye')",
+    "tier": "Alpha Screen",
+    "source": "TNG: 'Unification I'"
+  },
+  {
+    "id": "kali-fal",
+    "term": "Kali-fal",
+    "pos": "Noun",
+    "translation": "Potent, bright-blue Romulan liqueur with strong aroma",
+    "tier": "Alpha Screen",
+    "source": "DS9: 'In the Pale Moonlight'"
+  },
+  {
+    "id": "kheh",
+    "term": "Kheh",
+    "pos": "Noun",
+    "translation": "Romulan grain / wheat",
+    "tier": "Alpha Screen",
+    "source": "TNG: 'The Mind's Eye'"
+  },
+  {
+    "id": "ki-baratan",
+    "term": "Ki Baratan",
+    "pos": "Noun",
+    "translation": "Capital city of the Romulan Star Empire",
+    "tier": "Alpha Screen",
+    "source": "DS9: 'Inter Arma Enim Silent Leges'"
+  },
+  {
+    "id": "lu-shiar",
+    "term": "Lu shiar",
+    "pos": "Phrase / Idiom",
+    "translation": "'Lifting the eyes'; meditation segment",
+    "tier": "Alpha Screen",
+    "source": "PIC: 'The Impossible Box'"
+  },
+  {
+    "id": "osol",
+    "term": "Osol",
+    "pos": "Noun",
+    "translation": "Sour Romulan twist / candy",
+    "tier": "Alpha Screen",
+    "source": "TNG: 'The Mind's Eye'"
+  },
+  {
+    "id": "pixmit",
+    "term": "Pixmit",
+    "pos": "Noun",
+    "translation": "Romulan tarot-like card game",
+    "tier": "Alpha Screen",
+    "source": "PIC: 'Maps and Legends'"
+  },
+  {
+    "id": "qalankhkai",
+    "term": "Qalankhkai",
+    "pos": "Noun",
+    "translation": "'Freeblade'; Qowat Milat warrior bound to a cause",
+    "tier": "Alpha Screen",
+    "source": "PIC: 'Absolute Candor'"
+  },
+  {
+    "id": "qazh-qezh",
+    "term": "Qazh / Qezh",
+    "pos": "Interjection",
+    "translation": "Profanity / expletive",
+    "tier": "Alpha Screen",
+    "source": "PIC: 'Maps and Legends'"
+  },
+  {
+    "id": "qezhtihn",
+    "term": "Qezhtihn",
+    "pos": "Noun",
+    "translation": "Derogatory insult ('bastard' / 'wretch')",
+    "tier": "Alpha Screen",
+    "source": "PIC: 'Maps and Legends'"
+  },
+  {
+    "id": "qlam-wath",
+    "term": "Qlam wath",
+    "pos": "Phrase / Idiom",
+    "translation": "'The Unfolding'; meditation segment",
+    "tier": "Alpha Screen",
+    "source": "PIC: 'The Impossible Box'"
+  },
+  {
+    "id": "qowat-milat",
+    "term": "Qowat Milat",
+    "pos": "Noun",
+    "translation": "Sect of warrior nuns ('Way of Absolute Candor')",
+    "tier": "Alpha Screen",
+    "source": "PIC: 'Absolute Candor'"
+  },
+  {
+    "id": "rateg",
+    "term": "Rateg",
+    "pos": "Noun",
+    "translation": "Mountain range or valley region on Romulus",
+    "tier": "Alpha Screen",
+    "source": "DS9: 'Inter Arma Enim Silent Leges'"
+  },
+  {
+    "id": "revlav",
+    "term": "Revlav",
+    "pos": "Noun",
+    "translation": "Five-versed form of traditional Romulan poetry",
+    "tier": "Alpha Screen",
+    "source": "DIS: 'Unification III'"
+  },
+  {
+    "id": "seb-cheneb",
+    "term": "Seb-Cheneb",
+    "pos": "Noun",
+    "translation": "'The Destroyer' in ancient mythology",
+    "tier": "Alpha Screen",
+    "source": "PIC: 'Broken Pieces'"
+  },
+  {
+    "id": "seb-natan",
+    "term": "Seb-Natan",
+    "pos": "Noun",
+    "translation": "'The Foreteller' (twin to Seb-Cheneb)",
+    "tier": "Alpha Screen",
+    "source": "PIC: 'Broken Pieces'"
+  },
+  {
+    "id": "sem-nhak-kon",
+    "term": "Sem n'hak kon",
+    "pos": "Phrase / Idiom",
+    "translation": "'Now is the only moment.'",
+    "tier": "Alpha Screen",
+    "source": "PIC: 'The Impossible Box'"
+  },
+  {
+    "id": "shaipouin",
+    "term": "Shaipouin",
+    "pos": "Noun",
+    "translation": "'False door' (architectural feature / computer backdoor)",
+    "tier": "Alpha Screen",
+    "source": "PIC: 'Maps and Legends'"
+  },
+  {
+    "id": "tal-shiar",
+    "term": "Tal Shiar",
+    "pos": "Noun",
+    "translation": "Imperial Intelligence agency",
+    "tier": "Alpha Screen",
+    "source": "TNG: 'Face of the Enemy'"
+  },
+  {
+    "id": "tan-zhekran",
+    "term": "Tan zhekran",
+    "pos": "Noun",
+    "translation": "Intricate Romulan puzzle box",
+    "tier": "Alpha Screen",
+    "source": "PIC: 'The Impossible Box'"
+  },
+  {
+    "id": "valdore",
+    "term": "Valdore",
+    "pos": "Noun",
+    "translation": "Warbird class and historical figure",
+    "tier": "Alpha Screen",
+    "source": "Star Trek Nemesis"
+  },
+  {
+    "id": "vash",
+    "term": "Vash",
+    "pos": "Noun",
+    "translation": "Deep secret / keeper of dead secrets",
+    "tier": "Alpha Screen",
+    "source": "PIC: 'Maps and Legends'"
+  },
+  {
+    "id": "viinerine",
+    "term": "Viinerine",
+    "pos": "Noun",
+    "translation": "Traditional Romulan food dish",
+    "tier": "Alpha Screen",
+    "source": "TNG: 'Face of the Enemy'"
+  },
+  {
+    "id": "yi-vi-n-dtav",
+    "term": "Yi vi-n' d'tav",
+    "pos": "Phrase / Idiom",
+    "translation": "Spoken combat challenge phrase",
+    "tier": "Alpha Screen",
+    "source": "PIC: 'The End is the Beginning'"
+  },
+  {
+    "id": "zhal-makh",
+    "term": "Zhal Makh",
+    "pos": "Noun",
+    "translation": "'Journey of the Mind'; meditative walk",
+    "tier": "Alpha Screen",
+    "source": "PIC: 'The Impossible Box'"
+  },
+  {
+    "id": "zhat-vash",
+    "term": "Zhat Vash",
+    "pos": "Noun",
+    "translation": "Ancient ultra-secretive cabal",
+    "tier": "Alpha Screen",
+    "source": "PIC: 'Maps and Legends'"
+  }
+]

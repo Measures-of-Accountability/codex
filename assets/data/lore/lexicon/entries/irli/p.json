@@ -1,0 +1,586 @@
+[
+  {
+    "id": "irli-never",
+    "term": "P'tned-pra'krsh",
+    "pos": "Adverb",
+    "translation": "never: (adv) p'tned-pra'krsh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-thirst",
+    "term": "Pa'rshed",
+    "pos": "Noun",
+    "translation": "thirst: (n) pa'rshed",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-thirsty",
+    "term": "Pa'rshehkh",
+    "pos": "Noun",
+    "translation": "thirsty: (n) pa'rshehkh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-engineer",
+    "term": "Paectum",
+    "pos": "Noun",
+    "translation": "engineer: (n) paectum",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-obliterate",
+    "term": "Paedei",
+    "pos": "Verb",
+    "translation": "obliterate: (v) paedei",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-myth",
+    "term": "Paehhos",
+    "pos": "Noun",
+    "translation": "myth: (n) paehhos",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-nevertheless",
+    "term": "Paeira",
+    "pos": "Conjunction",
+    "translation": "nevertheless: (conj) paeira , lokhos",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-daughter",
+    "term": "Paenhe",
+    "pos": "Noun",
+    "translation": "daughter: (n) paenhe",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-niece",
+    "term": "Paenhe-ravsem",
+    "pos": "Noun",
+    "translation": "niece: (n) paenhe-ravsem",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-din",
+    "term": "Paerium",
+    "pos": "Noun",
+    "translation": "din: (n) paerium",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-nonsense",
+    "term": "Paeros",
+    "pos": "Noun",
+    "translation": "nonsense: (n) paeros",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-nonsensically",
+    "term": "Paerosev",
+    "pos": "Adjective",
+    "translation": "nonsensically: (adj) paerosev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-hull",
+    "term": "Paesin",
+    "pos": "Noun",
+    "translation": "hull: (n) paesin",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-entity",
+    "term": "Paessus",
+    "pos": "Noun",
+    "translation": "entity: (n) paessus",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-depressed",
+    "term": "Paetha",
+    "pos": "Adjective",
+    "translation": "depressed: (adj) paetha",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-depression",
+    "term": "Paetha'le",
+    "pos": "Noun",
+    "translation": "depression: (n) paetha'le",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-encounter",
+    "term": "Paeti",
+    "pos": "Noun, Verb",
+    "translation": "encounter: (v) paeti ; (n) paeti",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-meet",
+    "term": "Paeti",
+    "pos": "Verb",
+    "translation": "meet: (v) paeti",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-gunpowder",
+    "term": "Pailiir",
+    "pos": "Noun",
+    "translation": "gunpowder: (n) pailiir",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-gun",
+    "term": "Pailus",
+    "pos": "Noun",
+    "translation": "gun: (n) pailus",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-fuel",
+    "term": "Paius",
+    "pos": "Noun",
+    "translation": "fuel: (n) paius",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-detect",
+    "term": "Panairr",
+    "pos": "Verb",
+    "translation": "detect: hear, sense (v) panairr ; smell (fig.) (v) iuke",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-hear-2",
+    "term": "Panairr",
+    "pos": "Verb",
+    "translation": "hear: (v) panairr ; \"hear another?\", expression of wonder, disbelief \"Oh really?\" hra'vae",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-endurance",
+    "term": "Pangaere'elh",
+    "pos": "Noun",
+    "translation": "endurance: ability to last (n) pangaere'elh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-lasting",
+    "term": "Pangaere'enh",
+    "pos": "Adjective",
+    "translation": "lasting: (adj) pangaere'enh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-bearable",
+    "term": "Pangærelho",
+    "pos": "Adjective",
+    "translation": "bearable: (adj) pangærelho (Alt. spelling: pangaerelho)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-grammar",
+    "term": "Partair",
+    "pos": "Noun",
+    "translation": "grammar: (n) partair",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-have-2",
+    "term": "Partrai",
+    "pos": "Verb",
+    "translation": "have: (v) partrai",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-can",
+    "term": "Payr",
+    "pos": "Verb",
+    "translation": "can: (v) payr",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-gift",
+    "term": "Pehai",
+    "pos": "Noun",
+    "translation": "gift: present (n) pehai ; talent (n) demhos",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-presentable",
+    "term": "Pehailho",
+    "pos": "Adjective",
+    "translation": "presentable: (adj) pehailho",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-instinct",
+    "term": "Pehhaer",
+    "pos": "Noun",
+    "translation": "instinct: (n) pehhaer",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-instinctive",
+    "term": "Pehhaerai",
+    "pos": "Adjective",
+    "translation": "instinctive: (adj) pehhaerai",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-prepare",
+    "term": "Pelaere",
+    "pos": "Verb",
+    "translation": "prepare: (v) pelaere",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-count",
+    "term": "Peraere",
+    "pos": "Verb",
+    "translation": "count: (v) peraere",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-number",
+    "term": "Peraere",
+    "pos": "Noun",
+    "translation": "number: (n) peraere",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-counter",
+    "term": "Peraerenen",
+    "pos": "Noun",
+    "translation": "counter: (n) peraerenen",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-manuscript",
+    "term": "Pertaen",
+    "pos": "Noun",
+    "translation": "manuscript: (n) pertaen",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-strip",
+    "term": "Phenno",
+    "pos": "Noun",
+    "translation": "strip: (n) phenno",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-academy",
+    "term": "Phi'lasasam",
+    "pos": "Noun",
+    "translation": "Academy: (n) Galae training center , Phi'lasasam",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-military",
+    "term": "Phiraifv",
+    "pos": "Adjective, Noun",
+    "translation": "military: (adj) phiraifv , phi'- prefix ; (n) reghaih ; military service (n) arianofv ; military training (n) phi'lasasam ; military training center of the RSE (n) Phi'lasasam",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-talk",
+    "term": "Phralae",
+    "pos": "Verb",
+    "translation": "talk: (v) phralae",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-guilty",
+    "term": "Pictae",
+    "pos": "Adjective",
+    "translation": "guilty: (adj) pictae",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-guiltily",
+    "term": "Pictae'ev",
+    "pos": "Adverb",
+    "translation": "guiltily: (adv) pictae'ev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-guilt",
+    "term": "Pictae'le",
+    "pos": "Noun",
+    "translation": "guilt: (n) pictae'le",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-gunner",
+    "term": "Pilaih",
+    "pos": "Noun",
+    "translation": "gunner: (n) pilaih",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-guest",
+    "term": "Pinhere",
+    "pos": "Noun",
+    "translation": "guest: (n) pinhere",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-hate",
+    "term": "Plaaere",
+    "pos": "Verb",
+    "translation": "hate: (v) plaaere",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-temperament",
+    "term": "Plaeh",
+    "pos": "Noun",
+    "translation": "temperament: (n) plaeh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-scow",
+    "term": "Plaerre",
+    "pos": "Noun",
+    "translation": "scow: (n) plaerre",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-enter",
+    "term": "Plhere",
+    "pos": "Verb",
+    "translation": "enter: (v) plhere",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-entrance",
+    "term": "Plhere'elh",
+    "pos": "Noun",
+    "translation": "entrance: (n) plhere'elh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-enterable",
+    "term": "Plherelho",
+    "pos": "Adjective",
+    "translation": "enterable: (adj) plherelho",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-err",
+    "term": "Plicare",
+    "pos": "Verb",
+    "translation": "err: (v) plicare",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-error",
+    "term": "Plicare",
+    "pos": "Noun",
+    "translation": "error: (n) plicare",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-mistake",
+    "term": "Plicare",
+    "pos": "Noun, Verb",
+    "translation": "mistake: (n) plicare ; make a mistake (v) mosplicare",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-errant",
+    "term": "Plicare'elh",
+    "pos": "Adjective",
+    "translation": "errant: (adj) plicare'elh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-erroneously",
+    "term": "Plicare'ev",
+    "pos": "Adverb",
+    "translation": "erroneously: (adv) plicare'ev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-resource",
+    "term": "Praehh",
+    "pos": "Noun",
+    "translation": "resource: (n) praehh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-resourceful",
+    "term": "Praehhaes",
+    "pos": "Adjective",
+    "translation": "resourceful: (adj) praehhaes",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-resourcefulness",
+    "term": "Praehhaes'le",
+    "pos": "Noun",
+    "translation": "resourcefulness: (n) praehhaes'le",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-preside",
+    "term": "Praet",
+    "pos": "Verb",
+    "translation": "preside: (v) praet",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-president",
+    "term": "Praetelh",
+    "pos": "Noun",
+    "translation": "president: e.g. of a company (n) praetelh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-handsome",
+    "term": "Praevus",
+    "pos": "Adjective",
+    "translation": "handsome: (adj) praevus",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-several",
+    "term": "Precari",
+    "pos": "Adjective",
+    "translation": "several: (adj) precari",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-hangover",
+    "term": "Pretaium",
+    "pos": "Noun",
+    "translation": "hangover: (n) pretaium",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-largesse",
+    "term": "Pulsua",
+    "pos": "Noun",
+    "translation": "largesse: (n) pulsua",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-escort",
+    "term": "Pungere",
+    "pos": "Noun, Verb",
+    "translation": "escort: (v) pungere ; (n) lapungere",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-equipped",
+    "term": "Putaehkh",
+    "pos": "Adjective",
+    "translation": "equipped: (adj) putaehkh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-equipment",
+    "term": "Putaere",
+    "pos": "Noun",
+    "translation": "equipment: (n) putaere",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-gear",
+    "term": "Putaere",
+    "pos": "Noun",
+    "translation": "gear: (n) putaere",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-assemble",
+    "term": "Pæti",
+    "pos": "Verb",
+    "translation": "assemble: (v) pæti (Alt. spelling: paeti)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-assembly",
+    "term": "Pæti",
+    "pos": "Noun",
+    "translation": "assembly: (n) pæti (Alt. spelling: paeti); of people , ætheaa (Alt. spelling: aetheaa); of objects , bressas",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  }
+]

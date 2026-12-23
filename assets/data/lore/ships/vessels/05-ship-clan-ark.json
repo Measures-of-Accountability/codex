@@ -1,0 +1,14 @@
+{
+  "id": "ship-clan-ark",
+  "name": "Ship-Clan Armed Colony Cruiser",
+  "classType": "3-Kilometer Super-Heavy Colony Ark",
+  "category": "clans",
+  "era": "23rd Century AD",
+  "commander": "Rihannsu Ship-Clan Lords",
+  "continuity": "Beta Canon (Rihannsu)",
+  "badge": "3,000m Super-Cruiser",
+  "desc": "Financed by the Rihannsu Ship-Clans using the economic savings of entire planets to leave the Empire and start afresh. Measuring three kilometers in length, they double as devastating warships—a single colony cruiser wiped out fifteen of sixteen Klingon K't'inga-class battlecruisers sent to Artaleirh—and served as troop transports during the invasion of ch'Rihan.",
+  "continuityLayers": [
+    "beta"
+  ]
+}

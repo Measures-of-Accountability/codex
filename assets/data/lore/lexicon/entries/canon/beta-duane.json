@@ -1,0 +1,186 @@
+[
+  {
+    "id": "aefvadh",
+    "term": "Aefvadh",
+    "pos": "Interjection",
+    "translation": "Formal greeting / 'Be welcome'",
+    "tier": "Beta Duane",
+    "source": "My Enemy, My Ally"
+  },
+  {
+    "id": "aehallh",
+    "term": "Aehallh",
+    "pos": "Noun",
+    "translation": "Ghost, nightmare, or monstrous illusion",
+    "tier": "Beta Duane",
+    "source": "The Romulan Way"
+  },
+  {
+    "id": "areinnye",
+    "term": "Areinnye",
+    "pos": "Noun",
+    "translation": "'Hell' (mythological underworld)",
+    "tier": "Beta Duane",
+    "source": "The Romulan Way"
+  },
+  {
+    "id": "arrhae",
+    "term": "Arrhae",
+    "pos": "Noun",
+    "translation": "Bond-servant worthy of higher station",
+    "tier": "Beta Duane",
+    "source": "My Enemy, My Ally"
+  },
+  {
+    "id": "prefix-ch",
+    "term": "ch'",
+    "pos": "Prefix / Suffix",
+    "translation": "Locative / planetary prefix; denotes planetary origin (e.g. ch'Rihan)",
+    "tier": "Beta Duane",
+    "source": "Diane Duane Corpus"
+  },
+  {
+    "id": "chhavran",
+    "term": "Ch'Havran",
+    "pos": "Noun",
+    "translation": "Remus ('Planet of the Travelers')",
+    "tier": "Beta Duane",
+    "source": "My Enemy, My Ally"
+  },
+  {
+    "id": "chrihan",
+    "term": "Ch'Rihan",
+    "pos": "Noun",
+    "translation": "Romulus ('Planet of the Declared')",
+    "tier": "Beta Duane",
+    "source": "My Enemy, My Ally"
+  },
+  {
+    "id": "deihu",
+    "term": "Deihu",
+    "pos": "Noun",
+    "translation": "Elder / Senator of the Imperial Senate",
+    "tier": "Beta Duane",
+    "source": "The Romulan Way"
+  },
+  {
+    "id": "dhat",
+    "term": "Dhat",
+    "pos": "Adjective",
+    "translation": "'No' / negative particle",
+    "tier": "Beta Duane",
+    "source": "The Romulan Way"
+  },
+  {
+    "id": "fvillha",
+    "term": "Fvillha",
+    "pos": "Noun",
+    "translation": "Praetor (head of state)",
+    "tier": "Beta Duane",
+    "source": "The Romulan Way"
+  },
+  {
+    "id": "galae",
+    "term": "Galae",
+    "pos": "Noun",
+    "translation": "Space-fleet / Star Navy",
+    "tier": "Beta Duane",
+    "source": "The Romulan Way"
+  },
+  {
+    "id": "hnafirh",
+    "term": "hnafirh",
+    "pos": "Verb",
+    "translation": "to see / observe (assertive form: hnafirh-ra)",
+    "tier": "Beta Duane",
+    "source": "Diane Duane Corpus"
+  },
+  {
+    "id": "hnafiv",
+    "term": "hnafiv",
+    "pos": "Verb",
+    "translation": "to hear / listen (command form: hnafiv-hna'h)",
+    "tier": "Beta Duane",
+    "source": "Diane Duane Corpus"
+  },
+  {
+    "id": "hteij",
+    "term": "Hteij",
+    "pos": "Noun",
+    "translation": "Transporter",
+    "tier": "Beta Duane",
+    "source": "The Romulan Way"
+  },
+  {
+    "id": "kaleh",
+    "term": "Kaleh",
+    "pos": "Noun",
+    "translation": "Ceremonial Rihannsu honor dagger",
+    "tier": "Beta Duane",
+    "source": "The Romulan Way"
+  },
+  {
+    "id": "mnheisahe",
+    "term": "Mnhei'sahe",
+    "pos": "Noun",
+    "translation": "'The Ruling Passion' (honor code)",
+    "tier": "Beta Duane",
+    "source": "My Enemy, My Ally"
+  },
+  {
+    "id": "rihan",
+    "term": "Rihan",
+    "pos": "Noun",
+    "translation": "The Romulan language",
+    "tier": "Beta Duane",
+    "source": "The Romulan Way"
+  },
+  {
+    "id": "rihannsu",
+    "term": "Rihannsu",
+    "pos": "Noun",
+    "translation": "'The Declared' (the Romulan people)",
+    "tier": "Beta Duane",
+    "source": "My Enemy, My Ally"
+  },
+  {
+    "id": "prefix-s",
+    "term": "s'",
+    "pos": "Prefix / Suffix",
+    "translation": "Lineage founder prefix; reserved for legendary historical figures",
+    "tier": "Beta Duane",
+    "source": "Diane Duane Corpus"
+  },
+  {
+    "id": "ssuaj",
+    "term": "ssuaj",
+    "pos": "Verb",
+    "translation": "to understand / know (cognitive form: ssuaj-en)",
+    "tier": "Beta Duane",
+    "source": "Diane Duane Corpus"
+  },
+  {
+    "id": "prefix-t",
+    "term": "t'",
+    "pos": "Prefix / Suffix",
+    "translation": "Matronymic prefix; indicates female lineage attachment to a noble House",
+    "tier": "Beta Duane",
+    "source": "Diane Duane Corpus"
+  },
+  {
+    "id": "prefix-tr",
+    "term": "tr'",
+    "pos": "Prefix / Suffix",
+    "translation": "Patronymic prefix; indicates male lineage attachment to a House",
+    "tier": "Beta Duane",
+    "source": "Diane Duane Corpus"
+  },
+  {
+    "id": "veruul",
+    "term": "Veruul",
+    "pos": "Noun",
+    "translation": "'Fool' (common insult)",
+    "tier": "Beta Duane",
+    "source": "The Romulan Way"
+  }
+]

@@ -1,0 +1,51 @@
+[
+  {
+    "id": "tl-era3-tomed-algeron",
+    "epochId": "era-iii",
+    "epochLabel": "III. Tomed & 24th Century",
+    "year": "2311 CE",
+    "title": "The Tomed Incident & Signing of the Treaty of Algeron",
+    "desc": "A catastrophic confrontation costing thousands of lives leads to the Treaty of Algeron—reaffirming the Neutral Zone, prohibiting Federation cloaking technology, and beginning a 53-year Romulan withdrawal.",
+    "canon": "Screen & Beta Canon (TNG: The Neutral Zone / The Pegasus / Serpents Among the Ruins)",
+    "continuity": [
+      "alpha",
+      "beta"
+    ]
+  },
+  {
+    "id": "tl-era3-narendra-khitomer",
+    "epochId": "era-iii",
+    "epochLabel": "III. Tomed & 24th Century",
+    "year": "2344–2346 CE",
+    "title": "The Battle of Narendra III & The Khitomer Massacre",
+    "desc": "Romulan forces assault the Klingon outpost at Narendra III (engaged by USS Enterprise-C) and two years later strike the Klingon colony at Khitomer through Duras family treachery.",
+    "canon": "Screen Canon (TNG: Yesterday's Enterprise / Sins of the Father)",
+    "continuity": [
+      "alpha"
+    ]
+  },
+  {
+    "id": "tl-era3-neutral-zone-return",
+    "epochId": "era-iii",
+    "epochLabel": "III. Tomed & 24th Century",
+    "year": "2364–2368 CE",
+    "title": "End of Isolation & Ambassador Spock's Unification Underground",
+    "desc": "Commander Tebok's D'deridex warbird re-establishes contact with the Federation ('We are back'); by 2368, Ambassador Spock travels clandestinely to Romulus to support Senator Pardek's underground reunification movement.",
+    "canon": "Screen Canon (TNG: The Neutral Zone / Unification I & II)",
+    "continuity": [
+      "alpha"
+    ]
+  },
+  {
+    "id": "tl-era3-dominion-war",
+    "epochId": "era-iii",
+    "epochLabel": "III. Tomed & 24th Century",
+    "year": "2371–2375 CE",
+    "title": "The Omarion Nebula Disaster & Entry into the Dominion War",
+    "desc": "After the Tal Shiar-Obsidian Order fleet is ambushed at the Founders' homeworld (2371), the assassination of Senator Vreenak (2374) brings the Shiar ih’Saeihr into the Dominion War alongside the Federation and Klingons.",
+    "canon": "Screen Canon (DS9: The Die is Cast / In the Pale Moonlight)",
+    "continuity": [
+      "alpha"
+    ]
+  }
+]

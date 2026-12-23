@@ -1,0 +1,57 @@
+{
+  "title": "D'Swaet'dhenn ch'Rihan — The Romulan Lore Codex",
+  "subtitle": "Measures of Accountability: A Star Trek Trilogy Appendix",
+  "stardate": "54812.4 // RA'TAR NODE 01",
+  "author": "Tidus Phoenix",
+  "domain": "https://lore.withem.co",
+  "epochs": [
+    {
+      "id": "era-0",
+      "roman": "0",
+      "shortTitle": "0. Pre-Sundering",
+      "title": "Era 0 — Pre-Sundering Antiquity (Old Vulcan)",
+      "dateSpan": "Pre-4th Century CE",
+      "summary": "Ancient Vulcanoid civilization prior to the Great Awakening: Sargonid seeding hypotheses, warrior-philosopher city-states, psionic warfare via the Stone of Gol, and the passionate civilization that preceded Surak’s logic reforms."
+    },
+    {
+      "id": "era-i",
+      "roman": "I",
+      "shortTitle": "I. The Sundering",
+      "title": "Era I — The Awakening & The Sundering",
+      "dateSpan": "c. 370 CE – 5th Century CE",
+      "summary": "Surak’s cthia reformation, the ideological schism led by S’task beneath the Raptor’s Wings, the 17-ship Exodus Flotilla, generational void transit, and the founding of ch’Rihan (Romulus) and ch’Havran (Remus)."
+    },
+    {
+      "id": "era-ii",
+      "roman": "II",
+      "shortTitle": "II. Star Empire",
+      "title": "Era II — Rise of the Star Empire & Earth War",
+      "dateSpan": "6th Century – 2290s CE",
+      "summary": "Consolidation of the Shiar Senate, Praetorate, Great Houses, and mnhei’sahe honor code; the Earth–Romulan War (2156–2160), Neutral Zone establishment, and the 23rd-century cloaking and plasma torpedo frontier."
+    },
+    {
+      "id": "era-iii",
+      "roman": "III",
+      "shortTitle": "III. Tomed & 24th C.",
+      "title": "Era III — From Tomed to the Dominion War",
+      "dateSpan": "2311 – 2375 CE",
+      "summary": "The 2311 Tomed Incident and Treaty of Algeron, 53 years of strategic isolation, Narendra III & Khitomer, D’deridex return in 2364, Spock’s Unification underground, and the Dominion War alliance."
+    },
+    {
+      "id": "era-iv",
+      "roman": "IV",
+      "shortTitle": "IV. Accountability",
+      "title": "Era IV — Measures of Accountability",
+      "dateSpan": "2375 – 2384 CE",
+      "summary": "Post-Dominion War imperial reckonings, Senate factionalism, Shinzon’s 2379 coup, Ra’tar Command intelligence operations, and the clandestine fault lines of the Measures of Accountability trilogy."
+    },
+    {
+      "id": "era-v",
+      "roman": "V",
+      "shortTitle": "V. Supernova & Ni’Var",
+      "title": "Era V — Supernova, Diaspora & Ni’Var",
+      "dateSpan": "2385 – 3189 CE",
+      "summary": "The 2385 Mars attack, the 2387 Romulan supernova, Qowat Milat and Zhat Vash operations, the Romulan Free State, and the eventual 32nd-century reunification of Vulcans and Romulans on Ni’Var."
+    }
+  ]
+}

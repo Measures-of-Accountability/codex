@@ -1,0 +1,18 @@
+{
+  "id": "person-tomalak",
+  "name": "Ambassador / Commander Tomalak",
+  "title": "Proconsul's Envoy & D'deridex Fleet Commander",
+  "faction": "Galae Command",
+  "era": "Era III (2366–2370s CE)",
+  "continuity": [
+    "alpha"
+  ],
+  "badges": [
+    "SC",
+    "Galae Command",
+    "Era III"
+  ],
+  "quote": "I expected more from you than an idle threat, Picard.",
+  "summary": "Captain Jean-Luc Picard's primary Romulan counterpart across the Neutral Zone at Galorndon Core and Nelvana III.",
+  "details": "Portrayed by Andreas Katsulas in TNG ('The Enemy', 'The Defector', 'Future Imperfect', 'All Good Things...'), Tomalak embodies the calculated brinkmanship and theatrical precision of 24th-century Imperial command."
+}

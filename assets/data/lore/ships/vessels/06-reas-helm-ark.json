@@ -1,0 +1,14 @@
+{
+  "id": "reas-helm-ark",
+  "name": "Rea's Helm (Eyiv s'Rea)",
+  "classType": "Relativistic Exodus Generation Ark",
+  "category": "clans",
+  "era": "Vulcan Year 14005",
+  "commander": "S'task",
+  "continuity": "Beta Canon (The Romulan Way)",
+  "badge": "Exodus Flagship",
+  "desc": "Lead vessel of the seventeen sub-light generation ships constructed in Vulcan orbit over eighteen years. Named after the folkloric smith Rea (who bound a demon inside a helmet to bite off a warlord's head), it carried S'task and the sole surviving Sword of S'harien safely to 128 Trianguli. Its name was later honored by the 23rd-century warship ChR Rea's Helm.",
+  "continuityLayers": [
+    "beta"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "person-stask",
+  "name": "Master S'task",
+  "title": "Leader of the Sundering & First Commander of the Exiles",
+  "faction": "Pre-Sundering & Awakening",
+  "era": "Era 0 / Era I (4th Century CE)",
+  "continuity": [
+    "beta"
+  ],
+  "badges": [
+    "BC",
+    "Founder",
+    "Era 0 / I"
+  ],
+  "quote": "If we lock away our fire to survive, what remains to deserve survival?",
+  "summary": "Once Surak's prized student on Old Vulcan, S'task forged the Sword of S'harien, led the orbital defense against off-world slavers, and guided the 17 Exodus arks to ch'Rihan.",
+  "details": "In Diane Duane's Rihannsu saga, S'task represents the philosophical architect of the Romulan people. Witnessing the cost of the long void transit and the telepathic death-screams of lost arks, he stepped down after landfall rather than crown himself dictator."
+}

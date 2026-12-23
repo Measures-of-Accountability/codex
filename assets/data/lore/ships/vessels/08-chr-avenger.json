@@ -1,0 +1,14 @@
+{
+  "id": "chr-avenger",
+  "name": "ChR Avenger",
+  "classType": "K'hanakh-class Raider",
+  "category": "galae23",
+  "era": "2276 AD",
+  "commander": "Subcommander Maiek tr'Annwhi",
+  "continuity": "Beta Canon (The Romulan Way)",
+  "badge": "Romulan Intelligence Raider",
+  "desc": "Fast K'hanakh-class raider operated under Romulan Intelligence Commander Jaeih t'Radaik and Subcommander Maiek tr'Annwhi. In 2276, Avenger captured the Federation passenger starliner Vega to abduct Dr. Leonard McCoy, successfully evading high-warp interception by the light cruiser USS Valiant (NCC-2252).",
+  "continuityLayers": [
+    "beta"
+  ]
+}

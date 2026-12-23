@@ -1,0 +1,173 @@
+[
+  {
+    "id": 1,
+    "subject": "Family and ancestry",
+    "icon": "🧬",
+    "question": "What obligations exist between generations? What is inherited beyond property and status?",
+    "shortSynthesis": "Noble Houses (hfihrnn) and Ship-Clans transmit cumulative mnhei'sahe, hereditary Senate seats, Exodus ship names, and unconditional loyalty across generations.",
+    "paragraphs": [
+      "Within Romulan society, the noble House (hfihar, plural hfihrnn)—governed by its senior Lord or Head-of-House (hru'hfirh)—functions as a transgenerational covenant rather than a mere legal estate. Beyond land, hereditary senatorial seats (deihu), and military commissions, each generation inherits the cumulative weight of its ancestors' mnhei'sahe ('the Ruling Passion') and an unbroken obligation to safeguard the collective memory of the Exodus. This non-material inheritance is preserved by the Ship-Clans (such as Karatek's Shavokh) and the Shiar Fleet's custom of passing down the names of the original seventeen Exodus colony arks (such as Rea's Helm and Bloodwing) to active-duty warbirds across millennia.",
+      "Because senatorial seats are strictly hereditary unless an incumbent dies in office without an heir, an ancestor's political disgrace directly threatens the standing of their descendants; when constituents mail unadorned honor blades (kaleh) to a dishonored Senator, the incumbent is expected to take their own life so their heir can inherit the seat with the family's honor cleansed. Conversely, when a child betrays the family's mnhei'sahe, the parent's obligation to honor supersedes biological affection: when Bloodwing first officer Subcommander Tafv tr'Rllaillieu betrayed his mother Ael t'Rllaillieu during the Levaeri V incident, Ael allowed her loyal crew to kill him, stoically accepting his death as the price paid 'in my own flesh and blood.' Furthermore, through formal ennoblement and House adoption (signified by the infix i-, as when servant Arrhae t'Khellian became Senator Arrhae i-Khellian t'llhweiir), an individual inherits the full political obligations and ancestral mantle of their patron House."
+    ],
+    "tags": [
+      "Hfihar / Hfihrnn (Noble Houses)",
+      "Hru'hfirh (Head of House)",
+      "Mnhei'sahe Inheritance",
+      "Ship-Clans",
+      "Infix i- (Ennoblement)",
+      "Kaleh Recall"
+    ]
+  },
+  {
+    "id": 2,
+    "subject": "Language",
+    "icon": "🗣",
+    "question": "What does canon actually establish about Romulan speech, names, and expressions?",
+    "shortSynthesis": "Alpha Canon establishes three spoken dialects closely related to Vulcan and a 3,000-word Pehrson lexicon/script, complemented by Duane's engineered Rihannsu conlang.",
+    "paragraphs": [
+      "On-screen Alpha Canon establishes that spoken Romulan comprises three distinct dialects—all three mastered by Starfleet communications officer Nyota Uhura in 2258—and remains phonetically close enough to ancestral Vulcan that listeners untrained in xenolinguistics struggle to tell them apart. Prior to 2020, canonical spoken Romulan included the ship-to-ship hail in ENT: 'Minefield', the universal salutation jolan tru ('hello' and 'goodbye'), and specific terms such as D'deridex ('Warbird'), Tal Shiar, uhlan, Prod, veruul (a profane insult analogous to petaQ), kali-fal (Romulan ale), viinerine, and toponyms like Chula and Gal Gath'thong.",
+      "For Star Trek: Picard, Discovery, and Lower Decks, conlanger Trent Pehrson unified these fragments into a 3,000-word lexicon, reference grammar, and angular script adapted from his Hai Ksulka writing system—introducing maxims like Sem n'hak kon ('Now is the only moment'), profanities (qazh, qezh, qezhtihn), cultural nouns (revlav, zarbalgon, shaipouin, pixmit, tan zhekran, tan qalanq, qalankhkai), apocalyptic terms (Ganmadan, Seb-Cheneb), and MelShat grain. In Beta Canon, Diane Duane's Rihannsu tradition shows how the proto-Romulans deliberately engineered Rihan from Old High Vulcan as a political conlang, encoding gender prefixes (tr' for males, t' for females), formal greetings (aefvadh, bedah, hann'yyo), exclusive imperial nouns (shiar vs. nneikha), and xenophobic slang (lloann'na for 'Fed' and Khe'lloann'mnhehoræl for the Klingon Empire, meaning 'more of them, from somewhere else')."
+    ],
+    "tags": [
+      "Three Canonical Dialects",
+      "Jolan tru",
+      "Pehrson 3,000-Word Lexicon",
+      "Hai Ksulka Script",
+      "Rihannsu Conlang",
+      "tr' / t' Name Prefixes",
+      "Shiar vs. Nneikha"
+    ]
+  },
+  {
+    "id": 3,
+    "subject": "Religion and spirituality",
+    "icon": "🔥",
+    "question": "What traditions survived the Sundering? What replaced or transformed ancient Vulcan beliefs?",
+    "shortSynthesis": "Pre-Awakening passion evolved into Vorta Vor creation lore, deterministic rejection of luck, Zhal Makh meditation, Ganmadan eschatology, and elemental reciprocity.",
+    "paragraphs": [
+      "When the proto-Romulans rejected Surak's emotionless reformation during the Sundering, they carried their pre-Awakening emotional intensity into space while forging new spiritual and cosmological frameworks along the journey. In Alpha Canon, Romulan spirituality preserves a creation myth centered on Vorta Vor—the 'source of all creation'—alongside a stern, deterministic worldview holding that there is no such thing as luck. Rather than purging emotion through the Vulcan Kolinahr, Romulans developed Zhal Makh, a five-stage meditative discipline (Yut makh, Lu shiar, Qlam wath, Vri glam, and Rok khan) designed to compartmentalize and order the mind's emotional chambers. At the darker edge of canonical spirituality lies the ancient apocalyptic myth of Ganmadan (the 'Day of Annihilation')—believed by some to predate their ancestors' arrival on Vulcan—which was weaponized by the Zhat Vash after exposure to the alien Admonition artifact into a crusade against Seb-Cheneb ('the Destroyer').",
+      "In Beta Canon (Rihannsu), ancient Vulcan beliefs transformed into the veneration of the Powers and the Four Elements (Fire, Air, Water, and Earth), alongside a belief in Areinnye (Hell). Rather than relying on divine mercy, Rihannsu elemental spirituality is grounded in immutable cosmic reciprocity; as Ael t'Rllaillieu articulated: 'Become careless with fire, and sure enough, fire will burn you. Do treachery, and treachery will be done you. Kill, and be punished with death.'"
+    ],
+    "tags": [
+      "Vorta Vor (Source of Creation)",
+      "Zhal Makh (5-Stage Meditation)",
+      "Ganmadan & Seb-Cheneb",
+      "The Four Elements",
+      "Areinnye (Underworld)",
+      "Rejection of Luck"
+    ]
+  },
+  {
+    "id": 4,
+    "subject": "Military culture",
+    "icon": "⚔",
+    "question": "Is service a source of honor, social mobility, obligation, or political power?",
+    "shortSynthesis": "Service in the Galae and infantry is simultaneously a conscript obligation (kunhri), a meritocratic ladder across 18 ranks, an arena for mnhei'sahe, and a lever of state power.",
+    "paragraphs": [
+      "Within the Shiar ih’Saeihr, service in the space-fleet (Galae) and ground infantry simultaneously embodies personal honor, compulsory state obligation, social mobility, and political leverage. For the lower classes and conscripts (kunhri, literally 'redshirts'), military service is an inescapable civic obligation and a grueling life of border expansion—vividly captured in 2266 by the war-weary Romulan Commander who had fought 'a hundred campaigns,' including the brutal Reman Campaign. At the same time, the structured eighteen-rank military ladder (from erei'Eredh and Uhlan up to Riov and khre'Enriov) provides a clear avenue for capable officers to ascend into shipboard and sector command.",
+      "Among the nobility, naval command is the supreme arena for demonstrating mnhei'sahe, yet it is perpetually entangled with senatorial and intelligence politics. Because the Tricameron and the Tal Shiar routinely use fleet assignments to reward allies or exile political rivals—such as reassigning Ael t'Rllaillieu to patrol the distant Outmarches aboard the ChR Cuirass—senior officers must constantly balance personal integrity against systemic corruption. When political leaders completely subvert military honor, however, the fleet possesses the ultimate power to reshape the state, as demonstrated when Ael turned the ChR Bloodwing and the three-kilometer vessels of the Ship-Clans against the Senate to ignite the Free Rihannsu Civil War."
+    ],
+    "tags": [
+      "Galae (Shiar Fleet)",
+      "Kunhri (Conscripts)",
+      "18-Rank Progression",
+      "Reman Campaign",
+      "Free Rihannsu Civil War",
+      "ChR Bloodwing"
+    ]
+  },
+  {
+    "id": 5,
+    "subject": "Women and authority",
+    "icon": "👑",
+    "question": "What does canon show about women in military, intelligence, and political leadership?",
+    "shortSynthesis": "Women occupy supreme military, intelligence, and political posts across canon, and exclusively lead the ancient matriarchal orders of the Zhat Vash and Qowat Milat.",
+    "paragraphs": [
+      "Canonical and beta-canonical records demonstrate that women occupy the highest tiers of Romulan military command, clandestine intelligence, monastic orders, and head-of-state governance. Across screen and literary continuity, female leaders frequently direct the destiny of the Empire and its successor states: from the early tyrant Queen T'Rehu, Bloodwing Commander-General Ael t'Rllaillieu, Romulan Intelligence Commander Jaeih t'Radaik, and Senator Arrhae i-Khellian t'llhweiir in the Rihannsu chronicles, to undercover operative Subcommander Selok (Ambassador T'Pel), Empress Sela in 25th-century Star Trek Online, and President T'Rina of 32nd-century Ni'Var.",
+      "Even more significantly, Star Trek: Picard reveals that the two most ancient and powerful ideological institutions in Romulan history—the Zhat Vash and the Qowat Milat—are strictly matriarchal. Within the Zhat Vash, women alone hold leadership authority and are the only initiates permitted to experience the psychic vision of the Admonition, while men are restricted to lower operational ranks. Similarly, the warrior-nuns of the Qowat Milat are an exclusively female order whose mastery of the tan qalanq blade and Absolute Candor earned them the sole constitutional right to serve as sha-set advocates on reunified Ni'Var. In Beta Canon (The Romulan Way), historical texts explain that while women were temporarily barred from front-line combat during the early post-Exodus settlement, this restriction arose purely from demographic survival mathematics—because an endangered population of fewer than 18,000 survivors could not risk child-bearing women when a single male could father numerous children—and gave way to female military and political ascendancy once the population recovered."
+    ],
+    "tags": [
+      "Matriarchal Orders (Zhat Vash & Qowat Milat)",
+      "Khre'Riov Ael t'Rllaillieu",
+      "President T'Rina",
+      "Empress Sela",
+      "Queen T'Rehu",
+      "Demographic Exodus Pragmatism"
+    ]
+  },
+  {
+    "id": 6,
+    "subject": "Art and aesthetics",
+    "icon": "🎭",
+    "question": "What can architecture, sculpture, clothing, music, and ceremonial objects tell us?",
+    "shortSynthesis": "Predatory avian warbird geometry, shaipouin false doors, revlav poetry, tan zhekran puzzle boxes, and the sacred Sword of S'harien reflect majesty, secrecy, and heritage.",
+    "paragraphs": [
+      "Romulan art, architecture, and material aesthetics communicate a civilization preoccupied with predatory majesty, defensive misdirection, and tactile reverence for the past. Visually, Imperial iconography is dominated by the avian Raptor ('those who march beneath the Raptor's wings') clutching the twin worlds of Romulus and Remus—an aesthetic translated directly into the sculpted, emerald-hulled avian geometry of Vas Hatham- and D'deridex-class warbirds, and later harmonized with the triangular prism of the Vulcan IDIC on the combadges of 32nd-century Ni'Var. In domestic architecture, the ubiquitous presence of the shaipouin ('false door') reveals how deeply secrecy is built into daily life: the ornate front facade is an artistic performance designed for outsiders, while the authentic threshold remains hidden at the rear.",
+      "In literature and ceremonial craftsmanship, Romulans prize formal precision and multi-layered complexity, exemplified by the five-versed revlav poetic form, the geometric tan zhekran puzzle box, and pixmit divination cards. Above all, ceremonial objects serve as physical anchors of historical legitimacy and personal honor: every noble warrior values the honor blade (kaleh), every Qowat Milat sister is bound to her single-edged tan qalanq sword, and the entire Shiar ih’Saeihr revered the surviving Sword of S'harien ('pierceblood')—rescued from destruction on Vulcan by Surak, carried across the void by S'task, and enshrined untouched for centuries upon the Senate's Empty Chair."
+    ],
+    "tags": [
+      "Raptor Emblem & Warbird Geometry",
+      "Shaipouin (False Door)",
+      "Sword of S'harien",
+      "Tan Zhekran Puzzle Box",
+      "Revlav Five-Verse Poetry",
+      "Pixmit Cards",
+      "Ni'Var IDIC-Raptor Badge"
+    ]
+  },
+  {
+    "id": 7,
+    "subject": "Death and remembrance",
+    "icon": "🕯",
+    "question": "How do Romulans mourn, commemorate ancestors, and understand sacrifice?",
+    "shortSynthesis": "Grief is felt fiercely alongside a fearless acceptance of mortality; ancestors are honored through living monuments like the Empty Chair and active Exodus ship names.",
+    "paragraphs": [
+      "Rooted in their ancient Vulcanoid heritage, Romulans view death as an inescapable natural certainty and consider the fear of death to be beneath a person of honor, yet unlike Vulcans, they experience grief with fierce emotional intensity. Personal mourning is closely tied to physical duty to the dead and ancestral land, whether burying family members lost to famine and hardship or preserving ancestral estates. On a societal level, Romulans commemorate their ancestors through living institutional monuments rather than passive nostalgia: after the founder S'task was assassinated at age 248 on the floor of the Senate he constructed, the state immortalized his leadership of the Exodus by leaving his seat permanently vacant as the 'Empty Chair,' while the Galae memorialized the 62,000 Travelers who perished during the space transit by keeping the names of the Exodus colony arks on active warships.",
+      "Sacrifice in Romulan culture is understood through the twin lenses of mnhei'sahe and state survival. A citizen or officer is expected to sacrifice their life without hesitation when capture or disgrace threatens their House or Empire—whether through ritual suicide when presented with a constituent's sword (kaleh) or through shipboard self-destruction in battle. In the clandestine sphere, the Zhat Vash elevate sacrifice into an ontological identity, taking their very name from an ancient term for 'the dead' to signify that its operatives have already surrendered their lives to keep their apocalyptic secret."
+    ],
+    "tags": [
+      "The Empty Chair of S'task",
+      "Exodus Ship-Name Continuity",
+      "Ritual Suicide (Kaleh)",
+      "Zhat Vash ('The Dead')",
+      "Fearless Mortality"
+    ]
+  },
+  {
+    "id": 8,
+    "subject": "Social hierarchy",
+    "icon": "🏛",
+    "question": "How do citizens, military personnel, political families, intelligence officers, and conquered populations relate?",
+    "shortSynthesis": "A steep caste pyramid enforced by grammatical registers (mnekha vs. mnek'nra), household servitude, military-Tal Shiar rivalry, and the chattel enslavement of the Remans.",
+    "paragraphs": [
+      "Romulan society is organized around a rigid, steeply stratified caste and class system that is reinforced even at the level of everyday grammar, where speakers must use distinct vocabulary depending on whether a superior is addressing an inferior (mnekha) or an inferior is addressing a superior (mnek'nra). At the pinnacle of the social pyramid stand the Praetor (Fvillha), the Tricameron, and the hereditary Senatorial families (deihu and hfihrnn). Within these aristocratic households, bond-servants and retainers owe absolute obedience to their Head-of-House (hru'hfirh); as Terise LoBrutto's 8-year tenure as the servant Arrhae t'Khellian demonstrated, a subordinate must obey a master's commands even in intimate matters such as courtship, or else bring grave dishonor upon the household.",
+      "Beneath the political aristocracy, regular military personnel (Galae and infantry) and intelligence agencies (the Tal Shiar and Romulan Intelligence) exist in a state of mutual suspicion and rivalry. Line officers bound by mnhei'sahe despise the surveillance, political purges, and prosecutorial kangaroo courts orchestrated by intelligence operatives, while the Tal Shiar views the military as an instrument to be policed. At the very bottom of the hierarchy lie conquered and enslaved populations—most notably the Remans (Havrannssu). Betrayed by dominant Romulan political factions at the dawn of settlement and exiled to the freezing dark side of Remus, the Remans were exploited for centuries as chattel dilithium miners and expendable shock troops, breeding a generational hatred that exploded in the Reman Campaign, Shinzon's 2379 assassination of the Romulan Senate, and Obisek's post-supernova Reman Resistance."
+    ],
+    "tags": [
+      "Mnekha / Mnek'nra Registers",
+      "Fvillha (Praetor) & Tricameron",
+      "Bond-Servants & Retainers",
+      "Galae vs. Tal Shiar Rivalry",
+      "Havrannssu (Reman Chattel Slavery)"
+    ]
+  },
+  {
+    "id": 9,
+    "subject": "Diaspora identity",
+    "icon": "🌌",
+    "question": "What survives when the homeland is destroyed?",
+    "shortSynthesis": "After the 2387 supernova, Romulan identity fractured into the Tal Shiar-backed Free State and democratic Republic before enduring on reunified 32nd-century Ni'Var.",
+    "paragraphs": [
+      "The 2387 supernova of the Romulan central star annihilated both ch'Rihan and ch'Havran, shattering the imperial state and forcing trillions of survivors across the Beta and Alpha Quadrants to define what remains of Romulan identity when the homeworld itself is gone. In the immediate aftermath, the diaspora fractured along ideological lines into competing visions of survival. One faction clung to the authoritarian reflexes of the old Empire: the Romulan Free State, established on the capital planet Vvalti with the backing of the Tal Shiar, preserved the apparatus of state secrecy, military warbirds, and bureaucratic control while profiting from the salvage of Borg technology aboard the derelict Artifact. Conversely, in Beta Canon's Star Trek Online continuity, pro-reunification idealist D'Tan and Reman leader Obisek forged the democratic Romulan Republic on New Romulus (Dewa III), proving that Romulan pride and cultural heritage could thrive in an open, emancipated society.",
+      "Across the longer arc of Alpha Canon, what ultimately survived the destruction of Romulus was the Romulan people's language, domestic traditions, philosophical resilience, and capacity for radical truth. Guided by the Qowat Milat—whose precept of Absolute Candor enabled Romulan exiles and Vulcan citizens to overcome centuries of mutual distrust—the diaspora returned to their ancestral homeworld to co-found the unified polity of Ni'Var. On 32nd-century Ni'Var, Romulan identity has neither been erased nor assimilated: it endures in the distinct voice of Romulan elders like N'Raj advocating for self-governance, in the blended heritage of Romulo-Vulcans like Shira, in combadges that unite the Raptor's wings with the Vulcan IDIC, and in the ironic historical testament that during the crisis of the Burn, it was the once-xenophobic Romulans who fought to remain part of the United Federation of Planets."
+    ],
+    "tags": [
+      "2387 Supernova Diaspora",
+      "Romulan Free State (Vvalti / Artifact)",
+      "Romulan Republic (New Romulus / D'Tan)",
+      "Ni'Var Reunification",
+      "Qowat Milat Sha-set Advocacy",
+      "Romulo-Vulcan Synthesis"
+    ]
+  }
+]

@@ -1,0 +1,506 @@
+[
+  {
+    "id": "irli-and",
+    "term": "U'",
+    "pos": "Conjunction",
+    "translation": "and: (conj) u'",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-tree",
+    "term": "Uaith",
+    "pos": "Noun",
+    "translation": "tree: (n) uaith ; any of a phylum of tree-analogues native to the Homeworlds (n) rreinnte",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-angst",
+    "term": "Uan",
+    "pos": "Noun",
+    "translation": "angst: (n) uan",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-screen",
+    "term": "Uasharr",
+    "pos": "Noun",
+    "translation": "screen: (n) uasharr ; viewscreen (n) taeiih , slang (n) ta(i) ; screen off ta'khoi ; screen on ta'rhae",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-monitor",
+    "term": "Uasharret",
+    "pos": "Noun, Verb",
+    "translation": "monitor: display screen (n) uasharret ; (v) uasharr",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-misstep",
+    "term": "Uehiuy",
+    "pos": "Verb",
+    "translation": "misstep: (v) uehiuy",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-trip",
+    "term": "Uehiuy",
+    "pos": "Verb",
+    "translation": "trip: (v) uehiuy",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-steam",
+    "term": "Uennth",
+    "pos": "Noun",
+    "translation": "steam: (n) uennth",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-steamy",
+    "term": "Uennthemh",
+    "pos": "Adjective",
+    "translation": "steamy: (adj) uennthemh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-court-martial",
+    "term": "Ueshae",
+    "pos": "Noun, Verb",
+    "translation": "court-martial: (n) ueshae . (v) ueshae",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-joke",
+    "term": "Ugh",
+    "pos": "Noun, Verb",
+    "translation": "joke: (n) ugh ; (v) mosugh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-joker",
+    "term": "Ughnen",
+    "pos": "Noun",
+    "translation": "joker: (n) ughnen",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-melt",
+    "term": "Uhaene",
+    "pos": "Verb",
+    "translation": "melt: (v) uhaene",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-deadly",
+    "term": "Uhaii",
+    "pos": "Adjective",
+    "translation": "deadly: (adj) uhaii",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-straightforward",
+    "term": "Uhfea",
+    "pos": "Adjective",
+    "translation": "straightforward: (adj) uhfea",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-straight",
+    "term": "Uhfei",
+    "pos": "Adjective",
+    "translation": "straight: (adj) uhfei",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-predecessor",
+    "term": "Uhhmos",
+    "pos": "Noun",
+    "translation": "predecessor: (n) uhhmos",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-smart",
+    "term": "Uhjae",
+    "pos": "Adjective",
+    "translation": "smart: (adj) uhjae",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-see",
+    "term": "Uhtra",
+    "pos": "Verb",
+    "translation": "see: (v) uhtra ; (passive v) hnafirhn ; let me/us see it hnafirh'rau",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-cheater",
+    "term": "Uhvænen",
+    "pos": "Noun",
+    "translation": "cheater: (n) uhvænen (CSDR spelling: uhvaenen)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-betray",
+    "term": "Uihvu",
+    "pos": "Verb",
+    "translation": "betray: (v) uihvu",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-charge",
+    "term": "Uiræ",
+    "pos": "Noun, Verb",
+    "translation": "charge: (n) electrical , uiræ (Alt spelling: uirae); mil , aihknæ (Alt spelling: aihknae). (v) aihknæ (Alt spelling: aihknae); electrical , uiræ (Alt spelling: uirae)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-charged",
+    "term": "Uiræ'eri",
+    "pos": "Adjective",
+    "translation": "charged: (adj) electrical , uiræ'eri (Alt spelling: uirae'eri)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-introduce",
+    "term": "Ulaere",
+    "pos": "Verb",
+    "translation": "introduce: (v) ulaere",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-introductory",
+    "term": "Ulaereasi",
+    "pos": "Adjective",
+    "translation": "introductory: (adj) ulaereasi",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-confess",
+    "term": "Ulhao",
+    "pos": "Verb",
+    "translation": "confess: (v) ulhao",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-ancient",
+    "term": "Ulhei",
+    "pos": "Adjective",
+    "translation": "ancient: (adj) ulhei",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-measure",
+    "term": "Ullaere",
+    "pos": "Verb",
+    "translation": "measure: (v) ullaere",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-measurement",
+    "term": "Ullaerefv",
+    "pos": "Noun",
+    "translation": "measurement: (n) ullaerefv",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-bulbous",
+    "term": "Ullbi",
+    "pos": "Adjective",
+    "translation": "bulbous: (adj) ullbi",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-bulb",
+    "term": "Ullbinen",
+    "pos": "Noun",
+    "translation": "bulb: (n) ullbinen",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-unforseeable",
+    "term": "Ullho",
+    "pos": "Adjective",
+    "translation": "unforseeable: (adj) ullho",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-unknown",
+    "term": "Ullho",
+    "pos": "Adjective",
+    "translation": "unknown: (adj) ullho",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-conspire",
+    "term": "Ullie",
+    "pos": "Verb",
+    "translation": "conspire: (v) ullie",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-conspirator",
+    "term": "Ullienen",
+    "pos": "Noun",
+    "translation": "conspirator: (n) ullienen",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-interrogate",
+    "term": "Umaere",
+    "pos": "Verb",
+    "translation": "interrogate: (v) umaere",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-point",
+    "term": "Umhi",
+    "pos": "Noun",
+    "translation": "point: (n) umhi",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-pointed",
+    "term": "Umhiey",
+    "pos": "Adjective",
+    "translation": "pointed: (adj) umhiey",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-choke",
+    "term": "Umnei",
+    "pos": "Verb",
+    "translation": "choke: (v) umnei",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-tempt",
+    "term": "Unhaiy",
+    "pos": "Verb",
+    "translation": "tempt: (v) unhaiy",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-urellh",
+    "term": "Urellh",
+    "pos": "Noun",
+    "translation": "Urellh: (n) Romulan given name (male)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI) — Given Names"
+  },
+  {
+    "id": "irli-spring",
+    "term": "Urhik",
+    "pos": "Noun",
+    "translation": "spring: season (n) urhik",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-glass",
+    "term": "Urhillh",
+    "pos": "Noun",
+    "translation": "glass: substance (n) urhillh ; e.g. tumbler (n) graihh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-brag",
+    "term": "Urhoii",
+    "pos": "Verb",
+    "translation": "brag: (v) urhoii",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-braggart",
+    "term": "Urhoiinen",
+    "pos": "Noun",
+    "translation": "braggart: (n) urhoiinen",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-gone",
+    "term": "Urrhaa",
+    "pos": "Adjective",
+    "translation": "gone:: all gone (adj) urrhaa (this is used as in reference to the supply of sth having been exhausted)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-go",
+    "term": "Urri",
+    "pos": "Verb",
+    "translation": "go: (v) urri , urr ; go to (v) urru",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-marsh",
+    "term": "Urrobafv",
+    "pos": "Noun",
+    "translation": "marsh: (n) urrobafv",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-swamp",
+    "term": "Urrobafv",
+    "pos": "Noun",
+    "translation": "swamp: (n) urrobafv",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-dismiss",
+    "term": "Urstev",
+    "pos": "Verb",
+    "translation": "dismiss: (v) urstev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-dismissive",
+    "term": "Urstevelh",
+    "pos": "Adjective",
+    "translation": "dismissive: (adj) urstevelh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-dismissively",
+    "term": "Urstevelhev",
+    "pos": "Adverb",
+    "translation": "dismissively: (adv) urstevelhev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-dismissed",
+    "term": "Ursteveri",
+    "pos": "Adjective",
+    "translation": "dismissed: (adj) ursteveri",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-sorry",
+    "term": "Usae",
+    "pos": "Adjective",
+    "translation": "sorry: (adj) usae",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-ussi",
+    "term": "Ussi",
+    "pos": "Noun",
+    "translation": "Ussi: (n) Romulan given name (female)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI) — Given Names"
+  },
+  {
+    "id": "irli-shirt",
+    "term": "Ussibh",
+    "pos": "Noun",
+    "translation": "shirt: (n) ussibh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-hoist",
+    "term": "Ustal",
+    "pos": "Verb",
+    "translation": "hoist: (v) ustal",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-cheat",
+    "term": "Uvhæ",
+    "pos": "Verb",
+    "translation": "cheat: (v) uvhæ (Alt spelling: uvhae)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-north",
+    "term": "Uwe",
+    "pos": "Noun",
+    "translation": "north: (n) uwe",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-injustice",
+    "term": "Uykirrh",
+    "pos": "Noun",
+    "translation": "injustice: (n) uykirrh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-away",
+    "term": "Uæ",
+    "pos": "Adverb",
+    "translation": "away: (adv) uæ (Alt. spelling: uae)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-cave",
+    "term": "Uæfv",
+    "pos": "Noun",
+    "translation": "cave: (n) uæfv (Alt spelling: uaefv)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-away-2",
+    "term": "Uænn",
+    "pos": "Noun, Preposition",
+    "translation": "away: (prep) from , uænn (Alt. spelling: uaenn). (n) away team , ahyan",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "id": "person-vreenak",
+  "name": "Senator Vreenak",
+  "title": "Vice-Chairman of the Tal Shiar & Continuing Committee Arbiter",
+  "faction": "Shiar Senate & Praetorate",
+  "era": "Era III (2374 CE)",
+  "continuity": [
+    "alpha",
+    "moa"
+  ],
+  "badges": [
+    "SC",
+    "MOA",
+    "Senate"
+  ],
+  "quote": "It's a faaake!",
+  "summary": "Influential pro-neutrality Senator and close advisor to Proconsul Neral whose assassination in 2374 brought the Shiar ih’Saeihr into the Dominion War.",
+  "details": "In DS9 'In the Pale Moonlight'—and central to the forensic investigations in Measures of Accountability—Vreenak's death altered the geopolitical balance of the Alpha and Beta Quadrants.",
+  "book": "Book I",
+  "bookNum": 1
+}

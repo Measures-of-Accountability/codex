@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="Ra'tar Nocturnal Raptor Insignia">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#1f3819"/>
+      <stop offset="65%" stop-color="#142410"/>
+      <stop offset="100%" stop-color="#0B0D0A"/>
+    </radialGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D8D5CA"/>
+      <stop offset="50%" stop-color="#C0A36A"/>
+      <stop offset="100%" stop-color="#906824"/>
+    </linearGradient>
+  </defs>
+  <rect width="160" height="160" rx="20" fill="url(#bgGlow)" stroke="#C0A36A" stroke-width="3"/>
+  <circle cx="80" cy="80" r="62" fill="none" stroke="#906824" stroke-width="1.5" stroke-dasharray="6 4" opacity="0.7"/>
+  <!-- Swept Nocturnal Ra'tar Wings -->
+  <path d="M80 22 L96 54 L142 36 L114 78 L138 106 L94 98 L80 138 L66 98 L22 106 L46 78 L18 36 L64 54 Z"
+        fill="#142410" stroke="url(#goldGrad)" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- Inner Singularity Diamond & Crest -->
+  <polygon points="80,38 94,76 80,118 66,76" fill="url(#goldGrad)"/>
+  <circle cx="80" cy="76" r="7" fill="#4ADE80"/>
+</svg>

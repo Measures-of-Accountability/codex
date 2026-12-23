@@ -1,0 +1,970 @@
+[
+  {
+    "id": "irli-feed",
+    "term": "Caaeda",
+    "pos": "Verb",
+    "translation": "feed: (v) caaeda",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-evade",
+    "term": "Caedere",
+    "pos": "Verb",
+    "translation": "evade: (v) caedere",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-twice",
+    "term": "Caehh'kre",
+    "pos": "Word",
+    "translation": "twice: caehh'kre",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-event",
+    "term": "Caehhere",
+    "pos": "Noun",
+    "translation": "event: (n) caehhere",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-incident",
+    "term": "Caehhere",
+    "pos": "Noun",
+    "translation": "incident: (n) caehhere",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-occurence",
+    "term": "Caehhere",
+    "pos": "Noun",
+    "translation": "occurence: (n) caehhere",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-phenomenon",
+    "term": "Caehhere",
+    "pos": "Noun",
+    "translation": "phenomenon: (n) caehhere",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-incidentally",
+    "term": "Caehhere'ev",
+    "pos": "Adverb",
+    "translation": "incidentally: (adv) caehhere'ev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-eventual",
+    "term": "Caehherey",
+    "pos": "Adjective",
+    "translation": "eventual: (adj) caehherey",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-eventually",
+    "term": "Caehhereyev",
+    "pos": "Adverb",
+    "translation": "eventually: (adv) caehhereyev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-eventuality",
+    "term": "Caehhereyno",
+    "pos": "Noun",
+    "translation": "eventuality: (n) caehhereyno",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-energetically",
+    "term": "Caelihkhev",
+    "pos": "Adverb",
+    "translation": "energetically: (adv) caelihkhev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-energy",
+    "term": "Caelis",
+    "pos": "Noun",
+    "translation": "energy: (n) caelis ; energy being (n) caelis'oaiit ; energy field (n) caelis'caeri",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-postpone",
+    "term": "Caene",
+    "pos": "Verb",
+    "translation": "postpone: (v) caene",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-postponement",
+    "term": "Caene'elh",
+    "pos": "Noun",
+    "translation": "postponement: (n) caene'elh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-eye",
+    "term": "Caernu",
+    "pos": "Noun, Verb",
+    "translation": "eye: (n) caernu ; make eyes at (v) moscaernu",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-heart",
+    "term": "Caevra",
+    "pos": "Noun",
+    "translation": "heart: (n) caevra , kaevra",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-era",
+    "term": "Caevuus",
+    "pos": "Noun",
+    "translation": "era: (n) caevuus",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-pity",
+    "term": "Caihe",
+    "pos": "Noun, Verb",
+    "translation": "pity: (n) caihe ; (v) caihe",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-join",
+    "term": "Caire",
+    "pos": "Verb",
+    "translation": "join: (v) caire",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-joined",
+    "term": "Caire'eri",
+    "pos": "Adjective",
+    "translation": "joined: (adj) caire'eri",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-cardassian",
+    "term": "Card'hassin",
+    "pos": "Adjective, Noun",
+    "translation": "Cardassian: (adj) Card'hassin . (n) Card'hassinha",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-establish",
+    "term": "Catoena",
+    "pos": "Verb",
+    "translation": "establish: set up (v) catoena ; ground, base (v) meraere",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-establishment",
+    "term": "Catoena",
+    "pos": "Noun",
+    "translation": "establishment: (n) catoena",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-institute",
+    "term": "Catoena",
+    "pos": "Noun, Verb",
+    "translation": "institute: (n) catoena ; (v) moscatoena",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-engine",
+    "term": "Ceald",
+    "pos": "Noun",
+    "translation": "engine: (n) ceald",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-galaxy",
+    "term": "Cehlaer",
+    "pos": "Noun",
+    "translation": "galaxy: (n) cehlaer",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-espionage",
+    "term": "Celaere",
+    "pos": "Noun",
+    "translation": "espionage: (n) celaere",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-andoria",
+    "term": "Ch'Andor",
+    "pos": "Noun",
+    "translation": "Andoria: (n) ch'Andor",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-antica",
+    "term": "Ch'Antikh",
+    "pos": "Noun",
+    "translation": "Antica: (n) ch'Antikh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-argelius",
+    "term": "Ch'Arghelh",
+    "pos": "Noun",
+    "translation": "Argelius: (n) ch'Arghelh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-arcturus",
+    "term": "Ch'Arkhtur",
+    "pos": "Noun",
+    "translation": "Arcturus: (n) ch'Arkhtur",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-bajor",
+    "term": "Ch'Bah'jor",
+    "pos": "Noun",
+    "translation": "Bajor: (n) ch'Bah'jor",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-bolarus-ix",
+    "term": "Ch'Bhol",
+    "pos": "Noun",
+    "translation": "Bolarus IX: (n) ch'Bhol",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-breen",
+    "term": "Ch'Brhein",
+    "pos": "Adjective, Noun",
+    "translation": "Breen: (n) planet , ch'Brhein ; person , Brheinha . (adj) Brhein",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-cardassia",
+    "term": "Ch'Cardhass",
+    "pos": "Noun",
+    "translation": "Cardassia: (n) ch'Cardhass",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-deneb-v",
+    "term": "Ch'Denebh",
+    "pos": "Noun",
+    "translation": "Deneb V: (n) ch'Denebh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-ferenginar",
+    "term": "Ch'Feh'reng",
+    "pos": "Noun",
+    "translation": "Ferenginar: (n) ch'Feh'reng",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-gorn",
+    "term": "Ch'Ghorrn",
+    "pos": "Adjective, Noun",
+    "translation": "Gorn: planet (n) ch'Ghorrn ; people (n) Ghorrnha ; (adj) Ghorrn",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-remus",
+    "term": "Ch'Havran",
+    "pos": "Noun",
+    "translation": "Remus: (n) ch'Havran",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-cait",
+    "term": "Ch'Kah't",
+    "pos": "Noun",
+    "translation": "Cait: (n) planet , ch'Kah't",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-bynaus",
+    "term": "Ch'Krehan",
+    "pos": "Noun",
+    "translation": "Bynaus: (n) ch'Krehan",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-key",
+    "term": "Ch'llhu",
+    "pos": "Adjective, Noun",
+    "translation": "key: (n) ch'llhu ; (adj) ch'llhun",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-orion",
+    "term": "Ch'Orhyhon",
+    "pos": "Adjective, Noun",
+    "translation": "Orion: (n) ch'Orhyhon planet ; (n) Orhyhonha people ; (adj) Orhyhon",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-rigel",
+    "term": "Ch'Rheiji",
+    "pos": "Noun",
+    "translation": "Rigel: V (n) ch'Rheiji",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-romulus",
+    "term": "Ch'Rihan",
+    "pos": "Noun",
+    "translation": "Romulus: (n) ch'Rihan",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-delta-iv",
+    "term": "Ch'Siallh",
+    "pos": "Noun",
+    "translation": "Delta IV: (n) ch'Siallh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-tellar",
+    "term": "Ch'Telhar",
+    "pos": "Noun",
+    "translation": "Tellar: Prime (n) ch'Telhar",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-demonstrate",
+    "term": "Chaerh",
+    "pos": "Verb",
+    "translation": "demonstrate: (v) chaerh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-display",
+    "term": "Chaerh",
+    "pos": "Noun, Verb",
+    "translation": "display: (n) chaerh ; (v) chaerh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-show",
+    "term": "Chaerh",
+    "pos": "Verb",
+    "translation": "show: display (v) chaerh ; reveal (v) irae",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-demonstrative",
+    "term": "Chaerhelh",
+    "pos": "Adjective",
+    "translation": "demonstrative: (adj) chaerhelh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-demonstrator",
+    "term": "Chaerhnen",
+    "pos": "Noun",
+    "translation": "demonstrator: (n) chaerhnen",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-scream",
+    "term": "Chaetoi",
+    "pos": "Verb",
+    "translation": "scream: (v) chaetoi",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-shout",
+    "term": "Chaetoi",
+    "pos": "Verb",
+    "translation": "shout: (v) chaetoi",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-cash",
+    "term": "Chaghe",
+    "pos": "Noun",
+    "translation": "cash: (n) chaghe",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-disobey",
+    "term": "Chaisha",
+    "pos": "Verb",
+    "translation": "disobey: (v) chaisha",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-disobedience",
+    "term": "Chaisha'elh",
+    "pos": "Noun",
+    "translation": "disobedience: (n) chaisha'elh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-disobedient",
+    "term": "Chaishaanh",
+    "pos": "Adjective",
+    "translation": "disobedient: (adj) chaishaanh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-oversee",
+    "term": "Challh",
+    "pos": "Verb",
+    "translation": "oversee: (v) challh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-overseer",
+    "term": "Challhnen",
+    "pos": "Noun",
+    "translation": "overseer: (n) challhnen",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-reinforce",
+    "term": "Chameto",
+    "pos": "Verb",
+    "translation": "reinforce: (v) chameto",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-reinforced",
+    "term": "Chametoeri",
+    "pos": "Adjective",
+    "translation": "reinforced: (adj) chametoeri",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-displeased",
+    "term": "Chathai",
+    "pos": "Adjective",
+    "translation": "displeased: (adj) chathai",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-displeasure",
+    "term": "Chathai'le",
+    "pos": "Noun",
+    "translation": "displeasure: (n) chathai'le",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-earth",
+    "term": "Chi",
+    "pos": "Noun",
+    "translation": "earth: dirt (n) chi ; land, soil (n) fvil ; the Element (n) Avilh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-disperse",
+    "term": "Chisu",
+    "pos": "Verb",
+    "translation": "disperse: (v) chisu",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-scatter",
+    "term": "Chisu",
+    "pos": "Verb",
+    "translation": "scatter: (v) chisu",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-quickly",
+    "term": "Choch",
+    "pos": "Adverb",
+    "translation": "quickly: (adv) choch , hrrae'ev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-simulate",
+    "term": "Chord'rea",
+    "pos": "Verb",
+    "translation": "simulate: (v) chord'rea",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-simulated",
+    "term": "Chord'rea'eri",
+    "pos": "Adjective",
+    "translation": "simulated: (adj) chord'rea'eri",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-simulator",
+    "term": "Chord'reanen",
+    "pos": "Noun",
+    "translation": "simulator: (n) chord'reanen",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-fake",
+    "term": "Chordae",
+    "pos": "Adjective, Noun, Verb",
+    "translation": "fake: (adj) chordae ; (n) chordaeno ; (v) moschordae",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-bush",
+    "term": "Churria",
+    "pos": "Noun",
+    "translation": "bush: (n) churria ; bush noted for its red, rose-colored flower , lagga ; type of dense, prickly bush , wagi",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-sapling",
+    "term": "Churria",
+    "pos": "Noun",
+    "translation": "sapling: (n) churria",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-navigate",
+    "term": "Cipaere",
+    "pos": "Verb",
+    "translation": "navigate: (v) cipaere",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-navigable",
+    "term": "Cipaerelho",
+    "pos": "Adjective",
+    "translation": "navigable: (adj) cipaerelho",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-navigability",
+    "term": "Cipaerelhono",
+    "pos": "Noun",
+    "translation": "navigability: (n) cipaerelhono",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-nose",
+    "term": "Claehis",
+    "pos": "Noun",
+    "translation": "nose: (n) claehis",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-enthrall",
+    "term": "Cohaers",
+    "pos": "Verb",
+    "translation": "enthrall: (v) cohaers",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-enthralled",
+    "term": "Cohaerseri",
+    "pos": "Adjective",
+    "translation": "enthralled: (adj) cohaerseri",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-encourage",
+    "term": "Colare",
+    "pos": "Verb",
+    "translation": "encourage: (v) colare",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-encouraging",
+    "term": "Colare'anh",
+    "pos": "Adjective",
+    "translation": "encouraging: (adj) colare'anh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-fanatic",
+    "term": "Comtae",
+    "pos": "Noun",
+    "translation": "fanatic: (n) comtae",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-evil",
+    "term": "Conhae",
+    "pos": "Adjective, Noun",
+    "translation": "evil: (adj) conhae ; (n) conhae'le",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-evilly",
+    "term": "Conhae'ev",
+    "pos": "Adverb",
+    "translation": "evilly: (adv) conhae'ev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-fall",
+    "term": "Copai",
+    "pos": "Verb",
+    "translation": "fall: (v) copai ; fall apart (v) shinarae",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-fallen",
+    "term": "Copai'eri",
+    "pos": "Adjective",
+    "translation": "fallen: (adj) copai'eri",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-faithful",
+    "term": "Cordaihkh",
+    "pos": "Adjective",
+    "translation": "faithful: (adj) cordaihkh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-faithfulness",
+    "term": "Cordaihkh'le",
+    "pos": "Noun",
+    "translation": "faithfulness: (n) cordaihkh'le",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-faithfully",
+    "term": "Cordaihkhev",
+    "pos": "Adverb",
+    "translation": "faithfully: (adv) cordaihkhev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-faith",
+    "term": "Cordais",
+    "pos": "Noun, Verb",
+    "translation": "faith: (n) cordais ; have faith (v) klacordais",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-far",
+    "term": "Coupaer",
+    "pos": "Adjective, Preposition",
+    "translation": "far: (adj, adv) coupaer ; far from (prep) irha",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-remote",
+    "term": "Coupaer",
+    "pos": "Adjective",
+    "translation": "remote: (adj) coupaer",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-courig",
+    "term": "Courig",
+    "pos": "Noun",
+    "translation": "Courig: (n) Romulan given name (male)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI) — Given Names"
+  },
+  {
+    "id": "irli-faulty",
+    "term": "Couvae'ey",
+    "pos": "Adjective",
+    "translation": "faulty: (adj) couvae'ey",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-fault",
+    "term": "Cracain",
+    "pos": "Noun, Verb",
+    "translation": "fault: seismic (n) cracain ; blame (n) couvae ; blame, condemn (v) couvae",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-fate",
+    "term": "Cradol",
+    "pos": "Noun",
+    "translation": "fate: (n) cradol",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-fed",
+    "term": "Craeft",
+    "pos": "Adjective, Verb",
+    "translation": "fed: up (adj) craeft ; get fed up (with) (v) nhraicraeft (s'-)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-fist",
+    "term": "Craeul",
+    "pos": "Noun",
+    "translation": "fist: (n) craeul",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-few",
+    "term": "Crafain",
+    "pos": "Adjective",
+    "translation": "few: infrequent (adj) crafain ; handful (adj) sacaer",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-infrequent",
+    "term": "Crafain",
+    "pos": "Adjective",
+    "translation": "infrequent: (adj) crafain",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-infrequently",
+    "term": "Crafainev",
+    "pos": "Adverb",
+    "translation": "infrequently: (adv) crafainev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-feel",
+    "term": "Crawae",
+    "pos": "Verb",
+    "translation": "feel: (v) crawae",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-fill",
+    "term": "Crycae",
+    "pos": "Verb",
+    "translation": "fill: (v) crycae",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-full",
+    "term": "Crycae'eri",
+    "pos": "Adjective",
+    "translation": "full: (adj) crycae'eri",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-fix",
+    "term": "Cuaire",
+    "pos": "Verb",
+    "translation": "fix: repair (v) cuaire",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-exaggerate",
+    "term": "Cubaere",
+    "pos": "Verb",
+    "translation": "exaggerate: (v) cubaere",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-exaggerated",
+    "term": "Cubaere'eri",
+    "pos": "Adjective",
+    "translation": "exaggerated: (adj) cubaere'eri",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-exaggeratedly",
+    "term": "Cubaere'eriev",
+    "pos": "Adverb",
+    "translation": "exaggeratedly: (adv) cubaere'eriev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-flee",
+    "term": "Culaina",
+    "pos": "Verb",
+    "translation": "flee: (v) culaina",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-everywhere",
+    "term": "Cumaen",
+    "pos": "Adjective",
+    "translation": "everywhere: (adj) cumaen",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-essential",
+    "term": "Cunaemn",
+    "pos": "Adjective",
+    "translation": "essential: necessary (adj) cunaemn ; substantial (adj) ih'fvullh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-necessary",
+    "term": "Cunaemn",
+    "pos": "Adjective",
+    "translation": "necessary: (adj) cunaemn",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-necessarily",
+    "term": "Cunaemnev",
+    "pos": "Adverb",
+    "translation": "necessarily: (adv) cunaemnev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-necessity",
+    "term": "Cunaemnno",
+    "pos": "Noun",
+    "translation": "necessity: (n) cunaemnno",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-fail",
+    "term": "Cupae",
+    "pos": "Verb",
+    "translation": "fail: (v) cupae",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-failed",
+    "term": "Cupae'eri",
+    "pos": "Adjective",
+    "translation": "failed: (adj) cupae'eri",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-crack",
+    "term": "Curak",
+    "pos": "Noun, Verb",
+    "translation": "crack: (n) curak . (v) mos'curak ; be cracked , ihir'curak ; become cracked , nhrai'curak",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-floor",
+    "term": "Cutaes",
+    "pos": "Noun",
+    "translation": "floor: (n) cutaes",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-native",
+    "term": "Cuuhaes",
+    "pos": "Adjective",
+    "translation": "native: (adj) cuuhaes",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  }
+]

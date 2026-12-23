@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="svg-symbols-def">
+  <defs>
+    <!-- Glyph 01: Horseshoe / Parabolic Arch (U) -->
+    <g id="rom-glyph-u">
+      <path d="M6 6 V18 C6 24 10 28 16 28 C22 28 26 24 26 18 V6 H21 V18 C21 21 19 23 16 23 C13 23 11 21 11 18 V6 Z" fill="currentColor"/>
+    </g>
+
+    <!-- Glyph 02: TMJ Connected Ligature -->
+    <g id="rom-glyph-tmj">
+      <path d="M5 8 H13 V24 H9 V12 H5 Z M15 12 H20 V26 H17 V15 H15 Z M22 8 H29 V20 C29 25 25 28 20 28 V24 C23 24 25 22 25 19 V12 H22 Z" fill="currentColor"/>
+    </g>
+
+    <!-- Glyph 03: Hook J with Accent -->
+    <g id="rom-glyph-j">
+      <path d="M19 6 H24 V20 C24 25 19 28 14 28 C9 28 6 25 6 20 H10 C10 23 12 24 14 24 C17 24 19 22 19 19 Z M8 8 H13 V13 H8 Z" fill="currentColor"/>
+    </g>
+
+    <!-- Glyph 04: Romulan Pillar T -->
+    <g id="rom-glyph-t">
+      <path d="M4 6 H28 V10 H18 V28 H14 V10 H4 Z M13 14 H19 V17 H13 Z" fill="currentColor"/>
+    </g>
+
+    <!-- Glyph 05: Chevron Delta with Tail -->
+    <g id="rom-glyph-delta">
+      <path d="M16 4 L28 24 H18 L16 18 L14 24 H4 L16 4 Z M16 20 V28 H13 V20 Z" fill="currentColor"/>
+    </g>
+
+    <!-- Glyph 06: Bracket C with Notch -->
+    <g id="rom-glyph-bracket">
+      <path d="M26 6 H8 C6 6 4 8 4 10 V22 C4 24 6 26 8 26 H26 V22 H9 V10 H26 Z M16 14 H22 V18 H16 Z" fill="currentColor"/>
+    </g>
+
+    <!-- Glyph 07: Dual Colon Telemetry Nodes -->
+    <g id="rom-glyph-dots">
+      <circle cx="16" cy="10" r="4" fill="currentColor"/>
+      <circle cx="16" cy="22" r="4" fill="currentColor"/>
+    </g>
+
+    <!-- Glyph 08: Inverted Arch with Center Spire -->
+    <g id="rom-glyph-arch">
+      <path d="M6 26 V14 C6 8 10 4 16 4 C22 4 26 8 26 14 V26 H21 V14 C21 11 19 9 16 9 C13 9 11 11 11 14 V26 Z M14 16 H18 V28 H14 Z" fill="currentColor"/>
+    </g>
+
+    <!-- Glyph 09: Stepped Tactical Tri-Bar -->
+    <g id="rom-glyph-tribar">
+      <rect x="4" y="6" width="24" height="4" rx="1" fill="currentColor"/>
+      <rect x="8" y="14" width="20" height="4" rx="1" fill="currentColor"/>
+      <rect x="12" y="22" width="16" height="4" rx="1" fill="currentColor"/>
+    </g>
+
+    <!-- Glyph 10: Angle Flank with Prow -->
+    <g id="rom-glyph-prow">
+      <path d="M6 6 L22 16 L6 26 V21 L16 16 L6 11 Z M22 6 H26 V26 H22 Z" fill="currentColor"/>
+    </g>
+
+    <!-- Glyph 11: Sector Gate Segment -->
+    <g id="rom-glyph-gate">
+      <path d="M6 6 H16 C22 6 26 10 26 16 C26 22 22 26 16 26 H6 Z M11 11 V21 H16 C19 21 21 19 21 16 C21 13 19 11 16 11 Z" fill="currentColor"/>
+    </g>
+
+    <!-- Glyph 12: Dual Vertical Prongs -->
+    <g id="rom-glyph-prongs">
+      <path d="M7 6 H12 V28 H7 Z M20 6 H25 V28 H20 Z M12 15 H20 V19 H12 Z" fill="currentColor"/>
+    </g>
+
+    <!-- Central Romulan Bird of Prey Crest (from console video frame) -->
+    <g id="rom-crest-bird">
+      <!-- Triangle Apex Housing -->
+      <polygon points="100,10 190,175 10,175" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/>
+      <polygon points="100,24 178,166 22,166" fill="none" stroke="currentColor" stroke-width="2" stroke-opacity="0.6"/>
+      <!-- Warbird / Raptor Silhouette -->
+      <!-- Prow Head -->
+      <ellipse cx="100" cy="45" rx="5" ry="12" fill="currentColor"/>
+      <!-- Neck & Spire -->
+      <path d="M97 55 L97 95 L103 95 L103 55 Z" fill="currentColor"/>
+      <!-- Swept Wings -->
+      <path d="M97 88 C70 82 45 68 38 78 C35 83 45 105 60 120 C75 135 90 145 97 150 L100 148 L103 150 C110 145 125 135 140 120 C155 105 165 83 162 78 C155 68 130 82 103 88 Z"
+            fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>
+      <!-- Wing Feathers Ribs -->
+      <path d="M60 86 L68 115 M80 88 L85 130 M100 95 L100 148 M120 88 L115 130 M140 86 L132 115"
+            stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+      <!-- Core Chamber -->
+      <ellipse cx="100" cy="115" rx="10" ry="14" fill="currentColor" opacity="0.3"/>
+      <ellipse cx="100" cy="115" rx="6" ry="9" fill="none" stroke="currentColor" stroke-width="2"/>
+      <!-- Tail Stinger -->
+      <path d="M98 150 L100 162 L102 150 Z" fill="currentColor"/>
+    </g>
+  </defs>
+</svg>
+

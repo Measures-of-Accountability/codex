@@ -1,0 +1,45 @@
+[
+  {
+    "id": "tl-era4-moa-charter",
+    "epochId": "era-iv",
+    "epochLabel": "IV. Measures of Accountability",
+    "year": "2376–2378 CE (SD 54812.4)",
+    "title": "Activation of Ra'tar Node 01 & The Accountability Tribunals",
+    "desc": "Amidst post-Dominion War exhaustion and covert Senate inquiries into wartime intelligence failures, ChR Ra'tar activates Node 01—compiling unredacted imperial dossiers across the Neutral Zone.",
+    "canon": "Trilogy Canon (Measures of Accountability)",
+    "continuity": [
+      "moa"
+    ],
+    "book": "Book I",
+    "bookNum": 1
+  },
+  {
+    "id": "tl-era4-shinzon-coup",
+    "epochId": "era-iv",
+    "epochLabel": "IV. Measures of Accountability",
+    "year": "2379 CE",
+    "title": "Shinzon's Thalaron Coup & Battle of the Bassen Rift",
+    "desc": "Backed by disaffected Galae officers and Reman shock troops aboard the dreadnought Scimitar, Shinzon assassinates the Shiar Senate before being defeated by USS Enterprise-E and Commander Donatra's Valdore warbirds.",
+    "canon": "Screen Canon (Star Trek Nemesis)",
+    "continuity": [
+      "alpha",
+      "moa"
+    ],
+    "book": "Book II",
+    "bookNum": 2
+  },
+  {
+    "id": "tl-era4-moa-concordat",
+    "epochId": "era-iv",
+    "epochLabel": "IV. Measures of Accountability",
+    "year": "2380–2384 CE",
+    "title": "The Post-Praetorian Fracture & The Ra'tar Counter-Insurgency",
+    "desc": "Following the fall of Shinzon, rival Senate blocs, Tal Shiar remnants, and Galae commanders contest the soul of the Empire as early stellar instabilities are detected in the Romulan sun.",
+    "canon": "Trilogy Canon (Measures of Accountability: Books II & III)",
+    "continuity": [
+      "moa"
+    ],
+    "book": "Book III",
+    "bookNum": 3
+  }
+]

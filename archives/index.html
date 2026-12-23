@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shiar Rihan Subspace Terminal — Shaipouin makh Shiar Rihannsu | TAL CLEARANCE IV</title>
+  <link id="site-favicon" rel="icon" type="image/jpeg"
+    href="../assets/images/MeasuresOfAccountabilityEmblem-cropped.jpeg" />
+  <!-- Google Fonts: Cinzel, Inter, Share Tech Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Inter:wght@300;400;500;600&family=Share+Tech+Mono&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="../styles/shiar-theme.css" />
+  <link rel="stylesheet" href="../styles/chratar-ux.css" />
+</head>
+
+<body class="selection:bg-[#906824] selection:text-[#D8D5CA] min-h-screen flex flex-col terminal-scanlines">
+  <!-- PARALLAX STAGE -->
+  <div id="parallax-stage" aria-hidden="true">
+    <div id="parallax-bg-image"></div>
+    <div id="parallax-grid-layer"></div>
+    <canvas id="parallax-particles" class="absolute inset-0 w-full h-full opacity-55"></canvas>
+    <div id="parallax-overlay"
+      class="absolute inset-0 bg-gradient-to-b from-[#0B0D0A]/75 via-[#0B0D0A]/45 to-[#0B0D0A]/92 transition-opacity duration-500">
+    </div>
+    <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,transparent_25%,#0B0D0A_100%)] opacity-75"></div>
+  </div>
+
+  <!-- TOP SUBSPACE TELEMETRY & DISCLAIMER STRIP -->
+  <div class="relative z-30 bg-[#0B0D0A]/95 border-b border-[#5F5541]/50 px-4 py-2 text-xs sm:text-sm">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2.5 text-[#D8D5CA]/90">
+        <span class="inline-block w-2 h-2 rounded-full bg-[#4ADE80] emerald-beacon"
+          title="Shiar Subspace Link Active"></span>
+        <p class="tracking-wide">
+          <strong class="font-display text-[#C0A36A] tracking-wider uppercase mr-1">Jolan Tru!</strong>
+          An unofficial, fan-created reference project. Not affiliated with or endorsed by the official
+          <a href="https://www.startrek.com" target="_blank" rel="noopener noreferrer"
+            class="underline decoration-[#906824] text-[#C0A36A] hover:text-[#D8D5CA] transition-colors font-medium ml-0.5">Star
+            Trek</a>.
+        </p>
+      </div>
+      <div class="hidden md:flex items-center gap-4 font-mono text-[11px] text-[#C0A36A]/85">
+        <span>SD: 54812.4 // TAL SHIAR NODE 01</span>
+        <span class="text-[#5F5541]">|</span>
+        <span id="parallax-telemetry">PARALLAX OFFSET: 0.0px</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- STICKY IMPERIAL COMMAND HEADER (SHARED SHELL FRAME) -->
+  <header
+    class="codex-shell-header sticky top-0 z-40 bg-[#0B0D0A]/90 backdrop-blur-md border-b border-[#906824]/45 shadow-[0_10px_30px_rgba(0,0,0,0.85)]">
+    <div class="shell-topbar-inner max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 items-center justify-between gap-3">
+      <!-- Sidebar Trigger + Brand Logo -->
+      <div class="shell-brand flex items-center gap-3">
+        <button type="button" data-sidebar-toggle
+          class="p-2.5 rounded-lg bg-[#142410] text-[#C0A36A] border border-[#5F5541] hover:border-[#C0A36A] transition-colors"
+          aria-label="Toggle Codex Sidebar Navigation" title="Open Codex Directory Sidebar">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h10" />
+          </svg>
+        </button>
+        <a href="../index.html" class="flex items-center gap-3.5 group focus:outline-none">
+          <div class="shell-logo-wrap group-hover:border-[#C0A36A] transition-all" aria-hidden="true">
+            <img class="shell-logo" src="../assets/images/MeasuresOfAccountabilityEmblem-cropped.jpeg"
+              alt="Measures of Accountability Emblem" />
+          </div>
+          <span class="shell-brand-copy">
+            <span class="shell-brand-title gold-gradient-text">Codex Database</span>
+            <span class="shell-brand-subtitle">// Catoena Portal</span>
+          </span>
+        </a>
+      </div>
+
+      <!-- Primary Shell Frame Navigation Links & Search Trigger -->
+      <nav class="shell-nav" aria-label="Primary Navigation">
+        <a href="../index.html#top" class="shell-nav-link">
+          Home
+        </a>
+        <a href="../index.html#compendium" data-nav-tooltip="Compendium" class="shell-nav-link">
+          Swaet'dhenn
+        </a>
+        <a href="index.html" class="shell-nav-link active" data-nav-tooltip="Archives" aria-current="page"
+          title="Launches Full-Viewport Shiar Warbird Bridge Terminal">
+          Qlam Wath
+        </a>
+        <a href="../index.html#timeline" data-nav-tooltip="Timeline" class="shell-nav-link">
+          Sien'mheiset
+        </a>
+        <a href="../index.html#people" data-nav-tooltip="People Dossiers" class="shell-nav-link">
+          Rhadai
+        </a>
+        <a href="../index.html#lexicon" data-nav-tooltip="Lexicon" class="shell-nav-link">
+          Rhirhal'dhenn
+        </a>
+        <button id="open-search-btn" type="button" data-open-search class="shell-search-btn"
+          aria-label="Search the database">
+          <svg class="shell-search-icon w-4 h-4 text-[#C0A36A]" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+            aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+              d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+          </svg>
+          <span class="shell-search-expand">
+            <span class="shell-search-label">Search the database</span>
+            <kbd class="shell-search-key">[/]</kbd>
+          </span>
+        </button>
+      </nav>
+    </div>
+    <div class="bronze-trim-bar"></div>
+  </header>
+
+  <!-- RESPONSIVE SIDEBAR NAVIGATION DRAWER -->
+  <div id="codex-sidebar-backdrop" class="fixed inset-0 z-50 hidden bg-[#0B0D0A]/80 backdrop-blur-sm"></div>
+  <aside id="codex-sidebar"
+    class="fixed top-0 left-0 bottom-0 z-50 w-80 max-w-[85vw] bg-[#0B0D0A]/95 border-r border-[#C0A36A]/60 shadow-[20px_0_50px_rgba(0,0,0,0.95)] transform -translate-x-full transition-transform duration-300 flex flex-col justify-between overflow-y-auto"
+    aria-label="Sidebar Section Navigation">
+    <div>
+      <div class="p-4 border-b border-[#906824]/50 space-y-3">
+        <div class="flex items-center justify-between">
+          <div>
+            <div class="font-display text-sm font-bold text-[#C0A36A] uppercase tracking-widest">D'Swaet'dhenn ch'Rihan
+            </div>
+            <div class="font-mono text-[10px] text-[#D8D5CA]/65">CATOENA PORTAL DIRECTORY</div>
+          </div>
+          <button type="button" data-sidebar-toggle aria-label="Close Codex Sidebar Navigation"
+            class="px-2 py-1 rounded border border-[#5F5541] text-xs font-mono text-[#C0A36A]">
+            [X]
+          </button>
+        </div>
+        <div class="rounded-lg overflow-hidden border border-[#C0A36A]/55 bg-[#0B0D0A] shadow-md">
+          <img src="../assets/images/MoAEmblem.jpeg" alt="Measures of Accountability Crest"
+            class="w-full aspect-[16/9] object-cover" />
+        </div>
+      </div>
+
+      <div class="p-4 space-y-6">
+        <div>
+          <div class="font-mono text-[10px] uppercase tracking-[0.2em] text-[#906824] mb-2">Landing Page Frame Modules
+          </div>
+          <ul class="space-y-1.5 font-display text-xs uppercase tracking-wider">
+            <li>
+              <a href="../index.html#top"
+                class="flex items-center justify-between px-3 py-2.5 rounded bg-[#142410]/45 hover:bg-[#142410] text-[#D8D5CA] hover:text-[#C0A36A] border border-[#5F5541]/40 transition-colors"
+                title="Portal Directory — Home">
+                <span>Portal Directory</span>
+                <span class="font-mono text-[10px] text-[#C0A36A]">HOME</span>
+              </a>
+            </li>
+            <li>
+              <a href="../index.html#compendium"
+                class="flex items-center justify-between px-3 py-2.5 rounded bg-[#142410]/45 hover:bg-[#142410] text-[#D8D5CA] hover:text-[#C0A36A] border border-[#5F5541]/40 transition-colors"
+                title="Civilizational Compendium">
+                <span>I. Swaet'dhenn ch'Rihan</span>
+                <span class="font-mono text-[10px] text-[#C0A36A]">IN-FRAME</span>
+              </a>
+            </li>
+            <li>
+              <a href="../index.html#chronicles"
+                class="flex items-center justify-between px-3 py-2.5 rounded bg-[#142410]/45 hover:bg-[#142410] text-[#D8D5CA] hover:text-[#C0A36A] border border-[#5F5541]/40 transition-colors"
+                title="Grand Epoch Chronicles">
+                <span>II. D'Sien'pathalir ch'Rihan</span>
+                <span class="font-mono text-[10px] text-[#C0A36A]">IN-FRAME</span>
+              </a>
+            </li>
+            <li>
+              <a href="../index.html#timeline"
+                class="flex items-center justify-between px-3 py-2.5 rounded bg-[#142410]/45 hover:bg-[#142410] text-[#D8D5CA] hover:text-[#C0A36A] border border-[#5F5541]/40 transition-colors"
+                title="Interactive Epoch Timeline">
+                <span>III. Sien'mheiset</span>
+                <span class="font-mono text-[10px] text-[#C0A36A]">IN-FRAME</span>
+              </a>
+            </li>
+            <li>
+              <a href="../index.html#people"
+                class="flex items-center justify-between px-3 py-2.5 rounded bg-[#142410]/45 hover:bg-[#142410] text-[#D8D5CA] hover:text-[#C0A36A] border border-[#5F5541]/40 transition-colors"
+                title="Dossiers of Notable Rihan Figures">
+                <span>IV. Rhadai</span>
+                <span class="font-mono text-[10px] text-[#C0A36A]">IN-FRAME</span>
+              </a>
+            </li>
+            <li>
+              <a href="../index.html#lexicon"
+                class="flex items-center justify-between px-3 py-2.5 rounded bg-[#142410]/45 hover:bg-[#142410] text-[#D8D5CA] hover:text-[#C0A36A] border border-[#5F5541]/40 transition-colors"
+                title="Linguistic Databank &amp; Cultural Handbook">
+                <span>V. D'Doaege ch'Rihan</span>
+                <span class="font-mono text-[10px] text-[#C0A36A]">IN-FRAME</span>
+              </a>
+            </li>
+            <li>
+              <a href="../index.html#trilogy"
+                class="flex items-center justify-between px-3 py-2.5 rounded bg-[#142410]/65 hover:bg-[#142410] text-[#4ADE80] border border-[#4ADE80]/40 transition-colors"
+                title="Measures of Accountability Trilogy Hub">
+                <span>VI. Measures of Accountability</span>
+                <span class="font-mono text-[10px]">IN-FRAME</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="font-mono text-[10px] uppercase tracking-[0.2em] text-[#906824] mb-2">Dedicated Bridge Terminal
+          </div>
+          <ul class="space-y-1.5 font-display text-xs uppercase tracking-wider">
+            <li>
+              <a href="index.html"
+                class="flex items-center justify-between px-3 py-2.5 rounded bg-[#142410]/85 hover:bg-[#906824]/40 text-[#4ADE80] border border-[#4ADE80] transition-colors"
+                title="The Romulan Empire Archives">
+                <span>Qlam Lu Wath Shiar Rihannsu</span>
+                <span class="font-mono text-[10px]">ACTIVE</span>
+              </a>
+            </li>
+            <li>
+              <a href="rihan-ux/index.html"
+                class="flex items-center justify-between px-3 py-2.5 rounded bg-[#142410]/85 hover:bg-[#906824]/40 text-[#C0A36A] hover:text-[#4ADE80] border border-[#C0A36A]/60 transition-colors"
+                title="Interactive Rihan Warbird Bridge UX (7 Historic Consoles)">
+                <span>Rihan Tactical UX</span>
+                <span class="font-mono text-[10px] text-[#4ADE80]">LAUNCH</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="p-4 border-t border-[#5F5541]/50 font-mono text-[11px] text-[#D8D5CA]/60">
+      <div>ACTIVE CONTINUITY:</div>
+      <div data-canon-status-readout class="text-[#C0A36A] mt-0.5">COMBINED CANON</div>
+    </div>
+  </aside>
+
+  <!-- HERO SECTION & PERSISTENT GLOBAL CONTINUITY CONTROL DECK -->
+  <section id="top" data-active-route="archives" class="relative z-10 pt-6 pb-5 sm:pt-8 sm:pb-8">
+    <div class="max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <div id="hero-banner-content" class="mt-2 sm:mt-4">
+        <div
+          class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#142410]/90 border border-[#906824]/70 shadow-[0_0_25px_rgba(20,36,16,0.9)] mb-5">
+          <span class="w-2 h-2 rounded-full bg-[#4ADE80] emerald-beacon"></span>
+          <span id="hero-banner-eyebrow" class="font-mono text-xs tracking-[0.25em] uppercase text-[#C0A36A]">
+            DIRECTORY II — SHAIPOUIN MAKH SHIAR RIHANNSU
+          </span>
+        </div>
+        <h1 id="hero-banner-title"
+          class="font-display text-3xl sm:text-5xl md:text-6xl font-extrabold tracking-[0.1em] uppercase gold-gradient-text drop-shadow-[0_6px_20px_rgba(0,0,0,0.95)] leading-tight">
+          Qlam Lu Wath<br />Shiar Rihannsu
+        </h1>
+        <p id="hero-banner-subtext"
+          class="mt-4 mb-6 max-w-3xl mx-auto text-base sm:text-lg md:text-xl text-[#D8D5CA]/90 font-light leading-relaxed drop-shadow-[0_2px_10px_rgba(0,0,0,0.9)]">
+          TAL SHIAR &amp; Xenosociological Subspace Terminal (<span class="text-[#C0A36A] font-medium">Rihan Zarbalgon</span>). Inspect declassified Shiar Rihan starship schematics, the 17 Exodus Arks roster, Vulcanoid Triad telemetry, Zhal Makh mental disciplines, and the Tal Shiar Lexicon.
+        </p>
+      </div>
+
+      <!-- HERO EMBLEM ARTWORK -->
+      <div id="home-hero-art" class="home-hero-art-wrap" aria-hidden="true">
+        <picture>
+          <source srcset="../assets/images/landing-emblem.png" type="image/png" />
+          <img src="../assets/images/landing-emblem.jpeg" alt="Measures of Accountability Imperial Seal"
+            class="home-hero-art-img" />
+        </picture>
+      </div>
+
+      <div id="shell-hero-controls" class="w-full">
+        <!-- MODULAR SHELL CONTROL BAR -->
+        <div id="shell-control-bar-root"></div>
+        <!-- DIRECTORY / FRAME SECTION DIVIDER -->
+        <div id="shell-directory-divider-root"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WARBIRD TERMINAL MAIN CONSOLE SHELL -->
+  <main id="warbird-terminal-root"
+    class="relative z-10 flex-grow max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 pb-5 sm:pb-8 transition-opacity duration-500">
+    <div class="shiar-card codex-frame-bezel rounded-xl overflow-hidden corner-ornament">
+      <div class="bronze-trim-bar"></div>
+      <div class="p-4 sm:p-6 lg:p-8">
+        <!-- Terminal Status Sub-Header -->
+        <div
+          class="flex flex-wrap items-center justify-between gap-3 pb-5 mb-6 border-b border-[#5F5541]/60 font-mono text-xs">
+          <div class="flex items-center gap-3 text-[#C0A36A]">
+            <span>TAL SHIAR NODE: RIHAN // QLAM LU WATH 01</span>
+            <span class="text-[#5F5541]">|</span>
+            <span data-canon-status-readout class="text-[#4ADE80]">COMBINED CANON</span>
+          </div>
+          <div class="flex flex-wrap items-center gap-3">
+            <button type="button" data-launch-terminal="header"
+              class="px-2.5 py-1 rounded bg-[#142410] text-[#4ADE80] hover:bg-[#906824] hover:text-[#0B0D0A] border border-[#4ADE80]/70 font-bold transition-all"
+              title="Engage Bird of Prey Warp to open the IRW ch'Ratar [01 55] Tal Shiar UX">[HNAH'N TERMINAL]</button>
+            <a href="rihan-ux/index.html" class="text-[#C0A36A] hover:text-[#4ADE80] font-bold"
+              title="Open Interactive Rihan Warbird Tactical Consoles">[SHIAR BRIDGE UX]</a>
+            <a href="../index.html#compendium" class="text-[#D8D5CA]/75 hover:text-[#C0A36A]">[SWAET'DHENN]</a>
+            <a href="../index.html#timeline" class="text-[#D8D5CA]/75 hover:text-[#C0A36A]">[SIEN'MHEISET]</a>
+            <a href="../index.html#people" class="text-[#D8D5CA]/75 hover:text-[#C0A36A]">[RHADAI]</a>
+            <a href="../index.html#lexicon" class="text-[#D8D5CA]/75 hover:text-[#C0A36A]">[RHIRHAL'DHENN]</a>
+          </div>
+        </div>
+
+        <!-- Terminal Grid: Left Command Bay Selector (3 Cols) + Right Interactive Viewport (9 Cols) -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+          <!-- Left Column: Warbird Subspace Terminal Bay Selector -->
+          <aside class="lg:col-span-3 space-y-2" aria-label="Warbird Terminal Bays">
+            <div class="font-mono text-[11px] uppercase tracking-[0.2em] text-[#906824] mb-2">
+              TAL SHIAR ARCHIVE BAYS (ZARBALGON)
+            </div>
+            <button type="button" data-terminal-bay="overview">
+              <span>01. Qlam Wath // Triad Matrix</span>
+              <span>&gt;</span>
+            </button>
+            <button type="button" data-terminal-bay="galae">
+              <span>02. Shiar Rihan Fleet Registry</span>
+              <span>&gt;</span>
+            </button>
+            <button type="button" data-terminal-bay="xenosociology">
+              <span>03. 9 Cultural Dimensions</span>
+              <span>&gt;</span>
+            </button>
+            <button type="button" data-terminal-bay="exodus">
+              <span>04. 17 Exodus Arks (Sundering)</span>
+              <span>&gt;</span>
+            </button>
+            <button type="button" data-terminal-bay="orders">
+              <span>05. Zhal Makh, Zhat Vash &amp; Qowat Milat</span>
+              <span>&gt;</span>
+            </button>
+            <button type="button" data-terminal-bay="lexicon">
+              <span>06. Rihan Zarbalgon &amp; Ranks</span>
+              <span>&gt;</span>
+            </button>
+
+            <!-- Sanitized Animated Valdore Sidebar UX + Terminal Launch Button -->
+            <div id="valdore-terminal-widget" class="valdore-terminal-widget mt-4 p-3 space-y-2.5"
+              data-standalone-href="index2.html">
+              <div class="flex items-center justify-between gap-2 font-mono text-[10px] tracking-wider uppercase">
+                <span class="flex items-center gap-1.5 text-[#4ADE80]">
+                  <span class="w-2 h-2 rounded-full bg-[#4ADE80] emerald-beacon flex-shrink-0"></span>
+                  <span>TAL SHIAR RELAY</span>
+                </span>
+                <span class="text-[#C0A36A]/80 flex-shrink-0">IRW CH'RATAR</span>
+              </div>
+
+              <div id="valdore-stage" class="valdore-stage">
+                <svg id="valdore-anim-svg" class="valdore-layer valdore-anim-svg" viewBox="0 0 1034 1080"
+                  data-va="0" data-vb="0" data-vc="0" data-vd="0" aria-hidden="true">
+                  <circle class="v-pip-0" cx="426" cy="73.5" r="7" />
+                  <g class="v-slot-1">
+                    <rect x="455.5" y="59.5" width="30" height="78" fill="#0B0E0A" stroke="#B69554" stroke-width="5" />
+                    <circle cx="470.5" cy="73.5" r="6.5" fill="#D2BE8E" />
+                  </g>
+                  <g class="v-slots-23">
+                    <rect x="500.5" y="59.5" width="30" height="78" fill="#0B0E0A" stroke="#B69554" stroke-width="5" />
+                    <circle cx="515.5" cy="73.5" r="6.5" fill="#D2BE8E" />
+                    <rect x="544.5" y="59.5" width="30" height="78" fill="#0B0E0A" stroke="#B69554" stroke-width="5" />
+                    <circle cx="559.5" cy="73.5" r="6.5" fill="#D2BE8E" />
+                  </g>
+                  <rect class="v-pill-left" x="385" y="292" width="53" height="17" rx="3" />
+                  <rect class="v-pill-right" x="598" y="292" width="52" height="17" rx="3" />
+                  <rect class="v-pill-outer" x="304" y="347" width="55" height="14" rx="3" />
+                  <polygon class="v-key-10" points="95,637 194,637 257,729 158,729" />
+                  <polygon class="v-key-11" points="720,637 819,637 755,729 656,729" />
+                  <polygon class="v-key-12" points="282,739 380,739 444,832 346,832" />
+                  <polygon class="v-key-13" points="18,842 117,842 181,934 82,934" />
+                  <polygon class="v-key-14" points="358,842 456,842 498,902 498,934 422,934" />
+                  <polygon class="v-key-15" points="677,842 777,842 712,934 613,934" />
+                  <polygon class="v-bot-16" points="79,992 122,992 95,1070 52,1070" />
+                  <polygon class="v-bot-17" points="131,992 174,992 146,1070 103,1070" />
+                  <polygon class="v-bot-18" points="343,992 386,992 359,1070 315,1070" />
+                  <polygon class="v-bot-19" points="445,992 488,992 461,1070 418,1070" />
+                  <polygon class="v-bot-20" points="634,992 677,992 704,1070 662,1070" />
+                  <polygon class="v-bot-21" points="685,992 728,992 755,1070 712,1070" />
+                  <polygon class="v-bot-22" points="922,992 965,992 992,1070 949,1070" />
+                </svg>
+                <img src="../assets/images/valdore-terminal-backdrop.png"
+                  alt="Shiar Valdore Subspace Interface Frame"
+                  class="valdore-layer valdore-backdrop-img" />
+                <div class="valdore-warp-fx" aria-hidden="true">
+                  <div class="valdore-warp-flash"></div>
+                  <div class="valdore-warp-ring"></div>
+                  <div class="valdore-warp-beam valdore-warp-beam-left"></div>
+                  <div class="valdore-warp-beam valdore-warp-beam-right"></div>
+                </div>
+                <div class="valdore-ship-layer" aria-hidden="true">
+                  <img src="../assets/images/valdore-bird-of-prey.png"
+                    alt="Valdore-type Romulan Bird of Prey"
+                    class="valdore-ship-img" />
+                </div>
+                <button type="button" data-launch-terminal="bird" class="valdore-ship-trigger"
+                  aria-label="Warp Valdore Bird of Prey to open Terminal UX"
+                  title="Click Bird of Prey to engage warp and open Terminal UX"></button>
+              </div>
+
+              <button type="button" data-launch-terminal="button"
+                class="valdore-launch-btn w-full py-2.5 px-4 rounded-lg font-display text-xs uppercase tracking-[0.2em] font-bold transition-all flex items-center justify-center gap-2">
+                <span>Hnah'n Terminal</span>
+              </button>
+              <div class="font-mono text-[10px] text-center text-[#D8D5CA]/60">
+                Sem n'hak kon — Engage Valdore relay to launch IRW ch'Ratar [01 55] UX
+              </div>
+            </div>
+
+            <!-- Singularity Telemetry Readout Box -->
+            <div class="mt-6 p-4 rounded-xl bg-[#0B0D0A]/90 border border-[#5F5541]/60 space-y-2 font-mono text-[11px]">
+              <div class="text-[#C0A36A] uppercase tracking-wider">QLAM WATH // SINGULARITY TELEMETRY</div>
+              <div class="flex justify-between text-[#D8D5CA]/75">
+                <span>QUANTUM CONTAINMENT:</span>
+                <span class="text-[#4ADE80]">LOCKED</span>
+              </div>
+              <div class="flex justify-between text-[#D8D5CA]/75">
+                <span>PHASED CLOAK HARMONICS:</span>
+                <span class="text-[#C0A36A]">STANDBY</span>
+              </div>
+              <div class="flex justify-between text-[#D8D5CA]/75">
+                <span>SHAIPOUIN ZARBALGON VAULT:</span>
+                <span class="text-[#4ADE80]">ONLINE</span>
+              </div>
+            </div>
+          </aside>
+
+          <!-- Right Column: Active Terminal Bay Viewport -->
+          <section class="lg:col-span-9 min-h-[540px] bg-[#0B0D0A]/75 rounded-xl p-5 sm:p-7 border border-[#906824]/50">
+            <!-- BAY 01: COMMAND OVERVIEW & VULCANOID TRIAD MATRIX -->
+            <div data-bay-panel="overview" class="space-y-6">
+              <div class="border-b border-[#5F5541]/60 pb-4">
+                <div class="font-mono text-xs text-[#4ADE80] uppercase tracking-widest">BAY 01 // TAL SHIAR EXECUTIVE TRAJECTORY
+                  &amp; VULCANOID TRIAD</div>
+                <h2
+                  class="font-display text-2xl sm:text-3xl font-bold gold-gradient-text uppercase tracking-wider mt-1">
+                  Qlam Wath Shiar Rihannsu — Civilizational Trajectory
+                </h2>
+                <p class="text-xs sm:text-sm text-[#D8D5CA]/85 mt-2 leading-relaxed">
+                  <em>Sem n'hak kon</em> ("Now is the only moment"). From Pre-Sundering Old Vulcan warrior-philosopher city-states and the 17 Exodus arks to double-hulled <em>D'deridex</em> cruisers, post-2387 diaspora networks, and the <em>Measures of Accountability</em> reckoning.
+                </p>
+              </div>
+              <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+                <div class="lg:col-span-7 h-80 bg-[#0B0D0A]/90 rounded-xl p-4 border border-[#5F5541]/50">
+                  <canvas id="triad-radar-chart"></canvas>
+                </div>
+                <div class="lg:col-span-5 space-y-3">
+                  <div class="p-4 rounded-lg bg-[#142410]/55 border border-[#C0A36A]/50">
+                    <div class="font-display text-xs uppercase tracking-wider text-[#C0A36A]">Pre-Sundering Genetic
+                      Continuity</div>
+                    <p class="text-xs text-[#D8D5CA]/85 mt-1">
+                      Romulan physiology retains the unblunted emotional intensity and survival reflexes of
+                      Pre-Awakening Vulcan, channeled through <em>Zhal Makh</em> and <em>Shaipouin</em> architectural discipline rather than
+                      Surakian suppression.
+                    </p>
+                  </div>
+                  <div class="p-4 rounded-lg bg-[#0B0D0A]/90 border border-[#5F5541]/60">
+                    <div class="font-display text-xs uppercase tracking-wider text-[#C0A36A]">Tal Shiar &amp; Picard-Era
+                      Dialect Matrix</div>
+                    <p class="text-xs text-[#D8D5CA]/80 mt-1">
+                      All six Warbird Terminal bays prioritize the Tal Shiar / Picard-era dialect (Trent Pehrson's <em>Picard</em>/<em>Discovery</em>/<em>Lower Decks</em> corpus), cross-referenced against the main codex's Diane Duane &amp; CSDR archives.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- BAY 02: SHIAR RIHAN STARSHIP REGISTRY -->
+            <div data-bay-panel="galae" class="hidden space-y-6">
+              <div class="border-b border-[#5F5541]/60 pb-3">
+                <div class="font-mono text-xs text-[#4ADE80] uppercase tracking-widest">BAY 02 // TAL SHIAR &amp; FREE STATE FLEET
+                  DATABASE</div>
+                <h2 class="font-display text-2xl font-bold gold-gradient-text uppercase tracking-wider mt-1">
+                  Warbirds, Birds-of-Prey &amp; Tal Shiar Vessels
+                </h2>
+              </div>
+              <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+                <div id="terminal-vessel-list" class="lg:col-span-5 space-y-2 max-h-[780px] overflow-y-auto pr-1"></div>
+                <div id="terminal-vessel-detail"
+                  class="lg:col-span-7 p-5 rounded-xl bg-[#0B0D0A]/90 border border-[#C0A36A]/60"></div>
+              </div>
+            </div>
+
+            <!-- BAY 03: NINE XENOSOCIOLOGICAL CULTURAL DIMENSIONS -->
+            <div data-bay-panel="xenosociology" class="hidden space-y-6">
+              <div class="border-b border-[#5F5541]/60 pb-3">
+                <div class="font-mono text-xs text-[#4ADE80] uppercase tracking-widest">BAY 03 // XENOSOCIOLOGICAL
+                  MATRIX</div>
+                <h2 class="font-display text-2xl font-bold gold-gradient-text uppercase tracking-wider mt-1">
+                  Nine Core Cultural Dimensions of Rihan
+                </h2>
+              </div>
+              <div id="terminal-pillar-tabs" class="grid grid-cols-1 sm:grid-cols-3 gap-2"></div>
+              <div id="terminal-pillar-body" class="p-5 rounded-xl bg-[#0B0D0A]/90 border border-[#C0A36A]/60"></div>
+            </div>
+
+            <!-- BAY 04: 17 EXODUS FLOTILLA ROSTER -->
+            <div data-bay-panel="exodus" class="hidden space-y-6">
+              <div class="border-b border-[#5F5541]/60 pb-3">
+                <div class="font-mono text-xs text-[#4ADE80] uppercase tracking-widest">BAY 04 // ZARBALGON — SUNDERING ARCHIVE
+                </div>
+                <h2 class="font-display text-2xl font-bold gold-gradient-text uppercase tracking-wider mt-1">
+                  The 17 Exodus Arks of the Sundering Flotilla
+                </h2>
+                <p class="text-xs text-[#D8D5CA]/80 mt-1">
+                  Only 5 of the 17 generation arks completed the relativistic transit from Old Vulcan to 128 Trianguli
+                  (Rihan &amp; Havran).
+                </p>
+              </div>
+              <div id="terminal-exodus-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5"></div>
+            </div>
+
+            <!-- BAY 05: CLANDESTINE ORDERS, SHAIPOUIN & ZHAL MAKH -->
+            <div data-bay-panel="orders" class="hidden space-y-6">
+              <div class="border-b border-[#5F5541]/60 pb-3">
+                <div class="font-mono text-xs text-[#4ADE80] uppercase tracking-widest">BAY 05 // MENTAL DISCIPLINE, TAL SHIAR
+                  &amp; CLANDESTINE ORDERS</div>
+                <h2 class="font-display text-2xl font-bold gold-gradient-text uppercase tracking-wider mt-1">
+                  Zhal Makh, Shaipouin, Zhat Vash &amp; Qowat Milat
+                </h2>
+              </div>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div class="p-4 rounded-xl bg-[#0B0D0A]/90 border border-[#906824]/60 space-y-2">
+                  <h3 class="font-display text-base font-bold text-[#C0A36A] uppercase">Shaipouin Architectural Dualism
+                  </h3>
+                  <p class="text-xs sm:text-sm text-[#D8D5CA]/85 leading-relaxed">
+                    Romulan dwellings feature two thresholds: the ornate false front door (<em>shaipouin</em> / <em>shaiqouin</em>) for public misdirection, and the concealed rear entrance reserved for trusted kin and sworn allies — mirroring the <em>tan zhekran</em> puzzle box.
+                  </p>
+                </div>
+                <div class="p-4 rounded-xl bg-[#0B0D0A]/90 border border-[#906824]/60 space-y-2">
+                  <h3 class="font-display text-base font-bold text-[#C0A36A] uppercase">Qowat Milat vs. Tal Shiar &amp; Zhat Vash</h3>
+                  <p class="text-xs sm:text-sm text-[#D8D5CA]/85 leading-relaxed">
+                    Where the <em>Tal Shiar</em> and the matriarchal anti-synthetic cabal <em>Zhat Vash</em> ("the dead," guarding against <em>Ganmadan</em> and <em>Seb-Cheneb</em>) weaponize compartmented secrecy, the warrior nuns of the <em>Qowat Milat</em> walk the Way of Absolute Candor, binding their single-edged <em>tan qalanq</em> blades as <em>qalankhkai</em> to lost causes.
+                  </p>
+                </div>
+              </div>
+              <div>
+                <h3 class="font-mono text-xs uppercase tracking-widest text-[#C0A36A] mb-3">
+                  THE FIVE MEDITATIONAL CHAMBERS OF ZHAL MAKH (PICARD CORPUS):
+                </h3>
+                <div id="terminal-zhal-steps" class="grid grid-cols-1 md:grid-cols-2 gap-3"></div>
+              </div>
+            </div>
+
+            <!-- BAY 06: RIHAN ZARBALGON LEXICON & IMPERIAL RANK HIERARCHY -->
+            <div data-bay-panel="lexicon" class="hidden">
+              <div
+                class="border-b border-[#5F5541]/60 pb-4 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+                <div>
+                  <div class="font-mono text-xs text-[#4ADE80] uppercase tracking-widest">
+                    BAY 06 // RIHAN ZARBALGON — XENOLINGUISTICS &amp; HIERARCHY
+                  </div>
+                  <h2
+                    class="font-display text-xl sm:text-2xl font-bold uppercase tracking-wider mt-1 flex flex-wrap items-center gap-3">
+                    <span class="gold-gradient-text">Tal Shiar Lexicon &amp; Fleet / Intelligence Ranks</span>
+                    <span id="terminal-lexicon-total-badge"
+                      class="terminal-lexicon-badge px-2.5 py-0.5 rounded bg-[#142410] border border-[#C0A36A]/60 font-mono text-xs text-[#C0A36A]">
+                      4,180+ Master Terms
+                    </span>
+                  </h2>
+                  <p class="text-xs text-[#D8D5CA]/75 mt-1 font-sans">
+                    Tal Shiar linguistic terminal prioritizing Picard-era Screen Alpha Canon (Trent Pehrson's <em>Picard</em> &amp; <em>Discovery</em> corpus), bridged to the main website's Diane Duane &amp; CSDR Rihannsu databanks.
+                  </p>
+                </div>
+                <div class="flex flex-col sm:flex-row sm:items-center gap-2.5 flex-shrink-0">
+                  <a href="../index.html#lexicon"
+                    class="terminal-rosetta-btn inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-lg bg-[#142410] border border-[#C0A36A] text-[#C0A36A] font-mono text-xs hover:bg-[#906824] hover:text-[#0B0D0A] transition-all"
+                    title="Open complete interactive D'Doaege ch'Rihan (Duane/CSDR) Handbook">
+                    Full D'Doaege ch'Rihan Handbook
+                  </a>
+                </div>
+              </div>
+
+              <!-- LEXICON CONTROLS TOOLBAR -->
+              <div class="shiar-card rounded-xl p-4 sm:p-5 border border-[#5F5541]/70 mb-4 bg-[#0B0D0A]/90 space-y-3">
+                <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+                  <div class="flex flex-wrap items-center gap-2">
+                    <span class="font-mono text-xs uppercase text-[#C0A36A] tracking-wider mr-1">SORT MODE:</span>
+                    <button
+                      type="button"
+                      id="terminal-lex-sort-alpha"
+                      class="terminal-lex-sort-btn px-3 py-1.5 rounded text-xs font-mono uppercase tracking-wider transition-all bg-[#142410] text-[#C0A36A] border border-[#C0A36A] shadow"
+                    >
+                      ALPHABETICAL (A-Z)
+                    </button>
+                    <button
+                      type="button"
+                      id="terminal-lex-sort-category"
+                      class="terminal-lex-sort-btn px-3 py-1.5 rounded text-xs font-mono uppercase tracking-wider transition-all bg-[#0B0D0A] text-[#D8D5CA]/70 hover:text-[#D8D5CA] border border-[#5F5541]/60"
+                    >
+                      BY CATEGORY
+                    </button>
+                  </div>
+
+                  <div class="flex flex-col sm:flex-row sm:items-center gap-3">
+                    <input
+                      id="terminal-lexicon-search"
+                      type="text"
+                      aria-label="Filter words or definitions"
+                      placeholder="Query Tal Shiar (Picard), Duane, or CSDR lexemes..."
+                      class="terminal-lexicon-search px-3.5 py-1.5 rounded-lg bg-[#0B0D0A] border border-[#906824] text-xs text-[#D8D5CA] placeholder-[#D8D5CA]/40 focus:outline-none focus:border-[#C0A36A] w-full sm:w-64"
+                    />
+                    <div
+                      id="terminal-lexicon-count"
+                      class="px-3 py-1.5 rounded-lg border border-[#906824]/60 bg-[#142410]/50 font-mono text-xs text-[#4ADE80] whitespace-nowrap text-center"
+                    >
+                      4164 of 4164 terms
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Sub-Filter Pills (A-Z Letters or Categories) -->
+                <div id="terminal-lex-filter-pills" class="flex flex-wrap items-center gap-1.5 pt-2 border-t border-[#5F5541]/40">
+                  <!-- Generated dynamically with counts -->
+                </div>
+              </div>
+
+              <!-- Canon Tier Filter Bar (Cleaned of duplicate broken fragment) -->
+              <div
+                class="flex flex-wrap items-center justify-between gap-3 p-3 rounded-lg bg-[#0B0D0A]/85 border border-[#5F5541]/50 mb-4">
+                <div class="flex flex-wrap items-center gap-1.5" id="terminal-tier-filters">
+                  <span class="font-mono text-[11px] uppercase tracking-wider text-[#906824] mr-1">DIALECT / CANON TIER:</span>
+                  <button type="button" data-terminal-tier="all"
+                    class="px-2.5 py-1 rounded text-xs font-mono uppercase bg-[#142410] text-[#C0A36A] border border-[#C0A36A]">
+                    All Dialects
+                  </button>
+                  <button type="button" data-terminal-tier="Alpha Screen"
+                    class="px-2.5 py-1 rounded text-xs font-mono uppercase bg-[#0B0D0A] text-[#D8D5CA]/80 hover:text-[#C0A36A] border border-[#5F5541]/60">
+                    Tal Shiar / Picard (Alpha)
+                  </button>
+                  <button type="button" data-terminal-tier="Beta Duane"
+                    class="px-2.5 py-1 rounded text-xs font-mono uppercase bg-[#0B0D0A] text-[#D8D5CA]/80 hover:text-[#C0A36A] border border-[#5F5541]/60">
+                    Duane (Rihannsu)
+                  </button>
+                  <button type="button" data-terminal-tier="Beta Litverse"
+                    class="px-2.5 py-1 rounded text-xs font-mono uppercase bg-[#0B0D0A] text-[#D8D5CA]/80 hover:text-[#C0A36A] border border-[#5F5541]/60">
+                    Beta Litverse
+                  </button>
+                  <button type="button" data-terminal-tier="IRLI / Fan"
+                    class="px-2.5 py-1 rounded text-xs font-mono uppercase bg-[#0B0D0A] text-[#D8D5CA]/80 hover:text-[#C0A36A] border border-[#5F5541]/60">
+                    IRLI / CSDR
+                  </button>
+                </div>
+              </div>
+
+              <div class="terminal-bay-lexicon-scroll space-y-6">
+                <div>
+                  <h3
+                    class="font-mono text-xs uppercase tracking-widest text-[#C0A36A] mb-2.5 flex items-center justify-between">
+                    <span>RIHAN ZARBALGON LEXICON ENTRIES:</span>
+                    <span class="text-[#D8D5CA]/60 text-[10px] font-sans">Showing filtered results</span>
+                  </h3>
+                  <div id="terminal-lexicon-list" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3"></div>
+                </div>
+
+                <div class="pt-6 border-t border-[#5F5541]/50 space-y-4">
+                  <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                    <div>
+                      <h3 class="font-mono text-xs uppercase tracking-widest text-[#C0A36A]">
+                        IMPERIAL COMMAND &amp; RANK HIERARCHY:
+                      </h3>
+                      <p class="text-xs text-[#D8D5CA]/70 mt-0.5 font-sans">
+                        Command ladders across the Star Navy, Tal Shiar, and the Imperial Senate.
+                      </p>
+                    </div>
+                    <div class="flex flex-wrap items-center gap-1.5" id="terminal-rank-filters">
+                      <button type="button" data-terminal-rank-cat="all"
+                        class="px-2.5 py-1 rounded text-xs font-mono uppercase bg-[#142410] text-[#C0A36A] border border-[#C0A36A]">
+                        All Ranks
+                      </button>
+                      <button type="button" data-terminal-rank-cat="galae"
+                        class="px-2.5 py-1 rounded text-xs font-mono uppercase bg-[#0B0D0A] text-[#D8D5CA]/80 hover:text-[#C0A36A] border border-[#5F5541]/60">
+                        Fleet Command
+                      </button>
+                      <button type="button" data-terminal-rank-cat="talshiar"
+                        class="px-2.5 py-1 rounded text-xs font-mono uppercase bg-[#0B0D0A] text-[#D8D5CA]/80 hover:text-[#C0A36A] border border-[#5F5541]/60">
+                        Tal Shiar
+                      </button>
+                      <button type="button" data-terminal-rank-cat="senate"
+                        class="px-2.5 py-1 rounded text-xs font-mono uppercase bg-[#0B0D0A] text-[#D8D5CA]/80 hover:text-[#C0A36A] border border-[#5F5541]/60">
+                        Senate
+                      </button>
+                    </div>
+                  </div>
+                  <div id="terminal-rank-list" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3"></div>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- FOOTER (PERSISTENT IN SHARED SHELL FRAME) -->
+  <footer class="relative z-10 bg-[#0B0D0A]/95 border-t border-[#906824]/70 pt-4 pb-5 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-7xl mx-auto codex-footer-top">
+      <div class="codex-footer-brand">
+        <span class="w-2.5 h-2.5 rotate-45 bg-[#906824] inline-block flex-shrink-0"></span>
+        <span class="font-display tracking-[0.15em] uppercase text-[#C0A36A]">
+          Measures of Accountability<br />A Star Trek Trilogy<br />Codex Database
+        </span>
+      </div>
+      <div class="codex-footer-copyright">
+        &copy; Tidus Phoenix<br />// All Rights Reserved 2026
+      </div>
+      <div class="codex-footer-links">
+        <div class="codex-footer-submenu-wrap">
+          <a href="https://www.withem.co/" target="_blank" rel="noopener noreferrer" aria-haspopup="true"
+            class="hover:text-[#C0A36A] transition-colors">HOME</a>
+          <div class="codex-footer-submenu" role="menu" aria-label="Home Navigation">
+            <div class="codex-footer-submenu-card">
+              <a href="https://www.withem.co/" target="_blank" rel="noopener noreferrer" role="menuitem"
+                class="codex-footer-submenu-link">Home</a>
+              <a href="https://www.withem.co/home/privacy" target="_blank" rel="noopener noreferrer" role="menuitem"
+                class="codex-footer-submenu-link">Privacy Policy</a>
+              <a href="https://www.withem.co/home/tos" target="_blank" rel="noopener noreferrer" role="menuitem"
+                class="codex-footer-submenu-link">Terms Of Service</a>
+              <a href="https://www.withem.co/home/about" target="_blank" rel="noopener noreferrer" role="menuitem"
+                class="codex-footer-submenu-link">About</a>
+            </div>
+          </div>
+        </div>
+        <a href="../index.html#top" class="hover:text-[#C0A36A] transition-colors">LORE</a>
+      </div>
+    </div>
+    <div class="max-w-7xl mx-auto mt-4 font-mono tracking-wider text-[#5F5541] text-[11px]">
+      This non-commercial fan project is not affiliated with or endorsed by Paramount Skydance Corporation or CBS Studios Inc. Star Trek and related marks belong to their respective IP holders.<br />Original atmospheric artwork and Ra'tar-inspired site marks are for non-commercial illustrative purposes only.
+    </div>
+  </footer>
+
+  <!-- GLOBAL SEARCH MODAL ('/' KEY) -->
+  <div id="search-modal"
+    class="fixed inset-0 z-50 hidden items-start justify-center pt-20 px-4 bg-[#0B0D0A]/85 backdrop-blur-md">
+    <div class="shiar-card w-full max-w-2xl rounded-xl overflow-hidden border border-[#C0A36A]">
+      <div class="bronze-trim-bar"></div>
+      <div class="p-5 sm:p-6">
+        <div class="flex items-center justify-between pb-3 border-b border-[#5F5541]/60">
+          <span class="font-display text-sm tracking-[0.18em] uppercase text-[#C0A36A]">
+            Query Rihan Zarbalgon // Qlam Lu Wath
+          </span>
+          <button id="close-search-btn" type="button"
+            class="text-[#D8D5CA]/70 hover:text-[#C0A36A] font-mono text-xs px-2 py-1 rounded border border-[#5F5541]">
+            ESC
+          </button>
+        </div>
+        <div class="mt-4">
+          <input id="search-input" type="text" aria-label="Search Rihan Zarbalgon Database"
+            title="Search Rihan Zarbalgon Database"
+            placeholder="Search Pre-Sundering, Compendium, Shiar Archives, Timeline, or People..."
+            class="w-full px-4 py-3 rounded-lg bg-[#0B0D0A] border border-[#906824] text-[#D8D5CA] placeholder-[#D8D5CA]/40 focus:outline-none focus:border-[#C0A36A] font-sans text-sm" />
+        </div>
+        <div id="search-results" class="mt-4 space-y-2 max-h-80 overflow-y-auto pr-1"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="../scripts/lore-data.js"></script>
+  <script src="../scripts/rihannsu-lexicon-data.js"></script>
+  <script src="../scripts/core.js"></script>
+  <script src="../scripts/chratar-model.js"></script>
+  <script src="../scripts/chratar-view.js"></script>
+  <script src="../scripts/chratar-ux.js"></script>
+  <script src="../scripts/archives.js"></script>
+</body>
+
+</html>

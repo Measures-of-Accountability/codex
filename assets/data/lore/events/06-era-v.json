@@ -1,0 +1,26 @@
+[
+  {
+    "id": "tl-era5-supernova-diaspora",
+    "epochId": "era-v",
+    "epochLabel": "V. Supernova & Ni'Var",
+    "year": "2385–2387 CE",
+    "title": "The Mars Attack & The Romulan Supernova",
+    "desc": "Zhat Vash sabotage of the Utopia Planitia rescue armada (2385) cripples evacuation efforts; in 2387, the Romulan star goes supernova despite Ambassador Spock's Jellyfish mission, shattering the old Star Empire into the Diaspora and Romulan Free State.",
+    "canon": "Screen Canon (Star Trek 2009 / Star Trek: Picard)",
+    "continuity": [
+      "alpha"
+    ]
+  },
+  {
+    "id": "tl-era5-nivar",
+    "epochId": "era-v",
+    "epochLabel": "V. Supernova & Ni'Var",
+    "year": "c. 3189 CE",
+    "title": "Reunification Achieved — The World of Ni'Var",
+    "desc": "Centuries after Spock's seed on Romulus, Vulcans and Romulans share their ancestral homeworld renamed Ni'Var, balancing cthia logic, Qowat Milat Absolute Candor, and Rihannsu passion.",
+    "canon": "Screen Canon (DSC: Unification III)",
+    "continuity": [
+      "alpha"
+    ]
+  }
+]

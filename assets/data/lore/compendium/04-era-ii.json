@@ -1,0 +1,673 @@
+[
+  {
+    "id": "era2-guide-10",
+    "section": "era-ii",
+    "sectionLabel": "II. Star Empire",
+    "title": "The Shiar ih’Saeihr",
+    "sourceLabel": "Field guide · slide 10",
+    "continuity": [
+      "alpha",
+      "beta"
+    ],
+    "badges": [
+      "Field guide"
+    ],
+    "summary": "Imperial expansion • Identity and culture • Senate and Tal Shiar • The fleet • The Earth–Romulan War • The long cold frontier",
+    "facts": [
+      {
+        "heading": "ARCHIVE RECORD",
+        "body": "Imperial expansion • Identity and culture • Senate and Tal Shiar • The fleet • The Earth–Romulan War • The long cold frontier",
+        "chips": []
+      },
+      {
+        "heading": "ARCHIVE RECORD",
+        "body": "A CIVILIZATION IS MORE THAN THE STORIES ITS RIVALS TELL ABOUT IT.",
+        "chips": []
+      }
+    ],
+    "notes": "Era II follows the civilization after its ancient split, from settlement and expansion to the 2311 Tomed Incident. Screen canon establishes a formidable Empire and several of its institutions; beta canon supplies more detail about its founding government, social structure, and language."
+  },
+  {
+    "id": "era2-guide-11",
+    "section": "era-ii",
+    "sectionLabel": "II. Star Empire",
+    "title": "From settlement to Star Empire",
+    "sourceLabel": "Field guide · slide 11",
+    "continuity": [
+      "beta"
+    ],
+    "badges": [
+      "Prime screen",
+      "Beta / expanded"
+    ],
+    "summary": "The Rihannsu novels describe competing settlements and city-state traditions on the homeworld. This detailed progression is beta canon, not a screen chronology.",
+    "facts": [
+      {
+        "heading": "EARLY POLITIES",
+        "body": "The Rihannsu novels describe competing settlements and city-state traditions on the homeworld. This detailed progression is beta canon, not a screen chronology.",
+        "chips": []
+      },
+      {
+        "heading": "CONFEDERATION → EMPIRE",
+        "body": "Expanded fiction describes a confederation that eventually becomes the Shiar ih’Saeihr as colonies and subject peoples accumulate.",
+        "chips": []
+      },
+      {
+        "heading": "THE IMPERIAL PROJECT",
+        "body": "The screen-era Empire is a major interstellar state with a Senate, a Praetor, a fleet, strategic intelligence, colonies, and subject populations.",
+        "chips": []
+      },
+      {
+        "heading": "A CAUTION ABOUT DATES",
+        "body": "No on-screen founding date for the Shiar ih’Saeihr is established. Detailed beta timelines differ, so “the Empire was founded in year X” is not a safe canon claim.",
+        "chips": []
+      }
+    ],
+    "notes": "The Shiar ih’Saeihr is a major power by the 22nd century, with territory, military assets, and the ability to operate clandestine schemes across the quadrant. The early route from city-states to confederation and then Empire is developed in beta sources, especially Diane Duane’s Rihannsu books and some roleplaying materials. The screen record does not supply a clean founding chronology or a complete list of early imperial wars. The best way to write this history is as a distinction between (a) what the later Empire demonstrably is and (b) a beta-canon narrative of how it became that. The official series does establish Romulan expansionism and sophisticated manipulation by the 22nd century through Enterprise’s drone-ship plot, but it does not narrate the Empire’s institutional birth. [A1; ENT: “Babel One,” “United,” “The Aenar”; B1]"
+  },
+  {
+    "id": "era2-guide-12",
+    "section": "era-ii",
+    "sectionLabel": "II. Star Empire",
+    "title": "The people: shared Vulcan ancestry, distinct evolution",
+    "sourceLabel": "Field guide · slide 12",
+    "continuity": [
+      "alpha"
+    ],
+    "badges": [
+      "Production research"
+    ],
+    "summary": "Pointed ears, upswept eyebrows, and green copper-based blood are shared visual/biological markers with Vulcans.",
+    "facts": [
+      {
+        "heading": "VULCANOID FEATURES",
+        "body": "Pointed ears, upswept eyebrows, and green copper-based blood are shared visual/biological markers with Vulcans.",
+        "chips": []
+      },
+      {
+        "heading": "FOREHEAD VARIATION",
+        "body": "TNG-era Romulans often have a pronounced V-shaped ridge. Picard shows both ridged “Northerners” and smooth-foreheaded Romulans.",
+        "chips": []
+      },
+      {
+        "heading": "NOT CLONES OF VULCANS",
+        "body": "The official primer stresses that centuries of separation produced biological differences as well as cultural divergence.",
+        "chips": []
+      },
+      {
+        "heading": "PRODUCTION NOTE",
+        "body": "Picard showrunner Michael Chabon explained the ridge difference as regional ancestry: ridges common in northern Romulans, smooth foreheads among southern Romulans. Treat this as creator commentary, not a universal in-universe genetics textbook.",
+        "chips": []
+      }
+    ],
+    "notes": "Romulans and Vulcans are closely related humanoid species. On screen they share pointed ears and the distinctive green blood associated with Vulcan anatomy; TOS originally depicted Romulans with smooth foreheads, while TNG introduced a V-shaped cranial ridge. Star Trek: Picard intentionally shows both looks. In a March 2020 fan Q&A, showrunner Michael Chabon explained the ridge as a regional trait: northern Romulans have the prominent ridge; southern Romulans have smooth foreheads. This is an explanation from the showrunner rather than a line of dialogue, so it is helpful production context. The official StarTrek.com primer adds that the separation is old enough for genetic differences to have accumulated. [A1; A4; PR1]"
+  },
+  {
+    "id": "era2-guide-13",
+    "section": "era-ii",
+    "sectionLabel": "II. Star Empire",
+    "title": "Cultural character: secrecy is a strategy, not a species gene",
+    "sourceLabel": "Field guide · slide 13",
+    "continuity": [
+      "alpha"
+    ],
+    "badges": [
+      "Field guide"
+    ],
+    "summary": "The Empire’s institutions reward discretion and information control. Suspicion of outsiders is visible in both state behavior and the refugee community on Vashti.",
+    "facts": [
+      {
+        "heading": "GUARDEDNESS",
+        "body": "The Empire’s institutions reward discretion and information control. Suspicion of outsiders is visible in both state behavior and the refugee community on Vashti.",
+        "chips": []
+      },
+      {
+        "heading": "STRATEGIC PATIENCE",
+        "body": "“Balance of Terror” depicts a commander who is cunning, thoughtful, war-weary, and acutely aware of the cost of conflict.",
+        "chips": []
+      },
+      {
+        "heading": "POLITICAL PRAGMATISM",
+        "body": "Romulan leaders may pursue expansion, deterrence, subterfuge, or accommodation depending on circumstance—not one unchanging doctrine.",
+        "chips": []
+      },
+      {
+        "heading": "ARCHIVE RECORD",
+        "body": "Do not confuse the Empire’s security culture with the inner life of every Romulan.",
+        "chips": []
+      }
+    ],
+    "notes": "Star Trek has often used the Romulans as a foil for the Federation: secretive, militarized, strategic, and suspicious. But the best screen portrayals resist a flat villain template. In “Balance of Terror,” the Romulan Commander is an accomplished tactician who recognizes Kirk as a worthy counterpart and regrets the war he is helping to reignite. In “The Defector,” Admiral Jarok sacrifices his position and family ties to warn the Federation. In “In the Pale Moonlight,” the Romulan senator Vreenak becomes the unwitting center of a Federation deception that exposes Starfleet’s own moral compromises. In Picard, Vashti’s distrust is intensified by the Federation’s broken promise to aid the evacuation. These portrayals support a culture shaped by strategic caution and long memory, but not an assumption that every Romulan behaves identically. [A5, A9]"
+  },
+  {
+    "id": "era2-guide-14",
+    "section": "era-ii",
+    "sectionLabel": "II. Star Empire",
+    "title": "Honor, reputation, and the famous “Ruling Passion”",
+    "sourceLabel": "Field guide · slide 14",
+    "continuity": [
+      "alpha",
+      "beta"
+    ],
+    "badges": [
+      "Prime screen",
+      "Beta / expanded"
+    ],
+    "summary": "There is no fully defined, universal Romulan honor code on screen. Individual Romulans display fierce duty, pride, reputation, loyalty, and personal conscience—but these are dramatized, not codified as one doctrine.",
+    "facts": [
+      {
+        "heading": "SCREEN CANON",
+        "body": "There is no fully defined, universal Romulan honor code on screen. Individual Romulans display fierce duty, pride, reputation, loyalty, and personal conscience—but these are dramatized, not codified as one doctrine.",
+        "chips": []
+      },
+      {
+        "heading": "BETA CANON: MNHEI’SAHE",
+        "body": "Diane Duane’s novels develop mnhei’sahe, often translated as “the Ruling Passion”: an ethic of honor, face, reciprocal obligation, and relationship. It can demand courtesy, sacrifice, or vengeance depending on the balance of obligations.",
+        "chips": []
+      },
+      {
+        "heading": "HOW TO USE IT",
+        "body": "A powerful interpretive lens for Rihannsu fiction—never a universal screen-canon rule that every Romulan must obey.",
+        "chips": []
+      }
+    ],
+    "notes": "The word mnhei’sahe is one of the most influential pieces of Romulan worldbuilding, but it comes from Diane Duane’s licensed Rihannsu novels, not a canonical screen lexicon. It is often translated as “the Ruling Passion,” but that phrase is only a starting point. In the novels, it governs honor, face, social reciprocity, and obligation; it can produce generosity, restraint, risk, or retribution. The screen stories show behavior that can be read through a similar lens: the Romulan Commander’s personal regard for Kirk, Jarok’s sense of duty, Donatra’s refusal to support a weapon of mass murder, and the reverence for state reputation. But the screen canon never establishes mnhei’sahe as a universal law. Use it as an expanded-fiction framework rather than an official species-wide psychological rule. [B1; A5]"
+  },
+  {
+    "id": "era2-guide-15",
+    "section": "era-ii",
+    "sectionLabel": "II. Star Empire",
+    "title": "Family, class, gender, and the Empire’s subject peoples",
+    "sourceLabel": "Field guide · slide 15",
+    "continuity": [
+      "alpha",
+      "beta"
+    ],
+    "badges": [
+      "Prime screen"
+    ],
+    "summary": "Families matter in screen stories; the Tal Shiar can use relatives as leverage. Beta fiction adds houses, clans, lineage, and formal kinship language.",
+    "facts": [
+      {
+        "heading": "FAMILY & LOYALTY",
+        "body": "Families matter in screen stories; the Tal Shiar can use relatives as leverage. Beta fiction adds houses, clans, lineage, and formal kinship language.",
+        "chips": []
+      },
+      {
+        "heading": "GENDER & AUTHORITY",
+        "body": "Women hold senior command and political roles across TOS, TNG, DS9, Nemesis, and Picard. Late-24th-century uniforms are largely gender-neutral in silhouette.",
+        "chips": []
+      },
+      {
+        "heading": "THE REMAN QUESTION",
+        "body": "Remans are a distinct people forced into mining labor and later used as shock troops. Their exploitation is one of the Empire’s clearest internal injustices.",
+        "chips": []
+      },
+      {
+        "heading": "DO NOT OVERSTATE THE CASTE SYSTEM",
+        "body": "Screen canon shows an imperial hierarchy and systematic Reman oppression, but does not provide a complete legal caste code or universal class ladder for every Romulan citizen.",
+        "chips": []
+      }
+    ],
+    "notes": "Family and loyalty are recurring features of Romulan politics. In “Face of the Enemy,” the Tal Shiar’s terror extends to the families of officers who resist it. Admiral Jarok’s family remains a powerful emotional cost in “The Defector.” Picard gives us a civilian Romulan community on Vashti, with elders, children, and the Qowat Milat. Licensed Rihannsu fiction develops a much richer house/clan system and distinctive naming practices; those details should be marked beta canon. The screen record also repeatedly places women in authority: the unnamed Commander in TOS “The Enterprise Incident,” Taris, Sela, Toreth, Donatra, Tal Shiar operatives, and leaders in Picard. A StarTrek.com fashion article reads the TNG-era uniform design as gender-neutral and visually empowering, but that is an interpretation of costume design, not a formal constitutional guarantee of gender equality. Reman oppression is not a speculative detail: Nemesis and the official StarTrek.com primer establish exploitation in the mines. [A4; A6; PR2; B1]"
+  },
+  {
+    "id": "era2-guide-16",
+    "section": "era-ii",
+    "sectionLabel": "II. Star Empire",
+    "title": "Language: one screen phrase, several expanded traditions",
+    "sourceLabel": "Field guide · slide 16",
+    "continuity": [
+      "alpha",
+      "beta"
+    ],
+    "badges": [
+      "Prime screen",
+      "Beta / expanded"
+    ],
+    "summary": "Jolan tru — a formal Romulan greeting translated by StarTrek.com as “May your day be filled with peace.” Heard in TNG “Unification” and Picard.",
+    "facts": [
+      {
+        "heading": "ON-SCREEN FIXED POINT",
+        "body": "Jolan tru — a formal Romulan greeting translated by StarTrek.com as “May your day be filled with peace.” Heard in TNG “Unification” and Picard.",
+        "chips": []
+      },
+      {
+        "heading": "DUANE’S RIHANNSU",
+        "body": "The Rihannsu novels invent a substantial Romulan language tradition: Rihannsu for the people, Rihan for the language, and terms such as mnhei’sahe. Licensed beta canon.",
+        "chips": []
+      },
+      {
+        "heading": "OTHER MATERIALS",
+        "body": "Rom’lesta appears in an older FASA roleplaying sourcebook; fan communities further expanded Rihan. Neither is a complete official screen-canon language.",
+        "chips": []
+      },
+      {
+        "heading": "LANGUAGE REALITY CHECK",
+        "body": "Romulan has no franchise-standard, officially published grammar comparable to Klingon. Treat every phrase by provenance: screen, novel, RPG, or fan expansion.",
+        "chips": []
+      }
+    ],
+    "notes": "Romulan language is a good example of why source labels matter. The phrase “Jolan tru” is heard on screen and is therefore a secure anchor; StarTrek.com’s alien-greetings guide translates it as “May your day be filled with peace.” The Rihannsu language developed by Diane Duane is a substantial licensed-fiction invention and later fan expansions have turned it into an even larger constructed language. The self-designation Rihannsu, the language name Rihan, and terms such as mnhei’sahe belong to that tradition. The older FASA roleplaying sourcebook used Rom’lesta as its rendering of Romulan, but that is a separate gaming continuity, not the same as Duane’s Rihan. The franchise has not released a single canonical Romulan grammar or lexicon. It is therefore safest to keep vocabulary tagged by source. [A11; PR3; B1]"
+  },
+  {
+    "id": "era2-guide-17",
+    "section": "era-ii",
+    "sectionLabel": "II. Star Empire",
+    "title": "Writing, heraldry, and the bird-of-prey motif",
+    "sourceLabel": "Field guide · slide 17",
+    "continuity": [
+      "alpha"
+    ],
+    "badges": [
+      "Prime screen",
+      "Beta / expanded",
+      "Production research"
+    ],
+    "summary": "SCHEMATIC MOTIF",
+    "facts": [
+      {
+        "heading": "ARCHIVE RECORD",
+        "body": "SCHEMATIC MOTIF",
+        "chips": []
+      },
+      {
+        "heading": "SCREEN SYMBOLS",
+        "body": "A predatory bird emblem becomes the familiar imperial mark; the paired globes are commonly interpreted as Romulus and Remus. Versions and colors vary across productions.",
+        "chips": []
+      },
+      {
+        "heading": "SCRIPT",
+        "body": "Romulan writing appears as angular glyphs on screen, but the franchise has not standardized a readable, official alphabet. Kzhad, created by designer Monte Thrasher around 1988, is a production-era visual alphabet—not a complete canonical language system.",
+        "chips": []
+      },
+      {
+        "heading": "RAPTOR SYMBOLISM",
+        "body": "Bird-of-prey imagery recurs in starship names and imperial insignia. Expanded fiction makes “the Raptor’s Wing” central to the founding myth; do not assume every part of that mythology is on-screen canon.",
+        "chips": []
+      }
+    ],
+    "notes": "The familiar TNG-era Romulan insignia is a stylized predatory bird associated with two globes, commonly interpreted as Romulus and Remus. The emblem’s design and colors changed across productions. Ex Astris Scientia documents the variations and notes that the TNG-style bird was designed by Monte Thrasher. The Romulan writing seen in TNG, DS9, and later productions is visually angular, but it has not been turned into a franchise-sanctioned, fully readable writing system. Omniglot explains that the “Kzhad” alphabet was created by Monte Thrasher around 1988 and that he also designed the imperial insignia; treat it as a production-era auxiliary script, not a complete standardized language or grammar. The visual on this slide is deliberately a schematic motif, not a replica of any official emblem. [PR3, PR4]"
+  },
+  {
+    "id": "era2-guide-18",
+    "section": "era-ii",
+    "sectionLabel": "II. Star Empire",
+    "title": "Faith, ritual, and philosophy: where the record goes quiet",
+    "sourceLabel": "Field guide · slide 18",
+    "continuity": [
+      "alpha",
+      "beta"
+    ],
+    "badges": [
+      "Prime screen"
+    ],
+    "summary": "The shows do not establish one universal Romulan religion, pantheon, or afterlife system. Avoid filling the silence with sourcebook inventions.",
+    "facts": [
+      {
+        "heading": "SCREEN CANON IS SPARSE",
+        "body": "The shows do not establish one universal Romulan religion, pantheon, or afterlife system. Avoid filling the silence with sourcebook inventions.",
+        "chips": []
+      },
+      {
+        "heading": "THE LOGIC TABOO",
+        "body": "Romulans who embrace Vulcan-style logic and reunification can be treated as dissidents or enemies of the state. The political meaning of Surak differs sharply between the cultures.",
+        "chips": []
+      },
+      {
+        "heading": "PICARD’S ADDITIONS",
+        "body": "The Qowat Milat’s absolute candor, sword discipline, and zhal makh meditation add visible ritual and philosophical diversity to Romulan society.",
+        "chips": []
+      },
+      {
+        "heading": "ARCHIVE RECORD",
+        "body": "There is no single “Romulan faith” established by the screen record.",
+        "chips": []
+      }
+    ],
+    "notes": "This is an area where a comprehensive guide should be honest about what is not known. The screen canon does not give the Romulans a single, clearly defined official religion, pantheon, or universal theology. Some licensed roleplaying and novel sources introduce specific gods, element worship, ancestor practices, and afterlife geography, but these are not safe to generalize. The most important canonical tension is philosophical: the Romulan break from Vulcan history is associated with rejection of the Surakian turn to logic, while the later unification movement embraces it. Picard adds the Qowat Milat, a female order of warrior nuns defined by absolute candor, and the Romulan meditative practice zhal makh. These are genuine screen-canon cultural practices, but they do not prove that every Romulan belongs to a religious order. [A1; A9; B1]"
+  },
+  {
+    "id": "era2-guide-19",
+    "section": "era-ii",
+    "sectionLabel": "II. Star Empire",
+    "title": "Dress, architecture, and the visual language of authority",
+    "sourceLabel": "Field guide · slide 19",
+    "continuity": [
+      "alpha"
+    ],
+    "badges": [
+      "Production research"
+    ],
+    "summary": "Late-24th-century Romulan uniforms are severe, structured, and often gender-neutral in silhouette. The prominent shoulders project rank and command.",
+    "facts": [
+      {
+        "heading": "UNIFORMS",
+        "body": "Late-24th-century Romulan uniforms are severe, structured, and often gender-neutral in silhouette. The prominent shoulders project rank and command.",
+        "chips": []
+      },
+      {
+        "heading": "CIVIC SPACES",
+        "body": "The Senate is monumental and ceremonial; Picard’s Romulan settlements show more varied civilian architecture, dress, and everyday life.",
+        "chips": []
+      },
+      {
+        "heading": "COLOR & FORM",
+        "body": "Green, charcoal, bronze, hard angles, feather-like motifs, and geometric ornament recur across ships, uniforms, and symbols.",
+        "chips": []
+      },
+      {
+        "heading": "WHAT WE CAN’T CLAIM",
+        "body": "The screen record gives strong visual clues but only fragments of domestic life, cuisine, music, schooling, and regional architecture. Those require clearly tagged expanded-fiction research.",
+        "chips": []
+      }
+    ],
+    "notes": "Romulan visual design communicates state authority. TOS gives the first recognizable military costume; TNG standardizes the severe gray tunic, strong shoulder line, and concise silhouette. The Picard series preserves the shoulder motif while introducing a more varied range of civilian and sect-specific dress. StarTrek.com’s 2024 fashion article describes the shoulder pads as a visual symbol of strength and authority and reads the largely gender-neutral TNG-era clothing as an expression of women’s power in Romulan institutions. The article is production/costume analysis, not proof of a written equality statute. The monumental Senate architecture and starship interiors contrast with the settlement life on Vashti and the Qowat Milat’s robes and practice spaces. The visual record is rich; everyday social anthropology remains incomplete. [A9; A12; PR2]"
+  },
+  {
+    "id": "era2-guide-20",
+    "section": "era-ii",
+    "sectionLabel": "II. Star Empire",
+    "title": "The imperial state: Senate, Praetor, and the executive circle",
+    "sourceLabel": "Field guide · slide 20",
+    "continuity": [
+      "alpha"
+    ],
+    "badges": [
+      "Prime screen"
+    ],
+    "summary": "Legislative and political center",
+    "facts": [
+      {
+        "heading": "SENATE",
+        "body": "Legislative and political center",
+        "chips": []
+      },
+      {
+        "heading": "PRAETOR",
+        "body": "Senior executive; exact constitutional role is not fully mapped",
+        "chips": []
+      },
+      {
+        "heading": "PROCONSUL",
+        "body": "Senior governmental office",
+        "chips": []
+      },
+      {
+        "heading": "CONTINUING COMMITTEE",
+        "body": "A high-level state body appears in DS9. The 2375 episode “Inter Arma Enim Silent Leges” says it confirms the Praetor’s appointment. Its exact membership and constitutional powers remain only partly described.",
+        "chips": []
+      },
+      {
+        "heading": "POWER IN PRACTICE",
+        "body": "The Senate, Praetor, fleet commanders, and Tal Shiar can each shape policy. The screen stories show a highly centralized state, but also factional rivalry and covert influence.",
+        "chips": []
+      }
+    ],
+    "notes": "The Shiar ih’Saeihr has a Senate, Praetor, and Proconsul in screen canon. The Senate is the center of state power; the Praetor is the senior executive title. “Unification I” introduces Proconsul Neral and Senator Pardek; Nemesis features Praetor Hiren and then Shinzon. DS9’s “Inter Arma Enim Silent Leges” refers to the Continuing Committee and says it confirmed Neral’s accession to the Praetorship. The episode reveals that the Committee is a meaningful institutional body, but it does not provide a complete constitution or an exhaustive description of its jurisdiction. It is safer to call it a high-level governing/executive committee than to claim it is exactly a cabinet or a second senate. Romulan politics are not a simple military dictatorship: Senate politics, civilian authority, military command, and intelligence influence overlap. [A5, A6; DS9 “Inter Arma Enim Silent Leges”; TNG “Unification” and “The Defector”; Nemesis]"
+  },
+  {
+    "id": "era2-guide-21",
+    "section": "era-ii",
+    "sectionLabel": "II. Star Empire",
+    "title": "The shadow state: Tal Shiar and Zhat Vash are not synonyms",
+    "sourceLabel": "Field guide · slide 21",
+    "continuity": [
+      "alpha"
+    ],
+    "badges": [
+      "Field guide"
+    ],
+    "summary": "The Empire’s covert intelligence and secret-police apparatus. It conducts espionage, surveillance, intimidation, internal repression, and operations that can outrank ordinary military command.",
+    "facts": [
+      {
+        "heading": "TAL SHIAR",
+        "body": "The Empire’s covert intelligence and secret-police apparatus. It conducts espionage, surveillance, intimidation, internal repression, and operations that can outrank ordinary military command.",
+        "chips": []
+      },
+      {
+        "heading": "ZHAT VASH",
+        "body": "Picard reveals an older and more secretive anti-synthetic cabal, embedded within and obscured by the Tal Shiar. Its doctrine is rooted in fear of artificial life.",
+        "chips": []
+      },
+      {
+        "heading": "OBSIDIAN ORDER",
+        "body": "Not a Romulan agency: this is the Cardassian intelligence service. Its 2371 alliance with the Tal Shiar demonstrates how two secret-police powers can coordinate—and catastrophically miscalculate.",
+        "chips": []
+      },
+      {
+        "heading": "KEY DISTINCTION",
+        "body": "Tal Shiar = state intelligence / secret police. Zhat Vash = older hidden ideological order operating through it. The two overlap, but they are not interchangeable.",
+        "chips": []
+      }
+    ],
+    "notes": "The Tal Shiar is one of the defining institutions of the Empire. StarTrek.com describes it as a covert Romulan intelligence organization and a secret-police unit. TNG “Face of the Enemy” shows that its authority can intimidate ordinary naval officers and can extend to their families. DS9 “Improbable Cause” and “The Die Is Cast” show its joint operation with the Cardassian Obsidian Order against the Founders. Picard reveals the Zhat Vash as an older secret organization whose anti-synthetic ideology predates and is concealed within the Tal Shiar. The Zhat Vash orchestrates the attack on Mars through its infiltration of Starfleet security, destroying the Romulan rescue armada and triggering the Federation’s synthetic ban. It is incorrect to label every Tal Shiar officer Zhat Vash or to say the Zhat Vash is just another name for the Tal Shiar. [A6; A8]"
+  },
+  {
+    "id": "era2-guide-22",
+    "section": "era-ii",
+    "sectionLabel": "II. Star Empire",
+    "title": "The imperial military: fleet, command, and rank language",
+    "sourceLabel": "Field guide · slide 22",
+    "continuity": [
+      "beta"
+    ],
+    "badges": [
+      "Beta / expanded"
+    ],
+    "summary": "The Romulan fleet is the Empire’s visible strategic arm. Warbirds and smaller craft project power, patrol borders, escort diplomats, and conduct covert operations.",
+    "facts": [
+      {
+        "heading": "THE FLEET",
+        "body": "The Romulan fleet is the Empire’s visible strategic arm. Warbirds and smaller craft project power, patrol borders, escort diplomats, and conduct covert operations.",
+        "chips": []
+      },
+      {
+        "heading": "RANKS HEARD ON SCREEN",
+        "body": "Centurion • Subcommander • Commander • Admiral • General. Titles vary by context; no fully authoritative screen rank chart exists.",
+        "chips": []
+      },
+      {
+        "heading": "COMMAND CULTURE",
+        "body": "Military command exists beside Senate politics and Tal Shiar authority. Officers may face intelligence directives, political loyalty tests, and internal surveillance.",
+        "chips": []
+      },
+      {
+        "heading": "BETA-CANON TERM",
+        "body": "Galae (“fleet”) and detailed rank ladders are developed in Rihannsu fiction and roleplaying material. They are useful expanded lore, not a universally fixed screen lexicon.",
+        "chips": []
+      }
+    ],
+    "notes": "On screen, the Romulan military is usually presented through its fleet and the officers who command its ships. Recurrent rank titles include centurion, subcommander, commander, admiral, and general. The screen record does not provide a complete hierarchy comparable to an official Starfleet personnel manual, and it is a mistake to convert these titles directly into Starfleet equivalents. Command authority is also complicated by the Tal Shiar, which can supersede or intimidate fleet officers. Beta sources develop a more detailed naval structure, often using the term Galae for the fleet and extensive Rihannsu rank names. Those should be labeled as expanded fiction. The screen stories make clear that military service is both professional and political: an officer’s career can be shaped by loyalty to the state, fear of intelligence agencies, and the shifting fortunes of senior factions. [A6, A7; B1]"
+  },
+  {
+    "id": "era2-guide-23",
+    "section": "era-ii",
+    "sectionLabel": "II. Star Empire",
+    "title": "Warships and weapons: the tools of strategic ambiguity",
+    "sourceLabel": "Field guide · slide 23",
+    "continuity": [
+      "alpha"
+    ],
+    "badges": [
+      "Field guide"
+    ],
+    "summary": "A defining Romulan capability from TOS “Balance of Terror.” The cloak supports stealth, deception, intelligence gathering, and controlled escalation.",
+    "facts": [
+      {
+        "heading": "CLOAKING",
+        "body": "A defining Romulan capability from TOS “Balance of Terror.” The cloak supports stealth, deception, intelligence gathering, and controlled escalation.",
+        "chips": []
+      },
+      {
+        "heading": "WEAPONS",
+        "body": "The 2266 Bird of Prey uses a powerful plasma weapon. Later warbirds carry disruptors and torpedoes. Picard’s era shows large, coordinated warbird formations.",
+        "chips": []
+      },
+      {
+        "heading": "POWER SYSTEMS",
+        "body": "The D’deridex is associated in reference literature with an artificial quantum singularity power source. Treat detailed engineering specifications as technical-reference lore rather than the core political history.",
+        "chips": []
+      },
+      {
+        "heading": "THE ALGERON LIMIT",
+        "body": "The Treaty of Algeron bars the Federation from developing or using cloaking technology; the Defiant later receives a tightly limited Romulan cloak arrangement during the Dominion War.",
+        "chips": []
+      }
+    ],
+    "notes": "“Balance of Terror” establishes the Romulan cloak and plasma weapon in one of Star Trek’s foundational submarine-style space battles. The Romulans use concealment, sensor ambiguity, and selective attacks to probe Federation defenses without immediately committing to open war. By the 24th century, the D’deridex-class warbird is the signature capital ship; the Valdore-type ships and the Reman Scimitar demonstrate later variation. The Scimitar’s thalaron radiation weapon is a particularly extreme example and is not representative of normal fleet doctrine. The Treaty of Algeron, discussed in TNG “The Pegasus,” bars the Federation from developing cloaking technology; during the Dominion War, the Romulans authorize use of a single cloak aboard the Defiant under restrictions. Artificial quantum singularity power plants are widely associated with Romulan warbirds in technical reference material; because the exact details are more technical lore than the central screen narrative, do not overburden the guide with unqualified engineering specifications. [A5; A7; primary TOS “Balance of Terror,” TNG “The Pegasus,” DS9 “The Search”]"
+  },
+  {
+    "id": "era2-guide-24",
+    "section": "era-ii",
+    "sectionLabel": "II. Star Empire",
+    "title": "A short visual history of the Romulan fleet",
+    "sourceLabel": "Field guide · slide 24",
+    "continuity": [
+      "alpha"
+    ],
+    "badges": [
+      "Field guide"
+    ],
+    "summary": "TOS era Cloak + plasma weapon",
+    "facts": [
+      {
+        "heading": "BIRD OF PREY",
+        "body": "TOS era Cloak + plasma weapon",
+        "chips": []
+      },
+      {
+        "heading": "D’DERIDEX",
+        "body": "24th century Massive imperial warbird",
+        "chips": []
+      },
+      {
+        "heading": "VALDORE TYPE",
+        "body": "Late 24th c. Sleeker fleet warbird",
+        "chips": []
+      },
+      {
+        "heading": "SCIMITAR",
+        "body": "2379 Reman-built superweapon",
+        "chips": []
+      },
+      {
+        "heading": "READ THE SHIPS AS POLITICAL SYMBOLS",
+        "body": "Their changing silhouettes project deterrence, imperial reach, technological confidence—and, in the Scimitar’s case, the danger of a factional coup.",
+        "chips": []
+      }
+    ],
+    "notes": "The four designs shown here are intentionally simplified silhouettes, not scaled blueprints. The original TOS Bird of Prey is associated with the cloak and plasma weapon in “Balance of Terror.” The D’deridex-class is the iconic huge warbird encountered in TNG-era stories and is used by both the fleet and Tal Shiar. The Valdore type is a streamlined late-24th-century design; StarTrek.com’s Valdore article traces its feathered styling back to earlier Romulan Bird-of-Prey designs and describes its disruptors, torpedoes, and cloak. The Scimitar is different: it is a Reman warship built at a secret installation under Shinzon, not a routine imperial fleet ship. Its thalaron weapon and advanced cloak make it a coup-era strategic threat. [A7; A5; Nemesis]"
+  },
+  {
+    "id": "era2-guide-25",
+    "section": "era-ii",
+    "sectionLabel": "II. Star Empire",
+    "title": "The Empire and its neighbors: deterrence, rivalry, opportunism",
+    "sourceLabel": "Field guide · slide 25",
+    "continuity": [
+      "alpha"
+    ],
+    "badges": [
+      "Field guide"
+    ],
+    "summary": "A long-running strategic rival. The relationship swings between open war, covert operations, cold peace, temporary alliance, and renewed mistrust.",
+    "facts": [
+      {
+        "heading": "FEDERATION",
+        "body": "A long-running strategic rival. The relationship swings between open war, covert operations, cold peace, temporary alliance, and renewed mistrust.",
+        "chips": []
+      },
+      {
+        "heading": "KLINGON EMPIRE",
+        "body": "A major military competitor. The Romulans strike at Klingon interests and later become entangled in the Klingon–Federation relationship, including Narendra III and Khitomer.",
+        "chips": []
+      },
+      {
+        "heading": "OTHER POWERS",
+        "body": "Romulan operations target or manipulate Andorian, Tellarite, and Human relations in the 22nd century; the Empire is willing to exploit rivalries among neighbors.",
+        "chips": []
+      },
+      {
+        "heading": "THE ENTERPRISE INCIDENT",
+        "body": "The 22nd-century drone-ship plot uses holographic deception to impersonate other powers’ vessels and provoke conflict—a textbook example of strategic ambiguity.",
+        "chips": []
+      }
+    ],
+    "notes": "The Empire’s external relations are defined by competition with the Federation and Klingons, but the 22nd-century Enterprise arc adds a wider regional picture. Admiral Valdore’s drone ships use holographic emitters to masquerade as Starfleet, Andorian, and Tellarite vessels, provoking mutual suspicion and threatening to ignite a wider war. StarTrek.com describes this deception as a plot to engulf the quadrant in war and notes the irony that its failure helped the Federation’s founders cooperate. The Romulans also use diplomacy pragmatically: they can be rivals, temporary allies, or covert manipulators depending on strategic conditions. It is better to describe the Empire as opportunistic and security-focused than to claim one immutable doctrine. [A3; A7]"
+  },
+  {
+    "id": "era2-guide-26",
+    "section": "era-ii",
+    "sectionLabel": "II. Star Empire",
+    "title": "2156–2160: the Earth–Romulan War",
+    "sourceLabel": "Field guide · slide 26",
+    "continuity": [
+      "alpha"
+    ],
+    "badges": [
+      "Field guide"
+    ],
+    "summary": "Enterprise encounters Romulan technology in 2152, but direct visual contact does not occur during the war. Communications are limited to subspace audio.",
+    "facts": [
+      {
+        "heading": "THE FIRST CONTACT WINDOW",
+        "body": "Enterprise encounters Romulan technology in 2152, but direct visual contact does not occur during the war. Communications are limited to subspace audio.",
+        "chips": []
+      },
+      {
+        "heading": "THE WAR",
+        "body": "The Shiar ih’Saeihr fights United Earth and its allied powers. The conflict ends in 2160 at the Battle of Cheron.",
+        "chips": []
+      },
+      {
+        "heading": "THE SETTLEMENT",
+        "body": "The war ends with a treaty and the creation of the Romulan Neutral Zone. The new boundary institutionalizes a tense peace.",
+        "chips": []
+      },
+      {
+        "heading": "ARCHIVE RECORD",
+        "body": "The enemy was a voice before it became a face.",
+        "chips": []
+      }
+    ],
+    "notes": "StarTrek.com’s official “In the Year 2255” article summarizes the key screen chronology: first contact between Earth and the Romulans occurs in 2152, when Archer’s Enterprise encounters a Romulan minefield; the Earth–Romulan War begins in 2156; the war ends in 2160 with the Romulans’ defeat at the Battle of Cheron and the creation of the Neutral Zone. The war is a unique period because neither side sees the other’s personnel during the fighting. TOS “Balance of Terror” explains that the lack of face-to-face contact and the absence of captured Romulan survivors meant their appearance remained unknown to Starfleet generations later. The final settlement creates the long-lasting border regime that dominates later Federation–Romulan relations. The Federation is founded in 2161, immediately after the war, giving the conflict a significant place in the political prehistory of the Federation. [A3; TOS “Balance of Terror”; ENT “Minefield”]"
+  },
+  {
+    "id": "era2-guide-27",
+    "section": "era-ii",
+    "sectionLabel": "II. Star Empire",
+    "title": "The 23rd century: a cold frontier and a ship that vanishes",
+    "sourceLabel": "Field guide · slide 27",
+    "continuity": [
+      "alpha"
+    ],
+    "badges": [
+      "Field guide"
+    ],
+    "summary": "A Romulan Bird of Prey attacks Federation outposts while cloaked. Kirk and the Romulan Commander recognize each other as worthy adversaries; war is narrowly avoided.",
+    "facts": [
+      {
+        "heading": "2266 / BALANCE OF TERROR",
+        "body": "A Romulan Bird of Prey attacks Federation outposts while cloaked. Kirk and the Romulan Commander recognize each other as worthy adversaries; war is narrowly avoided.",
+        "chips": []
+      },
+      {
+        "heading": "2268 / THE ENTERPRISE INCIDENT",
+        "body": "Starfleet steals a Romulan cloaking device in a covert operation, exposing how far both sides will go to gain a strategic advantage.",
+        "chips": []
+      },
+      {
+        "heading": "THE LONG SILENCE",
+        "body": "The Neutral Zone becomes a strategic buffer and a psychological boundary. The relationship is dominated by deterrence, intelligence, and limited contact.",
+        "chips": []
+      },
+      {
+        "heading": "THE FIRST IMPRESSION LASTS",
+        "body": "For many Federation citizens, the Romulan identity is shaped by the hidden ship, the old war, and the fear that an unseen enemy could strike without warning.",
+        "chips": []
+      }
+    ],
+    "notes": "“Balance of Terror” is foundational because it establishes the Romulans as a people whose appearance resembles Vulcans, while also giving them an individual commander with conscience and emotional depth. The Romulan ship’s cloak and plasma weapon create a cat-and-mouse battle modeled on submarine warfare. The episode is also about prejudice: Lieutenant Stiles assumes Spock’s Vulcan ancestry makes him suspicious. “The Enterprise Incident” later shows Starfleet taking the Romulan cloaking technology by deception, underscoring that the Federation’s hands are not clean in this rivalry. The Romulan Neutral Zone and the memory of war shape both sides’ security posture. StarTrek.com’s field guide confirms the formal greeting “Jolan tru,” a reminder that even a highly guarded society has diplomatic and social customs. [A5; A11]"
+  }
+]

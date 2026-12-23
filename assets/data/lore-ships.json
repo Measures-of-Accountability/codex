@@ -1,0 +1,293 @@
+{
+  "vessels": [
+    {
+      "id": "chr-ratar",
+      "name": "ChR Ra'tar (NCC/IRW Registry Classified)",
+      "classType": "Modified Valdore/Mogai Reconnaissance Warbird",
+      "category": "modern",
+      "era": "2378–2384 CE (SD 54812.4)",
+      "commander": "Ra'tar Command / Node 01 Arbiter",
+      "continuity": "Trilogy Canon (Measures of Accountability)",
+      "continuityLayers": [
+        "moa"
+      ],
+      "badge": "Ra'tar Node 01 Flagship",
+      "desc": "Autonomous deep-reconnaissance and cryptographic command warbird serving as the mobile nexus of the Rihan Codex Database. Fitted with a dual-harmonic singularity core, low-observable hull plating, and an air-gapped Pre-Sundering/Imperial memory vault."
+    },
+    {
+      "id": "bloodwing",
+      "name": "ChR Bloodwing (ChR 63)",
+      "classType": "Vas Hatham-class Warbird",
+      "category": "galae23",
+      "era": "2270s AD",
+      "commander": "Khre'Riov Ael t'Rllaillieu",
+      "continuity": "Beta Canon (Rihannsu)",
+      "badge": "Free Rihannsu Flagship",
+      "desc": "23rd-century warbird named after a bird native to Romulus and the surviving Exodus ark Aen'rhien. Secretly fitted with Klingon gunnery augmentation conduits; dropped its ChR prefix on Stardate 2816.3, landed on the roof of the Romulan Senate in Ra'tleihfi to rescue Dr. McCoy and seize the Sword of S'task, and led the Free Rihannsu Movement.",
+      "continuityLayers": [
+        "beta"
+      ]
+    },
+    {
+      "id": "gal-gaththong",
+      "name": "ChR Gal Gath'thong",
+      "classType": "23rd C. Romulan Bird-of-Prey",
+      "category": "galae23",
+      "era": "2266 AD",
+      "commander": "Veteran Romulan Commander",
+      "continuity": "Alpha & Beta Canon",
+      "badge": "Neutral Zone Strike Vessel",
+      "desc": "Cloaked Bird-of-Prey armed with a plasma torpedo that crossed the Neutral Zone in 2266 to destroy Federation border outposts. Its engagement with the USS Enterprise (NCC-1701) marked humanity's first visual contact with Romulans, where its war-weary Commander spoke of fighting a hundred campaigns, including the Reman Campaign.",
+      "continuityLayers": [
+        "alpha",
+        "beta"
+      ]
+    },
+    {
+      "id": "dderidex",
+      "name": "D'deridex-class Cruiser",
+      "classType": "Warbird-class Capital Starship",
+      "category": "modern",
+      "era": "24th Century AD",
+      "commander": "Shiar Fleet Riovs / Admiral Jarok",
+      "continuity": "Alpha Canon (TNG / DS9)",
+      "badge": "Imperial Capital Warbird",
+      "desc": "The iconic double-hulled emerald capital warship of the 24th-century Shiar ih’Saeihr. Designated 'D'deridex-class cruisers' by Lt. Cmdr. Data and 'Warbird-class starships' by Captain Picard, these massive vessels enforced the end of Romulan isolation in 2364 and fought in the Dominion War.",
+      "continuityLayers": [
+        "alpha"
+      ]
+    },
+    {
+      "id": "ship-clan-ark",
+      "name": "Ship-Clan Armed Colony Cruiser",
+      "classType": "3-Kilometer Super-Heavy Colony Ark",
+      "category": "clans",
+      "era": "23rd Century AD",
+      "commander": "Rihannsu Ship-Clan Lords",
+      "continuity": "Beta Canon (Rihannsu)",
+      "badge": "3,000m Super-Cruiser",
+      "desc": "Financed by the Rihannsu Ship-Clans using the economic savings of entire planets to leave the Empire and start afresh. Measuring three kilometers in length, they double as devastating warships—a single colony cruiser wiped out fifteen of sixteen Klingon K't'inga-class battlecruisers sent to Artaleirh—and served as troop transports during the invasion of ch'Rihan.",
+      "continuityLayers": [
+        "beta"
+      ]
+    },
+    {
+      "id": "reas-helm-ark",
+      "name": "Rea's Helm (Eyiv s'Rea)",
+      "classType": "Relativistic Exodus Generation Ark",
+      "category": "clans",
+      "era": "Vulcan Year 14005",
+      "commander": "S'task",
+      "continuity": "Beta Canon (The Romulan Way)",
+      "badge": "Exodus Flagship",
+      "desc": "Lead vessel of the seventeen sub-light generation ships constructed in Vulcan orbit over eighteen years. Named after the folkloric smith Rea (who bound a demon inside a helmet to bite off a warlord's head), it carried S'task and the sole surviving Sword of S'harien safely to 128 Trianguli. Its name was later honored by the 23rd-century warship ChR Rea's Helm.",
+      "continuityLayers": [
+        "beta"
+      ]
+    },
+    {
+      "id": "stask-coridan",
+      "name": "22nd C. Warship S'task & Drone Raiders",
+      "classType": "Early Imperial Warship / Telepresence Marauder",
+      "category": "galae23",
+      "era": "2150s AD",
+      "commander": "Shiar High Command / Commander Mindar",
+      "continuity": "Alpha & Beta Canon (ENT)",
+      "badge": "Earth-Romulan War Fleet",
+      "desc": "During the lead-up to the Earth-Romulan War (2152–2160), Romulan forces utilized cloaked minefields, telepresence-piloted marauder drones to destabilize the Coalition of Planets, and sub-light warships—including the vessel named after founder S'task used to ruin Coridan and Commander Mindar's ten-ship strike force that penetrated the Sol System in 2160.",
+      "continuityLayers": [
+        "alpha",
+        "beta"
+      ]
+    },
+    {
+      "id": "chr-avenger",
+      "name": "ChR Avenger",
+      "classType": "K'hanakh-class Raider",
+      "category": "galae23",
+      "era": "2276 AD",
+      "commander": "Subcommander Maiek tr'Annwhi",
+      "continuity": "Beta Canon (The Romulan Way)",
+      "badge": "Romulan Intelligence Raider",
+      "desc": "Fast K'hanakh-class raider operated under Romulan Intelligence Commander Jaeih t'Radaik and Subcommander Maiek tr'Annwhi. In 2276, Avenger captured the Federation passenger starliner Vega to abduct Dr. Leonard McCoy, successfully evading high-warp interception by the light cruiser USS Valiant (NCC-2252).",
+      "continuityLayers": [
+        "beta"
+      ]
+    },
+    {
+      "id": "leaveri-escorts",
+      "name": "ChR Battlequeen, ChR Javelin & ChR Rea's Helm",
+      "classType": "Imperial Escort Squadron (incl. K't'inga-class)",
+      "category": "galae23",
+      "era": "2275 AD",
+      "commander": "Shiar High Command Escort Officers",
+      "continuity": "Beta Canon (My Enemy, My Ally)",
+      "badge": "Levaeri V Escort Wing",
+      "desc": "Three-ship imperial escort squadron—including the Klingon-built K't'inga-class battlecruiser ChR Javelin—dispatched to accompany the Bloodwing and captured USS Enterprise to the genetic research station at Levaeri V. All three escorts were destroyed during a staged uprising orchestrated by Ael and Captain Kirk.",
+      "continuityLayers": [
+        "beta"
+      ]
+    },
+    {
+      "id": "chr-cuirass-talon",
+      "name": "ChR Cuirass, ChR Talon & Akif-class",
+      "classType": "Outmarch Patrol Cruisers & Flitters",
+      "category": "galae23",
+      "era": "2270s AD",
+      "commander": "Shiar Galae Line Officers",
+      "continuity": "Beta Canon (Rihannsu)",
+      "badge": "Imperial Patrol Fleet",
+      "desc": "Standard patrol and planetary enforcement vessels of the 23rd-century Empire. High Command assigned Ael to the ChR Cuirass to exile her to the Outmarches; ChR Talon and Akif-class starships patrolled imperial sectors, while Varrhan-series flitters provided atmospheric transport across Ra'tleihfi.",
+      "continuityLayers": [
+        "beta"
+      ]
+    },
+    {
+      "id": "free-state-warbird",
+      "name": "Romulan Free State Warbird / Fighter (2399)",
+      "classType": "76.2m Late-24th C. Warbird / Fighter",
+      "category": "modern",
+      "era": "2399 AD",
+      "commander": "General Nedar / Narek (Tal Shiar)",
+      "continuity": "Alpha Canon (Picard)",
+      "badge": "Romulan Free State / Tal Shiar",
+      "desc": "Sleek, avian vessel operated by the Romulan Free State and the Tal Shiar in 2399 (designed by John Eaves in two size variants, with the 76.2-meter fighter variant docking inside the Artifact). A massive fleet of Free State warbirds under Tal Shiar General Nedar confronted Captain Riker's USS Zheng He task force at Coppelius.",
+      "continuityLayers": [
+        "alpha"
+      ]
+    },
+    {
+      "id": "the-artifact",
+      "name": "The Artifact (Romulan Reclamation Site)",
+      "classType": "Captured Derelict Borg Cube",
+      "category": "modern",
+      "era": "Late 24th Century (2399 AD)",
+      "commander": "Romulan Free State / Tal Shiar",
+      "continuity": "Alpha Canon (Picard)",
+      "badge": "Borg Reclamation Facility",
+      "desc": "A severed, derelict Borg cube controlled by the Romulan Free State with Tal Shiar backing following the 2387 supernova. The Free State derived substantial profit by harvesting Borg technology aboard the cube while hosting foreign xB researchers and tightly policing visas.",
+      "continuityLayers": [
+        "alpha"
+      ]
+    },
+    {
+      "id": "ufp-counterparts",
+      "name": "USS Inaieu, USS Intrepid & NX-Class Fleet",
+      "classType": "Starfleet Defender-, Constitution- & NX-Class",
+      "category": "ufp",
+      "era": "22nd–24th Centuries",
+      "commander": "Capt. Archer / Capt. Kirk / Capt. Riker",
+      "continuity": "Alpha & Beta Canon",
+      "badge": "Federation Counterparts",
+      "desc": "Key Starfleet vessels in Romulan history: Atlantis (NX-05, destroyed over Tau Ceti IV in 2156) and Endeavour (NX-06); the all-Vulcan USS Intrepid (captured at Levaeri V); the mile-long Defender-class destroyer USS Inaieu (four nacelles, 1-km saucer); USS Excalibur, USS Nelson, and USS Valiant; and Captain Riker's flagship USS Zheng He (2399).",
+      "continuityLayers": [
+        "alpha",
+        "beta"
+      ]
+    }
+  ],
+  "exodusShips": [
+    {
+      "name": "Rea's Helm",
+      "rihan": "Eyiv s'Rea",
+      "status": "Survived",
+      "notes": "Flagship of S'task; carried sole surviving Sword of S'harien."
+    },
+    {
+      "name": "Bloodwing",
+      "rihan": "Aen'rhien",
+      "status": "Survived",
+      "notes": "Survived transit; later famous as Cmdr. Ael's warbird."
+    },
+    {
+      "name": "Vengeance",
+      "rihan": "Kholhr",
+      "status": "Survived",
+      "notes": "Arrived at 128 Trianguli with intact hull."
+    },
+    {
+      "name": "Lost Road",
+      "rihan": "Eyhon Eludet'eri",
+      "status": "Survived",
+      "notes": "Carried founding agriculturalists."
+    },
+    {
+      "name": "Shield",
+      "rihan": "Delevhas",
+      "status": "Survived",
+      "notes": "Fifth surviving vessel of the initial 18,000 exiles."
+    },
+    {
+      "name": "Blacklight",
+      "rihan": "N/A",
+      "status": "Lost",
+      "notes": "Plunged into black hole event horizon; telepathic feedback killed crew."
+    },
+    {
+      "name": "Corona",
+      "rihan": "N/A",
+      "status": "Lost",
+      "notes": "Destroyed by radiation storm in transit."
+    },
+    {
+      "name": "Firestorm",
+      "rihan": "N/A",
+      "status": "Lost",
+      "notes": "Lost during early relativistic acceleration phase."
+    },
+    {
+      "name": "Forge",
+      "rihan": "N/A",
+      "status": "Lost",
+      "notes": "Engulfed by closed life-support plague outbreak."
+    },
+    {
+      "name": "Gorget",
+      "rihan": "N/A",
+      "status": "Lost",
+      "notes": "Structural failure under gravitational shear."
+    },
+    {
+      "name": "Lance",
+      "rihan": "N/A",
+      "status": "Lost",
+      "notes": "Lost to deep space drift."
+    },
+    {
+      "name": "Memory",
+      "rihan": "N/A",
+      "status": "Lost",
+      "notes": "Destroyed; carried ancient archives."
+    },
+    {
+      "name": "Pennon",
+      "rihan": "N/A",
+      "status": "Lost",
+      "notes": "Plunged into cosmic rift."
+    },
+    {
+      "name": "Starcatcher",
+      "rihan": "N/A",
+      "status": "Lost",
+      "notes": "Life support failure."
+    },
+    {
+      "name": "Sunheart",
+      "rihan": "N/A",
+      "status": "Lost",
+      "notes": "Sub-light engine detonation."
+    },
+    {
+      "name": "T'Hie",
+      "rihan": "N/A",
+      "status": "Lost",
+      "notes": "Lost during fleet jump."
+    },
+    {
+      "name": "Warbird",
+      "rihan": "N/A",
+      "status": "Lost",
+      "notes": "Inspiration for future warbird vessel class."
+    }
+  ]
+}

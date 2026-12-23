@@ -1,0 +1,3432 @@
+[
+  {
+    "id": "rhadai-achernar-trader",
+    "name": "Achernar (trader)",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "23rd c.",
+    "eraGroup": "23rd c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Achernar_%28trader%29"
+      }
+    ],
+    "summary": "Achernar was a code-name used by a Romulan trader in the 23rd century."
+  },
+  {
+    "id": "rhadai-achitonos",
+    "name": "Achitonos",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Achitonos"
+      }
+    ],
+    "summary": "Achitonos was a Romulan man who defected from the Romulan Star Empire."
+  },
+  {
+    "id": "rhadai-ailara-jarok",
+    "name": "Ai'lara Jarok",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Ai%27lara_Jarok"
+      }
+    ],
+    "summary": "Ai'lara Jarok was a female Romulan who lived in the 24th century."
+  },
+  {
+    "id": "rhadai-amarik",
+    "name": "Amarik",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Amarik"
+      }
+    ],
+    "summary": "Amarik was a Romulan and the husband of Kerit."
+  },
+  {
+    "id": "rhadai-arenn",
+    "name": "Arenn",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Arenn"
+      }
+    ],
+    "summary": "Arenn was a female Romulan who served the Romulan Star Empire."
+  },
+  {
+    "id": "rhadai-athus",
+    "name": "Athus",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Athus"
+      }
+    ],
+    "summary": "Athus was a 24th century Romulan man, major-domus to Governor Shiana of the Romulan colony at Yuyat Beta."
+  },
+  {
+    "id": "rhadai-ayel",
+    "name": "Ayel",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "23rd–24th c.",
+    "eraGroup": "23rd c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "alpha",
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon / Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Alpha",
+        "url": "https://memory-alpha.fandom.com/wiki/Ayel"
+      },
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Ayel"
+      }
+    ],
+    "summary": "Ayel was a male Romulan individual, a mining vessel officer in service of the Romulan Star Empire's Mining Guild in the late 24th century."
+  },
+  {
+    "id": "rhadai-bael",
+    "name": "Ba'el",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "alpha",
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon / Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Alpha",
+        "url": "https://memory-alpha.fandom.com/wiki/Ba%27el"
+      },
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Ba%27el"
+      }
+    ],
+    "summary": "Ba'el was the daughter of the male Romulan Tokath and the female Klingon Gi'ral, living in the Romulan prison camp on Carraya IV, where Klingon prisoners and Romulan guards lived peacefully together following the Khitomer Massacre of 2346."
+  },
+  {
+    "id": "rhadai-bidran",
+    "name": "Bidran",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "alpha"
+    ],
+    "continuityLabel": "Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Alpha",
+        "url": "https://memory-alpha.fandom.com/wiki/Bidran"
+      }
+    ],
+    "summary": "Bidran was a male Romulan who lived in the 24th century."
+  },
+  {
+    "id": "rhadai-boknar",
+    "name": "Boknar",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "23rd–24th c.",
+    "eraGroup": "23rd c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Boknar"
+      }
+    ],
+    "summary": "Boknar was a Romulan miner who served aboard the Narada."
+  },
+  {
+    "id": "rhadai-chirok",
+    "name": "Chirok",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Chirok"
+      }
+    ],
+    "summary": "Legate Chirok was a 24th century Romulan who was bidding at the Zorka auction in the year 2370."
+  },
+  {
+    "id": "rhadai-clyrana",
+    "name": "Cly'rana",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Cly%27rana"
+      }
+    ],
+    "summary": "Cly'rana was a 24th century Romulan woman who took part in machinations that betrayed her nephew Eborion to Tal'Aura in the 2370s decade."
+  },
+  {
+    "id": "rhadai-corthin",
+    "name": "Corthin",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Corthin"
+      }
+    ],
+    "summary": "Corthin was a female Romulan who lived in the 24th century."
+  },
+  {
+    "id": "rhadai-corvalet-sharana",
+    "name": "Corvalet Sharana",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Corvalet_Sharana"
+      }
+    ],
+    "summary": "Corvalet Sharana was a 24th century Romulan."
+  },
+  {
+    "id": "rhadai-courtenay-marshalls-imposter",
+    "name": "Courtenay Marshall's imposter",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "23rd c.",
+    "eraGroup": "23rd c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Courtenay_Marshall%27s_imposter"
+      }
+    ],
+    "summary": "Courtenay Marshall's imposter was an otherwise unnamed 23rd century Romulan man."
+  },
+  {
+    "id": "rhadai-crenal",
+    "name": "Crenal",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Crenal"
+      }
+    ],
+    "summary": "Crenal was a Romulan man, the gardener of Senator Pelek."
+  },
+  {
+    "id": "rhadai-cretak-farmer",
+    "name": "Cretak (farmer)",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Cretak_%28farmer%29"
+      }
+    ],
+    "summary": "Cretak was a Romulan farmer."
+  },
+  {
+    "id": "rhadai-dtan",
+    "name": "D'Tan",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th–25th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "alpha",
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon / Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Alpha",
+        "url": "https://memory-alpha.fandom.com/wiki/D%27Tan"
+      },
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/D%27Tan"
+      }
+    ],
+    "summary": "D'Tan was a male 24th and 25th century Romulan, a citizen of the Romulan Republic and a former subject of the Romulan Star Empire."
+  },
+  {
+    "id": "rhadai-darak",
+    "name": "Darak",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Darak"
+      }
+    ],
+    "summary": "Darak was a Romulan man."
+  },
+  {
+    "id": "rhadai-darule",
+    "name": "Darule",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Darule"
+      }
+    ],
+    "summary": "Darule was a Romulan female, the wife of Admiral Valdore, and the mother of Vool and Vela."
+  },
+  {
+    "id": "rhadai-decalon",
+    "name": "Decalon",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Decalon"
+      }
+    ],
+    "summary": "Decalon was a Romulan man who defected from the Romulan Star Empire."
+  },
+  {
+    "id": "rhadai-dezrai",
+    "name": "Dezrai",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Ancient / Sundering",
+    "eraGroup": "Ancient / Sundering",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Dezrai"
+      }
+    ],
+    "summary": "Dezrai was an ancient Romulan poet who had written the Warrior's Dawn."
+  },
+  {
+    "id": "rhadai-dorin-zhagan",
+    "name": "Dorin Zhagan",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Dorin_Zhagan"
+      }
+    ],
+    "summary": "Dorin Zhagan was a Romulan artist."
+  },
+  {
+    "id": "rhadai-eborion",
+    "name": "Eborion",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Eborion"
+      }
+    ],
+    "summary": "Eborion was a Romulan nobleman who lived in the mid-24th century and was involved in weapons manufacturing."
+  },
+  {
+    "id": "rhadai-ehrehin-iramnau-travrak",
+    "name": "Ehrehin i'Ramnau tr'Avrak",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "22nd c.",
+    "eraGroup": "22nd c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Ehrehin_i%27Ramnau_tr%27Avrak"
+      }
+    ],
+    "summary": "Doctor Ehrehin i'Ramnau tr'Avrak was a Romulan engineer working towards the building of avaihh lli vastam (warp seven stardrive) for the Romulan military."
+  },
+  {
+    "id": "rhadai-ekkhae-23rd-century",
+    "name": "Ekkhae (23rd century)",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "23rd c.",
+    "eraGroup": "23rd c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Ekkhae_%2823rd_century%29"
+      }
+    ],
+    "summary": "Ekkhae was a Romulan who served as a scullery servant for the House Khellian in the 2270s, under the direction of Hru'hfe Arrhae ir-Mnaeha t'Khellian."
+  },
+  {
+    "id": "rhadai-ekkhae-25th-century",
+    "name": "Ekkhae (25th century)",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "25th c.",
+    "eraGroup": "25th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Ekkhae_%2825th_century%29"
+      }
+    ],
+    "summary": "Ekkhae was a female Romulan, and a resident of the agricultural colony world Virinat in the early 25th century."
+  },
+  {
+    "id": "rhadai-eleen",
+    "name": "Elee'n",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "23rd c.",
+    "eraGroup": "23rd c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Elee%27n"
+      }
+    ],
+    "summary": "Elee'n was a female Romulan in the 2260s."
+  },
+  {
+    "id": "rhadai-elok",
+    "name": "Elok",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "alpha"
+    ],
+    "continuityLabel": "Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Alpha",
+        "url": "https://memory-alpha.fandom.com/wiki/Elok"
+      }
+    ],
+    "summary": "Elok of Romulus was identified as a known associate of the Romulan Lurak T'Luco in his Starfleet Criminal Record."
+  },
+  {
+    "id": "rhadai-ethara",
+    "name": "Ethara",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Ethara"
+      }
+    ],
+    "summary": "Ethara was a 24th century Romulan woman who resided on the Romulan exiles' planet."
+  },
+  {
+    "id": "rhadai-frenchotte",
+    "name": "Frenchotte",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "alpha",
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon / Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Alpha",
+        "url": "https://memory-alpha.fandom.com/wiki/Frenchotte"
+      },
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Frenchotte"
+      }
+    ],
+    "summary": "Frenchotte was a Romulan composer."
+  },
+  {
+    "id": "rhadai-garefv-mkh",
+    "name": "Garefv m'kh",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "23rd c.",
+    "eraGroup": "23rd c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Garefv_m%27kh"
+      }
+    ],
+    "summary": "Garefv m'kh was a Romulan servant in the 23rd century."
+  },
+  {
+    "id": "rhadai-gorelt",
+    "name": "Gorelt",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Gorelt"
+      }
+    ],
+    "summary": "Gorelt was a Romulan man."
+  },
+  {
+    "id": "rhadai-hanaj",
+    "name": "Hanaj",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "23rd c.",
+    "eraGroup": "23rd c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Hanaj"
+      }
+    ],
+    "summary": "Hanaj was a Romulan individual who served as a scullery servant for the House Khellian in the year 2276, under the management of Hru'hfe Arrhae t'Khellian."
+  },
+  {
+    "id": "rhadai-hanril",
+    "name": "Hanril",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Hanril"
+      }
+    ],
+    "summary": "Hanril was a Romulan who served as the cook at the secret prison camp on Carraya IV."
+  },
+  {
+    "id": "rhadai-hasmek",
+    "name": "Hasmek",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Hasmek"
+      }
+    ],
+    "summary": "Hasmek was a male Romulan who lived in the 23rd and 24th century."
+  },
+  {
+    "id": "rhadai-hhirl",
+    "name": "HHirl",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "23rd c.",
+    "eraGroup": "23rd c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/HHirl"
+      }
+    ],
+    "summary": "HHirl was a Romulan individual who was employed as a servant for the House Khellian in the year 2276."
+  },
+  {
+    "id": "rhadai-hvaid",
+    "name": "Hvaid",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th–25th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Hvaid"
+      }
+    ],
+    "summary": "Hvaid was a 25th century Romulan man, a vendor on the Virinat colony in the 2400s decade."
+  },
+  {
+    "id": "rhadai-jvelk",
+    "name": "J'Velk",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/J%27Velk"
+      }
+    ],
+    "summary": "J'Velk was a male Romulan who lived in the 24th century."
+  },
+  {
+    "id": "rhadai-jvini",
+    "name": "J'Vini",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "32nd c.",
+    "eraGroup": "27th–32nd c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "alpha"
+    ],
+    "continuityLabel": "Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Alpha",
+        "url": "https://memory-alpha.fandom.com/wiki/J%27Vini"
+      }
+    ],
+    "summary": "J'Vini was a Romulan Qowat Milat sister who lived in the 32nd century."
+  },
+  {
+    "id": "rhadai-jamran-harnoth",
+    "name": "Jamran Harnoth",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Jamran_Harnoth"
+      }
+    ],
+    "summary": "Jamran Harnoth (also known as the Sponsor or Future Guy by agents) is a founding member of the Order of Omega."
+  },
+  {
+    "id": "rhadai-janok",
+    "name": "Janok",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Janok"
+      }
+    ],
+    "summary": "Janok was a Romulan man."
+  },
+  {
+    "id": "rhadai-joralis-kinn",
+    "name": "Joralis Kinn",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Joralis_Kinn"
+      }
+    ],
+    "summary": "Joralis Kinn was a 24th century Romulan man."
+  },
+  {
+    "id": "rhadai-joseph-kirk",
+    "name": "Joseph Kirk",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Joseph_Kirk"
+      }
+    ],
+    "summary": "Joseph Samuel T'Kol T'Lan Kirk was the child of James T. Kirk and Teilani of Chal."
+  },
+  {
+    "id": "rhadai-kabath",
+    "name": "Kabath",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "alpha"
+    ],
+    "continuityLabel": "Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Alpha",
+        "url": "https://memory-alpha.fandom.com/wiki/Kabath"
+      }
+    ],
+    "summary": "Doctor Kabath was a female Romulan physician who worked for the Borg Reclamation Project on the Artifact in the late 24th century."
+  },
+  {
+    "id": "rhadai-kerit",
+    "name": "Kerit",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Kerit"
+      }
+    ],
+    "summary": "Kerit was a Romulan and the wife of Amarik."
+  },
+  {
+    "id": "rhadai-kinsak",
+    "name": "Kinsak",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Kinsak"
+      }
+    ],
+    "summary": "Kinsak was a Romulan man."
+  },
+  {
+    "id": "rhadai-kylor-romulan",
+    "name": "Kylor (Romulan)",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th–25th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Kylor_%28Romulan%29"
+      }
+    ],
+    "summary": "Kylor was a male Romulan in the 24th and 25th centuries."
+  },
+  {
+    "id": "rhadai-ldeus",
+    "name": "L'Deus",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/L%27Deus"
+      }
+    ],
+    "summary": "L'Deus was a Romulan statesman that lived during the early years of his race's development on the planet Romulus."
+  },
+  {
+    "id": "rhadai-lai-i-ramnau-trehhelih",
+    "name": "Lai i-Ramnau tr'Ehhelih",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Lai_i-Ramnau_tr%27Ehhelih"
+      }
+    ],
+    "summary": "Lai i-Ramnau tr'Ehhelih was a Romulan author."
+  },
+  {
+    "id": "rhadai-landar-the-elder",
+    "name": "Landar the Elder",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Landar_the_Elder"
+      }
+    ],
+    "summary": "In the mirror universe, Landar the Elder was a philosopher."
+  },
+  {
+    "id": "rhadai-lhaesl-trkhed",
+    "name": "Lhaesl tr'Khed",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "23rd c.",
+    "eraGroup": "23rd c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Lhaesl_tr%27Khed"
+      }
+    ],
+    "summary": "Lhaesl tr'Khed was a 23rd century male Romulan individual."
+  },
+  {
+    "id": "rhadai-lhaesl-trkhev",
+    "name": "Lhaesl tr'Khev",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Lhaesl_tr%27Khev"
+      }
+    ],
+    "summary": "Lhaesl tr'Khev was a Romulan male, and a resident of the town of i'Ramnau on Romulus."
+  },
+  {
+    "id": "rhadai-lisker-pentrak",
+    "name": "Lisker Pentrak",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Lisker_Pentrak"
+      }
+    ],
+    "summary": "Lisker Pentrak was a Romulan man and a member of the Ortikant."
+  },
+  {
+    "id": "rhadai-lorrav",
+    "name": "Lorrav",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Lorrav"
+      }
+    ],
+    "summary": "Lorrav was a male Romulan who joined the Unification movement."
+  },
+  {
+    "id": "rhadai-louise-drayton",
+    "name": "Louise Drayton",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Louise_Drayton"
+      }
+    ],
+    "summary": "Doctor \"Louise Drayton\" was a 24th century Romulan woman, disguised as a Human, who settled in the village of New Reykjavik on the planet Selva in the year 2367."
+  },
+  {
+    "id": "rhadai-lurak-tluco",
+    "name": "Lurak T'Luco",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "alpha"
+    ],
+    "continuityLabel": "Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Alpha",
+        "url": "https://memory-alpha.fandom.com/wiki/Lurak_T%27Luco"
+      }
+    ],
+    "summary": "Lurak T'Luco was a male Romulan dissident and criminal."
+  },
+  {
+    "id": "rhadai-mandana",
+    "name": "Mandana",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Mandana"
+      }
+    ],
+    "summary": "Mandana was a female Romulan in the 24th century."
+  },
+  {
+    "id": "rhadai-minar-tnora",
+    "name": "Minar T'Nora",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Minar_T%27Nora"
+      }
+    ],
+    "summary": "Minar T'Nora was a 24th century Romulan woman."
+  },
+  {
+    "id": "rhadai-mos-senay",
+    "name": "Mos Senay",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Mos_Senay"
+      }
+    ],
+    "summary": "Mos Senay was a 24th century Romulan man, a scientist in the 2370s decade."
+  },
+  {
+    "id": "rhadai-ngathan",
+    "name": "N'Gathan",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/N%27Gathan"
+      }
+    ],
+    "summary": "N'Gathan was a Romulan archpriest who resided on Romulus in the late 24th century."
+  },
+  {
+    "id": "rhadai-nlellan",
+    "name": "N'Lellan",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/N%27Lellan"
+      }
+    ],
+    "summary": "N'Lellan was a Romulan priest that served under Archpriest N'Gathan."
+  },
+  {
+    "id": "rhadai-nraj",
+    "name": "N'Raj",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "32nd c.",
+    "eraGroup": "27th–32nd c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "alpha"
+    ],
+    "continuityLabel": "Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Alpha",
+        "url": "https://memory-alpha.fandom.com/wiki/N%27Raj"
+      }
+    ],
+    "summary": "N'Raj was a male Romulan elder who lived in the 32nd century."
+  },
+  {
+    "id": "rhadai-nadol",
+    "name": "Nadol",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Nadol"
+      }
+    ],
+    "summary": "Nadol was a male Romulan scientist who lived in the 24th century."
+  },
+  {
+    "id": "rhadai-naralak",
+    "name": "Naralak",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Naralak"
+      }
+    ],
+    "summary": "Naralak was a Romulan woman."
+  },
+  {
+    "id": "rhadai-neritel",
+    "name": "Neritel",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Neritel"
+      }
+    ],
+    "summary": "Neritel was a 24th century Romulan man, a member of Romulan Security."
+  },
+  {
+    "id": "rhadai-nero-mirror",
+    "name": "Nero (mirror)",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "23rd–24th c.",
+    "eraGroup": "23rd c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Nero_%28mirror%29"
+      }
+    ],
+    "summary": "Nero, was a male Romulan native to one version of the prime reality of the 24th century."
+  },
+  {
+    "id": "rhadai-nnerhin-trhwersuil-skhellian",
+    "name": "Nnerhin tr'Hwersuil s'Khellian",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "23rd c.",
+    "eraGroup": "23rd c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Nnerhin_tr%27Hwersuil_s%27Khellian"
+      }
+    ],
+    "summary": "Hru'hfe Nnerhin tr'Hwersuil s'Khellian was the head of House Khellian's servants until a fatal flitter crash promoted Terise Haleakala-LoBrutto to that position."
+  },
+  {
+    "id": "rhadai-nveid-traanikh",
+    "name": "Nveid tr'AAnikh",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Nveid_tr%27AAnikh"
+      }
+    ],
+    "summary": "Nveid tr'AAnikh was a Romulan."
+  },
+  {
+    "id": "rhadai-oldan",
+    "name": "Oldan",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Oldan"
+      }
+    ],
+    "summary": "Oldan was a noted Romulan scientist who, for reasons unknown, was in a prison facility within the Krios system."
+  },
+  {
+    "id": "rhadai-oloara-rintel",
+    "name": "Oloara Rintel",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Oloara_Rintel"
+      }
+    ],
+    "summary": "Oloara Rintel was a Romulan woman who lived in the 24th century."
+  },
+  {
+    "id": "rhadai-oresis",
+    "name": "Oresis",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Oresis"
+      }
+    ],
+    "summary": "Oresis was a 24th century Romulan man who defected from the Romulan Star Empire."
+  },
+  {
+    "id": "rhadai-orum",
+    "name": "Orum",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "alpha"
+    ],
+    "continuityLabel": "Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Alpha",
+        "url": "https://memory-alpha.fandom.com/wiki/Orum"
+      }
+    ],
+    "summary": "Orum was a Romulan citizen captured by the Borg and eventually transported back to the Delta Quadrant."
+  },
+  {
+    "id": "rhadai-pel-romulan",
+    "name": "Pel (Romulan)",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "alpha",
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon / Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Alpha",
+        "url": "https://memory-alpha.fandom.com/wiki/Pel_%28Romulan%29"
+      },
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Pel_%28Romulan%29"
+      }
+    ],
+    "summary": "Pel was a female Romulan who married the human man Gabriel Hwang in the 24th century."
+  },
+  {
+    "id": "rhadai-phajan",
+    "name": "Phajan",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Phajan"
+      }
+    ],
+    "summary": "Phajan was a Romulan man who served as a \"conductor\" on an \"underground railroad\" which ferried defectors from the Romulan Star Empire into Federation space."
+  },
+  {
+    "id": "rhadai-poyaran",
+    "name": "Poyaran",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Poyaran"
+      }
+    ],
+    "summary": "Poyaran was a Romulan, one of Eborion's servants during the late-24th century."
+  },
+  {
+    "id": "rhadai-rjul",
+    "name": "R'Jul",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/R%27Jul"
+      }
+    ],
+    "summary": "R'Jul was a 24th century Romulan individual, a member of Romulan Security."
+  },
+  {
+    "id": "rhadai-raban-gedroe",
+    "name": "Raban Gedroe",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Raban_Gedroe"
+      }
+    ],
+    "summary": "Raban Gedroe was a Romulan artist."
+  },
+  {
+    "id": "rhadai-rajari",
+    "name": "Rajari",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Rajari"
+      }
+    ],
+    "summary": "Rajari was a Romulan smuggler and criminal in the late 24th century."
+  },
+  {
+    "id": "rhadai-ranek",
+    "name": "Ranek",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "23rd–24th c.",
+    "eraGroup": "23rd c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Ranek"
+      }
+    ],
+    "summary": "Ranek was a 24th century Romulan individual who was employed as a server on the space station in the Algeron star system where the Treaty of Algeron was signed."
+  },
+  {
+    "id": "rhadai-ratok",
+    "name": "Ratok",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Ratok"
+      }
+    ],
+    "summary": "Ratok was a Romulan that was active after the events of the 'Ba'ku Crisis' and was attempting to uncover the location of the Xenophore Seed bio-weapon."
+  },
+  {
+    "id": "rhadai-ravent",
+    "name": "Ravent",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Ravent"
+      }
+    ],
+    "summary": "Ravent was a Romulan woman, and the wife of Romulan Ambassador Gell Kamemor."
+  },
+  {
+    "id": "rhadai-ren-callonen",
+    "name": "Ren Callonen",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Ren_Callonen"
+      }
+    ],
+    "summary": "Ren Callonen was a Romulan man."
+  },
+  {
+    "id": "rhadai-revad",
+    "name": "Revad",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Revad"
+      }
+    ],
+    "summary": "Revad was a Romulan and an agent of the Temporal Assessment Group."
+  },
+  {
+    "id": "rhadai-rivol",
+    "name": "Rivol",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Rivol"
+      }
+    ],
+    "summary": "Rivol was a Romulan man and a member of Romulan Security."
+  },
+  {
+    "id": "rhadai-rojan-mirror",
+    "name": "Rojan (mirror)",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Rojan_%28mirror%29"
+      }
+    ],
+    "summary": "In the mirror universe, Rojan was a wealthy Romulan businessman who had a constantly changing array of business partners."
+  },
+  {
+    "id": "rhadai-ronarek",
+    "name": "Ronarek",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Ronarek"
+      }
+    ],
+    "summary": "Ronarek was a Romulan scientist of the Imperial Romulan Institute of Research."
+  },
+  {
+    "id": "rhadai-sanra-servant",
+    "name": "S'anra (servant)",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "23rd c.",
+    "eraGroup": "23rd c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/S%27anra_%28servant%29"
+      }
+    ],
+    "summary": "S'anra was a 23rd century Romulan woman."
+  },
+  {
+    "id": "rhadai-stanet",
+    "name": "S'Tanet",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/S%27Tanet"
+      }
+    ],
+    "summary": "S'Tanet was a female Romulan who has the distinction of being of the race's earliest space travelers from their new homeworld of Romulus."
+  },
+  {
+    "id": "rhadai-stask",
+    "name": "S'task",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Ancient / Sundering",
+    "eraGroup": "Ancient / Sundering",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/S%27task"
+      }
+    ],
+    "summary": "S'task was a male Vulcan who lived during the Time of Awakening.",
+    "featuredDossierId": "person-stask"
+  },
+  {
+    "id": "rhadai-scarface",
+    "name": "Scarface",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "23rd c.",
+    "eraGroup": "23rd c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Scarface"
+      }
+    ],
+    "summary": "\"Scarface\" was the nickname given to a male Romulan held at the Klingon prison facility on planet Pao'la in the 2280s."
+  },
+  {
+    "id": "rhadai-sdan",
+    "name": "Sdan",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Sdan"
+      }
+    ],
+    "summary": "Sdan was a mixed-race man of the 24th century."
+  },
+  {
+    "id": "rhadai-secundus-of-borg",
+    "name": "Secundus of Borg",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "25th c.",
+    "eraGroup": "25th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Secundus_of_Borg"
+      }
+    ],
+    "summary": "In an alternate timeline created by a temporal incursion caused by the, Secundus of Borg was a male Romulan, an assimilated Borg drone in Borg Collective service in the early 25th century."
+  },
+  {
+    "id": "rhadai-selek-romulan",
+    "name": "Selek (Romulan)",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Selek_%28Romulan%29"
+      }
+    ],
+    "summary": "Selek was a 24th century Romulan."
+  },
+  {
+    "id": "rhadai-senis",
+    "name": "Senis",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Senis"
+      }
+    ],
+    "summary": "Senis was a female Romulan who joined the Unification movement."
+  },
+  {
+    "id": "rhadai-sentith",
+    "name": "Sentith",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "alpha"
+    ],
+    "continuityLabel": "Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Alpha",
+        "url": "https://memory-alpha.fandom.com/wiki/Sentith"
+      }
+    ],
+    "summary": "Sentith was a Romulan male who was, in part, associated with the captors who held captive survivors of the Khitomer Massacre."
+  },
+  {
+    "id": "rhadai-sera",
+    "name": "Sera",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "20th c.",
+    "eraGroup": "19th–21st c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "alpha",
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon / Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Alpha",
+        "url": "https://memory-alpha.fandom.com/wiki/Sera"
+      },
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Sera"
+      }
+    ],
+    "summary": "Sera was a Romulan who time traveled to 20th century Earth in the 1990s decade to meddle with the history of Khan Noonien Singh's place in the planet's Eugenics Wars."
+  },
+  {
+    "id": "rhadai-shai",
+    "name": "Shai",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "alpha"
+    ],
+    "continuityLabel": "Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Alpha",
+        "url": "https://memory-alpha.fandom.com/wiki/Shai"
+      }
+    ],
+    "summary": "Shai was an elderly Romulan Qowat Milat sister."
+  },
+  {
+    "id": "rhadai-shalvan",
+    "name": "Shalvan",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Shalvan"
+      }
+    ],
+    "summary": "Shalvan was a Romulan doctor and a member of Spock's Unification movement."
+  },
+  {
+    "id": "rhadai-shiana",
+    "name": "Shiana",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Shiana"
+      }
+    ],
+    "summary": "Shiana was a 24th century Romulan woman, governor of the Romulan colony at Yuyat Beta."
+  },
+  {
+    "id": "rhadai-shira",
+    "name": "Shira",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "32nd c.",
+    "eraGroup": "27th–32nd c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "alpha"
+    ],
+    "continuityLabel": "Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Alpha",
+        "url": "https://memory-alpha.fandom.com/wiki/Shira"
+      }
+    ],
+    "summary": "Shira was a female Romulo-Vulcan who lived during the 32nd century."
+  },
+  {
+    "id": "rhadai-skantal",
+    "name": "Skantal",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "alpha"
+    ],
+    "continuityLabel": "Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Alpha",
+        "url": "https://memory-alpha.fandom.com/wiki/Skantal"
+      }
+    ],
+    "summary": "Skantal was a male Romulan who lived in the 24th century."
+  },
+  {
+    "id": "rhadai-soleta-mirror",
+    "name": "Soleta (mirror)",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Soleta_%28mirror%29"
+      }
+    ],
+    "summary": "In the mirror universe, Soleta was the illegitimate half- /half- daughter of, a wealthy Romulan businessman who had an affair with one of his Vulcan slaves (presumed )."
+  },
+  {
+    "id": "rhadai-sorent",
+    "name": "Sorent",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Sorent"
+      }
+    ],
+    "summary": "Sorent was a 24th century Romulan woman and a sentry with Romulan Security in the 2380s decade."
+  },
+  {
+    "id": "rhadai-sorren",
+    "name": "Sorren",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "alpha"
+    ],
+    "continuityLabel": "Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Alpha",
+        "url": "https://memory-alpha.fandom.com/wiki/Sorren"
+      }
+    ],
+    "summary": "Sorren of Romulus was identified as a known associate of the Romulan Lurak T'Luco in his Starfleet Criminal Record."
+  },
+  {
+    "id": "rhadai-stavenek",
+    "name": "Stavenek",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "23rd c.",
+    "eraGroup": "23rd c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Stavenek"
+      }
+    ],
+    "summary": "Stavenek was a Romulan individual who lived during the 23rd century, a member of the House Minor Strevon."
+  },
+  {
+    "id": "rhadai-surraben-antok",
+    "name": "Surraben Antok",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Surraben_Antok"
+      }
+    ],
+    "summary": "Surraben Antok was a Romulan man."
+  },
+  {
+    "id": "rhadai-svala",
+    "name": "Svala",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Svala"
+      }
+    ],
+    "summary": "Svala was a 24th century Romulan scientist who educated a young Shinzon, alongside Tran, before Shinzon was sent to Remus."
+  },
+  {
+    "id": "rhadai-tcoll",
+    "name": "T'Coll",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/T%27Coll"
+      }
+    ],
+    "summary": "T'Coll was a Romulan woman and a sympathizer of Spock's Reunification Movement."
+  },
+  {
+    "id": "rhadai-tkela",
+    "name": "T'Kela",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th–25th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/T%27Kela"
+      }
+    ],
+    "summary": "T'Kela was a 25th century Romulan woman, a citizen of the Cirini Prime Colony who lived as civilian in the 2400s decade."
+  },
+  {
+    "id": "rhadai-tlavent",
+    "name": "T'Lavent",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/T%27Lavent"
+      }
+    ],
+    "summary": "T'Lavent was a Romulan member of Spock's Unification movement."
+  },
+  {
+    "id": "rhadai-tleikha",
+    "name": "T'Leikha",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "22nd c.",
+    "eraGroup": "22nd c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/T%27Leikha"
+      }
+    ],
+    "summary": "T'Leikha was a female Romulan who served the Romulan Star Empire in the 22nd century."
+  },
+  {
+    "id": "rhadai-tlos-romulan",
+    "name": "T'los (Romulan)",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/T%27los_%28Romulan%29"
+      }
+    ],
+    "summary": "T'los was a Romulan living in the 24th century."
+  },
+  {
+    "id": "rhadai-tsolon",
+    "name": "T'Solon",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/T%27Solon"
+      }
+    ],
+    "summary": "T'Solon was a female Romulan and a member of Spock's Reunification Movement."
+  },
+  {
+    "id": "rhadai-tvakul",
+    "name": "T'Vakul",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/T%27Vakul"
+      }
+    ],
+    "summary": "T'Vakul was a 24th century Romulan woman."
+  },
+  {
+    "id": "rhadai-tval-mirror",
+    "name": "T'Val (mirror)",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/T%27Val_%28mirror%29"
+      }
+    ],
+    "summary": "In one permutation of the mirror universe, T'Val was Intendant 's daughter by."
+  },
+  {
+    "id": "rhadai-ta",
+    "name": "Ta",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Ta"
+      }
+    ],
+    "summary": "In the mirror universe, Ta was a 24th century Romulan individual."
+  },
+  {
+    "id": "rhadai-tal-mok",
+    "name": "Tal Mok",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Tal_Mok"
+      }
+    ],
+    "summary": "Tal Mok was a half-Vulcan, half-Romulan male who was considered the most prominent pirate operating in Romulan space, and may have been the only Vulcan pirate in history."
+  },
+  {
+    "id": "rhadai-talas-mosarum",
+    "name": "Talas Mosarum",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Talas_Mosarum"
+      }
+    ],
+    "summary": "Talas Mosarum, which when translated meant Wind Carrier, was a male Romulan who lived in early in their history."
+  },
+  {
+    "id": "rhadai-tallinn",
+    "name": "Tallinn",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "21st c.",
+    "eraGroup": "19th–21st c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "alpha"
+    ],
+    "continuityLabel": "Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Alpha",
+        "url": "https://memory-alpha.fandom.com/wiki/Tallinn"
+      }
+    ],
+    "summary": "Tallinn was a female Romulan supervisor who operated on Earth during the 21st century."
+  },
+  {
+    "id": "rhadai-tameenar",
+    "name": "Tameenar",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Tameenar"
+      }
+    ],
+    "summary": "Tameenar was a Romulan individual who lived in the 24th century."
+  },
+  {
+    "id": "rhadai-tamok",
+    "name": "Tamok",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Tamok"
+      }
+    ],
+    "summary": "Tamok was a male Romulan Archpriest in the late 2370s, and a respected leader in Romulan society following the collapse of the government after Shinzon's coup d'état."
+  },
+  {
+    "id": "rhadai-tarvek-tarses",
+    "name": "Tarvek Tarses",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Tarvek_Tarses"
+      }
+    ],
+    "summary": "Tarvek Tarses was a Human-Romulan hybrid that lived in the 24th century."
+  },
+  {
+    "id": "rhadai-teibak",
+    "name": "Teibak",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "alpha"
+    ],
+    "continuityLabel": "Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Alpha",
+        "url": "https://memory-alpha.fandom.com/wiki/Teibak"
+      }
+    ],
+    "summary": "Teibak of Romulus was identified as a known associate of the Romulan Lurak T'Luco in his Starfleet Criminal Record."
+  },
+  {
+    "id": "rhadai-teilani",
+    "name": "Teilani",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Teilani"
+      }
+    ],
+    "summary": "Teilani was a female Chalchaj'qmey in the 23rd and 24th century."
+  },
+  {
+    "id": "rhadai-telal",
+    "name": "Telal",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Telal"
+      }
+    ],
+    "summary": "Telal was a male Romulan who lived in the 24th century."
+  },
+  {
+    "id": "rhadai-telek-rmor",
+    "name": "Telek R'Mor",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "alpha",
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon / Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Alpha",
+        "url": "https://memory-alpha.fandom.com/wiki/Telek_R%27Mor"
+      },
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Telek_R%27Mor"
+      }
+    ],
+    "summary": "Doctor Telek R'Mor was a low-ranking Romulan scientist and minor functionary attached to the Romulan Astrophysical Academy during the mid-24th century."
+  },
+  {
+    "id": "rhadai-teral",
+    "name": "Teral",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "23rd c.",
+    "eraGroup": "23rd c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Teral"
+      }
+    ],
+    "summary": "Teral was a 23rd century Romulan woman."
+  },
+  {
+    "id": "rhadai-teshaav",
+    "name": "Teshaav",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th–25th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Teshaav"
+      }
+    ],
+    "summary": "Teshaav was a Romulan woman, a settler in the Virinat colony in the year 2409 until the planet was invaded by the joint forces of the Tal Shiar and the Elachi."
+  },
+  {
+    "id": "rhadai-thue",
+    "name": "Thue",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "23rd c.",
+    "eraGroup": "23rd c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Thue"
+      }
+    ],
+    "summary": "Thue was a Romulan individual who was employed as a servant for the House Khellian in the year 2276."
+  },
+  {
+    "id": "rhadai-torse",
+    "name": "Torse",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Torse"
+      }
+    ],
+    "summary": "Torse was a Romulan individual."
+  },
+  {
+    "id": "rhadai-traimne",
+    "name": "Tr'Aimne",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "23rd c.",
+    "eraGroup": "23rd c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Tr%27Aimne"
+      }
+    ],
+    "summary": "Tr'Aimne was a Romulan man."
+  },
+  {
+    "id": "rhadai-trhmaellieh",
+    "name": "Tr'Hmaellieh",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Tr%27Hmaellieh"
+      }
+    ],
+    "summary": "Tr'Hmaellieh was a Romulan man."
+  },
+  {
+    "id": "rhadai-tran-romulan",
+    "name": "Tran (Romulan)",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Tran_%28Romulan%29"
+      }
+    ],
+    "summary": "Tran was a Romulan scientist who educated a young Shinzon, alongside Svala, before Shinzon was sent to Remus."
+  },
+  {
+    "id": "rhadai-trel",
+    "name": "Trel",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "23rd c.",
+    "eraGroup": "23rd c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Trel"
+      }
+    ],
+    "summary": "Trel was a male Romulan engineer held at the Klingon prison facility on planet Pao'la in the 2280s."
+  },
+  {
+    "id": "rhadai-trevallis",
+    "name": "Trevallis",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "23rd c.",
+    "eraGroup": "23rd c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Trevallis"
+      }
+    ],
+    "summary": "Trevallis was a male Romulan that lived in the 23rd century."
+  },
+  {
+    "id": "rhadai-vkelis",
+    "name": "V'Kelis",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/V%27Kelis"
+      }
+    ],
+    "summary": "V'Kelis was a Romulan, the mate of Takris."
+  },
+  {
+    "id": "rhadai-vret",
+    "name": "V'Ret",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/V%27Ret"
+      }
+    ],
+    "summary": "V'Ret was a Romulan male in the 24th century."
+  },
+  {
+    "id": "rhadai-v-raiuhes-ahaefvthe",
+    "name": "V. Raiuhes Ahaefvthe",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/V._Raiuhes_Ahaefvthe"
+      }
+    ],
+    "summary": "V. Raiuhes Ahaefvthe of Romulus II was a Romulan, a writer of literature who was the author of Taer'thaiemenh."
+  },
+  {
+    "id": "rhadai-vaniri",
+    "name": "Vaniri",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "23rd c.",
+    "eraGroup": "23rd c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Vaniri"
+      }
+    ],
+    "summary": "Vaniri was a 23rd century Romulan scientist."
+  },
+  {
+    "id": "rhadai-vela",
+    "name": "Vela",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Vela"
+      }
+    ],
+    "summary": "Vela was a Romulan female, the daughter of Admiral Valdore and Darule, and the sister of Vool."
+  },
+  {
+    "id": "rhadai-vella",
+    "name": "Vella",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Vella"
+      }
+    ],
+    "summary": "Vella was a Romulan woman, a former member of the Narada crew."
+  },
+  {
+    "id": "rhadai-veltor",
+    "name": "Veltor",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Veltor"
+      }
+    ],
+    "summary": "Veltor was a male Romulan."
+  },
+  {
+    "id": "rhadai-vikral",
+    "name": "Vikral",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Vikral"
+      }
+    ],
+    "summary": "Vikral was a Romulan male and a Protector in Romulan Security."
+  },
+  {
+    "id": "rhadai-virlak",
+    "name": "Virlak",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Virlak"
+      }
+    ],
+    "summary": "Virlak was a 24th century Romulan individual who was employed as a guard at the secret prison camp on the planet Carraya IV."
+  },
+  {
+    "id": "rhadai-vool",
+    "name": "Vool",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Vool"
+      }
+    ],
+    "summary": "Vool was a Romulan male, the son of Admiral Valdore and Darule, and the brother of Vela."
+  },
+  {
+    "id": "rhadai-vorkan-trov",
+    "name": "Vorkan Trov",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "22nd c.",
+    "eraGroup": "22nd c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Vorkan_Trov"
+      }
+    ],
+    "summary": "Vorkan Trov was a Romulan existentialist who lived in the 22nd century."
+  },
+  {
+    "id": "rhadai-vox-romulan",
+    "name": "Vox (Romulan)",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Vox_%28Romulan%29"
+      }
+    ],
+    "summary": "Vox was a 24th century Romulan individual."
+  },
+  {
+    "id": "rhadai-vranien",
+    "name": "Vranien",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Vranien"
+      }
+    ],
+    "summary": "Vranien was a male working-class Romulan who joined the Unification movement."
+  },
+  {
+    "id": "rhadai-vriha-trehu",
+    "name": "Vriha t'Rehu",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Vriha_t%27Rehu"
+      }
+    ],
+    "summary": "Ruling Queen of the Two Worlds Vriha t'Rehu was a female Romulan who lived after the Vulcan-in-Exile settled the planet Romulus."
+  },
+  {
+    "id": "rhadai-xerius",
+    "name": "Xerius",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "23rd c.",
+    "eraGroup": "23rd c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "alpha",
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon / Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Alpha",
+        "url": "https://memory-alpha.fandom.com/wiki/Xerius"
+      },
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Xerius"
+      }
+    ],
+    "summary": "Xerius was a Romulan man who, sometime before the mid 23rd century, became trapped in the interdimensional rift known as Elysia."
+  },
+  {
+    "id": "rhadai-yrrnara",
+    "name": "Yrrnara",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Yrrnara"
+      }
+    ],
+    "summary": "Yrrnara was a female Romulan who lived in the 24th century."
+  },
+  {
+    "id": "rhadai-zani",
+    "name": "Zani",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "alpha"
+    ],
+    "continuityLabel": "Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Alpha",
+        "url": "https://memory-alpha.fandom.com/wiki/Zani"
+      }
+    ],
+    "summary": "Zani was a female Romulan who lived in the 24th century.",
+    "featuredDossierId": "person-elnor-qowat"
+  },
+  {
+    "id": "rhadai-zera",
+    "name": "Zera",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Civilians, Scientists, Exiles & Other Entries",
+    "branchKey": "civilians",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Zera"
+      }
+    ],
+    "summary": "Zera was a female Romulan-human hybrid and the granddaughter of the controversial Starfleet Commander Raffaela Musiker, conceived through the marriage of her own child Gabriel Hwang and his wife Pel."
+  }
+]

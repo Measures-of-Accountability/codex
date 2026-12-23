@@ -1,0 +1,18 @@
+{
+  "id": "person-elnor-qowat",
+  "name": "Zani & Elnor (The Qowat Milat)",
+  "title": "Warrior Nuns of Absolute Candor",
+  "faction": "Tal Shiar & Clandestine Orders",
+  "era": "Era V (2385–2401 CE)",
+  "continuity": [
+    "alpha"
+  ],
+  "badges": [
+    "SC",
+    "Qowat Milat",
+    "Era V"
+  ],
+  "quote": "Please, my friends, choose to live.",
+  "summary": "Practitioners of the Way of Absolute Candor—an ancient matriarchal Romulan monastic order that rejects state secrecy in favor of total emotional and verbal truth.",
+  "details": "Introduced in Star Trek: Picard, the Qowat Milat demonstrate that Romulan civilization harbors counter-traditions directly opposed to Tal Shiar duplicity."
+}

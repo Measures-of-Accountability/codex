@@ -1,0 +1,138 @@
+[
+  {
+    "id": "irli-then",
+    "term": "Ja",
+    "pos": "Adverb, Conjunction",
+    "translation": "then: (conj, adv) ja ; then in that case, thus, so (adv) ecimae , uhhaae",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-element-2",
+    "term": "Jaeih",
+    "pos": "Noun",
+    "translation": "Element: of Air (n) Jaeih",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-govern",
+    "term": "Jahaere",
+    "pos": "Verb",
+    "translation": "govern: (v) jahaere",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-governor",
+    "term": "Jahaerenen",
+    "pos": "Noun",
+    "translation": "governor: (n) jahaerenen",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-government",
+    "term": "Jahkaer",
+    "pos": "Noun",
+    "translation": "government: (n) jahkaer ; Tricameron (n) sei Hehllirh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-clay",
+    "term": "Jarrh",
+    "pos": "Noun",
+    "translation": "clay: (n) jarrh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-serpent",
+    "term": "Jhimn",
+    "pos": "Noun",
+    "translation": "serpent: (n) jhimn",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-confuse",
+    "term": "Jhoi",
+    "pos": "Verb",
+    "translation": "confuse: (v) jhoi",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-confusing",
+    "term": "Jhoi'anh",
+    "pos": "Adjective",
+    "translation": "confusing: (adj) jhoi'anh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-confused",
+    "term": "Jhoi'eri",
+    "pos": "Adjective",
+    "translation": "confused: (adj) jhoi'eri",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-angel",
+    "term": "Jhu",
+    "pos": "Noun",
+    "translation": "angel: (n) jhu",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-angelic",
+    "term": "Jhuno",
+    "pos": "Adjective",
+    "translation": "angelic: (adj) jhuno",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-jisit",
+    "term": "Jisit",
+    "pos": "Noun",
+    "translation": "Jisit: (n) Romulan given name (female)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI) — Given Names"
+  },
+  {
+    "id": "irli-once",
+    "term": "Joaie",
+    "pos": "Adverb",
+    "translation": "once: (adv) joaie ; at once (adv) hwill",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-goodbye",
+    "term": "Jolan'tru",
+    "pos": "Word",
+    "translation": "goodbye: (int) jolan'tru (semi-formal), bedah (formal); goodbye forever bed aoi",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-hello",
+    "term": "Jolan'tru",
+    "pos": "Word",
+    "translation": "hello: (int) jolan'tru (also goodbye); yhhau",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-j-ih",
+    "term": "Jæih",
+    "pos": "Noun",
+    "translation": "Jæih: (n) Romulan given name (female): Air [Element]",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI) — Given Names"
+  }
+]

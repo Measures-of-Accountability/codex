@@ -1,0 +1,18 @@
+{
+  "id": "person-toreth",
+  "name": "Commander Toreth (IRW Khazara)",
+  "title": "D'deridex Line Commander",
+  "faction": "Galae Command",
+  "era": "Era III (2369 CE)",
+  "continuity": [
+    "alpha"
+  ],
+  "badges": [
+    "SC",
+    "Galae Command",
+    "Era III"
+  ],
+  "quote": "The Tal Shiar has gone too far. My father was spoken to in the night... and never seen again.",
+  "summary": "Respected commander of the warbird IRW Khazara who openly challenged Tal Shiar ideological tyranny aboard her own bridge.",
+  "details": "In TNG 'Face of the Enemy', Toreth illustrates the sharp institutional rivalry between professional Galae line officers (bound by honor and crew welfare) and the secret police of the Tal Shiar."
+}

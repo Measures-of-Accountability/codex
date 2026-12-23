@@ -1,0 +1,14 @@
+{
+  "id": "the-artifact",
+  "name": "The Artifact (Romulan Reclamation Site)",
+  "classType": "Captured Derelict Borg Cube",
+  "category": "modern",
+  "era": "Late 24th Century (2399 AD)",
+  "commander": "Romulan Free State / Tal Shiar",
+  "continuity": "Alpha Canon (Picard)",
+  "badge": "Borg Reclamation Facility",
+  "desc": "A severed, derelict Borg cube controlled by the Romulan Free State with Tal Shiar backing following the 2387 supernova. The Free State derived substantial profit by harvesting Borg technology aboard the cube while hosting foreign xB researchers and tightly policing visas.",
+  "continuityLayers": [
+    "alpha"
+  ]
+}

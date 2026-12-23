@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rihan Tactical UX — Imperial Romulan Bridge Consoles</title>
+  <link rel="icon" type="image/svg+xml" href="../../assets/images/ratar-insignia-favicon.svg" />
+  <link rel="stylesheet" href="rihan-ux.css" />
+</head>
+<body class="alert-green">
+
+  <!-- CRT Scanlines & Phased Shimmer Overlay -->
+  <div class="scanlines-overlay" aria-hidden="true"></div>
+
+  <div class="lcars-terminal">
+
+    <!-- TOP MASTER STATION SWITCHER & TELEMETRY STRIP -->
+    <header class="lcars-master-switcher" role="banner">
+      <div class="switcher-stations">
+        <button type="button" class="station-pill-btn active" data-switch-station="ds9-controls" title="DS9 Improbable Cause Warbird Controls [Key 1]">
+          <span>01</span> DS9: WARBIRD CONTROLS
+        </button>
+        <button type="button" class="station-pill-btn" data-switch-station="ds9-location" title="DS9 The Die is Cast Fleet Location [Key 2]">
+          <span>02</span> DS9: WARBIRD LOCATION
+        </button>
+        <button type="button" class="station-pill-btn" data-switch-station="ent-drone" title="Enterprise The Aenar Drone Console [Key 3]">
+          <span>03</span> ENT: AENAR DRONE
+        </button>
+        <button type="button" class="station-pill-btn" data-switch-station="nem-valdore" title="Nemesis Valdore Tactical Panel [Key 4]">
+          <span>04</span> NEMESIS: VALDORE
+        </button>
+        <button type="button" class="station-pill-btn" data-switch-station="bop-bridge" title="TOS Bird of Prey Bridge Control [Key 5]">
+          <span>05</span> TOS: BOP BRIDGE
+        </button>
+        <button type="button" class="station-pill-btn" data-switch-station="bop-systems" title="TOS Bird of Prey Systems Console [Key 6]">
+          <span>06</span> TOS: BOP SYSTEMS
+        </button>
+        <button type="button" class="station-pill-btn" data-switch-station="tng-ship" title="TNG Romulan Ship Console [Key 7]">
+          <span>07</span> TNG: D'DERIDEX HELM
+        </button>
+      </div>
+
+      <div class="switcher-tools">
+        <button type="button" class="tool-btn gold" id="btn-sound-toggle" title="Toggle Procedural Audio Synthesizer (M)">AUDIO: LIVE</button>
+        <button type="button" class="tool-btn emerald" id="btn-cloak-toggle" title="Toggle Phased Cloak (C)">CLOAK</button>
+        <button type="button" class="tool-btn red" id="btn-alert-toggle" title="Cycle Alert Status (A)">ALERT</button>
+        <button type="button" class="tool-btn" id="btn-fs-toggle" title="Toggle Fullscreen (F)" aria-label="Toggle Fullscreen">⛶</button>
+        <a href="../index.html" class="tool-btn" title="Return to Codex Archives">ARCHIVES ↗</a>
+      </div>
+    </header>
+
+    <!-- =========================================================================
+         CONSOLE 01: DS9 IMPROBABLE CAUSE ROMULAN WARBIRD CONTROLS
+    ========================================================================== -->
+    <main id="station-ds9-controls" class="console-station-frame active" role="region" aria-label="DS9 Warbird Controls">
+      <!-- Top Arched Bar -->
+      <div class="lcars-top-bar">
+        <div class="lcars-elbow-top-left">01-4819</div>
+        <div class="lcars-top-block gold">ROMULAN WARBIRD CONTROLS</div>
+        <div class="lcars-top-block bronze">TAL SHIAR SEC-IV</div>
+        <div class="lcars-top-block green flex-grow">
+          <span>OMARION STRIKE TACTICAL MATRIX // IRW SERROLA</span>
+          <span id="telemetry-stardate">SD: 54812.40</span>
+        </div>
+        <div class="lcars-top-block emerald" id="telemetry-alert-label">COND GREEN // NOMINAL</div>
+      </div>
+
+      <!-- Mid Body -->
+      <div class="lcars-mid-body">
+        <!-- Left Pillar -->
+        <nav class="lcars-left-rail" aria-label="DS9 Controls Subsystems">
+          <button type="button" class="lcars-pill-btn pill-gold" onclick="if(window.RihanSoundSystem)window.RihanSoundSystem.playBeep('tactical');">WARBIRD</button>
+          <button type="button" class="lcars-pill-btn pill-green" onclick="if(window.RihanSoundSystem)window.RihanSoundSystem.playBeep('standard');">SINGULARITY</button>
+          <button type="button" class="lcars-pill-btn pill-bronze" onclick="if(window.RihanSoundSystem)window.RihanSoundSystem.playBeep('standard');">DISRUPTORS</button>
+          <button type="button" class="lcars-pill-btn pill-green" onclick="if(window.RihanSoundSystem)window.RihanSoundSystem.playBeep('standard');">TORPEDOES</button>
+          <button type="button" class="lcars-pill-btn pill-emerald" onclick="toggleCloak();">CLOAK MATRIX</button>
+          <button type="button" class="lcars-pill-btn pill-slate" onclick="if(window.RihanSoundSystem)window.RihanSoundSystem.playBeep('subtle');">SENSORS</button>
+          <div class="lcars-rail-spacer"></div>
+        </nav>
+
+        <!-- Center Viewport: D'deridex Tactical Wireframe & Singularity Core -->
+        <div class="lcars-center-viewport">
+          <div class="hud-data-overlay">
+            CH’RIHAN HEAVY WARBIRD (D'DERIDEX CLASS)<br />
+            SINGULARITY MASS: 3.2e12 kg // OUTPUT: 1.48 TW<br />
+            EVENT HORIZON: 2.4cm // MAGNETIC CHOKE: LOCKED
+          </div>
+          <div class="hud-data-overlay-right">
+            FORWARD DISRUPTORS: 4 BANKS READY<br />
+            TORPEDO TUBE 01: LOADED (PRE-IGNITION STANDBY)<br />
+            EMISSIONS: ZERO
+          </div>
+          <div class="center-canvas-wrap">
+            <canvas id="canvas-ds9-warbird"></canvas>
+          </div>
+        </div>
+
+        <!-- Right Diagnostic Rail -->
+        <aside class="lcars-right-rail" aria-label="Tactical Readouts">
+          <div class="right-rail-header">CORE CONTAINMENT</div>
+          <div class="lcars-bargraph-group">
+            <div class="bar-row">
+              <span class="bar-label">FLUX:</span>
+              <div class="bar-track"><div class="bar-fill emerald w-pct-99"></div></div>
+              <span class="bar-val">99.8%</span>
+            </div>
+            <div class="bar-row">
+              <span class="bar-label">GRAV:</span>
+              <div class="bar-track"><div class="bar-fill gold w-pct-88"></div></div>
+              <span class="bar-val">88.0%</span>
+            </div>
+          </div>
+
+          <div class="right-rail-header">WEAPON CAPACITORS</div>
+          <div class="lcars-bargraph-group">
+            <div class="bar-row">
+              <span class="bar-label">BNK-A:</span>
+              <div class="bar-track"><div class="bar-fill bar-fill-disruptor w-pct-100"></div></div>
+              <span class="bar-val">100%</span>
+            </div>
+            <div class="bar-row">
+              <span class="bar-label">BNK-B:</span>
+              <div class="bar-track"><div class="bar-fill bar-fill-disruptor w-pct-100"></div></div>
+              <span class="bar-val">100%</span>
+            </div>
+            <div class="bar-row">
+              <span class="bar-label">BNK-C:</span>
+              <div class="bar-track"><div class="bar-fill bar-fill-disruptor w-pct-100"></div></div>
+              <span class="bar-val">100%</span>
+            </div>
+            <div class="bar-row">
+              <span class="bar-label">BNK-D:</span>
+              <div class="bar-track"><div class="bar-fill bar-fill-disruptor w-pct-100"></div></div>
+              <span class="bar-val">100%</span>
+            </div>
+            <div class="bar-row">
+              <span class="bar-label">THERM:</span>
+              <div class="bar-track"><div id="bar-thermal" class="bar-fill red w-pct-12"></div></div>
+              <span class="bar-val">COOL</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <!-- Bottom Arched Bar -->
+      <div class="lcars-bottom-bar">
+        <div class="lcars-elbow-bottom-left">47-092</div>
+        <button type="button" class="lcars-bottom-block red" onclick="triggerWarbirdDisruptor();">FIRE FORWARD DISRUPTORS</button>
+        <button type="button" class="lcars-bottom-block gold" onclick="if(window.RihanSoundSystem)window.RihanSoundSystem.playPlasmaTorpedo();">ARM &amp; FIRE PLASMA TORPEDO</button>
+        <button type="button" class="lcars-bottom-block emerald" onclick="toggleCloak();">PHASED CLOAK ENGAGE</button>
+        <div class="lcars-bottom-block green flex-grow">
+          <span>SINGULARITY HARMONICS: NOMINAL</span>
+          <span>47-819</span>
+        </div>
+      </div>
+    </main>
+
+    <!-- =========================================================================
+         CONSOLE 02: DS9 THE DIE IS CAST ROMULAN WAR BIRD LOCATION
+    ========================================================================== -->
+    <main id="station-ds9-location" class="console-station-frame" role="region" aria-label="DS9 Warbird Location">
+      <div class="lcars-top-bar">
+        <div class="lcars-elbow-top-left">02-9104</div>
+        <div class="lcars-top-block gold">WAR BIRD LOCATION SCREEN</div>
+        <div class="lcars-top-block bronze">STELLAR CARTOGRAPHY</div>
+        <div class="lcars-top-block green flex-grow">
+          <span>GAMMA QUADRANT FLEET TRAJECTORY // OMARION APPROACH</span>
+          <span>GRID 48 // SD 54812.4</span>
+        </div>
+        <div class="lcars-top-block emerald">CLOAKED FLEET</div>
+      </div>
+
+      <div class="lcars-mid-body">
+        <nav class="lcars-left-rail" aria-label="Navigation Controls">
+          <button type="button" class="lcars-pill-btn pill-gold">FLEET GRID</button>
+          <button type="button" class="lcars-pill-btn pill-green">NEBULA</button>
+          <button type="button" class="lcars-pill-btn pill-bronze">WAYPOINTS</button>
+          <button type="button" class="lcars-pill-btn pill-green">RADAR SWEEP</button>
+          <button type="button" class="lcars-pill-btn pill-slate">INTERCEPT</button>
+          <div class="lcars-rail-spacer"></div>
+        </nav>
+
+        <div class="lcars-center-viewport">
+          <div class="hud-data-overlay">
+            SECTOR: OMARION NEBULA APPROACH // RADIAL 360°<br />
+            FLEET FORMATION: DELTA TACTICAL (5 WARBIRDS, 2 KELDON WARSHIPS)<br />
+            CLICK ASTROMETRIC MAP TO DESIGNATE NEW TACTICAL WAYPOINT
+          </div>
+          <div class="center-canvas-wrap">
+            <canvas id="canvas-ds9-astrometrics"></canvas>
+          </div>
+        </div>
+
+        <aside class="lcars-right-rail" aria-label="Fleet Registry">
+          <div class="right-rail-header">TASK FORCE ROSTER</div>
+          <div class="roster-list">
+            <div class="roster-entry emerald">
+              ChR Bloodwing (Lead)<br /><span class="roster-sub">WARP 6.0 // SHIELDS 100%</span>
+            </div>
+            <div class="roster-entry gold">
+              ChR Belak (Heavy Cruiser)<br /><span class="roster-sub">WARP 6.0 // SHIELDS 100%</span>
+            </div>
+            <div class="roster-entry gold">
+              ChR Terix (Vanguard)<br /><span class="roster-sub">WARP 6.0 // SHIELDS 95%</span>
+            </div>
+            <div class="roster-entry bronze">
+              Keldon Trager (Obsidian Order)<br /><span class="roster-sub">WARP 6.0 // SHIELDS 98%</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <div class="lcars-bottom-bar">
+        <div class="lcars-elbow-bottom-left">02-482</div>
+        <button type="button" class="lcars-bottom-block gold" onclick="if(window.RihanSoundSystem)window.RihanSoundSystem.playBeep('tactical');">SYNCHRONIZE FLEET WARP</button>
+        <button type="button" class="lcars-bottom-block emerald" onclick="if(window.RihanSoundSystem)window.RihanSoundSystem.playBeep('acknowledge');">STRICT SENSOR SILENCE</button>
+        <div class="lcars-bottom-block green flex-grow">
+          <span>TIME TO INTERCEPT: 00:14:22</span>
+          <span>02-881</span>
+        </div>
+      </div>
+    </main>
+
+    <!-- =========================================================================
+         CONSOLE 03: ENTERPRISE THE AENAR ROMULAN DRONE SHIP CONSOLE
+    ========================================================================== -->
+    <main id="station-ent-drone" class="console-station-frame" role="region" aria-label="Enterprise Aenar Drone Console">
+      <div class="lcars-top-bar">
+        <div class="lcars-elbow-top-left">03-2154</div>
+        <div class="lcars-top-block gold">AENAR DRONE CONTROL CONSOLE</div>
+        <div class="lcars-top-block bronze">VALDORE TELEPRESENCE</div>
+        <div class="lcars-top-block green flex-grow">
+          <span>ROMULUS COMMAND CENTER // PSIONIC NEURAL LINK</span>
+          <span>BIOLINK: 98.6%</span>
+        </div>
+        <div class="lcars-top-block emerald">REMOTE LINK ACTIVE</div>
+      </div>
+
+      <div class="lcars-mid-body">
+        <nav class="lcars-left-rail" aria-label="Drone Controls">
+          <button type="button" class="lcars-pill-btn pill-gold">BIOLINK</button>
+          <button type="button" class="lcars-pill-btn pill-green">SYNAPSE</button>
+          <button type="button" class="lcars-pill-btn pill-bronze">HOLO MASK</button>
+          <button type="button" class="lcars-pill-btn pill-emerald">TRIPHASIC</button>
+          <button type="button" class="lcars-pill-btn pill-slate">DESTRO</button>
+          <div class="lcars-rail-spacer"></div>
+        </nav>
+
+        <div class="lcars-center-viewport">
+          <div class="hud-data-overlay">
+            AENAR SYNAPTIC BIOLINK OSCILLOSCOPE (GAREB NEURAL TELEPRESENCE)<br />
+            ALPHA / THETA FREQUENCY HARMONICS // PSIONIC AMPLITUDE: 94.2%<br />
+            HOLOGRAPHIC CAMOUFLAGE: MULTI-SPECTRAL EMITTER ARRAY
+          </div>
+          <div class="center-canvas-wrap">
+            <canvas id="canvas-aenar-waves"></canvas>
+          </div>
+        </div>
+
+        <aside class="lcars-right-rail" aria-label="Camouflage Profiles">
+          <div class="right-rail-header">HOLOGRAPHIC CAMOUFLAGE</div>
+          <div id="drone-camo-readout" class="drone-camo-readout">
+            EMISSION: DRONE (TRUE HULL)
+          </div>
+          <div class="drone-camo-strip">
+            <button type="button" class="camo-btn active" data-set-camo="drone">01. TRUE DRONE HULL</button>
+            <button type="button" class="camo-btn" data-set-camo="enterprise">02. STARFLEET NX-01</button>
+            <button type="button" class="camo-btn" data-set-camo="andorian">03. ANDORIAN KUMARI</button>
+            <button type="button" class="camo-btn" data-set-camo="tellarite">04. TELLARITE P'HOR</button>
+          </div>
+        </aside>
+      </div>
+
+      <div class="lcars-bottom-bar">
+        <div class="lcars-elbow-bottom-left">03-912</div>
+        <button type="button" class="lcars-bottom-block red" onclick="triggerWarbirdDisruptor();">FIRE TRIPHASIC PULSE</button>
+        <button type="button" class="lcars-bottom-block gold" onclick="if(window.RihanSoundSystem)window.RihanSoundSystem.playBeep('tactical');">BOOST PSIONIC LINK</button>
+        <div class="lcars-bottom-block green flex-grow">
+          <span>TELEPRESENCE SIGNAL STABILITY: 98.6%</span>
+          <span>03-094</span>
+        </div>
+      </div>
+    </main>
+
+    <!-- =========================================================================
+         CONSOLE 04: NEMESIS ROMULAN SHIP VALDORE TACTICAL PANEL
+    ========================================================================== -->
+    <main id="station-nem-valdore" class="console-station-frame" role="region" aria-label="Nemesis Valdore Panel">
+      <div class="lcars-top-bar">
+        <div class="lcars-elbow-top-left">04-2379</div>
+        <div class="lcars-top-block gold">VALDORE TACTICAL PANEL</div>
+        <div class="lcars-top-block bronze">COMMANDER DONATRA</div>
+        <div class="lcars-top-block green flex-grow">
+          <span>BASSEN RIFT ENGAGEMENT // REMAN WARSHIP SCIMITAR</span>
+          <span>SHIELDS REINFORCED</span>
+        </div>
+        <div class="lcars-top-block red">COMBAT LINK</div>
+      </div>
+
+      <div class="lcars-mid-body">
+        <nav class="lcars-left-rail" aria-label="Valdore Subsystems">
+          <button type="button" class="lcars-pill-btn pill-gold">SHIELD ARCS</button>
+          <button type="button" class="lcars-pill-btn pill-green">CANNONS</button>
+          <button type="button" class="lcars-pill-btn pill-bronze">ENTERPRISE-E</button>
+          <button type="button" class="lcars-pill-btn pill-emerald">MICRO-SING</button>
+          <button type="button" class="lcars-pill-btn pill-slate">NUTATION</button>
+          <div class="lcars-rail-spacer"></div>
+        </nav>
+
+        <div class="lcars-center-viewport">
+          <div class="hud-data-overlay">
+            CH’RIHAN HEAVY CRUISER (VALDORE CLASS)<br />
+            DIRECTIONAL 4-QUADRANT SHIELD VECTOR MATRIX<br />
+            TWIN WING-ROOT HEAVY DISRUPTOR CANNONS
+          </div>
+          <div class="center-canvas-wrap">
+            <canvas id="canvas-valdore-tactical"></canvas>
+          </div>
+        </div>
+
+        <aside class="lcars-right-rail" aria-label="Shield Controls">
+          <div class="right-rail-header">SHIELD VECTORS</div>
+          <div class="valdore-shield-controls">
+            <button type="button" class="shield-btn" data-valdore-shield="fore">REINFORCE FORE</button>
+            <button type="button" class="shield-btn" data-valdore-shield="balanced">BALANCED</button>
+          </div>
+          <div class="right-rail-header allied-header">ALLIED LINK (ENTERPRISE-E)</div>
+          <div class="allied-status-box">
+            FLAGSHIP: USS ENTERPRISE-E<br />
+            SHIELDS: <span class="text-alert-red">42%</span><br />
+            DONATRA/PICARD: <span class="text-emerald-glow">SYNC SALVO</span>
+          </div>
+        </aside>
+      </div>
+
+      <div class="lcars-bottom-bar">
+        <div class="lcars-elbow-bottom-left">04-771</div>
+        <button type="button" class="lcars-bottom-block red" onclick="triggerValdoreDisruptor();">FIRE WING-ROOT CANNONS</button>
+        <button type="button" class="lcars-bottom-block gold" onclick="if(window.RihanSoundSystem)window.RihanSoundSystem.playBeep('tactical');">CYCLE SHIELD NUTATION</button>
+        <div class="lcars-bottom-block green flex-grow">
+          <span>MICRO-SINGULARITY CONTAINMENT: 99.7%</span>
+          <span>04-102</span>
+        </div>
+      </div>
+    </main>
+
+    <!-- =========================================================================
+         CONSOLE 05: TOS ROMULAN BIRD OF PREY BRIDGE CONTROL
+    ========================================================================== -->
+    <main id="station-bop-bridge" class="console-station-frame" role="region" aria-label="TOS Bird of Prey Bridge Control">
+      <div class="lcars-top-bar">
+        <div class="lcars-elbow-top-left">05-2266</div>
+        <div class="lcars-top-block gold">BIRD OF PREY BRIDGE CONTROL</div>
+        <div class="lcars-top-block bronze">BALANCE OF TERROR</div>
+        <div class="lcars-top-block green flex-grow">
+          <span>NEUTRAL ZONE INCURSION // PRAETOR'S EXPEDITIONARY FORCE</span>
+          <span>PLASMA TUBE: ARMED</span>
+        </div>
+        <div class="lcars-top-block emerald">OPTICAL SCOPE</div>
+      </div>
+
+      <div class="lcars-mid-body">
+        <nav class="lcars-left-rail" aria-label="BOP Controls">
+          <button type="button" class="lcars-pill-btn pill-gold">PERISCOPE</button>
+          <button type="button" class="lcars-pill-btn pill-green">PLASMA TUBE</button>
+          <button type="button" class="lcars-pill-btn pill-bronze">IMPULSE</button>
+          <button type="button" class="lcars-pill-btn pill-emerald">CLOAK</button>
+          <button type="button" class="lcars-pill-btn pill-slate">EVASION</button>
+          <div class="lcars-rail-spacer"></div>
+        </nav>
+
+        <div class="lcars-center-viewport">
+          <div class="hud-data-overlay">
+            23RD CENTURY BRIDGE TARGETING PERISCOPE<br />
+            TARGET: USS ENTERPRISE (NCC-1701) IN CROSSHAIRS<br />
+            EXPERIMENTAL PLASMA TORPEDO ENVELOPE LAUNCHER
+          </div>
+          <div class="center-canvas-wrap">
+            <canvas id="canvas-bop-periscope"></canvas>
+          </div>
+        </div>
+
+        <aside class="lcars-right-rail" aria-label="Plasma Weapons">
+          <div class="right-rail-header">PLASMA TORPEDO SEQUENCING</div>
+          <div id="bop-tube-status" class="bop-tube-status">
+            PLASMA ENVELOPE: STANDBY
+          </div>
+          <div class="tos-mechanical-strip">
+            <button type="button" class="tos-push-btn" id="btn-bop-inject" onclick="if(window.RihanSoundSystem)window.RihanSoundSystem.playBeep('warning');">1. INJECT</button>
+            <button type="button" class="tos-push-btn" id="btn-bop-arm">2. ARM</button>
+            <button type="button" class="tos-push-btn fire-btn" id="btn-bop-fire">3. FIRE</button>
+          </div>
+        </aside>
+      </div>
+
+      <div class="lcars-bottom-bar">
+        <div class="lcars-elbow-bottom-left">05-091</div>
+        <button type="button" class="lcars-bottom-block red" onclick="if(window.RihanSoundSystem)window.RihanSoundSystem.playPlasmaTorpedo();">DISCHARGE PLASMA TORPEDO</button>
+        <button type="button" class="lcars-bottom-block emerald" onclick="toggleCloak();">CLOAK STEALTH</button>
+        <div class="lcars-bottom-block green flex-grow">
+          <span>IMPULSE POWER CUT TO 50% DURING DISCHARGE</span>
+          <span>05-881</span>
+        </div>
+      </div>
+    </main>
+
+    <!-- =========================================================================
+         CONSOLE 06: TOS ROMULAN BIRD OF PREY SYSTEMS CONSOLE
+    ========================================================================== -->
+    <main id="station-bop-systems" class="console-station-frame" role="region" aria-label="TOS Bird of Prey Systems Console">
+      <div class="lcars-top-bar">
+        <div class="lcars-elbow-top-left">06-2266</div>
+        <div class="lcars-top-block gold">BIRD OF PREY SYSTEMS CONSOLE</div>
+        <div class="lcars-top-block bronze">ENGINEERING DIAGNOSTICS</div>
+        <div class="lcars-top-block green flex-grow">
+          <span>REACTOR BURN RATE &amp; TACHYON NULLIFICATION HARMONICS</span>
+          <span>HEAT: 840°C</span>
+        </div>
+        <div class="lcars-top-block emerald">STEALTH TUNER</div>
+      </div>
+
+      <div class="lcars-mid-body">
+        <nav class="lcars-left-rail" aria-label="Engineering Subsystems">
+          <button type="button" class="lcars-pill-btn pill-gold">REACTOR</button>
+          <button type="button" class="lcars-pill-btn pill-green">HARMONICS</button>
+          <button type="button" class="lcars-pill-btn pill-bronze">COOLANT</button>
+          <button type="button" class="lcars-pill-btn pill-emerald">TACHYON</button>
+          <button type="button" class="lcars-pill-btn pill-slate">CIPHER</button>
+          <div class="lcars-rail-spacer"></div>
+        </nav>
+
+        <div class="lcars-center-viewport">
+          <div class="hud-data-overlay">
+            CLOAKING ENVELOPE TACHYON NULLIFICATION WAVEFORM<br />
+            FREQUENCY PHASE ALIGNMENT // CANCELS FEDERATION SENSOR ECHOES<br />
+            CORE TEMPERATURE: 840°C // RADIATION SHIELDING: 98.4%
+          </div>
+          <div class="center-canvas-wrap">
+            <canvas id="canvas-bop-harmonics"></canvas>
+          </div>
+        </div>
+
+        <aside class="lcars-right-rail" aria-label="Reactor Metrics">
+          <div class="right-rail-header">CORE THERMOMETER</div>
+          <div class="lcars-bargraph-group">
+            <div class="bar-row">
+              <span class="bar-label">HEAT:</span>
+              <div class="bar-track"><div class="bar-fill red w-pct-74"></div></div>
+              <span class="bar-val">74%</span>
+            </div>
+            <div class="bar-row">
+              <span class="bar-label">RAD:</span>
+              <div class="bar-track"><div class="bar-fill emerald w-pct-98"></div></div>
+              <span class="bar-val">98%</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <div class="lcars-bottom-bar">
+        <div class="lcars-elbow-bottom-left">06-881</div>
+        <button type="button" class="lcars-bottom-block gold" onclick="if(window.RihanSoundSystem)window.RihanSoundSystem.playCloakEngage();">CYCLE CLOAK HARMONICS</button>
+        <button type="button" class="lcars-bottom-block emerald" onclick="if(window.RihanSoundSystem)window.RihanSoundSystem.playBeep('warning');">VENT RESIDUAL THERMAL HEAT</button>
+        <div class="lcars-bottom-block green flex-grow">
+          <span>TACHYON LEAKAGE: 0.0003 kW/m² (NEGLIGIBLE)</span>
+          <span>06-401</span>
+        </div>
+      </div>
+    </main>
+
+    <!-- =========================================================================
+         CONSOLE 07: TNG ROMULAN SHIP CONSOLE (D'DERIDEX PRIMARY HELM & COMMAND)
+    ========================================================================== -->
+    <main id="station-tng-ship" class="console-station-frame" role="region" aria-label="TNG Romulan Ship Console">
+      <div class="lcars-top-bar">
+        <div class="lcars-elbow-top-left">07-2364</div>
+        <div class="lcars-top-block gold">ROMULAN SHIP CONSOLE</div>
+        <div class="lcars-top-block bronze">COMMANDER TOMALAK</div>
+        <div class="lcars-top-block green flex-grow">
+          <span id="tng-warp-readout">WARP: IMPULSE</span>
+          <span>FLAGSHIP BRIDGE // IRW TERIX</span>
+        </div>
+        <div class="lcars-top-block emerald">HELM NOMINAL</div>
+      </div>
+
+      <div class="lcars-mid-body">
+        <nav class="lcars-left-rail" aria-label="Helm Controls">
+          <button type="button" class="lcars-pill-btn pill-gold">PRIMARY HELM</button>
+          <button type="button" class="lcars-pill-btn pill-green">IMPULSE</button>
+          <button type="button" class="lcars-pill-btn pill-bronze">WARP DRIVE</button>
+          <button type="button" class="lcars-pill-btn pill-emerald">SINGULARITY</button>
+          <button type="button" class="lcars-pill-btn pill-slate">HAILING</button>
+          <div class="lcars-rail-spacer"></div>
+        </nav>
+
+        <div class="lcars-center-viewport">
+          <div class="hud-data-overlay">
+            FORWARD VIEWER SIMULATION &amp; RELATIVISTIC STARFIELD<br />
+            HELM BEARING: 184.2 MARK 12.4 // NEUTRAL ZONE PATROL<br />
+            SELECT WARP SPEED LADDER BELOW TO ACCELERATE
+          </div>
+          <div id="tomalak-hail-box" class="tomalak-hail-box">
+            <div class="tomalak-hail-title">TRANSMITTING TOMALAK ULTIMATUM:</div>
+            <div class="tomalak-hail-body">
+              "Captain Picard. As you can see, your vessel is surrounded. You will stand down shields and prepare to be boarded."
+            </div>
+          </div>
+          <div class="center-canvas-wrap">
+            <canvas id="canvas-tng-starfield"></canvas>
+          </div>
+        </div>
+
+        <aside class="lcars-right-rail" aria-label="Warp Speeds">
+          <div class="right-rail-header">WARP SPEED SELECTOR</div>
+          <div class="warp-ladder-col">
+            <button type="button" class="tool-btn gold" data-warp-val="0">SUBLIGHT (IMPULSE)</button>
+            <button type="button" class="tool-btn" data-warp-val="1">WARP 1 (SOL)</button>
+            <button type="button" class="tool-btn" data-warp-val="3">WARP 3 (CRUISE)</button>
+            <button type="button" class="tool-btn" data-warp-val="6">WARP 6 (PATROL)</button>
+            <button type="button" class="tool-btn" data-warp-val="9.2">WARP 9.2 (INTERCEPT)</button>
+            <button type="button" class="tool-btn red" data-warp-val="9.6">WARP 9.6 (MAXIMUM)</button>
+          </div>
+        </aside>
+      </div>
+
+      <div class="lcars-bottom-bar">
+        <div class="lcars-elbow-bottom-left">07-402</div>
+        <button type="button" class="lcars-bottom-block gold" id="btn-tomalak-hail">BROADCAST HAIL / ULTIMATUM</button>
+        <button type="button" class="lcars-bottom-block red" onclick="setAlert('red');">ENGAGE RED ALERT</button>
+        <button type="button" class="lcars-bottom-block emerald" onclick="toggleCloak();">ENGAGE CLOAK</button>
+        <div class="lcars-bottom-block green flex-grow">
+          <span>SINGULARITY FEED RATE: NOMINAL</span>
+          <span>07-882</span>
+        </div>
+      </div>
+    </main>
+
+  </div>
+
+  <!-- Procedural Web Audio API Synthesizer & Controller -->
+  <script src="rihan-sound.js"></script>
+  <script src="rihan-ux.js"></script>
+</body>
+</html>

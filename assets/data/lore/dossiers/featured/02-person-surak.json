@@ -1,0 +1,19 @@
+{
+  "id": "person-surak",
+  "name": "Surak of Vulcan",
+  "title": "Architect of Cthia & The Time of Awakening",
+  "faction": "Pre-Sundering & Awakening",
+  "era": "Era 0 / Era I (4th Century CE)",
+  "continuity": [
+    "alpha",
+    "beta"
+  ],
+  "badges": [
+    "SC",
+    "BC",
+    "Era 0 / I"
+  ],
+  "quote": "The spear in the Other's heart is the spear in your own: you are he.",
+  "summary": "The reform philosopher whose discipline of total emotional mastery (cthia) saved Old Vulcan from psionic and thermonuclear self-destruction, inadvertently triggering the Sundering.",
+  "details": "Revered on Vulcan and studied with complex ambivalence in Ra'tleihfi, Surak sought peaceful accommodation with S'task's dissenters even as the two visions proved irreconcilable on a single world."
+}

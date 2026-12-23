@@ -1,0 +1,19 @@
+{
+  "id": "person-enterprise-commander",
+  "name": "Commander t'Rllaillieu / The Enterprise Incident Commander",
+  "title": "Sector Fleet Commander",
+  "faction": "Galae Command",
+  "era": "Era II (2268 CE)",
+  "continuity": [
+    "alpha",
+    "beta"
+  ],
+  "badges": [
+    "SC",
+    "BC",
+    "Galae Command"
+  ],
+  "quote": "You will find that Romulan hospitality carries expectations of reciprocity.",
+  "summary": "Ambitious 23rd-century fleet commander whose flagship was infiltrated by Kirk and Spock during the cloaking-device espionage operation of 2268.",
+  "details": "In TOS 'The Enterprise Incident' (and expanded in beta canon as a relative of Ael t'Rllaillieu), she exemplifies the aristocratic intellectual confidence of the 23rd-century Galae."
+}

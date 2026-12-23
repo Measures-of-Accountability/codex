@@ -1,0 +1,20 @@
+{
+  "id": "person-moa-senator",
+  "name": "Senator T'Lirha t'Khellian",
+  "title": "Chair of the Senate Subcommittee on Neutral Zone Accountability",
+  "faction": "Measures of Accountability Figures",
+  "era": "Era IV (2375–2382 CE)",
+  "continuity": [
+    "moa"
+  ],
+  "badges": [
+    "MOA",
+    "Trilogy Lead",
+    "Shiar Senate"
+  ],
+  "quote": "Every warbird lost in the Gamma Quadrant has a House that remembers its name.",
+  "summary": "Reformist Senator from Ra'tleihfi who authorizes the clandestine Rihan Codex audit following the assassination of Senator Vreenak and the Reman mine unrest.",
+  "details": "Extensible Trilogy Mode dossier slot representing the senatorial and diplomatic axis of Measures of Accountability.",
+  "book": "Book III",
+  "bookNum": 3
+}

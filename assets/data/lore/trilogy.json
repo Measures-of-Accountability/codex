@@ -1,0 +1,60 @@
+{
+  "title": "Measures of Accountability: A Star Trek Trilogy",
+  "author": "Tidus Phoenix",
+  "portalUrl": "https://www.withem.co/home",
+  "loreUrl": "https://lore.withem.co/",
+  "overview": "An epic three-volume Star Trek narrative and civilizational codex exploring the Shiar ih’Saeihr from its Pre-Sundering roots on Old Vulcan to the high-stakes geopolitical reckonings of the post-Dominion War Neutral Zone.",
+  "volumes": [
+    {
+      "book": "Volume I",
+      "title": "The Shadow of the Raptor",
+      "stardate": "SD 52904.1 – 53810.6 (2375–2377 CE)",
+      "focus": "Post-Dominion War Reckoning & The Vreenak Audit",
+      "synopsis": "In the wake of the Dominion War, survivng Galae line commanders and reformist Senators quietly charter Ra'tar Node 01 to investigate the anomalies surrounding Senator Vreenak's death, Tal Shiar complicity with Section 31, and the staggering cost borne by the fleet.",
+      "linkedEpochs": [
+        "era-0",
+        "era-iii",
+        "era-iv"
+      ],
+      "bookNum": 1,
+      "bookKey": "Book I",
+      "linkedDossierId": "moa-ratar-directive",
+      "linkedPersonId": "person-moa-arbiter",
+      "linkedTimelineId": "tl-era4-moa-charter"
+    },
+    {
+      "book": "Volume II",
+      "title": "The Crucible of ch'Havran",
+      "stardate": "SD 54120.2 – 56844.9 (2377–2379 CE)",
+      "focus": "The Reman Fault Line & The Praetorian Crisis",
+      "synopsis": "As unrest builds in the dilithium vaults of ch'Havran (Remus) and secret thalaron research proceeds in the shadows, ChR Ra'tar races across the Neutral Zone to prevent an internal collapse that threatens both Ra'tleihfi and the Federation peace.",
+      "linkedEpochs": [
+        "era-i",
+        "era-ii",
+        "era-iv"
+      ],
+      "bookNum": 2,
+      "bookKey": "Book II",
+      "linkedDossierId": "moa-chr-ratar-flagship",
+      "linkedPersonId": "person-donatra",
+      "linkedTimelineId": "tl-era4-shinzon-coup"
+    },
+    {
+      "book": "Volume III",
+      "title": "Measures of Accountability",
+      "stardate": "SD 57012.8 – 60411.2 (2380–2384 CE)",
+      "focus": "The Post-Shinzon Reconstruction & Early Solar Instability",
+      "synopsis": "Following the devastation of the Shiar Senate, rival commanders, Great Houses, and Starfleet envoys confront the ancient Pre-Sundering Covenant of Accountability—laying the groundwork to preserve Rihannsu civilization before the coming supernova.",
+      "linkedEpochs": [
+        "era-0",
+        "era-iv",
+        "era-v"
+      ],
+      "bookNum": 3,
+      "bookKey": "Book III",
+      "linkedDossierId": "era0-moa-proto-codex",
+      "linkedPersonId": "person-moa-senator",
+      "linkedTimelineId": "tl-era4-moa-concordat"
+    }
+  ]
+}

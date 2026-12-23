@@ -1,0 +1,194 @@
+[
+  {
+    "id": "irli-base",
+    "term": "Ædt",
+    "pos": "Noun, Verb",
+    "translation": "base: (n) military , ædt (Alt. spelling: aedt); foundation , fehill ; colony , aænhr (Alt. spelling: aaenhr); starbase , hdræl (Alt. spelling: hdrael). (v) establish , merære (Alt. spelling: meraere)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-abundance",
+    "term": "Æfau",
+    "pos": "Noun",
+    "translation": "abundance: (n) æfau (Alt. spelling: aefau)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-aft",
+    "term": "Æhf",
+    "pos": "Noun",
+    "translation": "aft: (n) æhf (Alt. spelling: aehf)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-bear",
+    "term": "Æhjæ",
+    "pos": "Verb",
+    "translation": "bear: (v) a burden , æhjæ (Alt. spelling: aehjae); endure , pangære (Alt. spelling: pangaere)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-bearer",
+    "term": "Æhjænen",
+    "pos": "Noun",
+    "translation": "bearer: (n) holder (n) æhjænen (Alt. spelling: aehjaenen)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-hkhifv",
+    "term": "Æhkhifv",
+    "pos": "Noun",
+    "translation": "Æhkhifv: (n) Romulan given name (male): pain",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI) — Given Names"
+  },
+  {
+    "id": "irli-abuse",
+    "term": "Æhyy",
+    "pos": "Noun, Verb",
+    "translation": "abuse: (n) æhyy (Alt. spelling: aehyy). (v) misuse, mistreat , æhyy (Alt. spelling: aehyy); hurt, injure , dirhæ (Alt. spelling: dirhae)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-abusive",
+    "term": "Æhyy'elh",
+    "pos": "Adjective",
+    "translation": "abusive: (adj) æhyy'elh (Alt. spelling: aehyy'elh)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-abusively",
+    "term": "Æhyy'elhev",
+    "pos": "Adverb",
+    "translation": "abusively: (adv) æhyy'elhev (Alt. spelling: aehyy'elhev)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-abused",
+    "term": "Æhyy'eri",
+    "pos": "Adjective",
+    "translation": "abused: (adj) misused, mistreated , æhyy'eri (Alt. spelling: aehyy'eri); hurt, injured , dirhæ'eri (Alt. spelling: dirhae'eri)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-l",
+    "term": "Æl",
+    "pos": "Noun",
+    "translation": "Æl: (n) Romulan given name (female): wing",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI) — Given Names"
+  },
+  {
+    "id": "irli-agriculture",
+    "term": "Ællæ",
+    "pos": "Noun",
+    "translation": "agriculture: (n) industry , ællæ (Alt. spelling: ih'aellae); science , nesthai'afwe",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-attention",
+    "term": "Æmni",
+    "pos": "Noun, Verb",
+    "translation": "attention: (n) æmni (Alt. spelling: aemni). (v) pay attention , s'tivh æmni (Alt. spelling:s'tivh aemni)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-breath",
+    "term": "Ænnh",
+    "pos": "Noun",
+    "translation": "breath: (n) ænnh (Alt. spelling: aennh)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-breathe",
+    "term": "Ænnh",
+    "pos": "Verb",
+    "translation": "breathe: (v) ænnh (Alt. spelling: aennh)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-ascribe",
+    "term": "Ærlhi",
+    "pos": "Verb",
+    "translation": "ascribe: (v) ærlhi (Alt. spelling: aerlhi)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-attribute",
+    "term": "Ærlhi",
+    "pos": "Noun, Verb",
+    "translation": "attribute: (n) ærlhi (Alt. spelling: aerlhi). (v) ærlhi (Alt. spelling: aerlhi)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-attributed",
+    "term": "Ærlhi'eri",
+    "pos": "Adjective",
+    "translation": "attributed: (adj) ærlhi'eri (Alt. spelling: aerlhieri)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-above",
+    "term": "Ærrh",
+    "pos": "Adverb, Noun",
+    "translation": "above: (adv) ærrh (Alt. spelling: aerrh). (n) area above , ærrh (Alt. spelling: aerrh)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-bother",
+    "term": "Æræ",
+    "pos": "Verb",
+    "translation": "bother: (v) æræ (Alt. spelling: aerae)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-bothersome",
+    "term": "Æræ'eri",
+    "pos": "Adjective",
+    "translation": "bothersome: (adj) æræ'eri (Alt. spelling: aerae'eri)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-artisan",
+    "term": "Æthhon",
+    "pos": "Noun",
+    "translation": "artisan: (n) æthhon (Alt. spelling: aethhon)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-between",
+    "term": "Æthl",
+    "pos": "Adverb",
+    "translation": "between: (adv) æthl . (adv) æthl (Alt. spelling: aethl)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-chronometer",
+    "term": "Æuhht",
+    "pos": "Noun",
+    "translation": "chronometer: (n) æuhht (Alt spelling: aeuhht)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  }
+]

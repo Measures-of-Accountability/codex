@@ -1,0 +1,15 @@
+{
+  "id": "gal-gaththong",
+  "name": "ChR Gal Gath'thong",
+  "classType": "23rd C. Romulan Bird-of-Prey",
+  "category": "galae23",
+  "era": "2266 AD",
+  "commander": "Veteran Romulan Commander",
+  "continuity": "Alpha & Beta Canon",
+  "badge": "Neutral Zone Strike Vessel",
+  "desc": "Cloaked Bird-of-Prey armed with a plasma torpedo that crossed the Neutral Zone in 2266 to destroy Federation border outposts. Its engagement with the USS Enterprise (NCC-1701) marked humanity's first visual contact with Romulans, where its war-weary Commander spoke of fighting a hundred campaigns, including the Reman Campaign.",
+  "continuityLayers": [
+    "alpha",
+    "beta"
+  ]
+}

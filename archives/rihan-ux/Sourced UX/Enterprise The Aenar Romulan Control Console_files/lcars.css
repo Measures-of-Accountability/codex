@@ -1,0 +1,81 @@
+.Basic {
+	font-family: Arial;
+	color: #FFCC00; }	
+
+.Large {
+	font-family: Arial;
+	color: yellow; }
+
+.DropText {
+	font-family: Impact;
+	color: #FEC900; 
+	font-weight: medium; }
+
+.MissionStatement {
+	font-family: Arial;
+	font-weight: Bold;
+	color: #FFCC00; }	
+
+.BasicBold {
+	font-family: Arial;
+	font-weight: bold;
+	color: #FFCC00; }	
+
+.BasicLink {
+	font-family: Arial;
+	text-decoration: underline;
+	color: #99CCFF; }
+
+.FootNote {
+	font-family: Arial;
+	color: #FFCC00; }
+
+.TimeLine {
+	font-family: Arial;
+	color: #FFCC00; }
+
+.StarDate {
+	font-family: Arial;
+	color: #FFCC00; }
+
+
+BODY.IFRAME { 	
+	scrollbar-shadow-color: #99CCFF; 
+	scrollbar-face-color: #646DCC ; 
+	overflow-x: hidden; }
+
+BODY.Template { 	
+	background-color: #000000; 
+	overflow: visible; 
+	overflow-x: hidden; }
+
+DIV.InternalPage {
+	background-color: #000000; 
+	FONT-SIZE: 12px; 
+	LEFT: 431px; 
+	OVERFLOW: hidden; 
+	WIDTH: 1210px; 
+	POSITION: absolute; 
+	TOP: 170px; 
+	HEIGHT: 1482px; 
+	visibility: visible; }
+
+DIV.SidePanel{
+	left: 0px;
+	width: 30%; 
+	height: 100%; 
+	overflow: scroll; }
+
+DIV.TopPanel {
+	left: 0px;
+	top: 0px;
+	width: 100%; 
+	height: 14%; 
+	overflow: hidden;}
+
+Div.Buttons {
+	position: absolute; 
+	top: 10%; 
+	right: 1%;
+	z-index: 10;
+}

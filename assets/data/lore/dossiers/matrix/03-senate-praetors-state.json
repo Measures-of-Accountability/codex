@@ -1,0 +1,2079 @@
+[
+  {
+    "id": "rhadai-adis",
+    "name": "Adis",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Adis"
+      }
+    ],
+    "summary": "Adis was a Romulan man."
+  },
+  {
+    "id": "rhadai-ael-trllaillieu",
+    "name": "Ael t'Rllaillieu",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "23rd c.",
+    "eraGroup": "23rd c.",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Ael_t%27Rllaillieu"
+      }
+    ],
+    "summary": "Ael i-Mhiessan t'Rllaillieu served as a khre'Riov (or \"Commander-General\") for the Romulan Star Empire in the mid-23rd century in command of the Imperial Warbird, before leading an uprising against the corrupt government and being instal…",
+    "featuredDossierId": "person-ael"
+  },
+  {
+    "id": "rhadai-alidor-ralak",
+    "name": "Alidor Ralak",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Alidor_Ralak"
+      }
+    ],
+    "summary": "Alidor Ralak was a male Romulan aristocrat and the head to one of the households which formed the noble class of the Rihannsu Imperium underneath Praetor Dralath."
+  },
+  {
+    "id": "rhadai-anitra",
+    "name": "Anitra",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "23rd c.",
+    "eraGroup": "23rd c.",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Anitra"
+      }
+    ],
+    "summary": "Anitra was a Romulan senator serving in the 2260s decade."
+  },
+  {
+    "id": "rhadai-anlikar-ventel",
+    "name": "Anlikar Ventel",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Anlikar_Ventel"
+      }
+    ],
+    "summary": "Anlikar Ventel was a male Romulan who lived in the 24th century."
+  },
+  {
+    "id": "rhadai-aratenik",
+    "name": "Aratenik",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Aratenik"
+      }
+    ],
+    "summary": "Aratenik was a Romulan who served as Praetor of the Romulan Star Empire some time before the ascension of Dralath."
+  },
+  {
+    "id": "rhadai-avelik",
+    "name": "Avelik",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Avelik"
+      }
+    ],
+    "summary": "Avelik was a Romulan senator."
+  },
+  {
+    "id": "rhadai-avrak",
+    "name": "Avrak",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Avrak"
+      }
+    ],
+    "summary": "Avrak was a male Romulan in the 23rd and 24th centuries."
+  },
+  {
+    "id": "rhadai-belia",
+    "name": "Belia",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "23rd c.",
+    "eraGroup": "23rd c.",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Belia"
+      }
+    ],
+    "summary": "Belia was a Romulan female who was a soldier within the armed forces of the Romulan Star Empire but also moonlighted as a secret member of the underground resistance established beneath Senator Pardek."
+  },
+  {
+    "id": "rhadai-bendes",
+    "name": "Bendes",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "23rd c.",
+    "eraGroup": "23rd c.",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Bendes"
+      }
+    ],
+    "summary": "Bendes was a 23rd century Romulan man, a diplomatic envoy for the Romulan Star Empire."
+  },
+  {
+    "id": "rhadai-caithlin-dar",
+    "name": "Caithlin Dar",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "23rd c.",
+    "eraGroup": "23rd c.",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "alpha",
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon / Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Alpha",
+        "url": "https://memory-alpha.fandom.com/wiki/Caithlin_Dar"
+      },
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Caithlin_Dar"
+      }
+    ],
+    "summary": "Caithlin Dar was the Romulan representative to Nimbus III, the so-called \"Planet of Galactic Peace,\" in 2287."
+  },
+  {
+    "id": "rhadai-chulan",
+    "name": "Chulan",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Chulan"
+      }
+    ],
+    "summary": "Chulan was a male Romulan who lived in the 24th century."
+  },
+  {
+    "id": "rhadai-colius",
+    "name": "Colius",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "alpha",
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon / Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Alpha",
+        "url": "https://memory-alpha.fandom.com/wiki/Colius"
+      },
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Colius"
+      }
+    ],
+    "summary": "Colius was a Romulan who once served as the praetor of the Romulan Empire."
+  },
+  {
+    "id": "rhadai-comilius",
+    "name": "Comilius",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Comilius"
+      }
+    ],
+    "summary": "Comilius was a Romulan who lived in an unspecified time in his species past, where he had reached the position of Praetor."
+  },
+  {
+    "id": "rhadai-crelok",
+    "name": "Crelok",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Crelok"
+      }
+    ],
+    "summary": "In the mirror universe, Crelok was a female senator."
+  },
+  {
+    "id": "rhadai-dderidex-praetor",
+    "name": "D'deridex (Praetor)",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "22nd c.",
+    "eraGroup": "22nd c.",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/D%27deridex_%28Praetor%29"
+      }
+    ],
+    "summary": "D'deridex was the male Romulan who served as Praetor of the Romulan Star Empire during the mid-2150s in the run-up to the Earth-Romulan War."
+  },
+  {
+    "id": "rhadai-dtran",
+    "name": "D'tran",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "22nd–23rd c.",
+    "eraGroup": "22nd c.",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/D%27tran"
+      }
+    ],
+    "summary": "D'tran was a Romulan military officer during the 22nd century and a Senator during the 23rd century."
+  },
+  {
+    "id": "rhadai-dtran-mirror",
+    "name": "D'Tran (mirror)",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/D%27Tran_%28mirror%29"
+      }
+    ],
+    "summary": "In the mirror universe, D'Tran was a senator."
+  },
+  {
+    "id": "rhadai-darok-romulan",
+    "name": "Darok (Romulan)",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Darok_%28Romulan%29"
+      }
+    ],
+    "summary": "Lord Darok was a high caste Romulan man who lived in the 2360s decade."
+  },
+  {
+    "id": "rhadai-decius",
+    "name": "Decius",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "23rd c.",
+    "eraGroup": "23rd c.",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "alpha",
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon / Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Alpha",
+        "url": "https://memory-alpha.fandom.com/wiki/Decius"
+      },
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Decius"
+      }
+    ],
+    "summary": "Sub-Commander Decius was a male Romulan military officer who served aboard the Praetor's flagship during the mid-23rd century."
+  },
+  {
+    "id": "rhadai-decius-kelvin-timeline",
+    "name": "Decius (Kelvin timeline)",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "23rd c.",
+    "eraGroup": "23rd c.",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Decius_%28Kelvin_timeline%29"
+      }
+    ],
+    "summary": "Decius was a Romulan in the 23rd century of the Kelvin timeline."
+  },
+  {
+    "id": "rhadai-devoras-narviat",
+    "name": "Devoras Narviat",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Devoras_Narviat"
+      }
+    ],
+    "summary": "Devoras Narviat was a Romulan flag officer, and later, Praetor of the Romulan Star Empire who lived during the 24th century."
+  },
+  {
+    "id": "rhadai-drell",
+    "name": "Dr'ell",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "23rd c.",
+    "eraGroup": "23rd c.",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Dr%27ell"
+      }
+    ],
+    "summary": "Dr'ell was a Romulan and the nephew of a Praetor of the Romulan Star Empire."
+  },
+  {
+    "id": "rhadai-dralath",
+    "name": "Dralath",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Dralath"
+      }
+    ],
+    "summary": "Dralath was a mad Romulan Praetor of the Romulan Star Empire who served during the first half of the 24th century."
+  },
+  {
+    "id": "rhadai-dralath-mirror",
+    "name": "Dralath (mirror)",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "23rd c.",
+    "eraGroup": "23rd c.",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Dralath_%28mirror%29"
+      }
+    ],
+    "summary": "In the mirror universe, Dralath was a member of the during the late 23rd century."
+  },
+  {
+    "id": "rhadai-durjik",
+    "name": "Durjik",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Durjik"
+      }
+    ],
+    "summary": "Durjik was a male Romulan who, sometime prior to late 2379, served as a Senator in the Imperial Romulan Senate."
+  },
+  {
+    "id": "rhadai-eleret",
+    "name": "Eleret",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Eleret"
+      }
+    ],
+    "summary": "Eleret was a female Romulan and a Senator elected to the Romulan Senate."
+  },
+  {
+    "id": "rhadai-eviess-ttei",
+    "name": "Eviess t'Tei",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Eviess_t%27Tei"
+      }
+    ],
+    "summary": "Senator Eviess t'Tei was a Romulan regional governor."
+  },
+  {
+    "id": "rhadai-gaius",
+    "name": "Gaius",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "23rd c.",
+    "eraGroup": "23rd c.",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Gaius"
+      }
+    ],
+    "summary": "Gaius was a Romulan in the 23rd century, the son of Keras and Arenn, a noble family that served the Romulan Star Empire."
+  },
+  {
+    "id": "rhadai-gell-kamemor",
+    "name": "Gell Kamemor",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "23rd c.",
+    "eraGroup": "23rd c.",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Gell_Kamemor"
+      }
+    ],
+    "summary": "Gell Kamemor was a Romulan woman born in the 2250s decade of the 23rd century."
+  },
+  {
+    "id": "rhadai-gileus",
+    "name": "Gileus",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "22nd c.",
+    "eraGroup": "22nd c.",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Gileus"
+      }
+    ],
+    "summary": "Gileus (also known as Gileus I) was Praetor of the Romulan Empire in the 22nd century, during the war against Earth and the Coalition of Planets."
+  },
+  {
+    "id": "rhadai-hdaen-trkhellian",
+    "name": "H'daen tr'Khellian",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "23rd c.",
+    "eraGroup": "23rd c.",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/H%27daen_tr%27Khellian"
+      }
+    ],
+    "summary": "Praetor H'daen tr'Khellian was a 23rd century Romulan politician."
+  },
+  {
+    "id": "rhadai-harmien",
+    "name": "Harmien",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Harmien"
+      }
+    ],
+    "summary": "Harmien was a Romulan senator within a reincarnation of the Romulan Star Empire established following the Hobus Supernova."
+  },
+  {
+    "id": "rhadai-hiren",
+    "name": "Hiren",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "alpha",
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon / Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Alpha",
+        "url": "https://memory-alpha.fandom.com/wiki/Hiren"
+      },
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Hiren"
+      }
+    ],
+    "summary": "Hiren was a Romulan military officer who eventually became Praetor of the Romulan Star Empire."
+  },
+  {
+    "id": "rhadai-hloal-tillialhlae",
+    "name": "Hloal t'Illialhlae",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Hloal_t%27Illialhlae"
+      }
+    ],
+    "summary": "Judiciary Praetor Hloal t'Illialhlae was a Romulan."
+  },
+  {
+    "id": "rhadai-jkor",
+    "name": "J'Kor",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/J%27Kor"
+      }
+    ],
+    "summary": "J'Kor was a Romulan politician."
+  },
+  {
+    "id": "rhadai-jannek",
+    "name": "Jannek",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "23rd–24th c.",
+    "eraGroup": "23rd c.",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Jannek"
+      }
+    ],
+    "summary": "Jannek was a male Romulan, the son of Keras, who was born in the 23rd century and lived well into the late 24th century."
+  },
+  {
+    "id": "rhadai-joltair",
+    "name": "Joltair",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "23rd c.",
+    "eraGroup": "23rd c.",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Joltair"
+      }
+    ],
+    "summary": "Joltair was a 23rd century Romulan man who served as an ambassador in the 2260s of the Kelvin timeline."
+  },
+  {
+    "id": "rhadai-jovis-romulan",
+    "name": "Jovis (Romulan)",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Jovis_%28Romulan%29"
+      }
+    ],
+    "summary": "Ambassador Jovis was a male Romulan who was appointed Ambassador on behalf of the Imperial Romulan State in 2381."
+  },
+  {
+    "id": "rhadai-kalavak",
+    "name": "Kalavak",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Kalavak"
+      }
+    ],
+    "summary": "Kalavak was the Romulan Ambassador to the United Federation of Planets in 2380, replacing his predecessor, T'Kala, in the wake of her suicide and of Romulan Praetor Tal'Aura's continuing struggle to stabilize the Romulan Star Empire afte…"
+  },
+  {
+    "id": "rhadai-karina",
+    "name": "Karina",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "alpha"
+    ],
+    "continuityLabel": "Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Alpha",
+        "url": "https://memory-alpha.fandom.com/wiki/Karina"
+      }
+    ],
+    "summary": "Karina was a Romulan diplomat in the Romulan Star Empire in the late 24th century."
+  },
+  {
+    "id": "rhadai-karzan",
+    "name": "Karzan",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "22nd c.",
+    "eraGroup": "22nd c.",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Karzan"
+      }
+    ],
+    "summary": "Karzan was a former Admiral in the Romulan fleet who took over as the Praetor of the Romulan Star Empire after the assassination of his predecessor, D'deridex, during the Earth-Romulan War in 2156."
+  },
+  {
+    "id": "rhadai-kimara-cretak",
+    "name": "Kimara Cretak",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "alpha",
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon / Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Alpha",
+        "url": "https://memory-alpha.fandom.com/wiki/Kimara_Cretak"
+      },
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Kimara_Cretak"
+      }
+    ],
+    "summary": "Kimara Cretak was a female Romulan and politician who served as a senator in the Romulan Senate during the late-24th century Romulan Empire."
+  },
+  {
+    "id": "rhadai-lefv",
+    "name": "Lefv",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "23rd c.",
+    "eraGroup": "23rd c.",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Lefv"
+      }
+    ],
+    "summary": "Lefv was a Romulan politician who served as the Defense Minister of the Romulan Star Empire during the early-2280s."
+  },
+  {
+    "id": "rhadai-letant",
+    "name": "Letant",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "alpha",
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon / Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Alpha",
+        "url": "https://memory-alpha.fandom.com/wiki/Letant"
+      },
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Letant"
+      }
+    ],
+    "summary": "Letant was a male Romulan and politician who served as a senator in the Romulan Senate in the 24th century Romulan Empire."
+  },
+  {
+    "id": "rhadai-levok",
+    "name": "Levok",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "23rd c.",
+    "eraGroup": "23rd c.",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Levok"
+      }
+    ],
+    "summary": "Levok was a Romulan that served as a Senator for a long period of time, stretching into the 2260s and was well known for his dramatic tirades."
+  },
+  {
+    "id": "rhadai-lucian",
+    "name": "Lucian",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "23rd c.",
+    "eraGroup": "23rd c.",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Lucian"
+      }
+    ],
+    "summary": "Lucian was male Romulan Senator in the 2250s of the Kelvin timeline."
+  },
+  {
+    "id": "rhadai-lyrek",
+    "name": "Lyrek",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Lyrek"
+      }
+    ],
+    "summary": "Lyrek was a male Romulan soldier who served inside the Romulan Guard as a member of the detachment that defended Praetor Neral in his duties as the augurated leader of the Imperial Senate, though his charge believed that the younger man…"
+  },
+  {
+    "id": "rhadai-mret",
+    "name": "M'ret",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "alpha",
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon / Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Alpha",
+        "url": "https://memory-alpha.fandom.com/wiki/M%27ret"
+      },
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/M%27ret"
+      }
+    ],
+    "summary": "M'ret was a Romulan male who served as a Vice-Proconsul to the Romulan Star Empire in the 2360s, and was one of the highest ranking individuals in the Imperial Romulan Senate."
+  },
+  {
+    "id": "rhadai-mathon-tenv",
+    "name": "Mathon Tenv",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Mathon_Tenv"
+      }
+    ],
+    "summary": "Mathon Tenv was a Romulan senator."
+  },
+  {
+    "id": "rhadai-morror-kassus",
+    "name": "Morror Kassus",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Morror_Kassus"
+      }
+    ],
+    "summary": "Morror Kassus was a male Romulan admiral in the Romulan Star Navy who in 2343 became a senator and the patriarch of the Kassus lineage."
+  },
+  {
+    "id": "rhadai-nmest",
+    "name": "N'Mest",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/N%27Mest"
+      }
+    ],
+    "summary": "Subconsul N'Mest was a female Romulan individual who lived during the 23rd and 24th centuries."
+  },
+  {
+    "id": "rhadai-nveran",
+    "name": "N'veran",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/N%27veran"
+      }
+    ],
+    "summary": "N'veran was a Romulan assistant that worked for Vice-Proconsul M'ret as one of his two foremost aides."
+  },
+  {
+    "id": "rhadai-oratil",
+    "name": "Oratil",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Oratil"
+      }
+    ],
+    "summary": "Oratil was a female Romulan Senator that was lithe as a warrior."
+  },
+  {
+    "id": "rhadai-pardek",
+    "name": "Pardek",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "alpha",
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon / Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Alpha",
+        "url": "https://memory-alpha.fandom.com/wiki/Pardek"
+      },
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Pardek"
+      }
+    ],
+    "summary": "Pardek was a male Romulan who lived during the 23rd and 24th centuries."
+  },
+  {
+    "id": "rhadai-pardek-kelvin-timeline",
+    "name": "Pardek (Kelvin timeline)",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "23rd c.",
+    "eraGroup": "23rd c.",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Pardek_%28Kelvin_timeline%29"
+      }
+    ],
+    "summary": "Pardek was a male Romulan senator of Romulan Star Empire's Senate in the 2250s of the Kelvin timeline."
+  },
+  {
+    "id": "rhadai-pardek-mirror",
+    "name": "Pardek (mirror)",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "23rd c.",
+    "eraGroup": "23rd c.",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Pardek_%28mirror%29"
+      }
+    ],
+    "summary": "In the mirror universe, Pardek was a male Romulan who lived in the 23rd century."
+  },
+  {
+    "id": "rhadai-pelek-senator",
+    "name": "Pelek (Senator)",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Pelek_%28Senator%29"
+      }
+    ],
+    "summary": "Senator Pelek was a female Romulan member of the Imperial Senate of the Romulan Star Empire."
+  },
+  {
+    "id": "rhadai-pilok",
+    "name": "Pilok",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "23rd c.",
+    "eraGroup": "23rd c.",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Pilok"
+      }
+    ],
+    "summary": "Pilok was a 23rd century Romulan woman who served as an ambassador to the in the 2260s of the Kelvin timeline."
+  },
+  {
+    "id": "rhadai-pontilus",
+    "name": "Pontilus",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Pontilus"
+      }
+    ],
+    "summary": "Pontilus was a Romulan, the first Praetor of the Romulan Star Empire."
+  },
+  {
+    "id": "rhadai-preget",
+    "name": "Preget",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Preget"
+      }
+    ],
+    "summary": "Preget was a Romulan uhlan who was assigned as a bodyguard of Praetor Gell Kamemor."
+  },
+  {
+    "id": "rhadai-prenan",
+    "name": "Prenan",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Prenan"
+      }
+    ],
+    "summary": "In the mirror universe, Prenan was a advisor to Praetor."
+  },
+  {
+    "id": "rhadai-ranos-malikan",
+    "name": "Ranos Malikan",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Ranos_Malikan"
+      }
+    ],
+    "summary": "Ranos Malikan was a male Romulan and a security director who was assigned to protect Praetor Gell Kamemor."
+  },
+  {
+    "id": "rhadai-rhuox",
+    "name": "Rhuox",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "23rd c.",
+    "eraGroup": "23rd c.",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Rhuox"
+      }
+    ],
+    "summary": "Rhuox was a 23rd century Romulan man, a diplomatic subaltern for the Romulan Star Empire."
+  },
+  {
+    "id": "rhadai-ruwon",
+    "name": "Ruwon",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "alpha"
+    ],
+    "continuityLabel": "Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Alpha",
+        "url": "https://memory-alpha.fandom.com/wiki/Ruwon"
+      }
+    ],
+    "summary": "Ruwon was a Romulan diplomat who served the Romulan Star Empire during the late 24th century."
+  },
+  {
+    "id": "rhadai-sanra-ambassador",
+    "name": "S'anra (Ambassador)",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "23rd c.",
+    "eraGroup": "23rd c.",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/S%27anra_%28Ambassador%29"
+      }
+    ],
+    "summary": "S'anra was a Romulan female in the 23rd century."
+  },
+  {
+    "id": "rhadai-saavik",
+    "name": "Saavik",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "23rd–24th c.",
+    "eraGroup": "23rd c.",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Saavik"
+      }
+    ],
+    "summary": "Saavik was a half-Romulan/half-Vulcan woman who overcame her difficult childhood to become a successful Starfleet officer and wife to Ambassador Spock."
+  },
+  {
+    "id": "rhadai-sartorix",
+    "name": "Sartorix",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "20th c.",
+    "eraGroup": "19th–21st c.",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Sartorix"
+      }
+    ],
+    "summary": "Sartorix was a Romulan male who rose to the rank of Praetor of the Romulan Star Empire in the early 20th century."
+  },
+  {
+    "id": "rhadai-savalor",
+    "name": "Savalor",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Savalor"
+      }
+    ],
+    "summary": "In an alternate timeline in which the Cardassian Union never withdrew from Bajor and discovered the Bajoran wormhole, Ambassador Savalor served as the Romulan Star Empire's Ambassador to the Klingon Empire."
+  },
+  {
+    "id": "rhadai-servius-tullis",
+    "name": "Servius Tullis",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "23rd c.",
+    "eraGroup": "23rd c.",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Servius_Tullis"
+      }
+    ],
+    "summary": "Proconsul Servius Tullis was a high ranking Romulan prior to 2269."
+  },
+  {
+    "id": "rhadai-shiarkiek",
+    "name": "Shiarkiek",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Shiarkiek"
+      }
+    ],
+    "summary": "Shiarkiek (d. 2374) was a Romulan male who served as the Emperor of the Romulan Star Empire."
+  },
+  {
+    "id": "rhadai-suran",
+    "name": "Suran",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "alpha",
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon / Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Alpha",
+        "url": "https://memory-alpha.fandom.com/wiki/Suran"
+      },
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Suran"
+      }
+    ],
+    "summary": "Commander Suran was an officer in the Romulan military, and a co-conspirator in the plot to elevate Shinzon to the position of praetor of the Romulan Empire in 2379."
+  },
+  {
+    "id": "rhadai-tkala",
+    "name": "T'Kala",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/T%27Kala"
+      }
+    ],
+    "summary": "T'Kala was a female Romulan who served as the Romulan Ambassador to the United Federation of Planets in the late 24th century."
+  },
+  {
+    "id": "rhadai-tlesk",
+    "name": "T'Lesk",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/T%27Lesk"
+      }
+    ],
+    "summary": "T'Lesk was a Romulan uhlan who was assigned as a bodyguard of Praetor Gell Kamemor."
+  },
+  {
+    "id": "rhadai-talaura",
+    "name": "Tal'Aura",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "alpha",
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon / Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Alpha",
+        "url": "https://memory-alpha.fandom.com/wiki/Tal%27aura"
+      },
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Tal%27Aura"
+      }
+    ],
+    "summary": "Senator Tal'aura was a member of the Romulan Senate in the 24th century, and a co-conspirator of Shinzon, who executed a coup d'état in 2379 with Tal'aura's assistance."
+  },
+  {
+    "id": "rhadai-taris",
+    "name": "Taris",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th–25th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "alpha",
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon / Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Alpha",
+        "url": "https://memory-alpha.fandom.com/wiki/Taris"
+      },
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Taris"
+      }
+    ],
+    "summary": "Sub-commander Taris was a female Romulan officer of the Romulan military in the 24th century."
+  },
+  {
+    "id": "rhadai-teclas",
+    "name": "Teclas",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Teclas"
+      }
+    ],
+    "summary": "Teclas was a Romulan man and an ambassador serving Praetor Gell Kamemor."
+  },
+  {
+    "id": "rhadai-tenqem-adrev",
+    "name": "Tenqem Adrev",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "alpha",
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon / Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Alpha",
+        "url": "https://memory-alpha.fandom.com/wiki/Tenqem_Adrev"
+      },
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Tenqem_Adrev"
+      }
+    ],
+    "summary": "Tenqem Adrev was a male Romulan politician and militant who lived during the 24th century."
+  },
+  {
+    "id": "rhadai-terak",
+    "name": "Terak",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Terak"
+      }
+    ],
+    "summary": "Terak was a Romulan Senator described as young and thin."
+  },
+  {
+    "id": "rhadai-timol",
+    "name": "Timol",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Timol"
+      }
+    ],
+    "summary": "Timol was a Romulan woman, a chief aide to Praetor Dralath in the year 2328."
+  },
+  {
+    "id": "rhadai-valas",
+    "name": "Valas",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "23rd c.",
+    "eraGroup": "23rd c.",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Valas"
+      }
+    ],
+    "summary": "Valas was a female Romulan and first officer of the USS Endeavour in the 23rd century of the Kelvin timeline."
+  },
+  {
+    "id": "rhadai-valdore-ikaleh-trirrhaimehn",
+    "name": "Valdore i'Kaleh tr'Irrhaimehn",
+    "aliases": [
+      "Valdore"
+    ],
+    "species": "Rihannsu",
+    "era": "22nd c.",
+    "eraGroup": "22nd c.",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "alpha",
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon / Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Alpha",
+        "url": "https://memory-alpha.fandom.com/wiki/Valdore"
+      },
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Valdore_i%27Kaleh_tr%27Irrhaimehn"
+      }
+    ],
+    "summary": "Admiral Valdore i'Kaleh tr'Irrhaimehn was a high-ranking Romulan military officer in the mid-22nd century."
+  },
+  {
+    "id": "rhadai-varyet",
+    "name": "Varyet",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Varyet"
+      }
+    ],
+    "summary": "Senator Varyet was a 24th century Romulan woman, a member of the Imperial Romulan Senate by the time of the Dominion War in the 2370s decade."
+  },
+  {
+    "id": "rhadai-vicia",
+    "name": "Vicia",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "23rd c.",
+    "eraGroup": "23rd c.",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Vicia"
+      }
+    ],
+    "summary": "Vicia was a Romulan woman, Senator in the Romulan Empirial Senate."
+  },
+  {
+    "id": "rhadai-vinok",
+    "name": "Vinok",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "23rd–24th c.",
+    "eraGroup": "23rd c.",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Vinok"
+      }
+    ],
+    "summary": "Consul Vinok was a 24th century Romulan man."
+  },
+  {
+    "id": "rhadai-vitellus",
+    "name": "Vitellus",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "19th c.",
+    "eraGroup": "19th–21st c.",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Vitellus"
+      }
+    ],
+    "summary": "Vitellus (died circa 1875) was a Romulan man alive in the 19th century, serving as the Emperor of the Romulan Star Empire."
+  },
+  {
+    "id": "rhadai-vorex-ontken",
+    "name": "Vorex Ontken",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Vorex_Ontken"
+      }
+    ],
+    "summary": "Senator Vorex Ontken was a Romulan who represented the Romulan Senate at the signing of the Treaty of Algeron."
+  },
+  {
+    "id": "rhadai-vrax",
+    "name": "Vrax",
+    "aliases": [
+      "Vrax (Senator)"
+    ],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "alpha",
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon / Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Alpha",
+        "url": "https://memory-alpha.fandom.com/wiki/Vrax_%28Senator%29"
+      },
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Vrax"
+      }
+    ],
+    "summary": "Vrax was a Senator, and later, the Praetor of the Romulan Star Empire, whose political career spanned a century."
+  },
+  {
+    "id": "rhadai-xarian-dor",
+    "name": "Xarian Dor",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Xarian_Dor"
+      }
+    ],
+    "summary": "Xarian Dor was a male Romulan who lived in the 24th century."
+  },
+  {
+    "id": "rhadai-yulyush-kayshar",
+    "name": "Yulyush K'ayshar",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Yulyush_K%27ayshar"
+      }
+    ],
+    "summary": "Yulyush K'ayshar was a Romulan ambassador who later held an unspecified political role in the Romulan Star Empire."
+  },
+  {
+    "id": "rhadai-zevon",
+    "name": "Zevon",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Senate, Praetors & State Officials",
+    "branchKey": "senate",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Zevon"
+      }
+    ],
+    "summary": "Zevon was a 24th century Romulan man, a member of nobility in the Romulan royal family, holding the title of Duke and being 14th in line to the Emperor's throne in the 2350s decade."
+  }
+]

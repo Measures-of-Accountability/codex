@@ -1,0 +1,15 @@
+{
+  "id": "stask-coridan",
+  "name": "22nd C. Warship S'task & Drone Raiders",
+  "classType": "Early Imperial Warship / Telepresence Marauder",
+  "category": "galae23",
+  "era": "2150s AD",
+  "commander": "Shiar High Command / Commander Mindar",
+  "continuity": "Alpha & Beta Canon (ENT)",
+  "badge": "Earth-Romulan War Fleet",
+  "desc": "During the lead-up to the Earth-Romulan War (2152–2160), Romulan forces utilized cloaked minefields, telepresence-piloted marauder drones to destabilize the Coalition of Planets, and sub-light warships—including the vessel named after founder S'task used to ruin Coridan and Commander Mindar's ten-ship strike force that penetrated the Sol System in 2160.",
+  "continuityLayers": [
+    "alpha",
+    "beta"
+  ]
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "id": "eredh",
+    "name": "Eredh",
+    "equiv": "Cadet (Sophomore)",
+    "desc": "Naval academy student undergoing initial tactical training (preceded by erei'Eredh and followed by khre'Eredh)."
+  },
+  {
+    "id": "erein",
+    "name": "Erein",
+    "equiv": "Ensign (O-1)",
+    "desc": "Antecenturion; junior-most commissioned line officer assigned to shipboard departments."
+  },
+  {
+    "id": "arrain",
+    "name": "Arrain",
+    "equiv": "Lieutenant (O-3)",
+    "desc": "Centurion; experienced line officer leading security or tactical shifts (preceded by erei'Arrain)."
+  },
+  {
+    "id": "khre-arrain",
+    "name": "Khre'Arrain",
+    "equiv": "Lt. Commander (O-4)",
+    "desc": "Lieutenant-General; usual second officer and minimum legal rank required to take command of a starship in space."
+  },
+  {
+    "id": "ere-riov",
+    "name": "Erei'Riov",
+    "equiv": "Subcommander (O-5)",
+    "desc": "Standard executive officer (XO) and first officer aboard warbirds."
+  },
+  {
+    "id": "riov",
+    "name": "Riov",
+    "equiv": "Commander (O-6)",
+    "desc": "Commanding Officer (CO) of a warbird or major installation."
+  },
+  {
+    "id": "enarrain",
+    "name": "Enarrain",
+    "equiv": "Commodore (O-7)",
+    "desc": "Senior Centurion; minimum rank required to command a task force of multiple vessels."
+  },
+  {
+    "id": "enriov",
+    "name": "Khre'Enriov",
+    "equiv": "Fleet Admiral (O-10)",
+    "desc": "Senior Commander-General; supreme fleet commander answering directly to the Praetor."
+  }
+]

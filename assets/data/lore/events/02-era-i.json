@@ -1,0 +1,40 @@
+[
+  {
+    "id": "tl-era1-awakening-sundering",
+    "epochId": "era-i",
+    "epochLabel": "I. The Awakening & Sundering",
+    "year": "c. 370 CE (4th Century CE)",
+    "title": "The Time of Awakening & Departure of the 17 Exodus Arks",
+    "desc": "Rejecting Surak's mandatory emotional suppression (cthia), 'Those Who March Beneath the Raptor's Wings' depart Vulcan aboard 17 sub-light/early-warp generation arks led by Rea's Helm (Eyiv s'Rea) and Bloodwing (Aen'rhien).",
+    "canon": "Alpha & Beta Canon (ENT: Kir'Shara / PIC / The Romulan Way)",
+    "continuity": [
+      "alpha",
+      "beta"
+    ]
+  },
+  {
+    "id": "tl-era1-void-transit",
+    "epochId": "era-i",
+    "epochLabel": "I. The Awakening & Sundering",
+    "year": "5th Century CE",
+    "title": "The Long Void Transit & Telepathic Trauma of the Lost Arks",
+    "desc": "During the decades-long relativistic voyage, several arks are lost to singularities and spatial hazards; the telepathic death-screams of perished crews scar the survivors and accelerate Rihannsu mental shielding.",
+    "canon": "Beta Canon (The Romulan Way / Vulcan's Heart)",
+    "continuity": [
+      "beta"
+    ]
+  },
+  {
+    "id": "tl-era1-twin-worlds",
+    "epochId": "era-i",
+    "epochLabel": "I. The Awakening & Sundering",
+    "year": "Late 5th Century CE",
+    "title": "Landfall on ch'Rihan (Romulus) and ch'Havran (Remus)",
+    "desc": "The surviving five Exodus arks reach 128 Trianguli, dismantling their hulls to build the first Senate halls of Ra'tleihfi and establishing the twin-world civilization.",
+    "canon": "Alpha & Beta Canon",
+    "continuity": [
+      "alpha",
+      "beta"
+    ]
+  }
+]

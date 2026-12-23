@@ -1,0 +1,506 @@
+[
+  {
+    "id": "irli-nacelle",
+    "term": "Baerhar",
+    "pos": "Noun",
+    "translation": "nacelle: (n) baerhar",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-foreign",
+    "term": "Baerhie",
+    "pos": "Adjective",
+    "translation": "foreign: (adj) baerhie",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-bajoran",
+    "term": "Bah'jor",
+    "pos": "Adjective, Noun",
+    "translation": "Bajoran: (adj) Bah'jor . (n) Bah'jorha",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-balance",
+    "term": "Baihse",
+    "pos": "Noun, Verb",
+    "translation": "balance: (v) baihse . (n) baihse",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-balanced",
+    "term": "Baihse'eri",
+    "pos": "Adjective",
+    "translation": "balanced: (adj) baihse'eri",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-insist",
+    "term": "Baorse",
+    "pos": "Verb",
+    "translation": "insist: (v) baorse",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-insistent",
+    "term": "Baorse'enh",
+    "pos": "Adjective",
+    "translation": "insistent: (adj) baorse'enh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-insistence",
+    "term": "Baorseifv",
+    "pos": "Noun",
+    "translation": "insistence: (n) baorseifv",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-frustration",
+    "term": "Bataer'le",
+    "pos": "Noun",
+    "translation": "frustration: (n) bataer'le",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-frustrated",
+    "term": "Bataereri",
+    "pos": "Adjective",
+    "translation": "frustrated: (adj) bataereri",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-wound",
+    "term": "Batlem",
+    "pos": "Noun, Verb",
+    "translation": "wound: (n) batlem ; (v) mosbatlem",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-wounded",
+    "term": "Batlemeri",
+    "pos": "Adjective",
+    "translation": "wounded: (adj) batlemeri",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-farewell",
+    "term": "Bedah",
+    "pos": "Word",
+    "translation": "farewell: (int) bedah ; also hello (int) jolan'tru",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-halt",
+    "term": "Beist",
+    "pos": "Noun, Verb",
+    "translation": "halt: (v) beist ; (n) tembeist",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-halting",
+    "term": "Beistenh",
+    "pos": "Adjective",
+    "translation": "halting: (adj) beistenh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-haltingly",
+    "term": "Beistenhev",
+    "pos": "Adverb",
+    "translation": "haltingly: (adv) beistenhev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-halted",
+    "term": "Beisteri",
+    "pos": "Adjective",
+    "translation": "halted: (adj) beisteri",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-subordinate",
+    "term": "Ben",
+    "pos": "Noun",
+    "translation": "subordinate: (n) ben",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-foreigner",
+    "term": "Bendain",
+    "pos": "Noun",
+    "translation": "foreigner: (n) bendain",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-scripture",
+    "term": "Bhaaen",
+    "pos": "Noun",
+    "translation": "scripture: (n) bhaaen",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-climb",
+    "term": "Bhae",
+    "pos": "Verb",
+    "translation": "climb: (v) bhae",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-scale",
+    "term": "Bhae",
+    "pos": "Noun, Verb",
+    "translation": "scale: (v) bhae ; (n) bhaeifv",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-task",
+    "term": "Bhaeht",
+    "pos": "Noun",
+    "translation": "task: (n) bhaeht",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-alarm",
+    "term": "Bhaie",
+    "pos": "Noun",
+    "translation": "alarm: (n) bhaie",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-alarmed",
+    "term": "Bhaie'eri",
+    "pos": "Adjective, Verb",
+    "translation": "alarmed: (adj) bhaie'eri . (v) become alarmed , bhaie",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-violent",
+    "term": "Bhaohh",
+    "pos": "Adjective",
+    "translation": "violent: (adj) bhaohh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-violence",
+    "term": "Bhaohhno",
+    "pos": "Noun",
+    "translation": "violence: (n) bhaohhno",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-sincere",
+    "term": "Bhaon",
+    "pos": "Adjective",
+    "translation": "sincere: (adj) bhaon",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-sincerely",
+    "term": "Bhaonev",
+    "pos": "Adverb",
+    "translation": "sincerely: (adv) bhaonev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-sincerity",
+    "term": "Bhaonno",
+    "pos": "Noun",
+    "translation": "sincerity: (n) bhaonno",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-fang",
+    "term": "Bhath",
+    "pos": "Noun",
+    "translation": "fang: (n) bhath",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-betazoid",
+    "term": "Bhet'sad",
+    "pos": "Adjective, Noun",
+    "translation": "Betazoid: (adj) Bhet'sad . (n) Bhet'sad",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-neck",
+    "term": "Bhhaes",
+    "pos": "Noun",
+    "translation": "neck: (n) bhhaes",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-mortal",
+    "term": "Bhhrae",
+    "pos": "Adjective",
+    "translation": "mortal: (adj) bhhrae",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-mortality",
+    "term": "Bhhraeno",
+    "pos": "Noun",
+    "translation": "mortality: (n) bhhraeno",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-electromagnetic",
+    "term": "Bhikhegh",
+    "pos": "Adjective",
+    "translation": "electromagnetic: (adj) bhikhegh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-transport",
+    "term": "Bhiyy",
+    "pos": "Noun, Verb",
+    "translation": "transport: (v) bhiyy ; transport beam (n) nniet",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-bolian",
+    "term": "Bholin",
+    "pos": "Adjective, Noun",
+    "translation": "Bolian: (adj) Bholin . (n) Bholinha",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-borg",
+    "term": "Bhorg",
+    "pos": "Adjective, Noun",
+    "translation": "Borg: (adj) Bhorg . (n) Bhorgha",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-boy",
+    "term": "Bhudt",
+    "pos": "Noun",
+    "translation": "boy: (n) bhudt",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-denounce",
+    "term": "Bhuut",
+    "pos": "Verb",
+    "translation": "denounce: (v) bhuut",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-border",
+    "term": "Bhveinu",
+    "pos": "Noun",
+    "translation": "border: (n) bhveinu",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-chore",
+    "term": "Bhæht",
+    "pos": "Noun",
+    "translation": "chore: (n) bhæht (Alt spelling: bhaeht)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-peace",
+    "term": "Bilire",
+    "pos": "Noun",
+    "translation": "peace: (n) bilire , saith",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-peaceful",
+    "term": "Bilireahi",
+    "pos": "Adjective",
+    "translation": "peaceful: (adj) bilireahi , saithaes",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-necklace",
+    "term": "Boaes",
+    "pos": "Noun",
+    "translation": "necklace: (n) boaes",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-harm",
+    "term": "Bol",
+    "pos": "Noun, Verb",
+    "translation": "harm: (n) bol ; (v) mosbol",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-harmful",
+    "term": "Bolaes",
+    "pos": "Adjective",
+    "translation": "harmful: (adj) bolaes",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-harmfully",
+    "term": "Bolaesev",
+    "pos": "Adverb",
+    "translation": "harmfully: (adv) bolaesev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-bestow",
+    "term": "Bont",
+    "pos": "Verb",
+    "translation": "bestow: (v) bont",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-give",
+    "term": "Bont",
+    "pos": "Verb",
+    "translation": "give: (v) bont ; unwillingly , bontdet ; willingly , bontwe ; add , mnyiener ; present , pehai ; give up , legare",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-yield",
+    "term": "Bont",
+    "pos": "Verb",
+    "translation": "yield: (v) bont",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-pin",
+    "term": "Bota",
+    "pos": "Noun",
+    "translation": "pin: (n) bota",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-rank",
+    "term": "Bota",
+    "pos": "Noun",
+    "translation": "rank: (n) bota",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-gather",
+    "term": "Bresa",
+    "pos": "Verb",
+    "translation": "gather: (v) bresa",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-gathering",
+    "term": "Bresasam",
+    "pos": "Noun",
+    "translation": "gathering: (n) bresasam",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-morning",
+    "term": "Brhon",
+    "pos": "Noun",
+    "translation": "morning: (n) brhon",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-prize",
+    "term": "Bricae",
+    "pos": "Noun",
+    "translation": "prize: (n) bricae",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-game",
+    "term": "Brisaer",
+    "pos": "Noun",
+    "translation": "game: (n) brisaer ; game of stones and sticks traced back to Ancient Vulcan , d'elo ; game of wits and riddles , lhi",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-notice",
+    "term": "Brochaelai",
+    "pos": "Noun, Verb",
+    "translation": "notice: (n) brochaelai ; (v) brochae",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-notable",
+    "term": "Brochaelho",
+    "pos": "Adjective",
+    "translation": "notable: (adj) brochaelho",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-neighbor",
+    "term": "Bruaon",
+    "pos": "Noun",
+    "translation": "neighbor: (n) bruaon ; derog (n) vaehkh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-sickbay",
+    "term": "Bvoeh'rhe",
+    "pos": "Noun",
+    "translation": "sickbay: (n) bvoeh'rhe ; hifvai'rhe",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  }
+]

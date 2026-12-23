@@ -1,0 +1,10 @@
+{
+  "entries": [],
+  "inherits": [],
+  "exclude": [
+    "googlecloudtools.datacloud_telemetry",
+    "firebase",
+    "data-agent-kit-plugin"
+  ],
+  "include_only": []
+}

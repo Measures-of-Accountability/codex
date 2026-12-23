@@ -1,0 +1,738 @@
+[
+  {
+    "id": "irli-glide",
+    "term": "Vadas",
+    "pos": "Verb",
+    "translation": "glide: (v) vadas",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-glider",
+    "term": "Vadasko",
+    "pos": "Noun",
+    "translation": "glider: (n) vadasko",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-professor",
+    "term": "Vaed'rehai",
+    "pos": "Noun",
+    "translation": "professor: (n) vaed'rehai",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-heed",
+    "term": "Vaedn",
+    "pos": "Verb",
+    "translation": "heed: (v) vaedn",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-heeding",
+    "term": "Vaednenh",
+    "pos": "Adjective",
+    "translation": "heeding: (adj) vaednenh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-which",
+    "term": "Vaeha",
+    "pos": "Pronoun",
+    "translation": "which: (pron) vaeha",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-who",
+    "term": "Vaeha",
+    "pos": "Adverb",
+    "translation": "who: (adv) vaeha",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-vocabulary",
+    "term": "Vaehf",
+    "pos": "Noun",
+    "translation": "vocabulary: (n) vaehf",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-slight",
+    "term": "Vaehha",
+    "pos": "Adjective",
+    "translation": "slight: (adj) vaehha",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-slightly",
+    "term": "Vaehha'ev",
+    "pos": "Adverb",
+    "translation": "slightly: (adv) vaehha'ev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-society",
+    "term": "Vaeidr",
+    "pos": "Noun",
+    "translation": "society: (n) vaeidr",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-knee",
+    "term": "Vaelg",
+    "pos": "Noun",
+    "translation": "knee: (n) vaelg",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-fatal",
+    "term": "Vaenair",
+    "pos": "Adjective",
+    "translation": "fatal: (adj) vaenair",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-fatality",
+    "term": "Vaenairno",
+    "pos": "Noun",
+    "translation": "fatality: (n) vaenairno",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-whatever",
+    "term": "Vafann",
+    "pos": "Adverb, Pronoun",
+    "translation": "whatever: (pron) vafann ; for whatever reason (adv) veiann",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-unfaithful",
+    "term": "Vagram",
+    "pos": "Adjective",
+    "translation": "unfaithful: (adj) vagram",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-prohibit",
+    "term": "Vahhari",
+    "pos": "Verb",
+    "translation": "prohibit: (v) vahhari",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-prohibited",
+    "term": "Vahharieri",
+    "pos": "Adjective",
+    "translation": "prohibited: (adj) vahharieri",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-probibitive",
+    "term": "Vahharilho",
+    "pos": "Adjective",
+    "translation": "probibitive: (adj) vahharilho",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-contain",
+    "term": "Vahhta",
+    "pos": "Verb",
+    "translation": "contain: (v) have inside , vahhta ; an enemy , slhie",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-container",
+    "term": "Vahhtanen",
+    "pos": "Noun",
+    "translation": "container: (n) vahhtanen",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-brain",
+    "term": "Vahl'kev",
+    "pos": "Noun",
+    "translation": "brain: (n) vahl'kev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-pleasure",
+    "term": "Vahuus",
+    "pos": "Noun, Verb",
+    "translation": "pleasure: (n) vahuus ; (v) mosvahuus",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-pleasurable",
+    "term": "Vahuuslho",
+    "pos": "Adjective",
+    "translation": "pleasurable: (adj) vahuuslho",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-coordinate",
+    "term": "Vaiht",
+    "pos": "Noun",
+    "translation": "coordinate: (n) mathematical, etc , vaiht",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-ascend",
+    "term": "Vailiu",
+    "pos": "Verb",
+    "translation": "ascend: (v) vailiu",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-compromised",
+    "term": "Vaiyreri",
+    "pos": "Adjective",
+    "translation": "compromised: (adj) vaiyreri",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-judge",
+    "term": "Valaere",
+    "pos": "Noun, Verb",
+    "translation": "judge: (v) valaere ; decide (v) nihnak ; (n) ra'valaere",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-traitor",
+    "term": "Vang'radam",
+    "pos": "Noun",
+    "translation": "traitor: (n) vang'radam",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-traitorous",
+    "term": "Vang'radamai",
+    "pos": "Adjective",
+    "translation": "traitorous: (adj) vang'radamai",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-wing",
+    "term": "Vastam",
+    "pos": "Noun",
+    "translation": "wing: military (n) vastam ; of bird, aircraft, etc (n) aen",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-space",
+    "term": "Vautha",
+    "pos": "Noun",
+    "translation": "space: emptiness (n) vautha ; room (n) dhiamn ; outer space (n) aeleir ; spacedock (n) aeleir'khaelfa ; space station (n) mniohr",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-triumph",
+    "term": "Vauthil",
+    "pos": "Noun",
+    "translation": "triumph: (n) vauthil",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-victory",
+    "term": "Vauthil",
+    "pos": "Noun",
+    "translation": "victory: (n) vauthil",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-triumphant",
+    "term": "Vauthilai",
+    "pos": "Adjective",
+    "translation": "triumphant: (adj) vauthilai",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-if",
+    "term": "Ve",
+    "pos": "Conjunction",
+    "translation": "if: (conj) ve",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-whoever",
+    "term": "Vehann",
+    "pos": "Adverb",
+    "translation": "whoever: (adv) vehann",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-apologize",
+    "term": "Veherr",
+    "pos": "Verb",
+    "translation": "apologize: (v) veherr",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-apology",
+    "term": "Veherr",
+    "pos": "Noun",
+    "translation": "apology: (n) veherr ; Non-Apology , veherr'ihlan",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-apologetic",
+    "term": "Veherr'elh",
+    "pos": "Adjective",
+    "translation": "apologetic: (adj) veherr'elh (Alt. spelling: veherrelh)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-apologetically",
+    "term": "Veherr'elhev",
+    "pos": "Adverb",
+    "translation": "apologetically: (adv) veherr'elhev (Alt. spelling: veherrelhev)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-announce",
+    "term": "Veiht",
+    "pos": "Verb",
+    "translation": "announce: (v) veiht ; announce the presence/arrival (of) (sup>inf), oal'lhlih (s')",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-announcement",
+    "term": "Veiht",
+    "pos": "Noun",
+    "translation": "announcement: (n) veiht",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-announcer",
+    "term": "Veihtnen",
+    "pos": "Noun",
+    "translation": "announcer: (n) veihtnen",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-manner",
+    "term": "Veis'latas",
+    "pos": "Noun",
+    "translation": "manner: method (n) veis'latas",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-method",
+    "term": "Veis'latas",
+    "pos": "Noun",
+    "translation": "method: (n) veis'latas",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-how",
+    "term": "Veisa",
+    "pos": "Adverb",
+    "translation": "how: (adv interrog) veisa ; (adv relat) taome",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-compare",
+    "term": "Veisoi'hren",
+    "pos": "Verb",
+    "translation": "compare: (v) veisoi'hren",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-comparison",
+    "term": "Veisoi'hrenanh",
+    "pos": "Noun",
+    "translation": "comparison: (n) veisoi'hrenanh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-comparative",
+    "term": "Veisoi'hrenelh",
+    "pos": "Adjective",
+    "translation": "comparative: (adj) veisoi'hrenelh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-experiment",
+    "term": "Venire",
+    "pos": "Noun, Verb",
+    "translation": "experiment: (n) venire ; (v) venire",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-experimentative",
+    "term": "Venire'elh",
+    "pos": "Adjective",
+    "translation": "experimentative: (adj) venire'elh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-experimental",
+    "term": "Venire'ey",
+    "pos": "Adjective",
+    "translation": "experimental: (adj) venire'ey",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-experimentally",
+    "term": "Venire'eyev",
+    "pos": "Adverb",
+    "translation": "experimentally: (adv) venire'eyev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-sore",
+    "term": "Veohus",
+    "pos": "Adjective",
+    "translation": "sore: (adj) veohus",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-child",
+    "term": "Veoth",
+    "pos": "Noun",
+    "translation": "child: (n) offspring , veoth ; young person , kuoku",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-offspring",
+    "term": "Veoth",
+    "pos": "Noun",
+    "translation": "offspring: (n) veoth",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-elegant",
+    "term": "Verelan",
+    "pos": "Adjective, Verb",
+    "translation": "elegant: (adj) verelan ; behave in an elegant manner (v) klaverelan",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-elegance",
+    "term": "Verelan'le",
+    "pos": "Noun",
+    "translation": "elegance: (n) verelan'le",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-expert",
+    "term": "Vergaere",
+    "pos": "Adjective",
+    "translation": "expert: (adj) vergaere",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-expertly",
+    "term": "Vergaere'ev",
+    "pos": "Adverb",
+    "translation": "expertly: (adv) vergaere'ev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-expertise",
+    "term": "Vergaere'le",
+    "pos": "Noun",
+    "translation": "expertise: (n) vergaere'le",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-fool",
+    "term": "Veruul",
+    "pos": "Noun, Verb",
+    "translation": "fool: (n) veruul , idiot feanna , jerk dha'rudh . (v) damne",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-corona",
+    "term": "Vhieelh",
+    "pos": "Noun",
+    "translation": "corona: (n) vhieelh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-permit",
+    "term": "Vhuin",
+    "pos": "Noun, Verb",
+    "translation": "permit: (v) vhuin ; (n) ivhuinedh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-sting",
+    "term": "Viahra",
+    "pos": "Noun, Verb",
+    "translation": "sting: (v) viahra ; (n) temviahra",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-stinger",
+    "term": "Viahranen",
+    "pos": "Noun",
+    "translation": "stinger: (n) viahranen",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-history",
+    "term": "Vidhaes",
+    "pos": "Noun",
+    "translation": "history: (n) vidhaes",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-historically",
+    "term": "Vidhaesev",
+    "pos": "Adverb",
+    "translation": "historically: (adv) vidhaesev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-cheerful",
+    "term": "Viduus",
+    "pos": "Adjective",
+    "translation": "cheerful: (adj) viduus",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-happy",
+    "term": "Viduus",
+    "pos": "Adjective",
+    "translation": "happy: (adj) viduus",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-happiness",
+    "term": "Viduus'le",
+    "pos": "Noun",
+    "translation": "happiness: (n) viduus'le",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-cheerfully",
+    "term": "Viduusev",
+    "pos": "Adverb",
+    "translation": "cheerfully: (adv) viduusev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-happily",
+    "term": "Viduusev",
+    "pos": "Adverb",
+    "translation": "happily: (adv) viduusev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-call",
+    "term": "Vihroi",
+    "pos": "Verb",
+    "translation": "call: (v) name , vihroi ; be called, known as , na ; call forth, summon , mehre",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-where",
+    "term": "Vikra",
+    "pos": "Adverb",
+    "translation": "where: (adv) vikra",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-reach",
+    "term": "Viraelelh",
+    "pos": "Noun, Verb",
+    "translation": "reach: (n) viraelelh ; (v) virael",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-overhead-2",
+    "term": "Visaer",
+    "pos": "Noun",
+    "translation": "overhead: (n) visaer",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-unconscious",
+    "term": "Viyyd",
+    "pos": "Adjective",
+    "translation": "unconscious: (adj) viyyd",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-release",
+    "term": "Vnai",
+    "pos": "Noun, Verb",
+    "translation": "release: (v) vnai ; (n) vnailai",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-for-6",
+    "term": "Voiann",
+    "pos": "Adverb",
+    "translation": "for: whatever reason (adv) voiann",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-heaven",
+    "term": "Vorta Vor",
+    "pos": "Noun",
+    "translation": "Heaven: (n) Vorta Vor",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-for-3",
+    "term": "Votha",
+    "pos": "Adverb",
+    "translation": "for: some other reason (adv) votha",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-over",
+    "term": "Voyyer",
+    "pos": "Adverb, Preposition",
+    "translation": "over: (adv) voyyer ; (prep) fvi",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-vrih",
+    "term": "Vrih",
+    "pos": "Noun",
+    "translation": "Vrih: (n) Romulan given name (male): one who excels",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI) — Given Names"
+  },
+  {
+    "id": "irli-vriha",
+    "term": "Vriha",
+    "pos": "Noun",
+    "translation": "Vriha: (n) Romulan given name (female): one who excels",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI) — Given Names"
+  },
+  {
+    "id": "irli-v-bn",
+    "term": "Væbn",
+    "pos": "Noun",
+    "translation": "Væbn: (n) Romulan given name (male): sneaky one",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI) — Given Names"
+  },
+  {
+    "id": "irli-boring",
+    "term": "Vædhl",
+    "pos": "Adjective",
+    "translation": "boring: (adj) vædhl (Alt. spelling: vaedhl)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-boredom",
+    "term": "Vædhlelh",
+    "pos": "Noun",
+    "translation": "boredom: (n) vædhlelh (Alt. spelling: vaedhlelh)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-attentive",
+    "term": "Vædn'elh",
+    "pos": "Adjective",
+    "translation": "attentive: (adj) vædn'elh (Alt. spelling: vaednelh)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-attentiveness",
+    "term": "Vædn'elh'le",
+    "pos": "Noun",
+    "translation": "attentiveness: (n) vædn'elh'le (Alt. spelling: vaednelh'le)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-attentively",
+    "term": "Vædn'elhev",
+    "pos": "Adverb",
+    "translation": "attentively: (adv) vædn'elhev (Alt. spelling: vaednelhev)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  }
+]

@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rihan Tactical UXv2 — Imperial Romulan Bridge Consoles</title>
+  <link rel="icon" type="image/svg+xml" href="../../assets/images/ratar-insignia-favicon.svg" />
+
+  <!-- External CSS Stylesheets (Zero Inline Styles) -->
+  <link rel="stylesheet" href="styles/rihan-base.css" />
+  <link rel="stylesheet" href="styles/consoles.css" />
+  <link rel="stylesheet" href="styles/glyphs-and-keys.css" />
+  <link rel="stylesheet" href="styles/database-terminal.css" />
+</head>
+<body class="alert-green">
+
+  <!-- CRT Phosphor Scanline Overlay -->
+  <div class="crt-overlay" aria-hidden="true"></div>
+
+  <!-- SVG Romulan Script & Crest Symbols (Hidden via External CSS class) -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="svg-symbols-def" aria-hidden="true">
+    <defs>
+      <!-- Glyph 01: Horseshoe / Parabolic Arch (U) -->
+      <g id="rom-glyph-u">
+        <path d="M6 6 V18 C6 24 10 28 16 28 C22 28 26 24 26 18 V6 H21 V18 C21 21 19 23 16 23 C13 23 11 21 11 18 V6 Z" fill="currentColor"/>
+      </g>
+      <!-- Glyph 02: TMJ Connected Ligature -->
+      <g id="rom-glyph-tmj">
+        <path d="M5 8 H13 V24 H9 V12 H5 Z M15 12 H20 V26 H17 V15 H15 Z M22 8 H29 V20 C29 25 25 28 20 28 V24 C23 24 25 22 25 19 V12 H22 Z" fill="currentColor"/>
+      </g>
+      <!-- Glyph 03: Hook J with Accent -->
+      <g id="rom-glyph-j">
+        <path d="M19 6 H24 V20 C24 25 19 28 14 28 C9 28 6 25 6 20 H10 C10 23 12 24 14 24 C17 24 19 22 19 19 Z M8 8 H13 V13 H8 Z" fill="currentColor"/>
+      </g>
+      <!-- Glyph 04: Romulan Pillar T -->
+      <g id="rom-glyph-t">
+        <path d="M4 6 H28 V10 H18 V28 H14 V10 H4 Z M13 14 H19 V17 H13 Z" fill="currentColor"/>
+      </g>
+      <!-- Glyph 05: Chevron Delta with Tail -->
+      <g id="rom-glyph-delta">
+        <path d="M16 4 L28 24 H18 L16 18 L14 24 H4 L16 4 Z M16 20 V28 H13 V20 Z" fill="currentColor"/>
+      </g>
+      <!-- Glyph 06: Bracket C with Notch -->
+      <g id="rom-glyph-bracket">
+        <path d="M26 6 H8 C6 6 4 8 4 10 V22 C4 24 6 26 8 26 H26 V22 H9 V10 H26 Z M16 14 H22 V18 H16 Z" fill="currentColor"/>
+      </g>
+      <!-- Glyph 07: Dual Colon Telemetry Nodes -->
+      <g id="rom-glyph-dots">
+        <circle cx="16" cy="10" r="4" fill="currentColor"/>
+        <circle cx="16" cy="22" r="4" fill="currentColor"/>
+      </g>
+      <!-- Glyph 08: Inverted Arch with Center Spire -->
+      <g id="rom-glyph-arch">
+        <path d="M6 26 V14 C6 8 10 4 16 4 C22 4 26 8 26 14 V26 H21 V14 C21 11 19 9 16 9 C13 9 11 11 11 14 V26 Z M14 16 H18 V28 H14 Z" fill="currentColor"/>
+      </g>
+      <!-- Glyph 09: Stepped Tactical Tri-Bar -->
+      <g id="rom-glyph-tribar">
+        <rect x="4" y="6" width="24" height="4" rx="1" fill="currentColor"/>
+        <rect x="8" y="14" width="20" height="4" rx="1" fill="currentColor"/>
+        <rect x="12" y="22" width="16" height="4" rx="1" fill="currentColor"/>
+      </g>
+      <!-- Glyph 10: Angle Flank with Prow -->
+      <g id="rom-glyph-prow">
+        <path d="M6 6 L22 16 L6 26 V21 L16 16 L6 11 Z M22 6 H26 V26 H22 Z" fill="currentColor"/>
+      </g>
+      <!-- Glyph 11: Sector Gate Segment -->
+      <g id="rom-glyph-gate">
+        <path d="M6 6 H16 C22 6 26 10 26 16 C26 22 22 26 16 26 H6 Z M11 11 V21 H16 C19 21 21 19 21 16 C21 13 19 11 16 11 Z" fill="currentColor"/>
+      </g>
+      <!-- Central Romulan Bird of Prey Crest -->
+      <g id="rom-crest-bird">
+        <polygon points="100,10 190,175 10,175" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/>
+        <polygon points="100,24 178,166 22,166" fill="none" stroke="currentColor" stroke-width="2" stroke-opacity="0.6"/>
+        <ellipse cx="100" cy="45" rx="5" ry="12" fill="currentColor"/>
+        <path d="M97 55 L97 95 L103 95 L103 55 Z" fill="currentColor"/>
+        <path d="M97 88 C70 82 45 68 38 78 C35 83 45 105 60 120 C75 135 90 145 97 150 L100 148 L103 150 C110 145 125 135 140 120 C155 105 165 83 162 78 C155 68 130 82 103 88 Z"
+              fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M60 86 L68 115 M80 88 L85 130 M100 95 L100 148 M120 88 L115 130 M140 86 L132 115"
+              stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+        <ellipse cx="100" cy="115" rx="10" ry="14" fill="currentColor" opacity="0.3"/>
+        <ellipse cx="100" cy="115" rx="6" ry="9" fill="none" stroke="currentColor" stroke-width="2"/>
+        <path d="M98 150 L100 162 L102 150 Z" fill="currentColor"/>
+      </g>
+    </defs>
+  </svg>
+
+  <div class="lcars-terminal-root">
+
+    <!-- =========================================================================
+         TOP MASTER STATION SWITCHER & TOOL BAR
+    ========================================================================== -->
+    <header class="master-header-strip" role="banner">
+      <div class="station-selector-group" role="tablist">
+        <button type="button" class="station-pill active" data-station="station-warbird-location" role="tab" title="DS9 Warbird Location Console [Key 1]" aria-label="DS9 Warbird Location Console">
+          <span class="pill-number">01</span> DS9: WARBIRD LOCATION
+        </button>
+        <button type="button" class="station-pill" data-station="station-bop-bridge" role="tab" title="TOS Bird of Prey Bridge Control [Key 2]" aria-label="TOS Bird of Prey Bridge Control">
+          <span class="pill-number">02</span> TOS: BOP BRIDGE
+        </button>
+        <button type="button" class="station-pill" data-station="station-bop-systems" role="tab" title="TOS Bird of Prey Systems MSD [Key 3]" aria-label="TOS Bird of Prey Systems MSD">
+          <span class="pill-number">03</span> TOS: BOP SYSTEMS
+        </button>
+        <button type="button" class="station-pill" data-station="station-nemesis-valdore" role="tab" title="Nemesis Valdore Tactical Panel [Key 4]" aria-label="Nemesis Valdore Tactical Panel">
+          <span class="pill-number">04</span> NEMESIS: VALDORE
+        </button>
+      </div>
+
+      <div class="master-tool-group">
+        <button type="button" class="tool-button btn-database" id="btn-database-open" title="Open Imperial Codex Database [Key D]" aria-label="Open Imperial Codex Database">
+          DATABASE 🗄
+        </button>
+        <button type="button" class="tool-button btn-cloak" id="btn-cloak-toggle" title="Toggle Phased Cloaking Matrix [Key C]" aria-label="Toggle Phased Cloaking Matrix">
+          CLOAK
+        </button>
+        <button type="button" class="tool-button btn-alert" id="btn-alert-cycle" title="Cycle Alert Condition [Key A]" aria-label="Cycle Alert Condition">
+          COND: GREEN
+        </button>
+        <button type="button" class="tool-button" id="btn-sound-toggle" title="Toggle Audio Engine [Key M]" aria-label="Toggle Audio Engine">
+          AUDIO: LIVE
+        </button>
+        <button type="button" class="tool-button" id="btn-fullscreen-toggle" title="Toggle Fullscreen [Key F]" aria-label="Toggle Fullscreen">
+          ⛶
+        </button>
+        <a href="../index.html" class="tool-button" title="Return to Codex Archives">
+          ARCHIVES ↗
+        </a>
+      </div>
+    </header>
+
+    <!-- =========================================================================
+         MAIN CONSOLE VIEWPORT CONTAINER
+    ========================================================================== -->
+    <main class="console-viewport-container" role="main">
+
+      <!-- =====================================================================
+           CONSOLE 01: DS9 WARBIRD LOCATION CONSOLE SCREEN
+      ====================================================================== -->
+      <section id="station-warbird-location" class="console-station-panel active-station station-warbird-loc" role="region" aria-label="Warbird Location Console">
+        <!-- Upper Screen -->
+        <div class="console-upper-display">
+          <!-- Stepped Top Notch Crown -->
+          <div class="warbird-top-crown">
+            <div class="warbird-crown-notch">
+              <div class="crown-bar-segment active"></div>
+              <div class="crown-glyph-box">
+                <svg class="key-glyph"><use href="#rom-glyph-u"/></svg>
+              </div>
+              <div class="crown-bar-segment"></div>
+              <div class="crown-glyph-box">
+                <svg class="key-glyph"><use href="#rom-glyph-tmj"/></svg>
+              </div>
+              <div class="crown-bar-segment active"></div>
+            </div>
+          </div>
+
+          <!-- Winged Frame Body -->
+          <div class="warbird-loc-frame">
+            <!-- Left 3-Stepped Radiator Bars -->
+            <div class="stepped-radiator-flank left-flank">
+              <div class="radiator-bar"></div>
+              <div class="radiator-bar"></div>
+              <div class="radiator-bar"></div>
+            </div>
+
+            <!-- Left Angled Wedge -->
+            <div class="angled-flank-wedge left-wedge"></div>
+
+            <!-- Central Viewport & Canvas Area -->
+            <div class="warbird-central-screen">
+              <div class="starmap-hud-left" id="warbird-hud-left-data">
+                <strong>TARGET:</strong> CH'RIHAN HEAVY WARBIRD<br/>
+                <strong>SECTOR:</strong> OMARION NEBULA // 48-OMEGA<br/>
+                <strong>BEARING:</strong> 342.6 MARK 12<br/>
+                <strong>GRID:</strong> TACTICAL ASTROMETRICS
+              </div>
+              <div class="starmap-hud-right" id="warbird-hud-right-data">
+                <strong>SINGULARITY:</strong> 1.48 TERAWATTS<br/>
+                <strong>CONTAINMENT:</strong> 99.8% (0.02 µWb)<br/>
+                <strong>CLOAK:</strong> HARMONICS LOCKED<br/>
+                <strong>WEAPONS:</strong> 4 DISRUPTOR BANKS READY
+              </div>
+              <canvas id="canvas-warbird-location" class="viewport-canvas"></canvas>
+            </div>
+
+            <!-- Right Angled Wedge -->
+            <div class="angled-flank-wedge right-wedge"></div>
+
+            <!-- Right 3-Stepped Radiator Bars -->
+            <div class="stepped-radiator-flank right-flank">
+              <div class="radiator-bar"></div>
+              <div class="radiator-bar"></div>
+              <div class="radiator-bar"></div>
+            </div>
+          </div>
+
+          <!-- Bottom Sub-Rail Telemetry Strip -->
+          <div class="warbird-sub-rail">
+            <div class="telemetry-block-group">
+              <div class="telemetry-tile cyan">
+                <svg class="key-glyph"><use href="#rom-glyph-t"/></svg>
+                <span>CH'RIHAN-01</span>
+              </div>
+              <div class="telemetry-tile mint">
+                <svg class="key-glyph"><use href="#rom-glyph-delta"/></svg>
+                <span>FLEET VECTOR</span>
+              </div>
+            </div>
+
+            <!-- Center Numerical & Glyph Matrix Grid -->
+            <div class="telemetry-matrix-grid">
+              <div class="matrix-cell highlight">7</div>
+              <div class="matrix-cell">C</div>
+              <div class="matrix-cell highlight">9</div>
+              <div class="matrix-cell">0</div>
+              <div class="matrix-cell">6</div>
+              <div class="matrix-cell highlight">7</div>
+              <div class="matrix-cell">8</div>
+              <div class="matrix-cell highlight">1</div>
+            </div>
+
+            <div class="telemetry-block-group">
+              <div class="telemetry-tile pink">
+                <svg class="key-glyph"><use href="#rom-glyph-bracket"/></svg>
+                <span>SINGULARITY OK</span>
+              </div>
+              <div class="telemetry-tile cyan">
+                <svg class="key-glyph"><use href="#rom-glyph-u"/></svg>
+                <span>NODE 01</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Lower Romulan Console Deck -->
+        <div class="console-lower-deck">
+          <div class="romulan-deck-frame">
+            <div class="deck-main-tier">
+              <!-- Left Key Bank -->
+              <div class="deck-key-bank left-bank">
+                <div class="key-row">
+                  <button type="button" class="rom-key key-mint" data-sound="glyph" data-word="mnhei'sahe" aria-label="Rihan Key: Mnhei'sahe">
+                    <span class="key-content"><svg class="key-glyph"><use href="#rom-glyph-u"/></svg><span class="key-text-label">MNHEI</span></span>
+                  </button>
+                  <button type="button" class="rom-key key-darkgreen" data-sound="tactical" aria-label="Rihan Key: 30 Tactical">
+                    <span class="key-content"><svg class="key-glyph"><use href="#rom-glyph-t"/></svg><span class="key-text-label">30</span></span>
+                  </button>
+                  <button type="button" class="rom-key key-white" data-sound="glyph" aria-label="Rihan Key: Glyph TMJ">
+                    <span class="key-content"><svg class="key-glyph"><use href="#rom-glyph-tmj"/></svg></span>
+                  </button>
+                  <button type="button" class="rom-key key-mint" data-sound="glyph" aria-label="Rihan Key: IN">
+                    <span class="key-content"><svg class="key-glyph"><use href="#rom-glyph-j"/></svg><span class="key-text-label">IN</span></span>
+                  </button>
+                  <button type="button" class="rom-key key-darkgreen" data-sound="glyph" aria-label="Rihan Key: 70">
+                    <span class="key-content"><svg class="key-glyph"><use href="#rom-glyph-delta"/></svg><span class="key-text-label">70</span></span>
+                  </button>
+                  <button type="button" class="rom-key key-pink" data-sound="tactical" data-word="dhael" aria-label="Rihan Key: Dhael">
+                    <span class="key-content"><svg class="key-glyph"><use href="#rom-glyph-bracket"/></svg><span class="key-text-label">DHAEL</span></span>
+                  </button>
+                </div>
+                <div class="key-row">
+                  <button type="button" class="rom-key key-darkgreen" data-sound="glyph" aria-label="Rihan Key: Glyph Arch">
+                    <span class="key-content"><svg class="key-glyph"><use href="#rom-glyph-arch"/></svg></span>
+                  </button>
+                  <button type="button" class="rom-key key-white" data-sound="glyph" aria-label="Rihan Key: Glyph Tribar">
+                    <span class="key-content"><svg class="key-glyph"><use href="#rom-glyph-tribar"/></svg></span>
+                  </button>
+                  <button type="button" class="rom-key key-mint" data-sound="glyph" aria-label="Rihan Key: U">
+                    <span class="key-content"><svg class="key-glyph"><use href="#rom-glyph-prow"/></svg><span class="key-text-label">U</span></span>
+                  </button>
+                  <button type="button" class="rom-key key-pink" data-sound="tactical" aria-label="Rihan Key: Glyph Dots">
+                    <span class="key-content"><svg class="key-glyph"><use href="#rom-glyph-dots"/></svg></span>
+                  </button>
+                  <button type="button" class="rom-key key-darkgreen" data-sound="glyph" aria-label="Rihan Key: Glyph Gate">
+                    <span class="key-content"><svg class="key-glyph"><use href="#rom-glyph-gate"/></svg></span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Center Bird of Prey Crest Apex -->
+              <div class="deck-center-crest-canopy">
+                <svg class="crest-apex-svg" viewBox="0 0 200 185">
+                  <use href="#rom-crest-bird"/>
+                </svg>
+              </div>
+
+              <!-- Right Key Bank -->
+              <div class="deck-key-bank right-bank">
+                <div class="key-row">
+                  <button type="button" class="rom-key key-pink" data-sound="tactical" data-word="jolan'tru" aria-label="Rihan Key: Jolan'tru">
+                    <span class="key-content"><svg class="key-glyph"><use href="#rom-glyph-bracket"/></svg><span class="key-text-label">JOLAN</span></span>
+                  </button>
+                  <button type="button" class="rom-key key-mint" data-sound="glyph" aria-label="Rihan Key: Glyph U">
+                    <span class="key-content"><svg class="key-glyph"><use href="#rom-glyph-u"/></svg></span>
+                  </button>
+                  <button type="button" class="rom-key key-darkgreen" data-sound="glyph" aria-label="Rihan Key: 70">
+                    <span class="key-content"><svg class="key-glyph"><use href="#rom-glyph-tmj"/></svg><span class="key-text-label">70</span></span>
+                  </button>
+                  <button type="button" class="rom-key key-pink" data-sound="tactical" aria-label="Rihan Key: TJ">
+                    <span class="key-content"><svg class="key-glyph"><use href="#rom-glyph-j"/></svg><span class="key-text-label">TJ</span></span>
+                  </button>
+                  <button type="button" class="rom-key key-white" data-sound="glyph" aria-label="Rihan Key: Glyph Delta">
+                    <span class="key-content"><svg class="key-glyph"><use href="#rom-glyph-delta"/></svg></span>
+                  </button>
+                  <button type="button" class="rom-key key-mint" data-sound="glyph" aria-label="Rihan Key: Glyph T">
+                    <span class="key-content"><svg class="key-glyph"><use href="#rom-glyph-t"/></svg></span>
+                  </button>
+                </div>
+                <div class="key-row">
+                  <button type="button" class="rom-key key-pink" data-sound="tactical" aria-label="Rihan Key: TJ">
+                    <span class="key-content"><svg class="key-glyph"><use href="#rom-glyph-dots"/></svg><span class="key-text-label">TJ</span></span>
+                  </button>
+                  <button type="button" class="rom-key key-darkgreen" data-sound="glyph" aria-label="Rihan Key: U">
+                    <span class="key-content"><svg class="key-glyph"><use href="#rom-glyph-arch"/></svg><span class="key-text-label">U</span></span>
+                  </button>
+                  <button type="button" class="rom-key key-white" data-sound="glyph" aria-label="Rihan Key: IG">
+                    <span class="key-content"><svg class="key-glyph"><use href="#rom-glyph-tribar"/></svg><span class="key-text-label">IG</span></span>
+                  </button>
+                  <button type="button" class="rom-key key-mint" data-sound="glyph" aria-label="Rihan Key: TJ">
+                    <span class="key-content"><svg class="key-glyph"><use href="#rom-glyph-gate"/></svg><span class="key-text-label">TJ</span></span>
+                  </button>
+                  <button type="button" class="rom-key key-pink" data-sound="tactical" aria-label="Rihan Key: Glyph Prow">
+                    <span class="key-content"><svg class="key-glyph"><use href="#rom-glyph-prow"/></svg></span>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Bottom Deck Push Strip -->
+            <div class="deck-bottom-strip">
+              <div class="strip-bank">
+                <button type="button" class="rom-key key-darkgreen" data-sound="glyph" aria-label="Rihan Key: Strip IN">
+                  <span class="key-content"><svg class="key-glyph"><use href="#rom-glyph-t"/></svg><span class="key-text-label">IN</span></span>
+                </button>
+                <button type="button" class="rom-key key-mint" data-sound="glyph" aria-label="Rihan Key: Strip IN">
+                  <span class="key-content"><svg class="key-glyph"><use href="#rom-glyph-u"/></svg><span class="key-text-label">IN</span></span>
+                </button>
+                <button type="button" class="rom-key key-white" data-sound="glyph" aria-label="Rihan Key: Strip 0">
+                  <span class="key-content"><svg class="key-glyph"><use href="#rom-glyph-tmj"/></svg><span class="key-text-label">0</span></span>
+                </button>
+                <button type="button" class="rom-key key-pink" data-sound="tactical" aria-label="Rihan Key: Strip U">
+                  <span class="key-content"><svg class="key-glyph"><use href="#rom-glyph-bracket"/></svg><span class="key-text-label">U</span></span>
+                </button>
+              </div>
+              <div class="strip-bank">
+                <button type="button" class="rom-key key-mint" data-sound="glyph" aria-label="Rihan Key: Strip U">
+                  <span class="key-content"><svg class="key-glyph"><use href="#rom-glyph-j"/></svg><span class="key-text-label">U</span></span>
+                </button>
+                <button type="button" class="rom-key key-darkgreen" data-sound="glyph" aria-label="Rihan Key: Strip O">
+                  <span class="key-content"><svg class="key-glyph"><use href="#rom-glyph-arch"/></svg><span class="key-text-label">O</span></span>
+                </button>
+                <button type="button" class="rom-key key-pink" data-sound="tactical" aria-label="Rihan Key: Strip J">
+                  <span class="key-content"><svg class="key-glyph"><use href="#rom-glyph-prow"/></svg><span class="key-text-label">J</span></span>
+                </button>
+                <button type="button" class="rom-key key-mint" data-sound="glyph" aria-label="Rihan Key: Strip IG">
+                  <span class="key-content"><svg class="key-glyph"><use href="#rom-glyph-gate"/></svg><span class="key-text-label">IG</span></span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================================================
+           CONSOLE 02: TOS BIRD OF PREY BRIDGE CONTROL
+      ====================================================================== -->
+      <section id="station-bop-bridge" class="console-station-panel station-bop-bridge" role="region" aria-label="Bird of Prey Bridge Control">
+        <div class="console-upper-display">
+          <div class="bop-bridge-frame">
+            <!-- Left Silver Metallic Radiator Vanes -->
+            <div class="metallic-radiator-flank left-flank">
+              <div class="metallic-vane"></div>
+              <div class="metallic-vane"></div>
+              <div class="metallic-vane"></div>
+            </div>
+
+            <!-- Left Metallic Gradient Wedge -->
+            <div class="metallic-flank-wedge left-wedge"></div>
+
+            <!-- Central Radar Scope -->
+            <div class="bop-central-scope">
+              <div class="scan-corridor-ladder"></div>
+              <canvas id="canvas-bop-scope" class="viewport-canvas"></canvas>
+            </div>
+
+            <!-- Right Metallic Gradient Wedge -->
+            <div class="metallic-flank-wedge right-wedge"></div>
+
+            <!-- Right Silver Metallic Radiator Vanes -->
+            <div class="metallic-radiator-flank right-flank">
+              <div class="metallic-vane"></div>
+              <div class="metallic-vane"></div>
+              <div class="metallic-vane"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Lower Romulan Console Deck -->
+        <div class="console-lower-deck">
+          <div class="romulan-deck-frame">
+            <div class="deck-main-tier">
+              <div class="deck-key-bank left-bank">
+                <div class="key-row">
+                  <button type="button" class="rom-key key-mint" data-sound="tactical" data-word="enriov" aria-label="Rihan Key: Enriov">
+                    <span class="key-content"><svg class="key-glyph"><use href="#rom-glyph-u"/></svg><span class="key-text-label">ENRIOV</span></span>
+                  </button>
+                  <button type="button" class="rom-key key-white" data-sound="glyph" aria-label="Rihan Key: Glyph TMJ">
+                    <span class="key-content"><svg class="key-glyph"><use href="#rom-glyph-tmj"/></svg></span>
+                  </button>
+                  <button type="button" class="rom-key key-pink" data-sound="tactical" data-word="hass'hin" aria-label="Rihan Key: Plasma Torpedo">
+                    <span class="key-content"><svg class="key-glyph"><use href="#rom-glyph-delta"/></svg><span class="key-text-label">PLASMA</span></span>
+                  </button>
+                </div>
+              </div>
+              <div class="deck-center-crest-canopy">
+                <svg class="crest-apex-svg" viewBox="0 0 200 185">
+                  <use href="#rom-crest-bird"/>
+                </svg>
+              </div>
+              <div class="deck-key-bank right-bank">
+                <div class="key-row">
+                  <button type="button" class="rom-key key-pink" data-sound="tactical" data-word="riov" aria-label="Rihan Key: Riov">
+                    <span class="key-content"><svg class="key-glyph"><use href="#rom-glyph-bracket"/></svg><span class="key-text-label">RIOV</span></span>
+                  </button>
+                  <button type="button" class="rom-key key-white" data-sound="glyph" aria-label="Rihan Key: Glyph T">
+                    <span class="key-content"><svg class="key-glyph"><use href="#rom-glyph-t"/></svg></span>
+                  </button>
+                  <button type="button" class="rom-key key-mint" data-sound="tactical" aria-label="Rihan Key: Target">
+                    <span class="key-content"><svg class="key-glyph"><use href="#rom-glyph-j"/></svg><span class="key-text-label">TARGET</span></span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================================================
+           CONSOLE 03: TOS BIRD OF PREY SYSTEMS CONSOLE (MSD CUTAWAY)
+      ====================================================================== -->
+      <section id="station-bop-systems" class="console-station-panel station-bop-systems" role="region" aria-label="Bird of Prey Systems MSD">
+        <div class="console-upper-display">
+          <div class="bop-systems-frame">
+            <div class="stepped-radiator-flank left-flank">
+              <div class="radiator-bar"></div>
+              <div class="radiator-bar"></div>
+              <div class="radiator-bar"></div>
+            </div>
+
+            <div class="msd-canvas-wrap">
+              <canvas id="canvas-bop-msd" class="viewport-canvas"></canvas>
+              <!-- Selected Subsystem Card -->
+              <div class="msd-subsystem-card" id="msd-selected-card">
+                <div class="msd-card-title">ARTIFICIAL QUANTUM SINGULARITY CORE</div>
+                <div class="msd-card-desc">Click any subsystem hotspot along the hull schematic to query deep specifications from the Codex Compendium database.</div>
+                <div class="msd-card-stats">
+                  <span>OUTPUT: 1.48 TW</span>
+                  <span>FLUX: 0.02 µWb</span>
+                  <span>STATUS: NOMINAL</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="stepped-radiator-flank right-flank">
+              <div class="radiator-bar"></div>
+              <div class="radiator-bar"></div>
+              <div class="radiator-bar"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Lower Romulan Console Deck -->
+        <div class="console-lower-deck">
+          <div class="romulan-deck-frame">
+            <div class="deck-main-tier">
+              <div class="deck-key-bank left-bank">
+                <div class="key-row">
+                  <button type="button" class="rom-key key-mint" data-sound="glyph" data-word="tr'hfirh" aria-label="Rihan Key: Core">
+                    <span class="key-content"><svg class="key-glyph"><use href="#rom-glyph-u"/></svg><span class="key-text-label">CORE</span></span>
+                  </button>
+                  <button type="button" class="rom-key key-darkgreen" data-sound="tactical" aria-label="Rihan Key: Flux">
+                    <span class="key-content"><svg class="key-glyph"><use href="#rom-glyph-t"/></svg><span class="key-text-label">FLUX</span></span>
+                  </button>
+                  <button type="button" class="rom-key key-pink" data-sound="tactical" aria-label="Rihan Key: Vent">
+                    <span class="key-content"><svg class="key-glyph"><use href="#rom-glyph-bracket"/></svg><span class="key-text-label">VENT</span></span>
+                  </button>
+                </div>
+              </div>
+              <div class="deck-center-crest-canopy">
+                <svg class="crest-apex-svg" viewBox="0 0 200 185">
+                  <use href="#rom-crest-bird"/>
+                </svg>
+              </div>
+              <div class="deck-key-bank right-bank">
+                <div class="key-row">
+                  <button type="button" class="rom-key key-pink" data-sound="tactical" aria-label="Rihan Key: Coils">
+                    <span class="key-content"><svg class="key-glyph"><use href="#rom-glyph-delta"/></svg><span class="key-text-label">COILS</span></span>
+                  </button>
+                  <button type="button" class="rom-key key-white" data-sound="glyph" aria-label="Rihan Key: Shield">
+                    <span class="key-content"><svg class="key-glyph"><use href="#rom-glyph-j"/></svg><span class="key-text-label">SHIELD</span></span>
+                  </button>
+                  <button type="button" class="rom-key key-mint" data-sound="glyph" aria-label="Rihan Key: Harmonic">
+                    <span class="key-content"><svg class="key-glyph"><use href="#rom-glyph-tmj"/></svg><span class="key-text-label">HARMONIC</span></span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================================================
+           CONSOLE 04: TNG NEMESIS VALDORE TACTICAL PANEL
+      ====================================================================== -->
+      <section id="station-nemesis-valdore" class="console-station-panel station-nemesis-valdore" role="region" aria-label="Nemesis Valdore Tactical Panel">
+        <div class="console-upper-display">
+          <!-- Stepped Purple Header Column Tower -->
+          <div class="valdore-stepped-tower">
+            <div class="valdore-tower-notch">
+              <div class="valdore-pill-indicator"></div>
+              <div class="valdore-pill-indicator"></div>
+              <div class="valdore-pill-indicator"></div>
+              <div class="valdore-pill-indicator"></div>
+              <div class="valdore-pill-indicator"></div>
+            </div>
+          </div>
+
+          <!-- Valdore Frame -->
+          <div class="valdore-frame">
+            <div class="valdore-canvas-wrap">
+              <div class="valdore-hud-panel">
+                <strong>IRW VALDORE // MOGAI CLASS</strong><br/>
+                COMMANDER DONATRA // SECTOR 10-45<br/>
+                4-QUADRANT DIRECTIONAL SHIELD MATRIX
+              </div>
+
+              <!-- Rihannsu Live Lexicon Translator Widget -->
+              <div class="valdore-translator-widget">
+                <div class="translator-header">RIHAN LEXICON DECRYPTOR (4,101 WORDS)</div>
+                <div class="translator-display-term" id="translator-term">MNHEI'SAHE</div>
+                <div class="translator-display-trans" id="translator-trans">The ruling code of honor; personal status; honor debt</div>
+                <div class="translator-display-meta" id="translator-meta">Noun // Canon: Beta Duane (Rihannsu)</div>
+              </div>
+
+              <canvas id="canvas-valdore-tactical" class="viewport-canvas"></canvas>
+            </div>
+          </div>
+        </div>
+
+        <!-- Lower Romulan Console Deck (Rhomboid Keypads) -->
+        <div class="console-lower-deck">
+          <div class="romulan-deck-frame">
+            <div class="deck-main-tier">
+              <div class="deck-key-bank left-bank">
+                <div class="key-row">
+                  <button type="button" class="rom-key key-lime" data-sound="glyph" data-word="rihannsu" aria-label="Rihan Key: Rihannsu">
+                    <span class="key-content"><svg class="key-glyph"><use href="#rom-glyph-u"/></svg><span class="key-text-label">RIHANN</span></span>
+                  </button>
+                  <button type="button" class="rom-key key-olive" data-sound="glyph" data-word="ch'rihan" aria-label="Rihan Key: ch'Rihan Romulus">
+                    <span class="key-content"><svg class="key-glyph"><use href="#rom-glyph-t"/></svg><span class="key-text-label">ROMULUS</span></span>
+                  </button>
+                  <button type="button" class="rom-key key-gold" data-sound="glyph" data-word="ch'havran" aria-label="Rihan Key: ch'Havran Remus">
+                    <span class="key-content"><svg class="key-glyph"><use href="#rom-glyph-tmj"/></svg><span class="key-text-label">REMUS</span></span>
+                  </button>
+                  <button type="button" class="rom-key key-cyan" data-sound="tactical" aria-label="Rihan Key: Disruptor">
+                    <span class="key-content"><svg class="key-glyph"><use href="#rom-glyph-bracket"/></svg><span class="key-text-label">DISRUPT</span></span>
+                  </button>
+                  <button type="button" class="rom-key key-white" data-sound="glyph" aria-label="Rihan Key: Glyph Delta">
+                    <span class="key-content"><svg class="key-glyph"><use href="#rom-glyph-delta"/></svg></span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="deck-center-crest-canopy">
+                <svg class="crest-apex-svg" viewBox="0 0 200 185">
+                  <use href="#rom-crest-bird"/>
+                </svg>
+              </div>
+
+              <div class="deck-key-bank right-bank">
+                <div class="key-row">
+                  <button type="button" class="rom-key key-cyan" data-sound="tactical" aria-label="Rihan Key: Torpedo">
+                    <span class="key-content"><svg class="key-glyph"><use href="#rom-glyph-delta"/></svg><span class="key-text-label">TORPEDO</span></span>
+                  </button>
+                  <button type="button" class="rom-key key-gold" data-sound="glyph" data-word="khellian" aria-label="Rihan Key: Khellian">
+                    <span class="key-content"><svg class="key-glyph"><use href="#rom-glyph-j"/></svg><span class="key-text-label">KHELL</span></span>
+                  </button>
+                  <button type="button" class="rom-key key-olive" data-sound="glyph" data-word="daise'erein" aria-label="Rihan Key: Daise'erein Centurion">
+                    <span class="key-content"><svg class="key-glyph"><use href="#rom-glyph-arch"/></svg><span class="key-text-label">CENTURION</span></span>
+                  </button>
+                  <button type="button" class="rom-key key-lime" data-sound="glyph" data-word="llhai" aria-label="Rihan Key: Llhai">
+                    <span class="key-content"><svg class="key-glyph"><use href="#rom-glyph-prow"/></svg><span class="key-text-label">LLHAI</span></span>
+                  </button>
+                  <button type="button" class="rom-key key-white" data-sound="glyph" aria-label="Rihan Key: Glyph Gate">
+                    <span class="key-content"><svg class="key-glyph"><use href="#rom-glyph-gate"/></svg></span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- =========================================================================
+         BOTTOM MASTER TELEMETRY STRIP
+    ========================================================================== -->
+    <footer class="master-status-strip" role="contentinfo">
+      <div class="status-telemetry-left">
+        <span class="status-tag">SYSTEM: <span class="tag-val cyan">RIHAN LCARS v2.4</span></span>
+        <span class="status-tag">VESSEL: <span class="tag-val gold">CH'R RA'TAR (NODE 01)</span></span>
+        <span class="status-tag" id="telemetry-alert-tag">ALERT: <span class="tag-val emerald">COND GREEN</span></span>
+      </div>
+      <div class="status-telemetry-right">
+        <span class="status-tag">DATABASE SYNC: <span class="tag-val emerald">CONNECTED</span></span>
+        <span class="status-tag">VESSELS: <span class="tag-val cyan" id="telemetry-vessels-count">13</span></span>
+        <span class="status-tag">LEXICON: <span class="tag-val gold" id="telemetry-lexicon-count">4101</span></span>
+        <span class="status-tag" id="telemetry-stardate">SD: 54812.40</span>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- =========================================================================
+       IMPERIAL CODEX DATABASE TERMINAL MODAL
+  ========================================================================== -->
+  <aside id="codex-database-modal" class="codex-modal-backdrop" role="dialog" aria-modal="true" aria-label="Imperial Codex Database Terminal">
+    <div class="codex-terminal-window">
+      <!-- Modal Header -->
+      <div class="terminal-header-bar">
+        <div class="terminal-title-group">
+          <span class="terminal-title-text">RIHAN CODEX ARCHIVAL DATABANK</span>
+          <span class="terminal-title-badge">NODE 01 SEC-IV</span>
+        </div>
+        <button type="button" class="terminal-close-btn" id="btn-modal-close" title="Close Terminal [Esc]" aria-label="Close Terminal">
+          CLOSE [✕]
+        </button>
+      </div>
+
+      <!-- Controls & Filter Strip -->
+      <div class="terminal-controls-strip">
+        <div class="terminal-search-box">
+          <span>🔍</span>
+          <input type="text" id="modal-search-input" aria-label="Query Codex Database" title="Query Codex Database" class="terminal-search-input" placeholder="Query Codex: Warbirds, Compendium, Timeline, or Rihannsu words..." />
+        </div>
+        <div class="terminal-category-tabs">
+          <button type="button" class="category-tab-btn active-tab" data-tab="all" aria-label="All Codex Categories">ALL (CODEX)</button>
+          <button type="button" class="category-tab-btn" data-tab="vessels" aria-label="Fleet Vessels">FLEET VESSELS</button>
+          <button type="button" class="category-tab-btn" data-tab="compendium" aria-label="Compendium">COMPENDIUM</button>
+          <button type="button" class="category-tab-btn" data-tab="timeline" aria-label="Timeline">TIMELINE</button>
+          <button type="button" class="category-tab-btn" data-tab="lexicon" aria-label="Lexicon 4K">LEXICON (4K)</button>
+        </div>
+      </div>
+
+      <!-- Split Results & Dossier View -->
+      <div class="terminal-body-split">
+        <div class="terminal-results-pane" id="modal-results-list">
+          <!-- Dynamically populated -->
+        </div>
+        <div class="terminal-dossier-pane" id="modal-dossier-pane">
+          <!-- Dynamically populated -->
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- =========================================================================
+       SCRIPTS (Payloads for offline file:// resilience + UX Engine)
+  ========================================================================== -->
+  <script src="../../scripts/lore-data.js"></script>
+  <script src="../../scripts/rihannsu-lexicon-data.js"></script>
+  <script src="scripts/rihan-sound.js"></script>
+  <script src="scripts/database-adapter.js"></script>
+  <script src="scripts/consoles-engine.js"></script>
+  <script src="scripts/app.js"></script>
+</body>
+</html>
+

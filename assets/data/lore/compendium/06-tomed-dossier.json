@@ -1,0 +1,802 @@
+[
+  {
+    "id": "tomed-tomed-2",
+    "section": "tomed-dossier",
+    "sectionLabel": "The Tomed Dossier",
+    "title": "Three layers of evidence — never blend them",
+    "sourceLabel": "Tomed appendix · slide 2",
+    "continuity": [
+      "alpha",
+      "beta"
+    ],
+    "badges": [
+      "Prime screen",
+      "Beta / expanded"
+    ],
+    "summary": "Episodes and films. These establish the Tomed reference, the long gap in contact, the 2311 Treaty date, the cloaking restriction, and later exceptions. The exact event narrative remains sparse.",
+    "facts": [
+      {
+        "heading": "PRIME SCREEN CANON",
+        "body": "Episodes and films. These establish the Tomed reference, the long gap in contact, the 2311 Treaty date, the cloaking restriction, and later exceptions. The exact event narrative remains sparse.",
+        "chips": []
+      },
+      {
+        "heading": "LICENSED BETA CANON",
+        "body": "Novels and other licensed tie-ins. They can add named people, ships, motives, covert operations, and political detail. Those additions describe that book’s continuity—not facts confirmed on television.",
+        "chips": []
+      },
+      {
+        "heading": "SECONDARY SUMMARIES",
+        "body": "Fan-maintained databases and interviews help locate plot details and authorial intent. They are not substitutes for the novel itself. Where a plot detail relies on a secondary summary, it is labeled as such.",
+        "chips": []
+      },
+      {
+        "heading": "CONFIDENCE LABELS",
+        "body": "ESTABLISHED = explicit screen dialogue or official source. STRONG INFERENCE = chronology or context points to it, but screen text does not state it directly.",
+        "chips": []
+      },
+      {
+        "heading": "CONTINUITY LABELS",
+        "body": "Working rule: a novel may explain the gap; it does not retroactively become the episode.",
+        "chips": []
+      }
+    ],
+    "notes": "Source key definitions: SC1 = Star Trek: The Next Generation, “The Neutral Zone” (1988), transcript. SC2 = Star Trek: Enterprise, “These Are the Voyages…” (2005), transcript. SC3 = Star Trek: The Next Generation, “The Pegasus” (1993), transcript. SC4 = Star Trek: Deep Space Nine, “Defiant” (1994), transcript; the episode specifies the Romulan loan’s operating conditions. SC5 = StarTrek.com retrospective on DS9’s “Inquisition” (2018), which identifies this episode as the introduction of Section 31. SC6 = StarTrek.com “Section 31’s Place Within Starfleet” (2025), summarizes the organization’s Charter roots. SC7 = StarTrek.com “Who is Rachel Garrett?” (2025), identifies her Enterprise-C history and 2344 Narendra III encounter. BC1 = Simon & Schuster publisher page for David R. George III, Serpents Among the Ruins. BC2 = official StarTrek.com interview with George, 2014. BC3 = TrekCore interview with George, 2014, including the author’s account of the research premise. BC4 = Memory Beta plot summary, a fan-maintained secondary summary of the licensed novel; use only as a guide to the book’s plot, not as an authority on screen canon. EX1 = Diane Duane’s first-person account of inventing the Rihannsu language and her statement that Trek novels are noncanonical. EX2 = Star Trek Book Club list of the five Rihannsu novels. EX3 = StarTrek.com primer on Vulcan/Romulan origins and the unknown date/details of the Sundering. Confidence categories are editorial labels used by this appendix, not official franchise terminology."
+  },
+  {
+    "id": "tomed-tomed-3",
+    "section": "tomed-dossier",
+    "sectionLabel": "The Tomed Dossier",
+    "title": "The three on-screen anchors",
+    "sourceLabel": "Tomed appendix · slide 3",
+    "continuity": [
+      "alpha"
+    ],
+    "badges": [
+      "Prime screen"
+    ],
+    "summary": "First screen anchor for Tomed. Data reports no Romulan contact for 53 years, 7 months, 18 days. Geordi later says the last encounter with Romulans was decades earlier and cost thousands of lives. The episode does not narrate Tomed itself.",
+    "facts": [
+      {
+        "heading": "TNG / “THE NEUTRAL ZONE”",
+        "body": "First screen anchor for Tomed. Data reports no Romulan contact for 53 years, 7 months, 18 days. Geordi later says the last encounter with Romulans was decades earlier and cost thousands of lives. The episode does not narrate Tomed itself.",
+        "chips": []
+      },
+      {
+        "heading": "ENT / “THESE ARE THE VOYAGES…”",
+        "body": "Riker dates the Treaty of Algeron to 2311 and says it redefined the Romulan Neutral Zone. He also summarizes the ban on cloaking technology aboard Starfleet vessels.",
+        "chips": []
+      },
+      {
+        "heading": "TNG / “THE PEGASUS”",
+        "body": "Picard says the Federation specifically agreed not to develop cloaking technology. Pressman calls this a mistake; Picard answers that the treaty kept the peace for 60 years.",
+        "chips": []
+      },
+      {
+        "heading": "ARCHIVE RECORD",
+        "body": "Screen canon gives the treaty’s date and strategic effect. It does not supply the incident’s operational history.",
+        "chips": []
+      }
+    ],
+    "notes": "SC1. The Next Generation, “The Neutral Zone,” Season 1 (first aired 1988). Transcript lines 456–459 give the 53 years, 7 months, 18 days with no contact; lines 834–836 have Geordi say the last encounter was decades earlier and “cost thousands of lives.” The relationship between those two statements is contextually strong: the episode also says the Romulans have not been in contact since the Tomed Incident. However, the episode does not repeat “Tomed” in the casualty line. Avoid pretending the two statements are one single explicit sentence. URL: https://transcripts.foreverdreaming.org/viewtopic.php?t=97618 SC2. Enterprise, “These Are the Voyages…” Riker identifies 2311 as the Treaty of Algeron year and says it redefined the Neutral Zone; he also summarizes the Starfleet cloaking restriction. Transcript URL: https://www.chakoteya.net/Enterprise/98.htm SC3. The Next Generation, “The Pegasus,” Season 7. Transcript lines 1222–1234 have Picard say that under the Treaty the Federation specifically agreed not to develop cloaking technology; he says the treaty has kept the peace for 60 years. URL: https://transcripts.foreverdreaming.org/viewtopic.php?t=98862 These transcripts are transcriptions rather than Paramount-produced screenplay PDFs, but they track the aired dialogue. The source text should be checked against the episode if exact punctuation or a quotation is important."
+  },
+  {
+    "id": "tomed-tomed-4",
+    "section": "tomed-dossier",
+    "sectionLabel": "The Tomed Dossier",
+    "title": "2311 is explicit for the Treaty; Tomed is triangulated",
+    "sourceLabel": "Tomed appendix · slide 4",
+    "continuity": [
+      "alpha",
+      "beta"
+    ],
+    "badges": [
+      "Beta / expanded"
+    ],
+    "summary": "2311",
+    "facts": [
+      {
+        "heading": "TREATY",
+        "body": "2311",
+        "chips": []
+      },
+      {
+        "heading": "ARCHIVE RECORD",
+        "body": "Explicit date in Enterprise dialogue",
+        "chips": []
+      },
+      {
+        "heading": "TNG GAP",
+        "body": "2364",
+        "chips": []
+      },
+      {
+        "heading": "ARCHIVE RECORD",
+        "body": "53 years, 7 months, 18 days since contact",
+        "chips": []
+      },
+      {
+        "heading": "AUTHOR",
+        "body": "2003",
+        "chips": []
+      },
+      {
+        "heading": "ARCHIVE RECORD",
+        "body": "Novel dramatizes Tomed as a 2311 event",
+        "chips": []
+      },
+      {
+        "heading": "WHAT CAN BE STATED CONFIDENTLY",
+        "body": "The Treaty is dated to 2311 on screen. TNG places Tomed before the 53-year silence that ends in 2364. The novel’s 2311 setting matches that chronology.",
+        "chips": []
+      },
+      {
+        "heading": "WHAT SHOULD NOT BE OVERSTATED",
+        "body": "No screen character says, in a single direct date statement, “The Tomed Incident occurred in 2311.” Treat the Tomed = 2311 placement as a strong chronology, not an isolated screen timestamp.",
+        "chips": []
+      },
+      {
+        "heading": "ARCHIVE RECORD",
+        "body": "BEST LABEL: “Tomed, c. 2311; Treaty of Algeron, 2311.”",
+        "chips": []
+      }
+    ],
+    "notes": "The date nuance is central. “These Are the Voyages…” supplies the explicit year 2311 for the Treaty of Algeron. “The Neutral Zone” supplies the elapsed interval since Romulan contact: 53 years, 7 months, 18 days (and establishes no contact since the Tomed Incident). These anchors place Tomed around the treaty date, but the screen dialogue does not provide a separate calendar-date sentence for Tomed. David R. George’s novel is marketed as The Lost Era 2311 and explicitly situates the Tomed Incident in that year. This aligns with the screen chronology, but is still a novel’s framing. Publisher page: https://www.simonandschuster.net/books/Serpents-Among-the-Ruins/David-R-George-III/Star-Trek-The-Next-Generation/9780743464048 Author interview: https://blog.trekcore.com/2014/07/david-r-george-iii-one-constant-star-interview/ Preferred phrasing for downstream writing: “Tomed, c. 2311; the Treaty of Algeron was signed in 2311.” Avoid stating that an episode explicitly dates Tomed to 2311."
+  },
+  {
+    "id": "tomed-tomed-5",
+    "section": "tomed-dossier",
+    "sectionLabel": "The Tomed Dossier",
+    "title": "“Thousands of lives”: direct dialogue, indirect attribution",
+    "sourceLabel": "Tomed appendix · slide 5",
+    "continuity": [
+      "alpha",
+      "beta"
+    ],
+    "badges": [
+      "Prime screen",
+      "Beta / expanded"
+    ],
+    "summary": "Geordi’s line in “The Neutral Zone” is that the last encounter with the Romulans was decades ago and cost thousands of lives. Data separately identifies 53 years, 7 months, 18 days without contact; the episode links the absence to Tomed.",
+    "facts": [
+      {
+        "heading": "WHAT THE EPISODE SAYS",
+        "body": "Geordi’s line in “The Neutral Zone” is that the last encounter with the Romulans was decades ago and cost thousands of lives. Data separately identifies 53 years, 7 months, 18 days without contact; the episode links the absence to Tomed.",
+        "chips": []
+      },
+      {
+        "heading": "WHAT THE AUTHOR SAYS",
+        "body": "George later described the screen facts he used: Tomed was the final direct contact before 2364, cost thousands of lives, and led to the Treaty of Algeron. His statement is useful author commentary on how he read the episode.",
+        "chips": []
+      },
+      {
+        "heading": "EVIDENCE NOTE",
+        "body": "The casualty figure is well supported by the episode’s context and by the novel’s author. But the transcript does not give a standalone sentence that explicitly says “the Tomed Incident killed thousands.”",
+        "chips": []
+      },
+      {
+        "heading": "ARCHIVE RECORD",
+        "body": "Confidence: HIGH for “thousands died in the last Romulan encounter”; HIGH-CONTEXT for naming that encounter as Tomed.",
+        "chips": []
+      }
+    ],
+    "notes": "SC1 transcript lines 834–836: Geordi says, “Last time we encountered them was decades ago. Cost thousands of lives.” Lines 456–459: Data says there had been no contact for 53 years, 7 months, 18 days. The episode links the long silence to the Tomed Incident elsewhere in the same conversation/episode context. URL: https://transcripts.foreverdreaming.org/viewtopic.php?t=97618 BC3 author interview lines 142–144. George says the audience knew Tomed marked the last direct contact before 2364, cost thousands of lives, and resulted in the Treaty that prevented Federation cloaking development. He explicitly states he used those details as the basis for his story. This confirms the author's intended reading, but does not add a new on-screen scene. URL: https://blog.trekcore.com/2014/07/david-r-george-iii-one-constant-star-interview/ Editorial judgment: keep the current field guide’s central casualty claim but phrase it with its evidentiary context, e.g., “The episode associates the last Romulan encounter before the 53-year silence with thousands of deaths; later author commentary identifies that encounter as Tomed.”"
+  },
+  {
+    "id": "tomed-tomed-6",
+    "section": "tomed-dossier",
+    "sectionLabel": "The Tomed Dossier",
+    "title": "The treaty’s two hard edges",
+    "sourceLabel": "Tomed appendix · slide 6",
+    "continuity": [
+      "alpha"
+    ],
+    "badges": [
+      "Prime screen"
+    ],
+    "summary": "BORDER SETTLEMENT",
+    "facts": [
+      {
+        "heading": "ARCHIVE RECORD",
+        "body": "BORDER SETTLEMENT",
+        "chips": []
+      },
+      {
+        "heading": "CLOAKING RESTRICTION",
+        "body": "Enterprise summarizes a ban on use of cloaking technology aboard Starfleet vessels. In “The Pegasus,” Picard says the Federation specifically agreed not to develop cloaking technology.",
+        "chips": []
+      },
+      {
+        "heading": "STRATEGIC PRICE",
+        "body": "The Federation accepts a technological constraint in exchange for a peace framework that Picard says held for 60 years. Pressman calls it a mistake; Picard defends its stabilizing result.",
+        "chips": []
+      },
+      {
+        "heading": "NOT A BLANKET BAN ON ALL FUTURE USE",
+        "body": "DS9 establishes a specific Romulan loan for the Defiant, restricted to the Gamma Quadrant and exchanged for Dominion intelligence. It is a negotiated exception, not evidence the treaty disappeared.",
+        "chips": []
+      }
+    ],
+    "notes": "SC2. Enterprise “These Are the Voyages…”: Riker says 2311; the Treaty redefined the Romulan Neutral Zone and outlawed the use of cloaking technology on Starfleet vessels. Transcript: https://www.chakoteya.net/Enterprise/98.htm SC3. TNG “The Pegasus”: Picard says the Federation specifically agreed not to develop cloaking technology under the Treaty; Picard tells Pressman that the treaty has kept the peace for 60 years. Transcript lines 1222–1234: https://transcripts.foreverdreaming.org/viewtopic.php?t=98862 SC4. DS9 “Defiant”: Sisko explains the Romulan loan of a cloak; under the agreement the Defiant can use it only in the Gamma Quadrant and must provide all intelligence reports on the Dominion. Transcript lines 202–209: https://www.uucp.hu/mirror/www.chakoteya.net/DS9/455.htm Nuance: screen dialogue does not give the full treaty. It is safer to say the treaty imposed a Federation cloaking development/use restriction than to assert a detailed legal code of every permitted technology or application. The DS9 loan is an explicit, narrow accommodation. It does not demonstrate that Federation ships could cloak freely or that the treaty was formally rewritten in its entirety."
+  },
+  {
+    "id": "tomed-tomed-7",
+    "section": "tomed-dossier",
+    "sectionLabel": "The Tomed Dossier",
+    "title": "The Defiant: exception, not repeal",
+    "sourceLabel": "Tomed appendix · slide 7",
+    "continuity": [
+      "alpha"
+    ],
+    "badges": [
+      "Tomed dossier"
+    ],
+    "summary": "One cloak supplied by the Romulans to the Federation",
+    "facts": [
+      {
+        "heading": "ROMULAN LOAN",
+        "body": "One cloak supplied by the Romulans to the Federation",
+        "chips": []
+      },
+      {
+        "heading": "PERMITTED ZONE",
+        "body": "Gamma Quadrant only. The arrangement is tied to the Defiant’s mission against the Dominion.",
+        "chips": []
+      },
+      {
+        "heading": "REQUIRED EXCHANGE",
+        "body": "The Federation must provide the Romulans with all intelligence reports on the Dominion.",
+        "chips": []
+      },
+      {
+        "heading": "INTERPRETATION",
+        "body": "A limited operational license shows treaty implementation could be negotiated. It does not prove general Federation cloaking development was now allowed.",
+        "chips": []
+      },
+      {
+        "heading": "ARCHIVE RECORD",
+        "body": "The cloak is a controlled loan with a narrow mission envelope — not a new Starfleet standard.",
+        "chips": []
+      }
+    ],
+    "notes": "DS9 “Defiant,” transcript at lines 202–209. Sisko says the Defiant carries a cloaking device loaned by the Romulans to the Federation. He states the agreement limits its use to the Gamma Quadrant and requires all Federation intelligence reports on the Dominion to be shared with the Romulans. Source URL: https://www.uucp.hu/mirror/www.chakoteya.net/DS9/455.htm This is a very useful post-Tomed detail: the treaty is not an immutable magic wall; the governments can negotiate a highly constrained exception when both consider it strategically necessary. Do not overstate it as a permanent amendment or as a permission to develop Federation cloak technology. The scene supports a loan/operating agreement, limited use, and intelligence exchange."
+  },
+  {
+    "id": "tomed-tomed-8",
+    "section": "tomed-dossier",
+    "sectionLabel": "The Tomed Dossier",
+    "title": "What the episodes do not tell us",
+    "sourceLabel": "Tomed appendix · slide 8",
+    "continuity": [
+      "alpha",
+      "beta"
+    ],
+    "badges": [
+      "Tomed dossier"
+    ],
+    "summary": "No screen account identifies the immediate trigger or chain of escalation.",
+    "facts": [
+      {
+        "heading": "CAUSE",
+        "body": "No screen account identifies the immediate trigger or chain of escalation.",
+        "chips": []
+      },
+      {
+        "heading": "LOCATION",
+        "body": "No screen dialogue establishes a specific Tomed battle site or coordinates.",
+        "chips": []
+      },
+      {
+        "heading": "COMMAND",
+        "body": "No screen source names a Romulan admiral, captain, or ship called IRW Tomed.",
+        "chips": []
+      },
+      {
+        "heading": "OPERATIONS",
+        "body": "No screen source describes a Starfleet covert mission, boarding action, or sabotage plan.",
+        "chips": []
+      },
+      {
+        "heading": "RESPONSIBILITY",
+        "body": "No screen source assigns the incident to Section 31 or identifies a sanctioned false-flag operation.",
+        "chips": []
+      },
+      {
+        "heading": "TREATY TEXT",
+        "body": "No full treaty document, exact boundary map, or complete list of legal provisions is shown.",
+        "chips": []
+      },
+      {
+        "heading": "ARCHIVE RECORD",
+        "body": "The screen record is sparse by design. “Unknown” is a legitimate historical finding.",
+        "chips": []
+      }
+    ],
+    "notes": "This slide lists gaps in the primary screen record, not assertions that no tie-in has ever filled them. The Next Generation “The Neutral Zone” provides the name Tomed and the length of the silence, and the broader consequences; Enterprise dates the treaty; The Pegasus describes the cloaking restriction. None of those cited episodes narrates the Tomed operation. When expanding the event, identify which novel or game is supplying the missing data. Do not convert absence of screen detail into permission to assert the beta story as the unique hidden truth. SC1 URL: https://transcripts.foreverdreaming.org/viewtopic.php?t=97618 SC2 URL: https://www.chakoteya.net/Enterprise/98.htm SC3 URL: https://transcripts.foreverdreaming.org/viewtopic.php?t=98862"
+  },
+  {
+    "id": "tomed-tomed-9",
+    "section": "tomed-dossier",
+    "sectionLabel": "The Tomed Dossier",
+    "title": "Serpents Among the Ruins (2003)",
+    "sourceLabel": "Tomed appendix · slide 9",
+    "continuity": [
+      "alpha",
+      "beta"
+    ],
+    "badges": [
+      "Prime screen",
+      "Beta / expanded"
+    ],
+    "summary": "Author: David R. George III Publisher: Pocket Books / Star Trek Publication: 1 September 2003 Series: The Lost Era 2311 ISBN-13: 978-0-7434-6404-8 Publisher listing: 384 pages (eBook listing)",
+    "facts": [
+      {
+        "heading": "BIBLIOGRAPHIC RECORD",
+        "body": "Author: David R. George III Publisher: Pocket Books / Star Trek Publication: 1 September 2003 Series: The Lost Era 2311 ISBN-13: 978-0-7434-6404-8 Publisher listing: 384 pages (eBook listing)",
+        "chips": []
+      },
+      {
+        "heading": "PUBLISHER SYNOPSIS: THE NOVEL’S PREMISE",
+        "body": "A prototype starship, USS Universe, suffers a disastrous inaugural hyperwarp test near Romulan space. The event appears to confirm Romulan suspicions that the Federation is testing a weapon of mass destruction. Political tensions among Klingons, Romulans, and the Federation intensify; Captain John Harriman of Enterprise-B is drawn toward a final confrontation.",
+        "chips": []
+      },
+      {
+        "heading": "LICENSED BETA CANON",
+        "body": "This novel is the principal detailed Tomed dramatization — not a screen-canon episode or a transcript of unseen events.",
+        "chips": []
+      }
+    ],
+    "notes": "Publisher record: Simon & Schuster, Serpents Among the Ruins, by David R. George III. Page title identifies “The Lost Era 2311”; the official synopsis describes the USS Universe’s disastrous first hyperwarp flight near Romulan space and the resulting suspicion that the Federation is testing a weapon of mass destruction. It establishes the basic premise as the publisher presents it. Product details list Pocket Books/Star Trek, September 1, 2003, 384 pages, ISBN13 9780743464048. URL: https://www.simonandschuster.net/books/Serpents-Among-the-Ruins/David-R-George-III/Star-Trek-The-Next-Generation/9780743464048 Author’s official StarTrek.com interview confirms that Serpents was his first Lost Era novel and dates his first excursion into the era to 2003: https://www.startrek.com/news/5-minutes-with-david-r-george-iii TrekCore’s 2014 interview has George say that his editor pointed him to Tomed, an event mentioned but never fully explained in TNG, and that he based the story on the known screen facts. That is author commentary, not an additional screen source: https://blog.trekcore.com/2014/07/david-r-george-iii-one-constant-star-interview/"
+  },
+  {
+    "id": "tomed-tomed-10",
+    "section": "tomed-dossier",
+    "sectionLabel": "The Tomed Dossier",
+    "title": "The novel’s Tomed narrative: expanded chain of events",
+    "sourceLabel": "Tomed appendix · slide 10",
+    "continuity": [
+      "alpha",
+      "beta"
+    ],
+    "badges": [
+      "Beta / expanded"
+    ],
+    "summary": "USS Universe attempts a prototype hyperwarp flight.",
+    "facts": [
+      {
+        "heading": "TEST FLIGHT",
+        "body": "USS Universe attempts a prototype hyperwarp flight.",
+        "chips": []
+      },
+      {
+        "heading": "DISASTER",
+        "body": "The trial catastrophically ravages space near Romulan territory.",
+        "chips": []
+      },
+      {
+        "heading": "MISREAD SIGNAL",
+        "body": "Romulan leadership interprets the event as possible Federation weapons testing.",
+        "chips": []
+      },
+      {
+        "heading": "ESCALATION",
+        "body": "Military deployments and political pressure build across the Neutral Zone.",
+        "chips": []
+      },
+      {
+        "heading": "CONFRONTATION",
+        "body": "Harriman and Enterprise-B become central to the crisis and its resolution.",
+        "chips": []
+      },
+      {
+        "heading": "ARCHIVE RECORD",
+        "body": "The chain above is the beta-canon explanation; the publisher synopsis directly confirms the first four beats at summary level.",
+        "chips": []
+      }
+    ],
+    "notes": "The publisher synopsis directly confirms the core setup: USS Universe's first hyperwarp trial causes a disaster in space near the Romulan Empire; this appears to confirm Romulan suspicions of a Federation weapon; tensions escalate; Harriman's Enterprise-B becomes central to the confrontation. (BC1) More granular summaries of the book (including Memory Beta) describe the operation as involving the Romulan flagship IRW Tomed and a final confrontation with Romulan forces; these are details from the novel’s beta-canon plot and should be checked against the licensed text for quotations or fine-grained sequencing. (BC4) The author's later interview makes clear that the point of departure was the limited TNG evidence. (BC3) BC1 URL: https://www.simonandschuster.net/books/Serpents-Among-the-Ruins/David-R-George-III/Star-Trek-The-Next-Generation/9780743464048 BC3 URL: https://blog.trekcore.com/2014/07/david-r-george-iii-one-constant-star-interview/ BC4 URL: https://memory-beta.fandom.com/wiki/Serpents_Among_the_Ruins Caution: the plot outline is not presented as screen canon. Some details here are taken from secondary plot summaries because the complete novel text was not available for direct quotation during this source audit. For exact page-cited use in the manuscript, verify against a physical or authorized digital copy."
+  },
+  {
+    "id": "tomed-tomed-11",
+    "section": "tomed-dossier",
+    "sectionLabel": "The Tomed Dossier",
+    "title": "Harriman, Demora Sulu — and Rachel Garrett",
+    "sourceLabel": "Tomed appendix · slide 11",
+    "continuity": [
+      "beta"
+    ],
+    "badges": [
+      "Prime screen",
+      "Beta / expanded"
+    ],
+    "summary": "Screen: captain of Enterprise-B in Star Trek Generations. Beta: the publisher synopsis names him as the captain drawn into the Tomed crisis and its final confrontation.",
+    "facts": [
+      {
+        "heading": "JOHN HARRIMAN",
+        "body": "Screen: captain of Enterprise-B in Star Trek Generations. Beta: the publisher synopsis names him as the captain drawn into the Tomed crisis and its final confrontation.",
+        "chips": []
+      },
+      {
+        "heading": "DEMORA SULU",
+        "body": "Screen: appears aboard Enterprise-B in Generations. Beta: George says Serpents focused primarily on Harriman and Demora; later works explore her captaincy. Her detailed Tomed role belongs to the novel.",
+        "chips": []
+      },
+      {
+        "heading": "RACHEL GARRETT",
+        "body": "Screen: established as Enterprise-C captain at Narendra III in 2344. No consulted screen source or publisher synopsis places her in the Tomed operation. Do not assign her a Tomed role without a specific text citation.",
+        "chips": []
+      },
+      {
+        "heading": "ARCHIVE RECORD",
+        "body": "GARRETT CHECK",
+        "chips": []
+      }
+    ],
+    "notes": "Harriman: Star Trek Generations establishes him as captain of the Enterprise-B. The official publisher synopsis for Serpents names Captain John Harriman of the Enterprise-B as the officer drawn into the 2311 crisis. BC1 provides that beta-canon role. Demora Sulu: She is shown aboard Enterprise-B in Generations. George explains that Serpents focused primarily on John Harriman and Demora Sulu; the author describes extensive character development of Demora in Serpents. TrekCore interview lines 140–153: https://blog.trekcore.com/2014/07/david-r-george-iii-one-constant-star-interview/ . Do not treat her detailed beta-canon job description or later command history as dialogue in the film. Rachel Garrett: official StarTrek.com biography notes that she and the Enterprise-C disappeared in 2344 after a Romulan attack near Narendra III and reappeared in 2366. This fixes her best-known screen anchor decades after Tomed. The consulted screen sources and publisher synopsis do not establish her as a Tomed participant. This is an evidence gap rather than proof of non-existence: only claim a Tomed role if the exact novel/episode passage is found and cited. SC7 URL: https://www.startrek.com/news/who-is-rachel-garrett The user's broader manuscript may intentionally connect Garrett with an archival trail, but this appendix must not claim the franchise source record already confirms that connection."
+  },
+  {
+    "id": "tomed-tomed-12",
+    "section": "tomed-dossier",
+    "sectionLabel": "The Tomed Dossier",
+    "title": "Does any source put Section 31 behind Tomed?",
+    "sourceLabel": "Tomed appendix · slide 12",
+    "continuity": [
+      "alpha",
+      "beta"
+    ],
+    "badges": [
+      "Prime screen",
+      "Beta / expanded"
+    ],
+    "summary": "Section 31 is introduced in DS9 “Inquisition” (1998). Later Enterprise material ties its name to Article 14, Section 31 of the Starfleet Charter; official StarTrek.com says it reaches back to Starfleet’s beginnings.",
+    "facts": [
+      {
+        "heading": "WHAT SCREEN CANON ESTABLISHES",
+        "body": "Section 31 is introduced in DS9 “Inquisition” (1998). Later Enterprise material ties its name to Article 14, Section 31 of the Starfleet Charter; official StarTrek.com says it reaches back to Starfleet’s beginnings.",
+        "chips": []
+      },
+      {
+        "heading": "ARCHIVE RECORD",
+        "body": "The screen episodes do not identify Section 31 as an architect of Tomed. The publisher synopsis does not mention Section 31. George says he built the novel from the TNG details; available summaries describe Starfleet operatives and covert action, but not a proven Section 31 authorization chain.",
+        "chips": []
+      },
+      {
+        "heading": "SOURCE VERDICT",
+        "body": "Do not retrofit “Article 14 / Section 31” into Tomed simply because the organization is described as charter-rooted.",
+        "chips": []
+      }
+    ],
+    "notes": "SC5. StarTrek.com retrospective says the DS9 episode “Inquisition” premiered April 8, 1998 and introduced fans to Section 31 as a secretive, unsanctioned entity within Starfleet Intelligence. URL: https://www.startrek.com/news/20-years-later-ds9s-inquisition SC6. StarTrek.com 2025 article “Section 31’s Place Within Starfleet” says Section 31, described as a secretive sect of Starfleet Intelligence, has been around since the beginning of the Federation and Starfleet, and describes Article 14 of Starfleet’s charter as authorizing extraordinary measures. URL: https://www.startrek.com/en-un/news/section-31-place-within-starfleet Tomed-specific evidence: TNG “The Neutral Zone,” Enterprise “These Are the Voyages…,” TNG “The Pegasus,” the official publisher synopsis of Serpents, and George’s interview do not establish a Section 31-directed Tomed operation. George describes the book as based on the details supplied by the TNG episode. Publisher synopsis: https://www.simonandschuster.net/books/Serpents-Among-the-Ruins/David-R-George-III/Star-Trek-The-Next-Generation/9780743464048 ; author interview: https://blog.trekcore.com/2014/07/david-r-george-iii-one-constant-star-interview/ Important logic: the fact that Section 31 is described as existing from the Federation’s beginning makes its existence in 2311 possible under current screen framing. It does not prove participation in any particular operation. Existence ≠ involvement. The term “Section 31” also should not be substituted for all generic Starfleet intelligence, special operations, or covert activity."
+  },
+  {
+    "id": "tomed-tomed-13",
+    "section": "tomed-dossier",
+    "sectionLabel": "The Tomed Dossier",
+    "title": "What Duane’s Rihannsu books add — and do not add",
+    "sourceLabel": "Tomed appendix · slide 13",
+    "continuity": [
+      "alpha",
+      "beta"
+    ],
+    "badges": [
+      "Beta / expanded"
+    ],
+    "summary": "My Enemy, My Ally (1984) The Romulan Way (1987; co-written with Peter Morwood) Swordhunt (2000) Honor Blade (2000) The Empty Chair (2006)",
+    "facts": [
+      {
+        "heading": "THE RIHANNSU SEQUENCE",
+        "body": "My Enemy, My Ally (1984) The Romulan Way (1987; co-written with Peter Morwood) Swordhunt (2000) Honor Blade (2000) The Empty Chair (2006)",
+        "chips": []
+      },
+      {
+        "heading": "ITS CONTRIBUTION",
+        "body": "Duane created the Rihannsu language layer and a richer cultural/ethical vocabulary, including the society’s self-understanding. It is an influential literary portrait of Romulan life, not the official historical record of Tomed.",
+        "chips": []
+      },
+      {
+        "heading": "THE AUTHOR’S OWN CANON WARNING",
+        "body": "Duane explicitly wrote that Trek novels are considered “noncanonical.” Her 2024 account explains that she invented the Rihannsu language for the novels; the glossary appears at the end of The Romulan Way. Screen writers retain final authority over canon.",
+        "chips": []
+      }
+    ],
+    "notes": "EX2. Star Trek Book Club lists the five-book Rihannsu sequence: My Enemy, My Ally; The Romulan Way; Swordhunt; Honor Blade; and The Empty Chair. This is a reference listing, not a publisher catalog page. URL: https://www.startrekbookclub.com/storyline/rihannsu/ EX1. Diane Duane’s own blog entry “On Inventing a Romulan Language” (25 June 2024) is unusually valuable first-person evidence. She explicitly says Trek novels are considered noncanonical and that the real final word lies with the TV/movie writers. She explains how she designed the Rihannsu sound system and vocabulary; the glossary appears at the end of The Romulan Way. URL: https://www.dianeduane.com/outofambit/2024/06/25/on-inventing-a-romulan-language/ EX3. StarTrek.com’s Vulcan/Romulan primer states that the precise date and details of the split are unclear and discusses possible origins. This reinforces the broader rule that screen canon leaves major early cultural-history gaps for tie-in fiction to fill. URL: https://www.startrek.com/news/vulcans-and-romulans-a-primer-on-unification Relevance to Tomed: Rihannsu material is excellent cultural context, but the cited sources do not provide a competing screen-canon explanation of the 2311 Tomed Incident. It should not be presented as a second Tomed battle account."
+  },
+  {
+    "id": "tomed-tomed-14",
+    "section": "tomed-dossier",
+    "sectionLabel": "The Tomed Dossier",
+    "title": "Which source can support which claim?",
+    "sourceLabel": "Tomed appendix · slide 14",
+    "continuity": [
+      "alpha",
+      "beta"
+    ],
+    "badges": [
+      "Prime screen",
+      "Beta / expanded"
+    ],
+    "summary": "QUESTION",
+    "facts": [
+      {
+        "heading": "ARCHIVE RECORD",
+        "body": "QUESTION",
+        "chips": []
+      },
+      {
+        "heading": "ARCHIVE RECORD",
+        "body": "SCREEN CANON",
+        "chips": []
+      },
+      {
+        "heading": "ARCHIVE RECORD",
+        "body": "SERPENTS (BETA)",
+        "chips": []
+      },
+      {
+        "heading": "OTHER EXPANDED",
+        "body": "Tomed’s timing",
+        "chips": []
+      },
+      {
+        "heading": "c.2311 by chronology; treaty date is explicit",
+        "body": "Set in 2311",
+        "chips": []
+      },
+      {
+        "heading": "Rihannsu not the Tomed date source",
+        "body": "Immediate cause",
+        "chips": []
+      },
+      {
+        "heading": "Not given",
+        "body": "Universe hyperwarp disaster",
+        "chips": []
+      },
+      {
+        "heading": "No competing screen account identified",
+        "body": "Romulan interpretation",
+        "chips": []
+      },
+      {
+        "heading": "Not given",
+        "body": "Possible WMD test",
+        "chips": []
+      },
+      {
+        "heading": "Novel-specific political interpretation",
+        "body": "Operational actors",
+        "chips": []
+      },
+      {
+        "heading": "Not named",
+        "body": "Harriman / Enterprise-B focus; further covert cast in beta summaries",
+        "chips": []
+      },
+      {
+        "heading": "Not a Tomed source",
+        "body": "Section 31",
+        "chips": []
+      },
+      {
+        "heading": "Not tied to Tomed",
+        "body": "Not established",
+        "chips": []
+      },
+      {
+        "heading": "Treaty terms",
+        "body": "Neutral Zone redrawn; cloak limit",
+        "chips": []
+      },
+      {
+        "heading": "Can dramatize negotiation aftermath",
+        "body": "No full treaty document",
+        "chips": []
+      },
+      {
+        "heading": "Culture / ethics",
+        "body": "Limited screen texture",
+        "chips": []
+      },
+      {
+        "heading": "Novel adds politics and character context",
+        "body": "Rihannsu adds language and custom",
+        "chips": []
+      }
+    ],
+    "notes": "This is an editorial crosswalk, not a ranking of all tie-in books. Screen column is based on TNG “The Neutral Zone,” Enterprise “These Are the Voyages…,” TNG “The Pegasus,” DS9 “Defiant,” and official StarTrek.com pages about Section 31 and Rachel Garrett. Beta column is based on the Simon & Schuster publisher synopsis for Serpents and David R. George’s interviews; very granular plot details need the novel text. Expanded-canon column refers primarily to Diane Duane’s Rihannsu sequence and her own explanation of how she created its language. The “Section 31” row is deliberately conservative: the fact that Section 31 exists by 2154 does not establish that it orchestrated Tomed in 2311. No verified source checked for this appendix makes that claim. Sources: SC1 https://transcripts.foreverdreaming.org/viewtopic.php?t=97618 ; SC2 https://www.chakoteya.net/Enterprise/98.htm ; SC3 https://transcripts.foreverdreaming.org/viewtopic.php?t=98862 ; SC4 https://www.uucp.hu/mirror/www.chakoteya.net/DS9/455.htm ; BC1 https://www.simonandschuster.net/books/Serpents-Among-the-Ruins/David-R-George-III/Star-Trek-The-Next-Generation/9780743464048 ; BC3 https://blog.trekcore.com/2014/07/david-r-george-iii-one-constant-star-interview/ ; EX1 https://www.dianeduane.com/outofambit/2024/06/25/on-inventing-a-romulan-language/"
+  },
+  {
+    "id": "tomed-tomed-15",
+    "section": "tomed-dossier",
+    "sectionLabel": "The Tomed Dossier",
+    "title": "Evidence, confidence, and the wording to use",
+    "sourceLabel": "Tomed appendix · slide 15",
+    "continuity": [
+      "alpha",
+      "beta"
+    ],
+    "badges": [
+      "Beta / expanded"
+    ],
+    "summary": "SC2: Riker gives the year directly.",
+    "facts": [
+      {
+        "heading": "Treaty is dated 2311",
+        "body": "SC2: Riker gives the year directly.",
+        "chips": []
+      },
+      {
+        "heading": "HIGH / EXPLICIT",
+        "body": "“The Treaty of Algeron was signed in 2311.”",
+        "chips": []
+      },
+      {
+        "heading": "Tomed occurred c.2311",
+        "body": "SC1 silence interval + SC2 treaty date; BC1 title/year.",
+        "chips": []
+      },
+      {
+        "heading": "HIGH / CHRONOLOGY",
+        "body": "“Tomed, c. 2311.”",
+        "chips": []
+      },
+      {
+        "heading": "Thousands died",
+        "body": "SC1 Geordi line; context links to last pre-silence contact.",
+        "chips": []
+      },
+      {
+        "heading": "HIGH / CONTEXTUAL",
+        "body": "“The last Romulan encounter cost thousands of lives.”",
+        "chips": []
+      },
+      {
+        "heading": "Federation cloak development barred",
+        "body": "SC3 Picard explicitly says not to develop; SC2 summarizes use ban.",
+        "chips": []
+      },
+      {
+        "heading": "HIGH / EXPLICIT",
+        "body": "“The Treaty restricted Federation cloaking technology.”",
+        "chips": []
+      },
+      {
+        "heading": "USS Universe triggered crisis",
+        "body": "BC1 publisher synopsis only.",
+        "chips": []
+      },
+      {
+        "heading": "BETA-ONLY",
+        "body": "“In Serpents, the Universe trial triggers the crisis.”",
+        "chips": []
+      },
+      {
+        "heading": "Section 31 orchestrated Tomed",
+        "body": "No Tomed-specific source located.",
+        "chips": []
+      },
+      {
+        "heading": "UNVERIFIED",
+        "body": "“No source checked establishes Section 31 involvement.”",
+        "chips": []
+      },
+      {
+        "heading": "Rachel Garrett was a Tomed operative",
+        "body": "No cited source assigns her this role; SC7 anchors her at Narendra III in 2344.",
+        "chips": []
+      },
+      {
+        "heading": "UNVERIFIED",
+        "body": "Do not assign this role without direct citation.",
+        "chips": []
+      }
+    ],
+    "notes": "Claim-by-claim details: 1. Treaty date. Explicit screen source: Enterprise “These Are the Voyages…” Riker says 2311. High confidence, explicit. Wording should attach 2311 to the treaty. 2. Tomed timing. TNG “The Neutral Zone” states there has been no contact for 53 years, 7 months, 18 days; another line says the last Romulan encounter was decades ago and cost thousands of lives. The absence is linked to Tomed in the episode. Enterprise independently sets the treaty date to 2311. The publisher’s novel also sets Tomed in 2311. This gives a strong c.2311 inference, but does not make the episode’s treaty-date dialogue a direct Tomed date. 3. Casualties. The 1988 TNG line is direct; its attribution to Tomed is contextual. George’s author interview says this was his reading of the fixed screen facts. Good confidence, but phrase context accurately. 4. Cloak restrictions. TNG “The Pegasus” explicitly says the Federation agreed not to develop cloaking technology. Enterprise also summarizes a ban on use aboard Starfleet vessels. Phrase broadly as a restriction; do not invent a full treaty text. 5. USS Universe. Beta-only; publisher synopsis confirms the disaster premise. 6. Section 31. The organization exists in screen canon well before Tomed under the later Starfleet Charter framing, but no source checked connects it to the 2311 event. This is not proof an author cannot write such a connection in new fiction; it is a statement about the current cited record. 7. Rachel Garrett. StarTrek.com anchors her to the 2344 Enterprise-C / Narendra III event. No source in this audit links her to Tomed. Avoid claim that she was there absent a direct, page-specific source."
+  },
+  {
+    "id": "tomed-tomed-16",
+    "section": "tomed-dossier",
+    "sectionLabel": "The Tomed Dossier",
+    "title": "A 53-year diplomatic silence was not total inactivity",
+    "sourceLabel": "Tomed appendix · slide 16",
+    "continuity": [
+      "alpha"
+    ],
+    "badges": [
+      "Prime screen"
+    ],
+    "summary": "2311",
+    "facts": [
+      {
+        "heading": "ARCHIVE RECORD",
+        "body": "2311",
+        "chips": []
+      },
+      {
+        "heading": "ARCHIVE RECORD",
+        "body": "Treaty of Algeron; Neutral Zone redefined; cloaking restriction established.",
+        "chips": []
+      },
+      {
+        "heading": "ARCHIVE RECORD",
+        "body": "2344",
+        "chips": []
+      },
+      {
+        "heading": "ARCHIVE RECORD",
+        "body": "Narendra III: Enterprise-C responds to a Klingon outpost distress call; later remembered as a turning point in Federation–Klingon relations.",
+        "chips": []
+      },
+      {
+        "heading": "ARCHIVE RECORD",
+        "body": "2346",
+        "chips": []
+      },
+      {
+        "heading": "ARCHIVE RECORD",
+        "body": "Khitomer massacre: a Romulan attack on a Klingon colony. The no-contact period did not mean the Empire was inactive.",
+        "chips": []
+      },
+      {
+        "heading": "ARCHIVE RECORD",
+        "body": "2364",
+        "chips": []
+      },
+      {
+        "heading": "ARCHIVE RECORD",
+        "body": "TNG “The Neutral Zone”: first direct re-contact after 53 years, 7 months, 18 days.",
+        "chips": []
+      },
+      {
+        "heading": "2370s",
+        "body": "Treaty’s cloak constraint is stressed by the Pegasus scandal and a narrow Romulan cloak loan to the Defiant for Dominion intelligence.",
+        "chips": []
+      },
+      {
+        "heading": "ARCHIVE RECORD",
+        "body": "“Isolation” means no normal direct contact — not no Romulan activity, no covert interference, or no consequences.",
+        "chips": []
+      }
+    ],
+    "notes": "2311. The Treaty of Algeron is dated to 2311 by Enterprise “These Are the Voyages…”. Its border and cloak clauses are the long-term framework. 2344. StarTrek.com’s Rachel Garrett biography identifies the Enterprise-C response to a distress call at Narendra III in 2344. The canonical story is “Yesterday’s Enterprise.” Official page: https://www.startrek.com/news/who-is-rachel-garrett 2346. “Sins of the Father”/DS9-era references and the backstory of Khitomer establish the Romulan attack on the Klingon colony. The TNG “Neutral Zone” line from Worf about his parents being killed at Khitomer gives the emotional residue; not direct Tomed detail. 2364. “The Neutral Zone” first-contact encounter ends the 53-year, 7-month, 18-day absence. Transcript lines 456–459. 2370s. “The Pegasus” challenges the treaty; DS9 “Defiant” gives the Defiant’s special loan conditions. This chronology shows the treaty and the silence do not freeze all activity. Romulan intelligence and military action during the absence still matter, as do narrow negotiated accommodations later. Use “diplomatic silence / absence of direct contact” rather than asserting absolute isolation from all covert influence or regional affairs."
+  },
+  {
+    "id": "tomed-tomed-19",
+    "section": "tomed-dossier",
+    "sectionLabel": "The Tomed Dossier",
+    "title": "The responsible historical statement",
+    "sourceLabel": "Tomed appendix · slide 19",
+    "continuity": [
+      "alpha",
+      "beta"
+    ],
+    "badges": [
+      "Prime screen",
+      "Beta / expanded"
+    ],
+    "summary": "Tomed is the last known direct encounter before a 53-year absence; the Treaty of Algeron is dated to 2311, redefines the Neutral Zone, and constrains Federation cloaking technology.",
+    "facts": [
+      {
+        "heading": "PRIME SCREEN CANON",
+        "body": "Tomed is the last known direct encounter before a 53-year absence; the Treaty of Algeron is dated to 2311, redefines the Neutral Zone, and constrains Federation cloaking technology.",
+        "chips": []
+      },
+      {
+        "heading": "LICENSED BETA CANON",
+        "body": "Serpents Among the Ruins supplies a specific causality chain: the USS Universe hyperwarp disaster, Romulan threat perception, escalation, and Harriman’s Enterprise-B confrontation.",
+        "chips": []
+      },
+      {
+        "heading": "UNRESOLVED",
+        "body": "No cited source establishes that Section 31 engineered Tomed or that Rachel Garrett took part. Those ideas require a clearly labeled new interpretation or a direct source citation.",
+        "chips": []
+      },
+      {
+        "heading": "ARCHIVE RECORD",
+        "body": "A careful account does not make the history smaller. It makes the distinction between evidence and invention visible.",
+        "chips": []
+      }
+    ],
+    "notes": "This appendix concludes with three separate layers. Screen canon: Tomed is the event after which contact was absent for 53 years, 7 months, 18 days; the last prior encounter is associated with thousands of deaths. The 2311 date belongs explicitly to the Treaty of Algeron, while Tomed’s exact screen dating is chronological. The treaty redefines the Neutral Zone and imposes a Federation cloaking restriction. Picard says it maintained peace for 60 years. Beta canon: Serpents Among the Ruins is the licensed novel that provides the well-known USS Universe / hyperwarp crisis and a detailed narrative around Harriman and Enterprise-B. It is one version of the missing history, not the only screen-canonical truth. Unresolved: no source checked supports Section 31 orchestration or a Rachel Garrett role at Tomed. The organization’s charter roots make existence before 2311 plausible, not involvement. Garrett is firmly anchored by screen canon to the 2344 Enterprise-C response at Narendra III. Recommended manuscript phrasing: “The screen record tells us the consequences; the novel offers one possible mechanism. The political truth of Tomed remains larger than the version any one witness—or any one book—can prove.”"
+  }
+]

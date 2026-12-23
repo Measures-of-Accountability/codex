@@ -1,0 +1,14 @@
+{
+  "id": "dderidex",
+  "name": "D'deridex-class Cruiser",
+  "classType": "Warbird-class Capital Starship",
+  "category": "modern",
+  "era": "24th Century AD",
+  "commander": "Shiar Fleet Riovs / Admiral Jarok",
+  "continuity": "Alpha Canon (TNG / DS9)",
+  "badge": "Imperial Capital Warbird",
+  "desc": "The iconic double-hulled emerald capital warship of the 24th-century Shiar ih’Saeihr. Designated 'D'deridex-class cruisers' by Lt. Cmdr. Data and 'Warbird-class starships' by Captain Picard, these massive vessels enforced the end of Romulan isolation in 2364 and fought in the Dominion War.",
+  "continuityLayers": [
+    "alpha"
+  ]
+}

@@ -1,0 +1,354 @@
+[
+  {
+    "id": "irli-armed",
+    "term": "Ya",
+    "pos": "Adjective",
+    "translation": "armed: (adj) ya",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-ruthless",
+    "term": "Yaekh",
+    "pos": "Adjective",
+    "translation": "ruthless: (adj) yaekh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-include",
+    "term": "Yana",
+    "pos": "Verb",
+    "translation": "include: (v) yana",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-inclusive",
+    "term": "Yana'elh",
+    "pos": "Adjective",
+    "translation": "inclusive: (adj) yana'elh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-inclusivity",
+    "term": "Yana'elhno",
+    "pos": "Noun",
+    "translation": "inclusivity: (n) yana'elhno",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-including",
+    "term": "Yana'enh",
+    "pos": "Adjective",
+    "translation": "including: (adj) yana'enh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-meteor",
+    "term": "Yhaes",
+    "pos": "Noun",
+    "translation": "meteor: (n) yhaes",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-drop",
+    "term": "Yhaim",
+    "pos": "Verb",
+    "translation": "drop: (v) yhaim",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-swift",
+    "term": "Yhea",
+    "pos": "Adjective",
+    "translation": "swift: (adj) yhea",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-move",
+    "term": "Yhfev",
+    "pos": "Verb",
+    "translation": "move: (v) yhfev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-run",
+    "term": "Yhfev",
+    "pos": "Verb",
+    "translation": "run: (v) yhfev , yhfivrii",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-movement",
+    "term": "Yhfevenh",
+    "pos": "Noun",
+    "translation": "movement: (n) yhfevenh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-turbolift",
+    "term": "Yhfi'etrehh",
+    "pos": "Noun",
+    "translation": "turbolift: (n) yhfi'etrehh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-subway",
+    "term": "Yhfi-ss'ue",
+    "pos": "Noun",
+    "translation": "subway: (n) yhfi-ss'ue",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-physics",
+    "term": "Yhfir'afwe",
+    "pos": "Noun",
+    "translation": "physics: (n) yhfir'afwe",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-amble",
+    "term": "Yhfiri",
+    "pos": "Verb",
+    "translation": "amble: (v) yhfiri",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-stroll",
+    "term": "Yhfiri",
+    "pos": "Noun, Verb",
+    "translation": "stroll: (v) yhfiri ; (n) temyhfiri",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-dread",
+    "term": "Yhisu",
+    "pos": "Noun, Verb",
+    "translation": "dread: (n) yhisu ; (v) yhisu",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-dreadful",
+    "term": "Yhisulho",
+    "pos": "Adjective",
+    "translation": "dreadful: (adj) yhisulho",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-dreadfully",
+    "term": "Yhisulhoev",
+    "pos": "Adverb",
+    "translation": "dreadfully: (adv) yhisulhoev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-panic",
+    "term": "Yhopae",
+    "pos": "Noun, Verb",
+    "translation": "panic: (n) yhopae ; (v) yhopae",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-pants",
+    "term": "Yhutaen",
+    "pos": "Noun",
+    "translation": "pants: (n) yhutaen (formal), fvalo (informal)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-slacks",
+    "term": "Yhutaen",
+    "pos": "Noun",
+    "translation": "slacks: trousers (n) yhutaen",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-affirm",
+    "term": "Yie",
+    "pos": "Verb",
+    "translation": "affirm: (v) yie",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-assert",
+    "term": "Yie",
+    "pos": "Verb",
+    "translation": "assert: (v) to be true , yie",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-disorder",
+    "term": "Yita",
+    "pos": "Noun",
+    "translation": "disorder: (n) yita",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-divulge",
+    "term": "Yrrha",
+    "pos": "Verb",
+    "translation": "divulge: (v) yrrha",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-fine-2",
+    "term": "Yuuhhai",
+    "pos": "Noun, Verb",
+    "translation": "fine: tax (n) yuuhhai ; (v) yuuhhai",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-dead",
+    "term": "Yy'a",
+    "pos": "Adjective",
+    "translation": "dead: (adj) yy'a",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-omit",
+    "term": "Yyambae",
+    "pos": "Verb",
+    "translation": "omit: (v) yyambae",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-depend",
+    "term": "Yyasha",
+    "pos": "Verb",
+    "translation": "depend: on (v) yyasha",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-dependable",
+    "term": "Yyashalho",
+    "pos": "Adjective",
+    "translation": "dependable: (adj) yyashalho",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-dependably",
+    "term": "Yyashalhoev",
+    "pos": "Adverb",
+    "translation": "dependably: (adv) yyashalhoev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-dependability",
+    "term": "Yyashalhono",
+    "pos": "Noun",
+    "translation": "dependability: (n) yyashalhono",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-photon",
+    "term": "Yydlhei",
+    "pos": "Noun",
+    "translation": "photon: torpedo (n) yydlhei",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-iron",
+    "term": "Yyhaeih",
+    "pos": "Noun",
+    "translation": "iron: (n) yyhaeih",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-solid",
+    "term": "Yyhaeih",
+    "pos": "Adjective",
+    "translation": "solid: (adj) yyhaeih",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-play",
+    "term": "Yyhle",
+    "pos": "Verb",
+    "translation": "play: (v) yyhle",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-playful",
+    "term": "Yyhlenhe",
+    "pos": "Adjective",
+    "translation": "playful: (adj) yyhlenhe",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-doubt",
+    "term": "Yyitai",
+    "pos": "Noun, Verb",
+    "translation": "doubt: (n) yyitai ; (v) ovrhei , yyitai",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-doubtful",
+    "term": "Yyitailho",
+    "pos": "Adjective",
+    "translation": "doubtful: (adj) yyitailho",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-dubitable",
+    "term": "Yyitailho",
+    "pos": "Adjective",
+    "translation": "dubitable: (adj) yyitailho",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-depart",
+    "term": "Yytaera",
+    "pos": "Verb",
+    "translation": "depart: (v) yytaera",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-leave",
+    "term": "Yytaera",
+    "pos": "Verb",
+    "translation": "leave: (v) yytaera ; leave behind (v) haenither",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "id": "person-balance-commander",
+  "name": "The Veteran Commander (ChR Gal Gath'thong)",
+  "title": "Centurion-Friend & Bird-of-Prey Strike Commander",
+  "faction": "Galae Command",
+  "era": "Era II (2266 CE)",
+  "continuity": [
+    "alpha",
+    "beta"
+  ],
+  "badges": [
+    "SC",
+    "BC",
+    "Galae Command"
+  ],
+  "quote": "In a different reality, I could have called you friend.",
+  "summary": "The war-weary, honorable commander of the first cloaked Bird-of-Prey encountered by USS Enterprise (NCC-1701) along the Neutral Zone in 2266.",
+  "details": "Portrayed by Mark Lenard in TOS 'Balance of Terror', his tactical brilliance, disdain for political warmongering, and mutual respect with Captain Kirk defined the core archetype of Romulan military honor on screen."
+}

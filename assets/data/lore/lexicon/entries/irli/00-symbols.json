@@ -1,0 +1,50 @@
+[
+  {
+    "id": "irli-domesticated",
+    "term": "-'hwy",
+    "pos": "Adjective",
+    "translation": "domesticated: (adj suffix) -'hwy",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-really",
+    "term": "-'ve?",
+    "pos": "Word",
+    "translation": "really?: (interr. adv. suffix) -'ve? ; 'Oh really?' hra'vae?",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-wild",
+    "term": "-'vnu",
+    "pos": "Adjective",
+    "translation": "wild: (adj suffix) -'vnu",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-from",
+    "term": "-el",
+    "pos": "Preposition",
+    "translation": "from: (post suffix, w/nom, gen) -el , -hel ; from (prep prefix) mh-",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-non",
+    "term": "-ihlan",
+    "pos": "Adjective",
+    "translation": "non-: (adj suffix) -ihlan",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-let",
+    "term": "'rau",
+    "pos": "Word",
+    "translation": "let: (aux v, suffix) 'rau",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  }
+]

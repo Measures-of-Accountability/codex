@@ -1,0 +1,1822 @@
+{
+  "phonology": {
+    "title": "Phonology, Orthography & Pronunciation (Duane Conlang System)",
+    "summary": "The Rihannsu language (Rihan) features 6 vowels, 27 consonants, semi-vowels, diphthongs, and the phonemic glottal stop. The standard romanization follows the Diane Duane orthographic convention.",
+    "alphabet": {
+      "vowels": [
+        "a",
+        "æ",
+        "e",
+        "i",
+        "o",
+        "u"
+      ],
+      "semiVowels": [
+        "l",
+        "ll",
+        "r",
+        "rr",
+        "y"
+      ],
+      "consonants": [
+        "b",
+        "c",
+        "ch",
+        "d",
+        "dh",
+        "f",
+        "fv",
+        "g",
+        "h",
+        "hh",
+        "j",
+        "k",
+        "l",
+        "ll",
+        "m",
+        "n",
+        "p",
+        "r",
+        "rr",
+        "s",
+        "sh",
+        "t",
+        "th",
+        "v",
+        "w",
+        "y",
+        "z"
+      ],
+      "special": [
+        "' (glottal stop)",
+        "h (aspiration marker)"
+      ]
+    },
+    "vowels": [
+      {
+        "letter": "a",
+        "sound": "ah",
+        "example": "as in father"
+      },
+      {
+        "letter": "æ",
+        "sound": "ay",
+        "example": "as in fail (often transcribed as ae)"
+      },
+      {
+        "letter": "e",
+        "sound": "eh",
+        "example": "as in bet"
+      },
+      {
+        "letter": "i",
+        "sound": "ee",
+        "example": "as in machine"
+      },
+      {
+        "letter": "o",
+        "sound": "oh",
+        "example": "as in boat"
+      },
+      {
+        "letter": "u",
+        "sound": "uh",
+        "example": "as in but"
+      }
+    ],
+    "phonologyRules": [
+      {
+        "title": "Doubled Vowels",
+        "rule": "Doubled vowels (aa, ee, ii, oo, uu) are held longer and always receive primary stress in the syllable."
+      },
+      {
+        "title": "Semi-Vowels (l, ll, r, rr, y)",
+        "rule": "Act as vowels when found at the beginning of a word before another consonant or between two consonants."
+      },
+      {
+        "title": "Diphthongs",
+        "rule": "'lh' sounds like the 'll' in Welsh Lloyd; 'llh' is a stronger rolled variant; 'yy' is pronounced as a long glide 'yee'."
+      },
+      {
+        "title": "Glottal Stop (')",
+        "rule": "Represents an abrupt pause or closure of the vocal cords, producing a distinct syllable break (e.g., S'task, Mnhei'sahe)."
+      },
+      {
+        "title": "Aspiration Marker (h)",
+        "rule": "Following a consonant, 'h' produces a breathy softening effect; doubled 'hh' represents a hard guttural voiceless velar fricative."
+      },
+      {
+        "title": "Stress & Cadence",
+        "rule": "Stress falls by default on the penultimate (second to last) syllable, unless shifted by a doubled long vowel or imperative suffix."
+      }
+    ]
+  },
+  "nouns": {
+    "title": "Nouns, Cases & Declension Paradigm (Groups 1–5 & Irregulars)",
+    "summary": "Rihan nouns decline across three primary cases: Nominative-Accusative (subject & direct object), Genitive (possessive), and Dative (indirect object). They are grouped into five morphological declension classes based on stem endings.",
+    "prefixes": [
+      {
+        "prefix": "s'",
+        "title": "Proper / Lineage Genitive Prefix",
+        "description": "Singular genitive affix for proper names and founding clan lineage (e.g., s'Aanikh, s'Task)."
+      },
+      {
+        "prefix": "ch'",
+        "title": "Locative Planetary Prefix",
+        "description": "Denotes planetary origin, territorial sovereignty, or geographic belonging (e.g., ch'Rihan, ch'Havran)."
+      },
+      {
+        "prefix": "tr'",
+        "title": "Patronymic Lineage Prefix",
+        "description": "Denotes male lineage attachment to a noble House-clan (e.g., tr'Khellian, tr'D'tan)."
+      },
+      {
+        "prefix": "t'",
+        "title": "Matronymic Lineage Prefix",
+        "description": "Denotes female lineage attachment to a noble House-clan (e.g., t'Rillak, t'Rehu)."
+      },
+      {
+        "prefix": "hfihar",
+        "title": "House-Clan Substantive",
+        "description": "Matrilineal extended household unit forming the foundation of Romulan civil and legal identity."
+      }
+    ],
+    "cases": [
+      {
+        "case": "Nominative-Accusative",
+        "role": "Subject / Direct Object",
+        "rule": "Unmarked or baseline root form; distinguished syntactically via fixed SVO or VOS word order."
+      },
+      {
+        "case": "Genitive",
+        "role": "Possessive / Origin",
+        "rule": "Formed with s'- (proper), ch'- (locative), or suffixation (-am, -en, -in) depending on noun group."
+      },
+      {
+        "case": "Dative",
+        "role": "Indirect Object / Direction",
+        "rule": "Denotes recipient or direction of action; marked with suffixes -(h)'ri, -vha (singular), or -vher (plural)."
+      }
+    ],
+    "declensionTables": [
+      {
+        "id": "decl-table-1",
+        "title": "Proper Nouns",
+        "headers": [
+          "Example: Rihanha",
+          "Nom-AccSubject-Object",
+          "GenitivePossessive",
+          "DativeIndirect Object",
+          "Singular",
+          "Plural"
+        ],
+        "rows": [
+          [
+            "Example: Rihanha",
+            "Nom-AccSubject-Object",
+            "GenitivePossessive",
+            "DativeIndirect Object"
+          ],
+          [
+            "Singular",
+            "(-ha)Rihanhaa Romulan",
+            "s'-s'RihanRomulan's",
+            "-(h)'riRihanh'ri(to/for) the Romulan"
+          ],
+          [
+            "Plural",
+            "-suRihannsuRomulans",
+            "ch'-ch'RihanRomulans'",
+            "-su'riRihannsu'ri(to/for) the Romulans"
+          ],
+          [
+            "In the Nom-Acc and Dative plurals, a final \"n\" or \"m\" in the root word is doubled before adding the suffix"
+          ]
+        ]
+      },
+      {
+        "id": "decl-table-2",
+        "title": "Group 1 Nouns: Ending in -æ, -e and -i",
+        "headers": [
+          "Example: dhroi",
+          "Nom-AccSubject-Object",
+          "GenitivePossessive",
+          "DativeIndirect Object",
+          "Singular",
+          "Plural"
+        ],
+        "rows": [
+          [
+            "Example: dhroi",
+            "Nom-AccSubject-Object",
+            "GenitivePossessive",
+            "DativeIndirect Object"
+          ],
+          [
+            "Singular",
+            "dhroianswer",
+            "-ndhroinanswer's",
+            "-vhadroivha(to/for) the answer"
+          ],
+          [
+            "Plural",
+            "-indhroiinanswers",
+            "-endhroienanswers'",
+            "-vherdhroivher(to/for) the answers"
+          ]
+        ]
+      },
+      {
+        "id": "decl-table-3",
+        "title": "Group 2 Nouns: Ending in -a, -o and -u",
+        "headers": [
+          "Example: fhuokha",
+          "Nom-AccSubject-Object",
+          "GenitivePossessive",
+          "DativeIndirect Object",
+          "Singular",
+          "Plural"
+        ],
+        "rows": [
+          [
+            "Example: fhuokha",
+            "Nom-AccSubject-Object",
+            "GenitivePossessive",
+            "DativeIndirect Object"
+          ],
+          [
+            "Singular",
+            "fhuokhamessenger",
+            "-mfhuokhammessenger's",
+            "-vhafhuokhavha(to/for) the messenger"
+          ],
+          [
+            "Plural",
+            "-rfhuokharmessengers",
+            "-(')enfhuokha'enmessengers'",
+            "-vherfhuokhavher(to/for) the messengers"
+          ]
+        ]
+      },
+      {
+        "id": "decl-table-4",
+        "title": "Group 3 Nouns: Ending in a Consonant but not -am",
+        "headers": [
+          "Example: rheahk",
+          "Nom-AccSubject-Object",
+          "GenitivePossessive",
+          "DativeIndirect Object",
+          "Singular",
+          "Plural"
+        ],
+        "rows": [
+          [
+            "Example: rheahk",
+            "Nom-AccSubject-Object",
+            "GenitivePossessive",
+            "DativeIndirect Object"
+          ],
+          [
+            "Singular",
+            "rheahkschool",
+            "-airheahkaischool's",
+            "-evharheahkevha(to/for) the school"
+          ],
+          [
+            "Plural",
+            "-irrheahkirschools",
+            "-enrheahkenschools'",
+            "-evherrheahkevher(to/for) the schools"
+          ]
+        ]
+      },
+      {
+        "id": "decl-table-5",
+        "title": "Group 4 Nouns: Ending in -sam",
+        "headers": [
+          "Example: ravsam",
+          "Nom-AccSubject-Object",
+          "GenitivePossessive",
+          "DativeIndirect Object",
+          "Singular",
+          "Plural"
+        ],
+        "rows": [
+          [
+            "Example: ravsam",
+            "Nom-AccSubject-Object",
+            "GenitivePossessive",
+            "DativeIndirect Object"
+          ],
+          [
+            "Singular",
+            "ravsamsibling",
+            "-sam to -semravsemsibling's",
+            "-*sam to -sevharasevha(to/for) the sibling"
+          ],
+          [
+            "Plural",
+            "-sam to -sairavsaisiblings",
+            "-sam to -senravsensiblings'",
+            "-*sam to -sevherrasevher(to/for) the siblings"
+          ]
+        ]
+      },
+      {
+        "id": "decl-table-6",
+        "title": "Group 5 Nouns: Ending in -am but not -sam",
+        "headers": [
+          "Example: rhadam",
+          "Nom-AccSubject-Object",
+          "GenitivePossessive",
+          "DativeIndirect Object",
+          "Singular",
+          "Plural"
+        ],
+        "rows": [
+          [
+            "Example: rhadam",
+            "Nom-AccSubject-Object",
+            "GenitivePossessive",
+            "DativeIndirect Object"
+          ],
+          [
+            "Singular",
+            "rhadamperson",
+            "-am to -emrhademperson's",
+            "-*am to -evharhaevha(to/for) the person"
+          ],
+          [
+            "Plural",
+            "-am to -airhadaipersons/people",
+            "-am to -enrhadenpersons'",
+            "-*am to -evherrhaevher(to/for) the persons"
+          ]
+        ]
+      },
+      {
+        "id": "decl-table-7",
+        "title": "Irregular Noun: hfai (servant)",
+        "headers": [
+          "hfai",
+          "Nom-AccSubject-Object",
+          "GenitivePossessive",
+          "DativeIndirect Object",
+          "Singular",
+          "Plural"
+        ],
+        "rows": [
+          [
+            "hfai",
+            "Nom-AccSubject-Object",
+            "GenitivePossessive",
+            "DativeIndirect Object"
+          ],
+          [
+            "Singular",
+            "hfaiservant",
+            "hfehamservant's",
+            "hfaevha(to/for) the servent"
+          ],
+          [
+            "Plural",
+            "hfehanservants",
+            "hfahenservants'",
+            "hfaevher(to/for) the servants"
+          ]
+        ]
+      },
+      {
+        "id": "decl-table-8",
+        "title": "Irregular Noun: hfihar (houseclan)",
+        "headers": [
+          "hfihar",
+          "Nom-AccSubject-Object",
+          "GenitivePossessive",
+          "DativeIndirect Object",
+          "Singular",
+          "Plural"
+        ],
+        "rows": [
+          [
+            "hfihar",
+            "Nom-AccSubject-Object",
+            "GenitivePossessive",
+            "DativeIndirect Object"
+          ],
+          [
+            "Singular",
+            "hfiharhouseclan",
+            "hfirhhouseclan's",
+            "hfihevha(to/for) the houseclan"
+          ],
+          [
+            "Plural",
+            "hfihrnnhouseclans",
+            "hfirhinhouseclans'",
+            "hfihevher(to/for) the houseclans"
+          ]
+        ]
+      }
+    ]
+  },
+  "verbs": {
+    "title": "Verb Conjugation, Voice, Aspect & The Copula System",
+    "summary": "Rihan verbs feature a sophisticated synthetic conjugation system across Present, Past, and Future tenses, with Indicative, Continuative, and Perfective aspects, Active, Passive, and Mediopassive (Reflexive) voices, and Desiderative/Imperative moods.",
+    "toBeSystem": {
+      "title": "The 'To Be' Copula System in Rihan",
+      "summary": "Rihan has no single linking verb 'to be'. Instead, it uses specialized prefixes, particles, and personal pronouns to establish equivalence and states of being.",
+      "components": [
+        {
+          "element": "Ahr' / Ahrir'",
+          "usage": "Appositive prefix for 1st & 3rd person (singular Ahr', plural Ahrir'). Attached to the predicate adjective or noun (e.g., 'Ahr'sæhne Amarik' = 'Amarik is an officer'; 'Ahrir'sæhnein dræsir' = 'The men are officers')."
+        },
+        {
+          "element": "ihir-",
+          "usage": "Verb prefix denoting 'state of being' as that noun (e.g., 'Amarik ihirsæhne' = 'Amarik is an officer'). Combines with interrogative -difv ('Ihir-difv hwi?' = 'What are you? / What is your function?')."
+        },
+        {
+          "element": "Hwiiy / Hwiiyir",
+          "usage": "Second-person pronoun copula expressing 'you are' (singular Hwiiy, plural Hwiiyir; e.g., 'Hwiiy veruul' = 'You are a fool')."
+        },
+        {
+          "element": "Aihr' / Aihrir'",
+          "usage": "Demonstrative copula meaning 'this is' (singular Aihr') or 'these are' (plural Aihrir'; e.g., 'Aihr'sæhne' = 'This is the officer')."
+        }
+      ]
+    },
+    "conjugationTables": [
+      {
+        "id": "verb-paradigm-1",
+        "title": "Present Active Indicative",
+        "rows": [
+          {
+            "form": "Indicative",
+            "rihan": "Arhem mniet ghan.",
+            "translation": "I throw the ball."
+          },
+          {
+            "form": "Negative",
+            "rihan": "Arhem mnietukhe ghan.",
+            "translation": "I don't throw the ball."
+          },
+          {
+            "form": "Subjunctive",
+            "rihan": "Ve arhem mnietute ghan.",
+            "translation": "If I (do) throw the ball."
+          },
+          {
+            "form": "Neg. Subj.",
+            "rihan": "Ve arhem mneitutekhe ghan.",
+            "translation": "If I don't throw the ball."
+          }
+        ]
+      },
+      {
+        "id": "verb-paradigm-2",
+        "title": "Present Active Continuative",
+        "rows": [
+          {
+            "form": "Indicative",
+            "rihan": "Arhem mnieturi ghan.",
+            "translation": "I am throwing the ball."
+          },
+          {
+            "form": "Negative",
+            "rihan": "Arhem mnietukhi ghan.",
+            "translation": "I am not throwing the ball."
+          },
+          {
+            "form": "Subjunctive",
+            "rihan": "Ve arhem mnietuti ghan.",
+            "translation": "If I am throwing the ball."
+          },
+          {
+            "form": "Neg. Subj.",
+            "rihan": "Ve arhem mnietutikhi ghan.",
+            "translation": "If I am not throwing the ball."
+          }
+        ]
+      },
+      {
+        "id": "verb-paradigm-3",
+        "title": "Present Active Perfect",
+        "rows": [
+          {
+            "form": "Indicative",
+            "rihan": "Arhem mnietir ghan.",
+            "translation": "I have thrown the ball."
+          },
+          {
+            "form": "Negative",
+            "rihan": "Arhem mnietukh ghan.",
+            "translation": "I haven't thrown the ball."
+          },
+          {
+            "form": "Subjunctive",
+            "rihan": "Ve arhem mnietut ghan.",
+            "translation": "If I have thrown the ball."
+          },
+          {
+            "form": "Neg. Subj.",
+            "rihan": "Ve arhem mneitutukh ghan.",
+            "translation": "If I haven't thrown the ball."
+          }
+        ]
+      },
+      {
+        "id": "verb-paradigm-4",
+        "title": "Past Active Indicative",
+        "rows": [
+          {
+            "form": "Indicative",
+            "rihan": "Arhem mneitn ghan.",
+            "translation": "I threw the ball."
+          },
+          {
+            "form": "Negative",
+            "rihan": "Arhem mneitakhe ghan.",
+            "translation": "I didn't throw the ball."
+          },
+          {
+            "form": "Subjunctive",
+            "rihan": "Ve arhem mnietate ghan.",
+            "translation": "If I threw the ball. / If I did throw the ball."
+          },
+          {
+            "form": "Neg. Subj.",
+            "rihan": "Ve arhem mnietatekhe ghan.",
+            "translation": "If I didn't throw the ball."
+          }
+        ]
+      },
+      {
+        "id": "verb-paradigm-5",
+        "title": "Past Active Continuative",
+        "rows": [
+          {
+            "form": "Indicative",
+            "rihan": "Arhem mneitari ghan.",
+            "translation": "I was throwing the ball."
+          },
+          {
+            "form": "Negative",
+            "rihan": "Arhem mneitakhi ghan.",
+            "translation": "I wasn't throwing the ball."
+          },
+          {
+            "form": "Subjunctive",
+            "rihan": "Ve arhem mnietati ghan.",
+            "translation": "If I was throwing the ball."
+          },
+          {
+            "form": "Neg. Subj.",
+            "rihan": "Ve arhem mnietatikhi ghan.",
+            "translation": "If I wasn't throwing the ball."
+          }
+        ]
+      },
+      {
+        "id": "verb-paradigm-6",
+        "title": "Past Active Perfect",
+        "rows": [
+          {
+            "form": "Indicative",
+            "rihan": "Arhem mneitar ghan.",
+            "translation": "I had thrown the ball."
+          },
+          {
+            "form": "Negative",
+            "rihan": "Arhem mneitakh ghan.",
+            "translation": "I hadn't thrown the ball."
+          },
+          {
+            "form": "Subjunctive",
+            "rihan": "Ve arhem mnietat ghan.",
+            "translation": "If I had thrown the ball."
+          },
+          {
+            "form": "Neg. Subj.",
+            "rihan": "Ve arhem mnietatakh ghan.",
+            "translation": "If I hadn't thrown the ball."
+          }
+        ]
+      },
+      {
+        "id": "verb-paradigm-7",
+        "title": "Present Passive Indicative",
+        "rows": [
+          {
+            "form": "Indicative",
+            "rihan": "Ghan mnietahr mh'arham.",
+            "translation": "The ball is thrown by me."
+          },
+          {
+            "form": "Negative",
+            "rihan": "Ghan mnietahrukhe mh'arham.",
+            "translation": "The ball isn't thrown by me."
+          },
+          {
+            "form": "Subjunctive",
+            "rihan": "Ve ghan mnietahrute mh'arham.",
+            "translation": "If the ball is thrown by me."
+          },
+          {
+            "form": "Neg. Subj.",
+            "rihan": "Ve ghan mneitahrutekhe mh'arham.",
+            "translation": "If the ball isn't thrown by me."
+          }
+        ]
+      },
+      {
+        "id": "verb-paradigm-8",
+        "title": "Present Passive Continuative",
+        "rows": [
+          {
+            "form": "Indicative",
+            "rihan": "Ghan mnietahruri mh'arham.",
+            "translation": "The ball is being thrown by me."
+          },
+          {
+            "form": "Negative",
+            "rihan": "Ghan mnietahrukhi mh'arham.",
+            "translation": "The ball is not being thrown by me."
+          },
+          {
+            "form": "Subjunctive",
+            "rihan": "Ve ghan mnietahruti mh'arham.",
+            "translation": "If the ball is being thrown by me."
+          },
+          {
+            "form": "Neg. Subj.",
+            "rihan": "Ve ghan mnietahrutikhi mh'arham.",
+            "translation": "If the ball is not being thrown by me."
+          }
+        ]
+      },
+      {
+        "id": "verb-paradigm-9",
+        "title": "Present Passive Perfect",
+        "rows": [
+          {
+            "form": "Indicative",
+            "rihan": "Ghan mnietahrir mh'arham.",
+            "translation": "The ball has been thrown by me."
+          },
+          {
+            "form": "Negative",
+            "rihan": "Ghan mnietarhukh mh'arham.",
+            "translation": "The ball has not been thrown by me."
+          },
+          {
+            "form": "Subjunctive",
+            "rihan": "Ve ghan mnietahrut mh'arham.",
+            "translation": "If the ball has been thrown by me."
+          },
+          {
+            "form": "Neg. Subj.",
+            "rihan": "Ve ghan mneitahrutukh mh'arham.",
+            "translation": "If the ball hasn't been thrown by me."
+          }
+        ]
+      },
+      {
+        "id": "verb-paradigm-10",
+        "title": "Past Passive Indicative",
+        "rows": [
+          {
+            "form": "Indicative",
+            "rihan": "Ghan mneitarhn mh'arham.",
+            "translation": "The ball was thrown by me."
+          },
+          {
+            "form": "Negative",
+            "rihan": "Ghan mneitarhakhe mh'arham.",
+            "translation": "The ball wasn't thrown by me."
+          },
+          {
+            "form": "Subjunctive",
+            "rihan": "Ve ghan mnietarhate mh'arham.",
+            "translation": "If the ball was thrown by me."
+          },
+          {
+            "form": "Neg. Subj.",
+            "rihan": "Ve ghan mnietahratekhe mh'arham.",
+            "translation": "If the ball wasn't thrown by me."
+          }
+        ]
+      },
+      {
+        "id": "verb-paradigm-11",
+        "title": "Past Passive Continuative",
+        "rows": [
+          {
+            "form": "Indicative",
+            "rihan": "Ghan mneitahrari mh'arham.",
+            "translation": "The ball was being thrown by me."
+          },
+          {
+            "form": "Negative",
+            "rihan": "Ghan mneitahrakhi mh'arham.",
+            "translation": "The ball wasn't being thrown by me."
+          },
+          {
+            "form": "Subjunctive",
+            "rihan": "Ve ghan mnietahrati mh'arham.",
+            "translation": "If the ball was being thrown by me."
+          },
+          {
+            "form": "Neg. Subj.",
+            "rihan": "Ve ghan mnietahratikhi mh'arham.",
+            "translation": "If the ball wasn't being thrown by me."
+          }
+        ]
+      },
+      {
+        "id": "verb-paradigm-12",
+        "title": "Past Passive Perfect",
+        "rows": [
+          {
+            "form": "Indicative",
+            "rihan": "Ghan mneitahrar mh'arham.",
+            "translation": "The ball had been thrown by me."
+          },
+          {
+            "form": "Negative",
+            "rihan": "Ghan mneitahrakh mh'arham.",
+            "translation": "The ball hadn't been thrown by me."
+          },
+          {
+            "form": "Subjunctive",
+            "rihan": "Ve ghan mnietahrat mh'arham.",
+            "translation": "If the ball had been thrown by me."
+          },
+          {
+            "form": "Neg. Subj.",
+            "rihan": "Ve ghan mnietahratakh mh'arham.",
+            "translation": "If the ball hadn't been thrown by me."
+          }
+        ]
+      },
+      {
+        "id": "verb-paradigm-13",
+        "title": "Present Mediopassive Indicative",
+        "rows": [
+          {
+            "form": "Indicative",
+            "rihan": "Ghan mnietahu.",
+            "translation": "The ball throws itself."
+          },
+          {
+            "form": "Negative",
+            "rihan": "Ghan mnietukhehu.",
+            "translation": "The ball doesn't throw itself."
+          },
+          {
+            "form": "Subjunctive",
+            "rihan": "Ve ghan mnietutehu.",
+            "translation": "If the ball throws itself."
+          },
+          {
+            "form": "Neg. Subj.",
+            "rihan": "Ve ghan mneitutekhehu.",
+            "translation": "If the ball doesn't throw itself."
+          }
+        ]
+      },
+      {
+        "id": "verb-paradigm-14",
+        "title": "Present Mediopassive Continuative",
+        "rows": [
+          {
+            "form": "Indicative",
+            "rihan": "Ghan mnieturihu.",
+            "translation": "The ball is throwing itself."
+          },
+          {
+            "form": "Negative",
+            "rihan": "Ghan mnietukhihu.",
+            "translation": "The ball isn't throwing itself."
+          },
+          {
+            "form": "Subjunctive",
+            "rihan": "Ve ghan mnietutihu.",
+            "translation": "If the ball is throwing itself."
+          },
+          {
+            "form": "Neg. Subj.",
+            "rihan": "Ve ghan mnietutikhihu.",
+            "translation": "If the ball isn't throwing itself."
+          }
+        ]
+      },
+      {
+        "id": "verb-paradigm-15",
+        "title": "Present Mediopassive Perfect",
+        "rows": [
+          {
+            "form": "Indicative",
+            "rihan": "Ghan mnietirahu.",
+            "translation": "The ball has thrown itself."
+          },
+          {
+            "form": "Negative",
+            "rihan": "Ghan mnietukhahu.",
+            "translation": "The ball hasn't thrown itself."
+          },
+          {
+            "form": "Subjunctive",
+            "rihan": "Ve ghan mnietutahu.",
+            "translation": "If the ball has thrown itself."
+          },
+          {
+            "form": "Neg. Subj.",
+            "rihan": "Ve ghan mneitutukhahu.",
+            "translation": "If the ball hasn't thrown itself."
+          }
+        ]
+      },
+      {
+        "id": "verb-paradigm-16",
+        "title": "Past Mediopassive Indicative",
+        "rows": [
+          {
+            "form": "Indicative",
+            "rihan": "Ghan mneitnahu.",
+            "translation": "The ball threw itself."
+          },
+          {
+            "form": "Negative",
+            "rihan": "Ghan mneitakhehu.",
+            "translation": "The ball didn't throw itself."
+          },
+          {
+            "form": "Subjunctive",
+            "rihan": "Ve ghan mnietatehu.",
+            "translation": "If the ball threw itself."
+          },
+          {
+            "form": "Neg. Subj.",
+            "rihan": "Ve ghan mnietatekhehu.",
+            "translation": "If the ball didn't throw itself."
+          }
+        ]
+      },
+      {
+        "id": "verb-paradigm-17",
+        "title": "Past Mediopassive Continuative",
+        "rows": [
+          {
+            "form": "Indicative",
+            "rihan": "Ghan mneitarihu.",
+            "translation": "The ball was throwing itself."
+          },
+          {
+            "form": "Negative",
+            "rihan": "Ghan mneitakhihu.",
+            "translation": "The ball wasn't throwing itself."
+          },
+          {
+            "form": "Subjunctive",
+            "rihan": "Ve ghan mnietatihu.",
+            "translation": "If the ball was throwing itself."
+          },
+          {
+            "form": "Neg. Subj.",
+            "rihan": "Ve ghan mnietatikhihu.",
+            "translation": "If the ball wasn't throwing itself."
+          }
+        ]
+      },
+      {
+        "id": "verb-paradigm-18",
+        "title": "Past Mediopassive Perfect",
+        "rows": [
+          {
+            "form": "Indicative",
+            "rihan": "Ghan mneitarahu.",
+            "translation": "The ball had thrown itself."
+          },
+          {
+            "form": "Negative",
+            "rihan": "Ghan mneitakhahu.",
+            "translation": "The ball hadn't thrown itself."
+          },
+          {
+            "form": "Subjunctive",
+            "rihan": "Ve ghan mnietatahu.",
+            "translation": "If the ball had thrown itself."
+          },
+          {
+            "form": "Neg. Subj.",
+            "rihan": "Ve ghan mnietatakhahu.",
+            "translation": "If the ball hadn't thrown itself."
+          }
+        ]
+      },
+      {
+        "id": "verb-paradigm-19",
+        "title": "Future",
+        "rows": [
+          {
+            "form": "Simple",
+            "rihan": "Rii mneit ghan eisifv.",
+            "translation": "He will/shall throw the ball tomorrow."
+          },
+          {
+            "form": "Negative",
+            "rihan": "Rii mneitukhe ghan eisifv.",
+            "translation": "He will/shall not throw the ball tomorrow."
+          },
+          {
+            "form": "Unspecified",
+            "rihan": "Rii mneit'dhohh ghan.",
+            "translation": "He will/shall throw the ball (at an unspecified time)."
+          },
+          {
+            "form": "Unspecified Neg.",
+            "rihan": "Rii mneitukhe'dhohh ghan.",
+            "translation": "He will/shall not throw the ball (at an unspecified time)."
+          },
+          {
+            "form": "Continuous",
+            "rihan": "Rii mneituri ghan eisifv.",
+            "translation": "He will/shall be throwing the ball tomorrow."
+          },
+          {
+            "form": "Continuous Neg.",
+            "rihan": "Rii mneitukhi ghan eisifv.",
+            "translation": "He will/shall not be throwing the ball tomorrow."
+          },
+          {
+            "form": "Cont. Unsp.",
+            "rihan": "Rii mneituri'dhohh ghan.",
+            "translation": "He will/shall be throwing the ball (at an unspecified time)."
+          },
+          {
+            "form": "Cnt. Uns. Neg.",
+            "rihan": "Rii mneitukhi'dhohh ghan.",
+            "translation": "He will/shall not be throwing the ball (at an unspecified time)."
+          }
+        ]
+      },
+      {
+        "id": "verb-paradigm-20",
+        "title": "Desiderative",
+        "rows": [
+          {
+            "form": "Simple",
+            "rihan": "Rii thei'mneit ghan.",
+            "translation": "He may/might/wants to throw the ball."
+          },
+          {
+            "form": "Negative",
+            "rihan": "Rii thei'mneitukhe ghan.",
+            "translation": "He may/might not (does not want to) throw the ball."
+          },
+          {
+            "form": "Continuous",
+            "rihan": "Rii thei'mneituri ghan.",
+            "translation": "He may/might be throwing the ball."
+          },
+          {
+            "form": "Continuous Neg.",
+            "rihan": "Rii thei'mneitukhi ghan.",
+            "translation": "He may/might not be throwing the ball."
+          }
+        ]
+      },
+      {
+        "id": "verb-paradigm-21",
+        "title": "Imperative",
+        "rows": [
+          {
+            "form": "Nonmodal",
+            "rihan": "Mneitu ghan.",
+            "translation": "Throw the ball."
+          },
+          {
+            "form": "Nonmodal Neg.",
+            "rihan": "Mneitukhe ghan.",
+            "translation": "Don't throw the ball."
+          },
+          {
+            "form": "Polite Request",
+            "rihan": "Mneit'rau ghan.",
+            "translation": "Throw the ball."
+          },
+          {
+            "form": "Inf. to Sup.",
+            "rihan": "Mnietn ghan.",
+            "translation": "Throw the ball."
+          },
+          {
+            "form": "Inf. to Sup. Neg.",
+            "rihan": "Mneitnukhe.",
+            "translation": "Don't throw the ball."
+          },
+          {
+            "form": "Sup. to Inf.",
+            "rihan": "Mniet'e ghan.",
+            "translation": "Throw the ball."
+          },
+          {
+            "form": "Sup. to Inf. Neg.",
+            "rihan": "Mneit'ekhe ghan.",
+            "translation": "Don't throw the ball."
+          },
+          {
+            "form": "Note",
+            "rihan": "Note: -'e is used when the verb ends in a consonant or the letters a, æ or e. If the verb ends in i or o, -i is used. If the verb ends in u, -o is used.",
+            "translation": ""
+          }
+        ]
+      },
+      {
+        "id": "verb-paradigm-22",
+        "title": "Present Participles",
+        "rows": [
+          {
+            "form": "Active/Reflexive",
+            "rihan": "Ehhaaienh dræs.",
+            "translation": "The sleeping man."
+          },
+          {
+            "form": "Passive",
+            "rihan": "Hedræanh rii.",
+            "translation": "He is being hurt."
+          }
+        ]
+      },
+      {
+        "id": "verb-paradigm-23",
+        "title": "Past Participles",
+        "rows": [
+          {
+            "form": "Active/Reflexive",
+            "rihan": "Hedræeri rii.",
+            "translation": "He was hurt."
+          },
+          {
+            "form": "Passive",
+            "rihan": "Hedræari rii.",
+            "translation": "He was being hurt."
+          }
+        ]
+      },
+      {
+        "id": "verb-paradigm-24",
+        "title": "Infinitives",
+        "rows": [
+          {
+            "form": "Indicative",
+            "rihan": "Mneiter",
+            "translation": "To throw."
+          },
+          {
+            "form": "Continuative",
+            "rihan": "Mneiteri",
+            "translation": "To be throwing."
+          },
+          {
+            "form": "Perfect",
+            "rihan": "Mneiteir",
+            "translation": "To be thrown."
+          }
+        ]
+      }
+    ]
+  },
+  "pronouns": {
+    "title": "Pronoun System & Socio-Cultural Modalities",
+    "summary": "Rihan personal pronouns decline by case (Nom-Acc, Genitive, Dative) and vary across four levels of social status and caste modality: Normal, Formal Nonmodal, Superior-to-Inferior, and Inferior-to-Superior.",
+    "personalTable": [
+      [
+        "",
+        "Singular",
+        "Plural"
+      ],
+      [
+        "Nom-AccSubject-Object",
+        "GenitivePossessive",
+        "DativeIndirect Object",
+        "Nom-AccSubject-Object",
+        "GenitivePossessive",
+        "DativeIndirect Object"
+      ],
+      [
+        "First",
+        "Normal",
+        "arhemI, me",
+        "arhammy, mine",
+        "arvha(to) me",
+        "mneanwe, us",
+        "mneiour, ours",
+        "mnevher(to) us"
+      ],
+      [
+        "Formal,nonmodal",
+        "rhanneI, me",
+        "rhanammy, mine",
+        "rhanvha(to) me"
+      ],
+      [
+        "Formal,sup-to-inf",
+        "rhhæI, me",
+        "rhhammy, mine",
+        "rhhævha(to) me"
+      ],
+      [
+        "Formal,inf-to-sup",
+        "rehI, me",
+        "rhammy, mine",
+        "revvha(to) me"
+      ],
+      [
+        "Second",
+        "Normal",
+        "hwiyou",
+        "hwaiyour, yours",
+        "hwavha(to) you",
+        "hrianyou (all)",
+        "hrænyour, yours",
+        "hravher(to) you (all)"
+      ],
+      [
+        "Formal,nonmodal",
+        "hwioyou",
+        "hwaoiyour, yours",
+        "hwaovha(to) you"
+      ],
+      [
+        "Formal,sup-to-inf",
+        "khiayou",
+        "khæiyour, yours",
+        "khavha(to) you"
+      ],
+      [
+        "Formalinf-to-sup",
+        "nnearhyou",
+        "nnerhaiyour, yours",
+        "nnearvha(to) you"
+      ],
+      [
+        "Third",
+        "Masculine",
+        "diihe, him",
+        "diamhis",
+        "diivha(to) him",
+        "diinthey, them (all male)",
+        "diientheir, theirs (all male)",
+        "diivher(to) them (all male)"
+      ],
+      [
+        "Feminine",
+        "riishe, her",
+        "riamhers",
+        "riivha(to) her",
+        "riinthey, them (all female)",
+        "riientheir, theirs (all female)",
+        "riivher(to) them (all female)"
+      ],
+      [
+        "Neuter",
+        "æiit",
+        "æimits",
+        "æivha(to) it",
+        "lloannthey, them (mixed gender)",
+        "lloannentheir, theirs (mixed gender)",
+        "lloannvher(to) them (mixed gender)"
+      ]
+    ],
+    "demonstratives": [
+      {
+        "term": "t'an",
+        "type": "Demonstrative",
+        "meaning": "this (near speaker, singular)"
+      },
+      {
+        "term": "t'in",
+        "type": "Demonstrative",
+        "meaning": "these (near speaker, plural)"
+      },
+      {
+        "term": "t'en",
+        "type": "Demonstrative",
+        "meaning": "that (away from speaker, singular)"
+      },
+      {
+        "term": "t'on",
+        "type": "Demonstrative",
+        "meaning": "those (away from speaker, plural)"
+      }
+    ],
+    "interrogatives": [
+      {
+        "term": "ihr",
+        "type": "Interrogative",
+        "meaning": "who"
+      },
+      {
+        "term": "eh",
+        "type": "Interrogative",
+        "meaning": "what"
+      },
+      {
+        "term": "vikra",
+        "type": "Interrogative",
+        "meaning": "where"
+      },
+      {
+        "term": "nau",
+        "type": "Interrogative",
+        "meaning": "when"
+      },
+      {
+        "term": "alheu",
+        "type": "Interrogative",
+        "meaning": "why"
+      },
+      {
+        "term": "nim",
+        "type": "Interrogative",
+        "meaning": "how"
+      }
+    ]
+  },
+  "modifiersAndParticles": {
+    "title": "Adjectives, Adverbs, Prepositions, Postpositions & Numbers",
+    "summary": "Comprehensive overview of substantive phrase modifiers, adverbial comparison, pre/postpositions with case governances, and the base-10 numerical system.",
+    "adjectives": {
+      "summary": "Adjectives follow the noun they modify and agree in number and case. In a substantive phrase of multiple adjectives, case is marked only on the final adjective.",
+      "comparison": [
+        {
+          "degree": "Comparative (more)",
+          "normal": "Suffix -lh",
+          "formal": "Suffix -ehu"
+        },
+        {
+          "degree": "Negative Comparative (less)",
+          "normal": "Suffix -khe",
+          "formal": "Suffix -khehu"
+        },
+        {
+          "degree": "Superlative (most)",
+          "normal": "Prefix ih- + suffix -lh",
+          "formal": "Prefix ih- + suffix -ehu"
+        }
+      ]
+    },
+    "adverbs": {
+      "summary": "Adverbs are derived from adjectives using the suffix -ev (e.g., aledev = ably, ih'æfauev = abundantly). They use the same comparative affixes as adjectives."
+    },
+    "numbers": {
+      "summary": "Rihan employs a base-10 decimal system. Thousands are expressed with 'dhei' (a group of three zeroes). 'Kre-dhei' represents two groups of zeroes (1 million), 'sei-dhei' represents three groups (1 billion), and 'mnhe-dhei' represents four groups (1 trillion). Fractions use the particle 'erh'', and decimals use 'errah'.",
+      "table": [
+        [
+          "Cardinal Numbers",
+          "Ordinal Numbers",
+          "Adverbial Numbers"
+        ],
+        [
+          "0",
+          "lliu",
+          "-",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "1",
+          "hwi",
+          "1st",
+          "nuhwir, ih'hwi",
+          "once",
+          "joaie"
+        ],
+        [
+          "2",
+          "kre",
+          "2nd",
+          "nukrer",
+          "twice",
+          "caehh'kre"
+        ],
+        [
+          "3",
+          "sei",
+          "3rd",
+          "nuseir",
+          "3 times",
+          "caehh'sei"
+        ],
+        [
+          "4",
+          "mne",
+          "4th",
+          "numner",
+          "4 times",
+          "caehh'mne"
+        ],
+        [
+          "5",
+          "rhi",
+          "5th",
+          "nurhir",
+          "5 times",
+          "caehh'rhi"
+        ],
+        [
+          "6",
+          "fve",
+          "6th",
+          "nufver",
+          "6 times",
+          "caehh'fve"
+        ],
+        [
+          "7",
+          "lli",
+          "7th",
+          "nullir",
+          "7 times",
+          "caehh'lli"
+        ],
+        [
+          "8",
+          "the",
+          "8th",
+          "nuther",
+          "8 times",
+          "caehh'the"
+        ],
+        [
+          "9",
+          "lhi",
+          "8th",
+          "nulhir",
+          "9 times",
+          "caehh'lhi"
+        ],
+        [
+          "10",
+          "dha",
+          "10th",
+          "nudhar",
+          "10 times",
+          "caehh'dha"
+        ],
+        [
+          "11",
+          "dha'hwi",
+          "11th",
+          "nudha'hwir",
+          "11 times",
+          "caehh'dha'hwi"
+        ],
+        [
+          "12",
+          "dha'kre",
+          "12th",
+          "nudha'krer",
+          "12 times",
+          "caehh'dha'kre"
+        ],
+        [
+          "20",
+          "kra",
+          "20th",
+          "nukrar",
+          "20 times",
+          "caehh'kra"
+        ],
+        [
+          "30",
+          "seha",
+          "30th",
+          "nusehar",
+          "30 times",
+          "caehh'seha"
+        ],
+        [
+          "40",
+          "mnha",
+          "40th",
+          "numnhar",
+          "40 times",
+          "caehh'mnha"
+        ],
+        [
+          "50",
+          "rha",
+          "50th",
+          "nurhar",
+          "50 times",
+          "caehh'rha"
+        ],
+        [
+          "60",
+          "fvha",
+          "60th",
+          "nufvhar",
+          "60 times",
+          "caehh'fvha"
+        ],
+        [
+          "70",
+          "lla",
+          "70th",
+          "nullar",
+          "70 times",
+          "caehh'lla"
+        ],
+        [
+          "80",
+          "thha",
+          "80th",
+          "nuthhar",
+          "80 times",
+          "caehh'thha"
+        ],
+        [
+          "90",
+          "lha",
+          "90th",
+          "nulhar",
+          "90 times",
+          "caehh'lha"
+        ],
+        [
+          "100",
+          "khu",
+          "100th",
+          "nukhur",
+          "100 times",
+          "caehh'khu"
+        ],
+        [
+          "101",
+          "khu-hwi",
+          "101th",
+          "nukhu-hwir",
+          "101 times",
+          "caehh'khu-hwir"
+        ],
+        [
+          "110",
+          "khu-dha",
+          "110th",
+          "nukhu-dha",
+          "110 times",
+          "caehh'khu-dha"
+        ],
+        [
+          "111",
+          "khu-dha'hwi",
+          "111th",
+          "nukhu-dha'hwir",
+          "111 times",
+          "caehh'khu-dha'hwir"
+        ],
+        [
+          "200",
+          "kru",
+          "200th",
+          "nukrur",
+          "200 times",
+          "caehh'kru"
+        ],
+        [
+          "300",
+          "sehu",
+          "300th",
+          "nusehur",
+          "300 times",
+          "caehh'sehu"
+        ],
+        [
+          "400",
+          "mnhu",
+          "400th",
+          "numnhur",
+          "400 times",
+          "caehh'mnhu"
+        ],
+        [
+          "500",
+          "rhu",
+          "500th",
+          "nurhur",
+          "500 times",
+          "caehh'rhu"
+        ],
+        [
+          "600",
+          "fvhu",
+          "600th",
+          "nufvhur",
+          "600 times",
+          "caehh'fvhu"
+        ],
+        [
+          "700",
+          "llu",
+          "700th",
+          "nullur",
+          "700 times",
+          "caehh'llu"
+        ],
+        [
+          "800",
+          "thhu",
+          "800th",
+          "nuthhur",
+          "800 times",
+          "caehh'thhu"
+        ],
+        [
+          "900",
+          "lhu",
+          "900th",
+          "nulhur",
+          "900 times",
+          "caehh'lhu"
+        ],
+        [
+          "1,000",
+          "hwi dhei",
+          "1,000th",
+          "nuhwi'dheir",
+          "1,000 times",
+          "caehh'hwi'dhei"
+        ],
+        [
+          "2,000",
+          "kre dhei",
+          "2,000th",
+          "nukre'dheir",
+          "2,000 times",
+          "caehh'kre'dhei"
+        ],
+        [
+          "2,111",
+          "kre dhei khu-dha'hwi",
+          "2,111th",
+          "nukre'dhei'khu-dha'hwir",
+          "2,111 times",
+          "caehh'kre'dhei'khu-dha'hwi"
+        ],
+        [
+          "43,000",
+          "mnha'sei dhei",
+          "43,000th",
+          "numnha'sei'dheir",
+          "43,000 times",
+          "caehh'mnha'sei'dhei"
+        ],
+        [
+          "365,000",
+          "sehu-fvha'rhi dhei",
+          "365,000th",
+          "nusehu-fvha'rhi'dheir",
+          "365,000 times",
+          "caehh'sehu-fvha'rhi'dhei"
+        ],
+        [
+          "1 million",
+          "hwi kre-dhei",
+          "millionth",
+          "nuhwi'kre-dheir",
+          "a million times",
+          "caehh'hwi'kre-dhei"
+        ],
+        [
+          "2 million",
+          "kre kre-dhei",
+          "2-millionth",
+          "nukre'kre-dheir",
+          "2 million times",
+          "caehh'kre'kre-dhei"
+        ],
+        [
+          "43 million",
+          "mnha'sei kre-dhei",
+          "43-millionth",
+          "numnha'sei'kre-dheir",
+          "43 mil. times",
+          "caehh'mnha'sei'kre-dhei"
+        ],
+        [
+          "1 billion",
+          "hwi sei-dhei",
+          "a billionth",
+          "nuhwi'sei-dheir",
+          "billion times",
+          "caehh'hwi'sei-dhei"
+        ],
+        [
+          "1 trillion",
+          "hwi mnhe-dhei",
+          "a trillionth",
+          "nuhwi'mnhe-dheir",
+          "trillion times",
+          "caehh'hwi'mnhe-dhei"
+        ]
+      ]
+    }
+  },
+  "syntax": {
+    "title": "Sentence Syntax, Clause Architecture & Word Order",
+    "summary": "Standard Rihan clause architecture admits two permissible word orders: Subject-Verb-Object (SVO) and Verb-Object-Subject (VOS). Questions are formed with the suffix -difv or the particle ie.",
+    "wordOrder": [
+      {
+        "type": "SVO (Subject-Verb-Object)",
+        "description": "Standard declarative order used in formal narrative, administrative declarations, and technical manuals.",
+        "example": "Amarik mniet ghan. (Amarik throws the ball.)"
+      },
+      {
+        "type": "VOS (Verb-Object-Subject)",
+        "description": "Classical literary and military order emphasizing the action before attributing agency.",
+        "example": "Mniet ghan Amarik. (Throws the ball Amarik.)"
+      }
+    ],
+    "questions": {
+      "suffix": "-difv",
+      "description": "Affixed to the main verb to turn any statement into an inquiry.",
+      "examples": [
+        {
+          "rihan": "Dochai-difv Ænglish hwi?",
+          "translation": "Do you speak English?"
+        },
+        {
+          "rihan": "Narihu-difv hwi?",
+          "translation": "What is your name?"
+        },
+        {
+          "rihan": "Ihir-difv hwi?",
+          "translation": "What do you do? / What is your post?"
+        }
+      ]
+    },
+    "sampleClause": {
+      "text": "Au'e, arhem hnafirh-ra galae'Rihan ssiun ch'Rihan.",
+      "translation": "Indeed, I firmly see the Romulan Fleet advancing toward Romulus.",
+      "breakdown": [
+        {
+          "element": "Au'e",
+          "role": "Emphatic affirmation particle ('Indeed / Certainly')"
+        },
+        {
+          "element": "arhem",
+          "role": "Subject pronoun (1st Person Singular, Nominative)"
+        },
+        {
+          "element": "hnafirh-ra",
+          "role": "Transitive verb in assertive aspect ('see with conviction')"
+        },
+        {
+          "element": "galae'Rihan",
+          "role": "Direct object noun phrase in Accusative ('Romulan Fleet')"
+        },
+        {
+          "element": "ssiun",
+          "role": "Preposition governing destination (+NA, 'towards')"
+        },
+        {
+          "element": "ch'Rihan",
+          "role": "Locative noun with planetary prefix ('Romulus')"
+        }
+      ]
+    }
+  },
+  "lessons": [
+    {
+      "id": "lesson-1",
+      "code": "Lesson 1",
+      "title": "Lesson 1: Common Words, Class & Rank",
+      "description": "Introduction to Rihan societal hierarchy, formal vs informal address, greetings, gratitude, simple dialogues, and phonetics.",
+      "vocabulary": [],
+      "content": "<< Pronunciation\nLearn Romulan\nLesson 2 >>\nClass and Rank\nRihan society is based on class and rank.  Thus its language reflects the divisions and formalities of such a system. When you speak to a Rihanha (a Romulan person) it is very important that  you use the proper form of address.\nRihan has four different class/rank variations:\nNormal\nalso called Informal\n(used only among family and close friends)\nFormal Superior-to-Inferior (sup>inf)\n(used when speaking to someone of a lesser rank)\nFormal Inferior-to-Superior (inf>sup)\n(used when speaking to someone of a higher rank)\nFormal Nonmodal (non)\n(used when speaking to an equal)\nWhen the rank or class of the person to whom you are speaking is unknown, it is safe to use the Formal Nonmodal variation.  In addition, a few common words have taken on a Semiformal state which can be safely used in any situation.\nSimple Words and Phrases\nGreetings and Farewells\nJolan'tru\nSemiformal “hello,” the most popular greeting.  Used as both “hello” and “goodbye.”\nY'hhau\nAn informal hello, used among friends and family\nÆfvadh\nFormal greeting, \"be welcome\"\nShaoi ben\nFormal greeting, superior to inferior\nShaoi dan\nFormal greeting, nonmodal\nShaoi kon\nFormal greeting, inferior to superior\nBedah\nFormal goodbye\nBed aoi\nGoodbye forever\nThank you\nKhnai'ra\nSemiformal; nonmodal\nKhnai'ru rhissiuy\nSuperior to inferior\nKhlinæ arhem\nInferior to superior\nYes and No\nIe\nYes\nDaie\nYes, inferior to superior\nAu'e\nAn emphatic yes\nDhat\nNo\nA Simple Conversation\nLet's look at a simple conversation in Rihan.  Don't worry about grammar in the following examples.  Just try to get an understanding of how the language flows.  We'll concentrate on learning grammar later.\nPretend you're a Federation trade representative name Susan Taylor who has been sent to Romulus on a diplomatic mission.  You've just arrived at the main spaceport in Ra'tleihfi, the Romulan capital city, and you're to be met by a Romulan government official who will act as your escort while on the planet.  You don't know Rihan very well, so you decide to ask him if he speaks English.\nFirst, you say:\nJolan'tru.  Dochai-difv Ænglish hwio?\nJOH-lahn'trew. Do-CHAH-ee deev AYN-glish HWEE-oh?\nJolan'tru\nwe have learned is a common greeting among the Rihanh (Romulan people).\nÆnglish\nshould be apparent as referring to the English language.  But what about\nDochai-difv\nand\nhwio\n?\nThere are three ways of asking questions in Rihan.  One way is by affixing the suffix\n-difv\nto the verb.  (We will learn the other two in later lessons.)\nDochai\nis the Rihan verb for “speak.”  So\ndochai-difv\nmeans “do you speak?”\nHwio\nis the nonmodal nominative case for “you.”  (Again, we'll learn more about case later.)\nThus:\nJolan'tru.  Dochai-difv Ænglish hwio?\nHello.  Do you speak English?\n(Literally:)  Hello.  Do speak English you?\nRihan word order can be different than in English.  Sentence order is either\nSubject-Verb-Object (SVO)\nor\nVerb-Object-Subject (VOS)\n.  The above sentence follows the latter rule.\nThe man responds:\nDhat, rhanne dochaikhe Ænglish.  Dochai-difv Rihan hwio?\nThaht, R\nH\nAH-nyeh doh-chah-EE-K\nh\neh AYN-glish.  Doh-CHA-ee deev REE-hahn HWI-oh\nNo, I don't speak English.  Do you speak Rihan?\nWe have seen that\ndhat\nmeans “no.”\nDochaikhe\nis the negative form of\ndochai\n, thus it means “do not speak.”\nRhanne\nis the nomodal nominative case for “I.”  Word order is SVO here.\nYou respond to the man:\nRhanne dochai Rihan khiilalev.  Narihu Susan Taylor rhanne.  Narihu-difv hwio?\nR\nH\nAH-nyeh doh-CHA-ee REE-hahn K\nH\nEE-lah-lev.  Nah-REE-hoo\nSusan Taylor\nR\nH\nAH-nyeh.  Nah-REE-hoo deev HWI-oh?\nI speak Rihan a little.  My name is Susan.  What is your name?\nKhiilalev\nmeans “a little.”\nNa\nis a verb that means “to be called.”\n-rihu\nis a verb ending that expresses the reflexive (\"-self,\" as in \"I hit myself\") in the continuative aspect (an ongoing action).  So\nNarihu Susan Taylor rhanne\nliterally means “I am calling myself Susan Taylor.”\nNarihu-difv hwio\nwould be “What are you calling yourself?”\nThis particular method of asking someone's name is a peculiarity of Rihan culture.  Rihan personal names can be rather complicated, and if often isn't clear how someone wishes to be addressed even if you know their full formal name.  People also might hide their identity in certain situations for fear of their actions being reported to the Tal'Shiar, thus Romulans always ask what the other person wishes to be called rather than requesting their name.  Requesting a\nfvadni\n, \"true name,\" is done only by authority figures, never in polite conversation.\nThe man says:\nNarihu Helev Ekkhæ rhanne.  Rhanam vahuus.\nHEH-lev EK-k\nh\nay nah-REE-hoo.  R\nH\nAH-nahm va-HOOS.\nMy name is Helev Ekkhæ.  I'm pleased to meet you.\nRhanam vahuus\nliterally means “my pleasure.”\nExercise\nNow let's look at that conversation again uninterrupted.  See if you can follow along without referring back to the examples.\nSusan:\nJolan'tru.  Dochai-difv Ænglish hwio?\nHelev:\nDhat, Rhanne dochaikhe Ænglish.  Dochai-difv Rihan hwio?\nSusan:\nRhanne dochai Rihan khiilalev.  Narihu Susan Taylor rhanne.  Narihu-difv hwio?\nHelev:\nNarihu Helev Ekkhæ rhanne.  Rhanam vahuus.\n<< Pronunciation\nLearn Romulan\nLesson 2 >>"
+    },
+    {
+      "id": "lesson-2",
+      "code": "Lesson 2",
+      "title": "Lesson 2: Introduction to Nouns & Declension",
+      "description": "Nominative-Accusative, Genitive, and Dative cases. Plural formations across vowel and consonant stems, articles, and the 'Ahr' copula.",
+      "vocabulary": [
+        {
+          "term": "færre",
+          "pos": "v.",
+          "meaning": "to hit"
+        },
+        {
+          "term": "ghan",
+          "pos": "n.",
+          "meaning": "ball"
+        }
+      ],
+      "content": "<< Lesson 1\nLearn Romulan\nLesson 3 >>\nNoun Cases\nVocabulary\nfærre\nv.\nto hit\nghan\nn.\nball\nJhan\nn.\nJohn\nRihan nouns have three cases: the\nNominative-Accusative\n(subject-direct object),\nGenitive\n(possessive) and\nDative\n(indirect object). Nouns also have six regular declensions:\nProper Nouns:\nnames, cities, planets, etc.\nGroup 1 Nouns:\nnouns ending in\n-æ\n,\n-e\nand\n-i\nGroup 2 Nouns:\nnouns ending in\n-a\n,\n-o\nand\n-u\nGroup 3 Nouns:\nnouns ending in a consonant but not\n-am\nGroup 4 Nouns:\nnouns ending in\n-sam\nGroup 5 Nouns:\nnouns ending in\n-am\nbut not\n-sam\nThe\nNominative-Accusative\ncase is used for both the subject and the direct object of the sentence. The subject of a sentence is the person or object performing the action. The direct object is the person or object being acted upon. In the sentence, “John hit the ball,” John is the subject, and ball is the direct object. It is what John hit.\nRemember that Rihan sentence order can be either Subject-Verb-Object (SVO) or Verb-Object-Subject (VOS). Though both the subject and direct object use the same declension, the set word order makes it easy to distinguish which word is the subject and which is the direct object.\nJhan færre ghan.\nFærre ghan Jhan.\nJohn hit the ball.\nThe Nominative-Accusative case is the dictionary case for nouns and adjectives. We'll learn more about adjectives and direct objects in a later chapter.\nPlurals\nPlurals in Rihan are formed, like in English, by the addition of suffixes.  The following table illustrates how each noun group forms its plural in the Nominative-Accusative case.\nGroup\nSuffix\nSingular Example\nPlural Example\nProper Nouns\ndrop\n-ha\nif present and add\n-su\nRihanha\nRomulan\nRihannsu\nRomulans\nGroup 1\n-in\ndohhæ\nhouse\ndohhæin\nhouses\nGroup 2\n-r\nitaeru\ndoor\nitaerur\ndoors\nGroup 3\n-ir\nahlh\nahlhir\nanimal\nanimals\nGroup 4\ndrop final\n-m\n, add\n-i\nravsam\nsibling\nravsai\nsiblings\nGroup 5\nrhadam\nperson\nrhadai\npersons/people\nCertain nouns decline in an irregular manner. These are rare. In fact, only three common nouns fall in this category:\nhfai\n,\nhfihar\nand\neredh\n. They form their plural in the Nominative-Accusative case thusly:.\nhfai\nservant\nhfehan\nservants/people\nhfihar\nhouse-clan\nhfihmn\nhouse-clans\neredh\ncadet\neredhin\ncadets\nArticles (a, an, the)\nIn English, we have three articles:\na\n,\nan\n,\nthe\n. Rihan does not use articles. Thus,\ndi'ranov\ncan mean “father,” “a father,” and “the father,” depending on its usage.\nTo Be\nVocabulary\ndi'ranov\nn.\nfather\ndræs\nn.\nman\nfælirh\nn.\nson\nleih\nn.\ncommanding officer\nnviahr\nn.\nwoman\nsæhne\nn.\nofficers\nTerrhaha\nn.\nHuman\nRihan has no verb for “to be.” In English, we use “to be” in many different expressions. One way is to equate one noun with another noun or an adjective: e.g.“The man is an officer.” This is called an\nappositive\n. In Rihan, the prefix\nahr'\nis used to indicate an appositive.\nAhr'\nis always placed at the beginning of a sentence or clause.\nAhr'nvaihr leih.\nThe commanding officer is a woman.\nThe second noun (or the adjective), which in the above example is\nnvaihr\n, \"woman,\" is placed after\nahr'\n.  If\nleih\n, \"commanding officer,\" is placed after\nahr'\n, the sentence takes on a different meaning.\nAhr'leih nviahr.\nThe woman is a commanding officer.\nAhr'\ncan be used in the singular or the plural.  It can also be used with pronouns, with two exceptions.  To express a statement such as\n“you are x,”\nwhere x is a noun or an adjective, Rihan uses the word\nhwiiy\n.\nHwiiy dræs.\nYou are a man.\nIt has a plural:\nhwiiyir\n.\nHwiiyir Terrhasu.\nYou are humans.\n“This is”\ncan be expressed in Rihan by the prefix\naihr'\n.\nAihr'leih.\nThis is the captain.\nIts plural,\n“these are,”\nis expressed by\naihrir'\n.\nAihrir'sæhnein.\nThese are the officers.\nAnd\nThe Rihan word for \"and\" is\nu'\n.\nu'\ncombines with the word following it.\ndi'ranov u'fælirh\nfather and son\nPractical Use\nVocabulary\nailhun\nn.\nwife\npænhe\nn.\ndaughter\nrhhæ\npron.\nI\n(s>i)\nveoth\nn.\nchild\nNow let's put what you've learned to practical use by continuing our story from the previous lesson. Helev Ekkhae has brought you to his home to meet his family. He introduces them:\nHelev:\nAihr'ailhun rhanam, Jisit.\nThis is my wife, Jisit.\nRhanam\nis the possessive prounoun “my.” It follows the noun it possesses.\nSusan:\nShaoi dan.\nHello.\nJisit:\nÆfvadh.\nBe welcome.\nHelev:\nAihrir'veothir rhanam: fælirh rhanam, Væbn, u'pænhe rhanam, Kul.\nThese are my children: my son, Vaebn, and my daughter, Kul.\nSusan:\nShaoi ben.\nHello.\nNotice here that you shift from the nonmodal form to the superior-to-inferior form. You are addressing children.  Likewise, children use the inferior-to-superior form when speaking to adults.\nVæbn:\nShaoi kon.\nHello.\nKul:\nHwiiy Terrhaha, ie?\nAre you human?\nHere we encounter a second way to ask a question.\n-difv\ncan only be used when there is a verb in the sentence, as it must be attached to it. In sentences without a verb, questions are formed by adding\nie\n, “yes,” at the end. So literally she's asking “You are human, yes?”\nSusan:\nIe, ahr'Terrhaha rhhæ.\nYes, I'm human.\n<< Lesson 1\nLearn Romulan\nLesson 3 >>"
+    },
+    {
+      "id": "lesson-3",
+      "code": "Lesson 3",
+      "title": "Lesson 3: Introduction to Verbs & Aspects",
+      "description": "Present and past tenses, indicative and continuative aspects, person inflection, and negative suffixation (-ukhe / -akhe).",
+      "vocabulary": [],
+      "content": "<< Lesson 2\nLearn Romulan\nLesson 4 >>\nVerbs are the most difficult part of Rihan grammar for English speakers to learn, as they conjugate much differently than do English verbs.  Instead they conjugate similar to verbs in Latin or in one of its modern descendants, like Spanish or Italian.  Rihan verb conjugations are regular though, so the good news is that once you learn them, you can easily conjugate any verb without having to remember a long list of exceptions.\nThere are two simple tenses, three aspects, three voices, and four moods of Rihan verbs.  English has many of the same verb types, though in English there are usually only two or three different forms of a verb that are used across all the types, while in Rihan there are 60.\nDon't panic just yet!  You're not expected to learn all 60 at once.  We'll start off with the most commonly used verb forms and slowly go from there.  Once you've learned several verb forms, you'll quickly discover patterns in their conjugation which will make them easier to remember.\nPresent and Past\nThis lesson will focus on what in English we commonly call\npresent\nand\npast\ntense verbs in both their positive (\nindicative\n) and\nnegative\nmoods.  The dictionary form of Rihan verbs is the\nPresent Active Indicative Indicative\n.  We'll just call it the present tense though, as it serves the same function as the English present tense.\nTo form the past tense, or the\nPast Active Indicative Indicative\n, you simply add the suffix\n-n\nto the end of the present tense.\nTo form the negative mood of the present tense, called the\nPresent Active Indicative Negative\n, you simply add\n-(u)khe\nto the present tense.  The\nu\nis inserted if the verb ends in a consonent, otherwise only\n-khe\nis added.\nTo form the negative mood of the past tense, called the\nPast Active Indicative Negative\n, you add\n-akhe\nto the end of the present tense.\nCommon Rihan Verbs\nPresent\nurri\ngo\ndochai\nspeak\nnveni\nwalk\nehhaai\nsleep\nagollh\neat\nPast\nurrin\nwent\ndochain\nspoke\nnvenin\nwalked\nehhaain\nslept\nagollhn\nate\nPresent, Negative\nurrikhe\nnot go\ndochaikhe\nnot speak\nnvenikhe\nnot walk\nehhaaikhe\nnot sleep\nagollhukhe\nnot eat\nPast, Negative\nurriakhe\ndidn't go\ndochaiakhe\ndidn't speak\nnveniakhe\ndidn't walk\nehhaaiakhe\ndidn't sleep\nagollhakhe\ndidn't eat\nPerson\nRihan verbs do not change for person when using pronouns.  Whether the pronoun is first person, second person, or third person, the verb is the same.\nArhem urri.\nI go. I am going.\nRii urri.\nShe goes. She is going.\nLike and Not Like\nSome Rihan verbs express the negative in their positive form.  Two such common occurrences are with the verbs\nfvakiir\n, \"to dislike an object or thing,\" and\nchohha\n, \"to dislike a person.\"\nThe verb\ndrahha\nmeans \"to like,\" but when one wishes to express that they don't like someone or something, they would properly use\nfvakiir\nand\nchohha\ninstead of creating a negative version of\ndrahha\n.\nIn common speech, though, especially among the poor and uneducated, one might hear the words\ndrahhakhe\nor\ndrahha'akhe\n.  This is grammatically incorrect.  It is similar to using an English double negative, e.g. \"I didn't get no ticket.\"  Such usage may legitimately occur, however, in humor, poetry, or other places where language play is often employed.\nWords such as\nchohhakhe\n, \"to not dislike someone,\" and \"\nfvakiirukhe\n, \"to not dislike an object or a thing,\" are\nnot\nincorrect, however.  To use these words would be to express that one does not hate someone or something as had been implied.\nMan:\nHwi chohha arhem.\nYou dislike me.\nWoman:\nDhat, arhem chohhakhe hwi.\nNo, I do NOT dislike you.\n<< Lesson 2\nLearn Romulan\nLesson 4 >>"
+    },
+    {
+      "id": "lesson-4",
+      "code": "Lesson 4",
+      "title": "Lesson 4: Personal Pronouns & Modalities",
+      "description": "First, second, and third person pronouns across Normal, Formal Nonmodal, Superior-to-Inferior, and Inferior-to-Superior modes.",
+      "vocabulary": [],
+      "content": "<< Lesson 3\nLearn Romulan\nLesson 5 >>\nPersonal pronouns are slightly more complex in Rihan than they are in English.  There are two main differences from English:\nFirst Person\nand\nSecond Person\npronouns have four singular variants which are based on class and rank.  It is important to use the correct form when addressing someone.\nRihan has a plural version of the\nThird Person neuter\npronoun that is used when speaking about a group that is mixed in gender or of indeterminate gender.\nPersonal pronouns in the Nominative-Accusative case\nSingular\nPlural\nFirst Person\nNormal\narhem\nI, me\nmnean\nwe, us\nFormal,\nnonmodal\nrhanne\nI, me\nFormal,\nsup-to-inf\nrhhæ\nI, me\nFormal,\ninf-to-sup\nreh\nI, me\nSecond Person\nNormal\nhwi\nyou\nhrian\nyou (all)\nFormal,\nnonmodal\nhwio\nyou\nFormal,\nsup-to-inf\nkhia\nyou\nFormal\ninf-to-sup\nnnearh\nyou\nThird Person\nMasculine\ndii\nhe, him\ndiin\nthey, them (all male)\nFeminine\nrii\nshe, her\nriin\nthey, them (all female)\nNeuter\næi\nit\nlloann\nthey, them (mixed gender)\nProper Usage of Class and Rank Variants\nFor \"I,\" use\narhem\nwhen speaking to family or friends, or in other informal situations.\nArhem yhfev.\nI run\nBut use\nrhanne\n,\nrhhæ\n, or\nreh\nwhen speaking in a formal situation.\nRhanne\nis nonmodal and should be used when speaking to someone equal in class or rank, and it can also be used when you are unsure of the class or rank of the person to whom you are speaking.\nRhanne yhfevn.\nI ran\nRhhæ\nshould be used, though, when speaking to someone who is inferior to you in class or rank.\nRhhæ yhfevukhe.\nI don't run; I'm not running.\nReh\nmust be used when speaking to someone who is superior to you in class or rank.\nReh yhfevakhe.\nI didn't run.\nThe four variants of \"you\" follow the same pattern.\nIt is very important that you use the proper variant when talking to another person.  To use the wrong variant can be considered an insult and in some cases can result in loss of status.  For example, if a lower ranking officer in the military addressed their commanding officer using the superior-to-inferior version, it would be considered insubordination.  Also, to use the inferior-to-superior variant when speaking to someone of lower rank or class is equivalent to belittling them.\nChildren should always be spoken to by adults using the superior-to-inferiror variants, regardless of rank or class.  Likewise, children would always speak to adults using the inferior-to-superior variants.  An exception would be with family servants.  Servants should always be addressed with the superior-to-inferior variant, and they would always use the inferior-to-superior variant when performing their duties.\nShopkeepers and employees would use the inferior-to-superior variant when speaking to customers and clients.  It isn't always required for the customer or client to use the superior-to-inferior variant though.  The nonmodal can also be used.\n<< Lesson 3\nLearn Romulan\nLesson 5 >>"
+    },
+    {
+      "id": "lesson-5",
+      "code": "Lesson 5",
+      "title": "Lesson 5: Objects & Dative Case",
+      "description": "Direct objects in Nom-Acc case, indirect objects in Dative case, dative pronouns, and postpositional attachments (-vha, -vher).",
+      "vocabulary": [],
+      "content": "<< Lesson 4\nLearn Romulan\nExam 1 >>\nWe've already covered\ndirect objects\nto some extent in earlier lessons.  Remember that a direct object declines as part of the\nNominative-Accusative\ncase and that it follows the verb in a sentence.\nThe direct object of a sentence is the word receiving the action of the verb.  In the sentence \"John hit the ball,\" \"ball\" is the direct object.  The ball is what John hit.  It receives the action of being hit.  An\nindirect object\nis the noun which receives the direct object.  In the sentence \"John gave me the ball,\" \"me\" is the indirect object.  It is to whom John is giving the ball.\nIndirect objects form a separate case called the\nDative\n.\nThe Dative\nThe Dative case is formed by adding a suffix to the noun root (the Nominative-Accusative) case.  The suffix varies depending upon the noun group.\nNoun Formation in the Dative Case\nSingular\nPlural\nProper\n-(h)'ri\n-su'ri\n[2]\nGroup 1\n-vha\n-vher\nGroup 2\n-vha\n-vher\nGroup 3\n-evha\n-evher\nGroup 4\n-*sam\nto\n-sevha\n[1]\n-*sam\nto\n-sevher\n[1]\nGroup 5\n-*am\nto\n-evha\n[1]\n-*am\nto\n-evher\n[1]\nNotes: [1] An asterisk denotes the removal of a letter from the indicated location.  For example: \"\n-*am\nto\n-evha\n\" means to remove the\n-dam\nfrom\nrhadam\nbefore adding\n-evha\nto make\nrhaevha\n.\nAs you can see, all noun groups, except for Proper Nouns, follow the same basic pattern in the dative: ending in\n-vha\nfor the singular and\n-vher\nfor the plural.  That makes it easy to spot indirect objects in a sentence.  Indirect objects can be placed either before or after the direct object, depending on what the speaker or writer wishes to emphasize. Whichever object comes after the verb is the object being emphasized.\nArhem bontwen ilhæl dæftanevha.\nI gave the book to the girl.\n(Book is emphasized.)\nArhem bontwen dæftanevha ilhæl.\nI gave the girl the book.\n(Girl is emphasized.)\nNote that the indirect object in Rihan can often be translated into English as either an indirect object or a prepositional phrase.\nFor Proper Nouns. an\nh\nis often added to the end of the root if it ends in a consonant before adding the singular dative suffix\n'ri\n.  This never occurs with Proper Names, however.\nArhem bontwen ilhæl Helev'ri.\nI gave the book to Helev.\nbut:\nArhem bontwen ilhæl Rihanh'ri.\nI gave the book to a Romulan.\nThere are two nouns that are irregular in the dative:\nDative Singular\nDative Plural\nhfai,\nservant\nhfaevha\nhfaevher\nhfihar,\nhouse-clan\nhfihevha\nhfihevher\nThey also follow the pattern of having\n-vha\nin the singular and\n-vher\nin the plural.\nDative Pronouns\nPersonal pronouns have specific dative cases also.\nPersonal pronouns in the Dative case\nSingular\nPlural\nFirst Person\nNormal\narvha\n(to) me\nmnevher\n(to) us\nFormal,\nnonmodal\nrhanvha\n(to) me\nFormal,\nsup-to-inf\nrhhævha\n(to) me\nFormal,\ninf-to-sup\nrevvha\n(to) me\nSecond Person\nNormal\nhwavha\n(to) you\nhravher\n(to) you (all)\nFormal,\nnonmodal\nhwaovha\n(to) you\nFormal,\nsup-to-inf\nkhavha\n(to) you\nFormal\ninf-to-sup\nnnearvha\n(to) you\nThird Person\nMasculine\ndiivha\n(to) him\ndiivher\n(to) them (all male)\nFeminine\nriivha\n(to) her\nriivher\n(to) them (all female)\nNeuter\næivha\n(to) it\nlloannvher\n(to) them (mixed gender)\nYou can see that the Dative case for pronouns follows the same pattern as common nouns, using\n-vha\nin the singular and\n-vher\nin the plural.  The root form of some personal pronouns change though.\n<< Lesson 4\nLearn Romulan\nExam 1 >>"
+    },
+    {
+      "id": "lesson-6",
+      "code": "Lesson 6",
+      "title": "Lesson 6: Prepositions & Postpositions",
+      "description": "Spatial and temporal relational particles. Prepositions governing NA, G, and D cases; postpositions (mibh, -hel, dha, hsah, iut).",
+      "vocabulary": [],
+      "content": "Rihan uses\nprepositions\nmuch as English does.  Rihan also has several\npostpositions\n.  Postpositions work exactly as do prepositions; they simply come after the noun phrase instead of before it.\nPrepositions and postpositions follow no specific rules.  The noun phrase that follows or precedes them can be in any of the three cases, depending upon the positional, and some positionals are affixed  onto their noun, while others stand alone.  You'll simply have to memorize each one and its use, though there are some general rules that may help.\nTo\nIn English, the generic word \"to\" is used in a number of grammatical situations, and unfortunately it doesn't translate directly into one Rihan word.  Its various meanings in English are handled by several words in Rihan.\nThe word\ni\nis used in addressing people, such as at the beginning of a speech or letter, or when presenting a gift, e.g. \"To all,\" \"To John.\"  The noun following it is in the Nominative-Accusative case.\nI Hexce\nTo Hexce\n(in giving a gift)\nI nvaihrir\nTo the women\n(in the audience, when speaking publicly)\nIh\nis used for indicating the receiver of a verb's action.  It does exactly the same thing as the Dative case of a noun, and, no surprise, the noun following it will be the Dative case.  In most instances, it  isn't necessary to use\nih\n, and it typically should be left out in speech.  You may encounter it in written Rihan or in some spoken dialects of the language, but standard Rihan uses it only to emphasize the indirect object.\nHelev bontwe ghan Jisit'ri.\nHelev gave the ball to Jisit.\nHelev bontwe ghan ih Jisit'ri hrrauta s'Helev.\nHelev gave the ball to Jisit instead of Helev.\nIn this use, the point is being emphasized that the ball was given to Jisit and not Hexce.\nRu\nis used when expressing distance or destination, e.g. until, as far as.  The Nominative-Accusative follows it.\nArhem urri ru sihær.\nI'm going to the city. I'm going as far as the city.\nSsiun\nindicates direction, e.g towards.  It's also followed by the Nominative-Accusative case.\nArhem urri ssiun sihær.\nI'm going towards the city.\nHædl nveni ssiun Helev.\nThe baby is walking to Helev.  The baby is walking in the direction of Helev.\nFor and Inside\n\"For\" is also a complicated preposition in Rihan.  It has four different instances, two of which include\nssiun\n, where it means the same thing as \"towards.\"\nArhem rhæ ssiun sihær.\nI'm starting for the city.  I'm starting towards the city.\nIn that use,\nssiun\nis followed by the Nominative-Accusative case.\nSsiun\ncan also be followed by the Dative case.  When that occurs, it means \"for\" in the sense of \"for someone\" or \"for something.\"\nArhem hoauun ghan ssiun Helev'ri.\nI bought a ball for Helev.\nThis brings up one of the general rules for prepositions and postpositions.  When a positional has the sense of direction or movement, it is usually followed by the Nominative-Accusative case.  When it indicates location, it is usually followed by the Dative case.  This happens with many positionals.\nTo illustrate further, let's look at\nhrrafv\n, \"inside.\"\nDræs kilhran hrrafv dohhævha.\nThe man hid inside the house.\n(D, indicates location, no movement)\nDræs urrin hrrafv dohhæ.\nThe man went inside the house.\n(N-A, indicates movement and direction)\nWe'll learn the other positionals for \"for\" in a latter lesson.\nHrrau and H'rau\nOne of the most commonly encountered prepositions is\nhrrau\n.  It is also written and pronounced as\nh'rau\nin some regional dialects and in informal speech.\nHrrau\nis used in situations where in English we would use \"at,\" \"in\" and \"on/onto.\"  Like\nssiun\n,\nhrrau\nfollows the general rule described above and can take either the Nominative-Accusative case or the Dative case, depending upon its context.\nAhr'hrrau Deihuit'ri Deihu.\nThe Senator is at the Senate Building.\n(D, indicates location)\nDii mnietn ghan hrrau bhudt.\nHe threw the ball at the boy.\n(N-A, indicates movement and direction)\nIn the first example, we use the appositive indicator,\nahr'\n, since both the noun of the sentence and the prepositional phrase describe the subject.\nAhr'\nis used in most instances where a prepositional phrase describes location.\nAhr'hrrau hieravha leih.\nThe commanding officer is on the battle cruiser.\n(D, indicates location)\nDii mnietn ghan hrrau dohhæ'nomæs.\nHe threw the ball onto the roof.\n(N-A, indicates movement and direction)\nFor \"in,\" only the Dative is used.  The Nominative-Accusative version is provided by\nhrrafv\n, \"inside,\" as per above.\nAhr'hrrau Deihu'rhe'ri Deihu.\nThe Senator is in the Senate Chambers.\n(D, indicates location)\nDeihu urrin hrrafv Deihu'rhe.\nThe Senator went inside the Senate Chambers.\n(N-A, indicates movement and direction)\nMibh\nMibh\nis a postpostional that also follows the same general rule as does\nhrrafv\nand\nhrrau\n.  You would use\nmibh\nin situations where in English we would use \"on top\" or \"atop.\"\nAhr'krivha mibh ghan.\nThe ball is on top of the building.\n(D, indicates location)\nHwio mnietn ghan kri mibh.\nYou threw the ball on top of the building.\n(N-A, indicates movement and direction)"
+    },
+    {
+      "id": "exam-1",
+      "code": "Exam 1",
+      "title": "Exam 1: Comprehensive Linguistic Examination",
+      "description": "Formal proficiency assessment covering translation into English, translation into Rihan using SVO syntax, and translation using VOS syntax.",
+      "vocabulary": [
+        {
+          "term": "bhudt",
+          "pos": "n.",
+          "meaning": "boy"
+        },
+        {
+          "term": "bontwe",
+          "pos": "v.",
+          "meaning": "give"
+        },
+        {
+          "term": "dæftan",
+          "pos": "n.",
+          "meaning": "girl"
+        },
+        {
+          "term": "færre",
+          "pos": "n.",
+          "meaning": "hit"
+        },
+        {
+          "term": "hannam",
+          "pos": "n.",
+          "meaning": "message"
+        },
+        {
+          "term": "hfæi",
+          "pos": "v.",
+          "meaning": "send"
+        },
+        {
+          "term": "hyaa-aifv",
+          "pos": "n.",
+          "meaning": "disruptor"
+        },
+        {
+          "term": "kheh'irho",
+          "pos": "n.",
+          "meaning": "ale"
+        },
+        {
+          "term": "lagga",
+          "pos": "n.",
+          "meaning": "flower"
+        },
+        {
+          "term": "ovhshau",
+          "pos": "v.",
+          "meaning": "write"
+        },
+        {
+          "term": "phralæ",
+          "pos": "v.",
+          "meaning": "talk"
+        },
+        {
+          "term": "tharon",
+          "pos": "v.",
+          "meaning": "sit"
+        }
+      ],
+      "content": "<< Lesson 5\nLearn Romulan\nLesson 6 >>\nAt this point, you've learned enough basic Rihan to be able to read and write simple sentences.  Now it's time to test your skills.  Please complete the following exercises.  Many of the words have been used in previous lessons, so you should be familiar with them, though you may always refer back to the lessons if you need help, or you can use the dictionary search to help you remember words you may have forgotten.  When using the search function, you'll need to enter the root of the verb or noun.  If you aren't sure what the root is, just enter the first part of the word.  There are also many new words, and a vocabulary list is included.\nYou'll need to have JavaScript enabled to correctly take this exam or else you'll be able to see all the answers before you attempt to translate the sentences yourself.\nGood Luck!\nTranslate the following sentences into English:\nVocabulary\nbhudt\nn.\nboy\nbontwe\nv.\ngive\ndæftan\nn.\ngirl\nfærre\nn.\nhit\nhannam\nn.\nmessage\nhfæi\nv.\nsend\nhyaa-aifv\nn.\ndisruptor\nkheh'irho\nn.\nale\nlagga\nn.\nflower\novhshau\nv.\nwrite\nphralæ\nv.\ntalk\ntharon\nv.\nsit\nThæsha\nn.\nVulcan\nyyhle\nv.\nplay\nArhem urrin.\nClick for answer.\nI went.\nHide answer.\nPhralæ rii.\nClick for answer.\nShe talks.\nHide answer.\nLeih tharonukhe.\nClick for answer.\nThe commanding officer didn't sit.\nHide answer.\nNveniake Helev.\nClick for answer.\nHelev doesn't sleep.\nHide answer.\nNviahr færre dræs.\nClick for answer.\nThe woman hits the man.\nHide answer.\nOvhshaun-difv hannam diivha hwi?\nClick for answer.\nDid you write him a message?\nHide answer.\nTharonn-difv veothir?\nClick for answer.\nDid the children sit?\nHide answer.\nTharon-difv veothir?\nClick for answer.\nDo the children sit?\nHide answer.\nHwiiy Thæsha, ie?\nClick for answer.\nAre you Vulcan?\nHide answer.\nAhr'Rihanha bhudt.\nClick for answer.\nThe boy is Romulan.\nHide answer.\nAhr'nviahrir sæhnein.\nClick for answer.\nThe officers are women.\nHide answer.\nAihr'bhudt.\nClick for answer.\nThis is a boy.\nHide answer.\nAihrir'dæftanir.\nClick for answer.\nThese are girls.\nHide answer.\nDæftan u'bhudt yyhle.\nClick for answer.\nThe girl and the boy play.\nHide answer.\nFvakiir kheh'irho Terrhaha.\nClick for answer.\nThe Human doesn't like Romulan ale.\nHide answer.\nChohha Helev leih.\nClick for answer.\nThe commanding officer doesn't like Helev.\nHide answer.\nDrahhan leih rhanne.\nClick for answer.\nI liked the commanding officer.\nHide answer.\nLloann bontwen mnevher hyaa-aifvir.\nClick for answer.\nThey gave us disruptors.\nHide answer.\nHelev bontwe laggar Jisit'ri.\nClick for answer.\nHelev gives Jisit flowers.\nHide answer.\nArhem hfæiakhe hannamir hravher.\nClick for answer.\nI didn't send messages to (all of) you.\nHide answer.\nTranslate the following sentences into Rihan  using a Subject-Verb-Object order:\nHe didn't go.\nClick for answer.\nDii urriakhe.\nHide answer.\nHelev went.\nClick for answer.\nHelev urrin\n.\nHide answer.\nThe boy gave the girl a flower.\nClick for answer.\nBhudt bontwen dæftanevha lagga.\nHide answer.\nFlowers don't talk.\nClick for answer.\nLaggan phralækhe.\nHide answer.\nThe man and the woman sit.\nClick for answer.\nDræs u'nviahr tharon.\nHide answer.\nTranslate the following sentences into Rihan  using a Verb-Object-Subject order:\nDo you like Humans?\nClick for answer.\nDrahha-difv Terrhasu hwi?\nHide answer.\nVulcans don't eat flowers.\nClick for answer.\nAgollhukhe laggan Thæssu.\nHide answer.\nThe boy sleeps.\nClick for answer.\nEhhaai bhudt.\nHide answer.\nThe girls didn't sleep.\nClick for answer.\nEhhaaiakhe dæftanir.\nHide answer.\nRomulans don't like Vulcans.\nClick for answer.\nChohha Thæssu Rihannsu.\nHide answer.\nThe Romulan sent a message to the Human.\nClick for answer.\nHfæin hannam Terrhah'ri Rihanha.\nHide answer.\nThe Romulans sent messages to the Humans.\nClick for answer.\nHfæin hannamir Terrhasu'ri Rihannsu.\nHide answer.\n<< Lesson 5\nLearn Romulan\nLesson 6 >>"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+[
+  {
+    "id": "tl-era0-seeding",
+    "epochId": "era-0",
+    "epochLabel": "0. Pre-Sundering Antiquity",
+    "year": "c. 600,000–500,000 BCE",
+    "title": "Ancient Progenitor Seeding & Sargonid Colonization Hypothesis",
+    "desc": "Ancient humanoid genetic seeding across the Alpha/Beta Quadrants ('The Chase') and Spock's hypothesis ('Return to Tomorrow') that Sargon's civilization established early outposts on prehistoric Vulcan.",
+    "canon": "Screen Canon (TOS: Return to Tomorrow / TNG: The Chase)",
+    "continuity": [
+      "alpha"
+    ]
+  },
+  {
+    "id": "tl-era0-city-states",
+    "epochId": "era-0",
+    "epochLabel": "0. Pre-Sundering Antiquity",
+    "year": "c. 2500–500 BCE",
+    "title": "Rise of Old Vulcan Warrior-Philosopher City-States",
+    "desc": "Fortified desert citadels, blood-oath noble clans, and bird-of-prey martial heraldry dominate pre-reform Vulcan. Passionate honor codes and ritual combat with lirpa and ahn-woon shape early Vulcanoid society.",
+    "canon": "Screen & Beta Canon (TOS: Amok Time / BC: The Romulan Way)",
+    "continuity": [
+      "alpha",
+      "beta"
+    ]
+  },
+  {
+    "id": "tl-era0-stone-of-gol",
+    "epochId": "era-0",
+    "epochLabel": "0. Pre-Sundering Antiquity",
+    "year": "c. 1st–3rd Century CE",
+    "title": "The Psionic Wars & Creation of the Stone of Gol",
+    "desc": "Pre-Sundering warfare escalates to thermonuclear strikes across the Vulcan Forge and telepathic superweapons such as the Stone of Gol, amplifying aggressive emotions into lethal psionic feedback.",
+    "canon": "Screen Canon (TNG: Gambit, Part II / ENT: The Forge)",
+    "continuity": [
+      "alpha"
+    ]
+  },
+  {
+    "id": "tl-era0-orion-raid",
+    "epochId": "era-0",
+    "epochLabel": "0. Pre-Sundering Antiquity",
+    "year": "c. 350 CE (Pre-Exodus)",
+    "title": "The Off-World Slaver Crisis & The Defense of Vulcan Orbit",
+    "desc": "When off-world pirates raid Vulcan orbital stations and Surak's nascent council advocates passive non-escalation, S'task leads armed orbital counter-strikes—crystallizing the philosophical divide.",
+    "canon": "Beta Canon (Diane Duane: The Romulan Way)",
+    "continuity": [
+      "beta"
+    ]
+  },
+  {
+    "id": "tl-era0-moa-covenant",
+    "epochId": "era-0",
+    "epochLabel": "0. Pre-Sundering Antiquity",
+    "year": "c. 368 CE (Eve of Departure)",
+    "title": "The First Covenant of Accountability at Gol-Vahr",
+    "desc": "Twelve dissenter fleet captains swear the Pre-Sundering Covenant beneath S'task's banner—binding future rulers of the Rihannsu to personal accountability before the Elements and the people.",
+    "canon": "Trilogy Canon (Measures of Accountability)",
+    "continuity": [
+      "moa"
+    ],
+    "book": "Book III",
+    "bookNum": 3
+  }
+]

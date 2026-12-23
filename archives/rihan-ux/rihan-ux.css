@@ -1,0 +1,731 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Share+Tech+Mono&family=Inter:wght@400;500;600;700&display=swap');
+
+/* ==========================================================================
+   AUTHENTIC ROMULAN LCARS / OKUDAGRAM OPERATING ENVIRONMENT
+   Strict Color Palette from index.html & shiar-theme.css:
+     #0B0D0A : Deep Obsidian Space / Chassis Background
+     #142410 : Imperial Romulan Green (Base LCARS Rails)
+     #1E3D18 : Mid Imperial Green (Active Pill Segments)
+     #295422 : Highlight Romulan Green
+     #C0A36A : Antique Gold (Primary Header & Arc Accents)
+     #D4B57B : Bright Antique Gold
+     #906824 : Imperial Bronze (Data Blocks & Bezels)
+     #5F5541 : Antique Metallic Slate (Diagnostic Separators)
+     #D8D5CA : Parchment / Display Telemetry White
+     #4ADE80 : Emerald Glow / Singularity Core Nominal
+     #EF4444 : Red Alert Crimson / Disruptor Fire
+     #F59E0B : Warning Amber / Cloak Transition
+     #38BDF8 : Subspace Sensor Cyan
+   ========================================================================== */
+
+:root {
+  --deep-bg: #0B0D0A;
+  --black: #000000;
+  --imperial-green: #142410;
+  --imperial-green-mid: #1E3D18;
+  --imperial-green-bright: #2A5923;
+  --emerald-glow: #4ADE80;
+  --antique-gold: #C0A36A;
+  --antique-gold-bright: #D4B57B;
+  --imperial-bronze: #906824;
+  --imperial-bronze-bright: #AF7B28;
+  --antique-metallic: #5F5541;
+  --parchment: #D8D5CA;
+  --alert-red: #EF4444;
+  --alert-amber: #F59E0B;
+  --subspace-cyan: #38BDF8;
+  --font-display: 'Cinzel', serif;
+  --font-mono: 'Share Tech Mono', monospace;
+  --font-sans: 'Inter', sans-serif;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+html, body {
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  background-color: var(--black);
+  color: var(--parchment);
+  font-family: var(--font-mono);
+  position: relative;
+}
+
+/* Standalone Redirect Fallback Body */
+body.redirect-fallback-body {
+  background-color: var(--deep-bg);
+  color: var(--antique-gold);
+  font-family: var(--font-sans);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+/* CRT Scanlines Overlay */
+.scanlines-overlay {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 9999;
+  background: linear-gradient(
+    rgba(18, 16, 16, 0) 50%,
+    rgba(0, 0, 0, 0.28) 50%
+  ),
+  linear-gradient(
+    90deg,
+    rgba(255, 0, 0, 0.015),
+    rgba(0, 255, 0, 0.01),
+    rgba(0, 0, 255, 0.015)
+  );
+  background-size: 100% 3px, 6px 100%;
+  opacity: 0.8;
+}
+
+/* Phased Cloak Shimmer */
+body.alert-cloaked .scanlines-overlay {
+  background: linear-gradient(
+    rgba(20, 36, 16, 0.25) 50%,
+    rgba(0, 0, 0, 0.5) 50%
+  ),
+  linear-gradient(
+    90deg,
+    rgba(74, 222, 128, 0.08),
+    rgba(192, 163, 106, 0.05),
+    rgba(74, 222, 128, 0.08)
+  );
+  animation: cloakShimmer 4s infinite linear;
+}
+
+@keyframes cloakShimmer {
+  0% { transform: translateY(0); filter: hue-rotate(0deg); }
+  50% { transform: translateY(-4px); filter: hue-rotate(18deg); }
+  100% { transform: translateY(0); filter: hue-rotate(0deg); }
+}
+
+/* Red Alert Strobe */
+body.alert-red {
+  animation: redAlertStrobe 1.35s infinite ease-in-out;
+}
+
+@keyframes redAlertStrobe {
+  0%, 100% {
+    box-shadow: inset 0 0 40px rgba(239, 68, 68, 0.25);
+  }
+  50% {
+    box-shadow: inset 0 0 120px rgba(239, 68, 68, 0.7), 0 0 40px rgba(239, 68, 68, 0.5);
+  }
+}
+
+/* Fullscreen Tactical Container */
+.lcars-terminal {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding: 8px 12px 10px;
+  background: var(--deep-bg);
+  box-sizing: border-box;
+}
+
+/* ==========================================================================
+   TOP MASTER STATION SWITCHER & TELEMETRY STRIP
+   ========================================================================== */
+.lcars-master-switcher {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  background: #050705;
+  border-bottom: 2px solid var(--imperial-bronze);
+  padding: 4px 8px;
+  margin-bottom: 6px;
+  flex-shrink: 0;
+}
+
+.switcher-stations {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  overflow-x: auto;
+  white-space: nowrap;
+}
+
+.station-pill-btn {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 5px 11px;
+  border-radius: 12px;
+  background: var(--imperial-green);
+  color: var(--antique-gold);
+  border: 1px solid var(--antique-metallic);
+  cursor: pointer;
+  transition: all 0.15s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.station-pill-btn:hover {
+  background: var(--imperial-bronze);
+  color: #FFFFFF;
+  border-color: var(--antique-gold-bright);
+}
+
+.station-pill-btn.active {
+  background: var(--antique-gold);
+  color: var(--deep-bg);
+  border-color: #FFFFFF;
+  box-shadow: 0 0 12px rgba(192, 163, 106, 0.6);
+}
+
+.switcher-tools {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.tool-btn {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: 4px 10px;
+  border-radius: 3px;
+  border: 1px solid var(--antique-metallic);
+  background: #0B0D0A;
+  color: var(--parchment);
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  transition: all 0.15s;
+}
+
+.tool-btn:hover {
+  border-color: var(--antique-gold);
+  color: var(--antique-gold);
+}
+
+.tool-btn.gold {
+  border-color: var(--antique-gold);
+  color: var(--antique-gold);
+}
+
+.tool-btn.gold:hover {
+  background: var(--antique-gold);
+  color: var(--deep-bg);
+}
+
+.tool-btn.emerald {
+  border-color: var(--emerald-glow);
+  color: var(--emerald-glow);
+}
+
+.tool-btn.emerald:hover {
+  background: var(--emerald-glow);
+  color: var(--deep-bg);
+}
+
+.tool-btn.red {
+  border-color: var(--alert-red);
+  color: var(--alert-red);
+}
+
+.tool-btn.red:hover {
+  background: var(--alert-red);
+  color: #FFFFFF;
+}
+
+/* ==========================================================================
+   AUTHENTIC LCARS CONSOLE FRAME ARCHITECTURE
+   ========================================================================== */
+.console-station-frame {
+  display: none;
+  flex: 1;
+  flex-direction: column;
+  min-height: 0;
+  background: var(--black);
+}
+
+.console-station-frame.active {
+  display: flex;
+}
+
+/* 1. Top Sweeping LCARS Arc */
+.lcars-top-bar {
+  display: flex;
+  align-items: stretch;
+  height: 44px;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+/* Iconic Okuda Elbow Top-Left Curve */
+.lcars-elbow-top-left {
+  width: 170px;
+  background: var(--imperial-green);
+  border-radius: 28px 0 0 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 0 12px 6px;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--antique-gold);
+  letter-spacing: 0.12em;
+}
+
+.lcars-top-block {
+  height: 100%;
+  padding: 0 12px;
+  display: flex;
+  align-items: center;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.lcars-top-block.gold { background: var(--antique-gold); color: var(--deep-bg); }
+.lcars-top-block.bronze { background: var(--imperial-bronze); color: #FFFFFF; }
+.lcars-top-block.green { background: var(--imperial-green-mid); color: var(--antique-gold); }
+.lcars-top-block.slate { background: var(--antique-metallic); color: var(--parchment); }
+.lcars-top-block.emerald { background: var(--emerald-glow); color: var(--deep-bg); }
+.lcars-top-block.red { background: var(--alert-red); color: #FFFFFF; }
+.lcars-top-block.flex-grow { flex-grow: 1; justify-content: space-between; }
+
+/* 2. Middle Body: Left Rail + Center Stage + Right Rail */
+.lcars-mid-body {
+  flex: 1;
+  display: flex;
+  gap: 4px;
+  min-height: 0;
+  margin: 4px 0;
+}
+
+/* Left LCARS Pillar */
+.lcars-left-rail {
+  width: 170px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.lcars-pill-btn {
+  width: 100%;
+  height: 42px;
+  padding: 0 12px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  border-radius: 0;
+  cursor: pointer;
+  transition: opacity 0.15s, filter 0.15s;
+}
+
+.lcars-pill-btn:hover {
+  filter: brightness(1.25);
+}
+
+.lcars-pill-btn.pill-gold { background: var(--antique-gold); color: var(--deep-bg); }
+.lcars-pill-btn.pill-bronze { background: var(--imperial-bronze); color: #FFFFFF; }
+.lcars-pill-btn.pill-green { background: var(--imperial-green-mid); color: var(--antique-gold); }
+.lcars-pill-btn.pill-bright-green { background: var(--imperial-green-bright); color: #FFFFFF; }
+.lcars-pill-btn.pill-emerald { background: var(--emerald-glow); color: var(--deep-bg); }
+.lcars-pill-btn.pill-slate { background: var(--antique-metallic); color: var(--parchment); }
+.lcars-pill-btn.pill-red { background: var(--alert-red); color: #FFFFFF; }
+
+.lcars-rail-spacer {
+  flex-grow: 1;
+  background: var(--imperial-green);
+}
+
+/* Center Main Tactical Graphic Stage */
+.lcars-center-viewport {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background: #020302;
+  border: 1px solid rgba(95, 85, 65, 0.4);
+  position: relative;
+  overflow: hidden;
+  min-width: 0;
+}
+
+.center-canvas-wrap {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+}
+
+.center-canvas-wrap canvas,
+.center-canvas-wrap svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.hud-data-overlay {
+  position: absolute;
+  top: 10px;
+  left: 14px;
+  pointer-events: none;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  line-height: 1.45;
+  color: var(--antique-gold);
+  text-shadow: 0 0 6px rgba(0, 0, 0, 0.95);
+  z-index: 10;
+}
+
+.hud-data-overlay-right {
+  position: absolute;
+  top: 10px;
+  right: 14px;
+  text-align: right;
+  pointer-events: none;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  line-height: 1.45;
+  color: var(--emerald-glow);
+  text-shadow: 0 0 6px rgba(0, 0, 0, 0.95);
+  z-index: 10;
+}
+
+/* Right LCARS Pillar (Diagnostic Readouts & Sliders) */
+.lcars-right-rail {
+  width: 260px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  background: #060805;
+  padding: 8px;
+  border-left: 2px solid var(--imperial-bronze);
+  flex-shrink: 0;
+}
+
+.right-rail-header {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  color: var(--antique-gold);
+  border-bottom: 1px solid var(--imperial-bronze);
+  padding-bottom: 4px;
+  margin-bottom: 6px;
+  text-transform: uppercase;
+}
+
+/* Diagnostic Bargraph Columns */
+.lcars-bargraph-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.bar-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 10px;
+}
+
+.bar-label {
+  width: 60px;
+  color: var(--parchment);
+  flex-shrink: 0;
+}
+
+.bar-track {
+  flex-grow: 1;
+  height: 14px;
+  background: #020302;
+  border: 1px solid var(--antique-metallic);
+  overflow: hidden;
+  position: relative;
+}
+
+.bar-fill {
+  height: 100%;
+  background: var(--imperial-green-bright);
+  transition: width 0.25s ease;
+}
+
+.bar-fill.gold { background: var(--antique-gold); }
+.bar-fill.bronze { background: var(--imperial-bronze); }
+.bar-fill.emerald { background: var(--emerald-glow); }
+.bar-fill.red { background: var(--alert-red); }
+
+.bar-val {
+  width: 38px;
+  text-align: right;
+  color: var(--emerald-glow);
+  flex-shrink: 0;
+}
+
+/* 3. Bottom Sweeping LCARS Arc */
+.lcars-bottom-bar {
+  display: flex;
+  align-items: stretch;
+  height: 42px;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.lcars-elbow-bottom-left {
+  width: 170px;
+  background: var(--imperial-green);
+  border-radius: 0 0 0 28px;
+  display: flex;
+  align-items: center;
+  padding: 0 12px;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--antique-gold);
+  letter-spacing: 0.12em;
+}
+
+.lcars-bottom-block {
+  height: 100%;
+  padding: 0 14px;
+  display: flex;
+  align-items: center;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.lcars-bottom-block.gold { background: var(--antique-gold); color: var(--deep-bg); }
+.lcars-bottom-block.bronze { background: var(--imperial-bronze); color: #FFFFFF; }
+.lcars-bottom-block.green { background: var(--imperial-green-mid); color: var(--antique-gold); }
+.lcars-bottom-block.red { background: var(--alert-red); color: #FFFFFF; }
+.lcars-bottom-block.emerald { background: var(--emerald-glow); color: var(--deep-bg); }
+.lcars-bottom-block.flex-grow { flex-grow: 1; justify-content: space-between; cursor: default; }
+
+.lcars-bottom-block:hover:not(.flex-grow) {
+  filter: brightness(1.25);
+}
+
+/* ==========================================================================
+   SPECIFIC HISTORIC CONSOLE OVERLAYS & CONTROLS
+   ========================================================================== */
+
+/* Valdore 4-Quadrant Shield Matrix (Nemesis) */
+.valdore-shield-controls {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.shield-btn {
+  padding: 6px;
+  background: var(--imperial-green);
+  border: 1px solid var(--antique-gold);
+  color: var(--antique-gold);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 700;
+  text-align: center;
+  cursor: pointer;
+}
+
+.shield-btn:hover {
+  background: var(--antique-gold);
+  color: var(--deep-bg);
+}
+
+/* Aenar Drone Camouflage Selector (Enterprise) */
+.drone-camo-strip {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-top: 6px;
+}
+
+.camo-btn {
+  width: 100%;
+  padding: 6px 8px;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 700;
+  text-align: left;
+  background: var(--imperial-green);
+  border: 1px solid var(--antique-metallic);
+  color: var(--parchment);
+  cursor: pointer;
+}
+
+.camo-btn.active, .camo-btn:hover {
+  background: var(--antique-gold);
+  color: var(--deep-bg);
+  border-color: #FFFFFF;
+}
+
+/* TOS Balance of Terror Mechanical Pushbuttons */
+.tos-mechanical-strip {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.tos-push-btn {
+  padding: 8px 4px;
+  text-align: center;
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  background: #142410;
+  border: 2px outset #5F5541;
+  color: #C0A36A;
+  cursor: pointer;
+}
+
+.tos-push-btn:active {
+  border-style: inset;
+  background: #C0A36A;
+  color: #000000;
+}
+
+.tos-push-btn.armed {
+  background: #EF4444;
+  color: #FFFFFF;
+  border-color: #FF9999;
+}
+
+/* Responsive adjustments */
+@media (max-width: 900px) {
+  .lcars-elbow-top-left, .lcars-elbow-bottom-left, .lcars-left-rail {
+    width: 110px;
+  }
+  .lcars-right-rail {
+    width: 180px;
+  }
+}
+
+/* Static Telemetry & Rail Component Classes */
+.w-pct-100 { width: 100%; }
+.w-pct-99 { width: 99.8%; }
+.w-pct-88 { width: 88%; }
+.w-pct-74 { width: 74%; }
+.w-pct-12 { width: 12%; }
+.w-pct-98 { width: 98%; }
+
+.roster-list {
+  font-size: 11px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.roster-entry {
+  border-left: 2px solid;
+  padding-left: 6px;
+}
+
+.roster-entry.emerald {
+  color: var(--emerald-glow);
+  border-color: var(--emerald-glow);
+}
+
+.roster-entry.gold {
+  color: var(--antique-gold);
+  border-color: var(--antique-gold);
+}
+
+.roster-entry.bronze {
+  color: var(--imperial-bronze-bright);
+  border-color: var(--imperial-bronze);
+}
+
+.roster-sub {
+  font-size: 9px;
+  color: var(--parchment);
+}
+
+#drone-camo-readout, .drone-camo-readout {
+  font-size: 10px;
+  color: var(--antique-gold);
+  margin-bottom: 6px;
+}
+
+.allied-header {
+  margin-top: 14px;
+}
+
+.allied-status-box {
+  font-size: 11px;
+  color: var(--parchment);
+  line-height: 1.5;
+}
+
+.text-alert-red {
+  color: var(--alert-red);
+}
+
+.text-emerald-glow {
+  color: var(--emerald-glow);
+}
+
+#bop-tube-status, .bop-tube-status {
+  font-size: 10px;
+  color: var(--emerald-glow);
+  margin-bottom: 8px;
+}
+
+.tos-push-btn.fire-btn {
+  color: var(--alert-red);
+}
+
+#tomalak-hail-box, .tomalak-hail-box {
+  display: none;
+  position: absolute;
+  bottom: 14px;
+  left: 14px;
+  right: 14px;
+  background: #0B0D0A;
+  border: 2px solid var(--antique-gold);
+  padding: 12px;
+  z-index: 20;
+}
+
+.tomalak-hail-title {
+  font-size: 11px;
+  color: var(--antique-gold);
+  font-weight: 700;
+}
+
+.tomalak-hail-body {
+  font-size: 12px;
+  color: #4ADE80;
+  font-style: italic;
+  margin-top: 4px;
+}
+
+.warp-ladder-col {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}

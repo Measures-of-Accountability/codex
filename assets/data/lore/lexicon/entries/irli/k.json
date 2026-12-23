@@ -1,0 +1,1866 @@
+[
+  {
+    "id": "irli-k-h-th",
+    "term": "K'hæth",
+    "pos": "Noun",
+    "translation": "K'hæth: (n) Romulan given name (male)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI) — Given Names"
+  },
+  {
+    "id": "irli-outcast",
+    "term": "K'manatran",
+    "pos": "Noun",
+    "translation": "outcast: (n) k'manatran",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-tunnel",
+    "term": "Kaedt",
+    "pos": "Noun",
+    "translation": "tunnel: (n) kaedt",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-shame",
+    "term": "Kaefh",
+    "pos": "Noun, Verb",
+    "translation": "shame: (n) kaefh ; (v) moskaefh ; shame oneself (v) nhraikaefh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-shameful",
+    "term": "Kaefhaes",
+    "pos": "Adjective",
+    "translation": "shameful: (adj) kaefhaes",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-false",
+    "term": "Kaehhak",
+    "pos": "Adjective",
+    "translation": "false: (adj) kaehhak",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-falsehood",
+    "term": "Kaehhak'le",
+    "pos": "Noun",
+    "translation": "falsehood: (n) kaehhak'le",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-falsely",
+    "term": "Kaehhakev",
+    "pos": "Adverb",
+    "translation": "falsely: (adv) kaehhakev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-theory",
+    "term": "Kaeyrh",
+    "pos": "Noun",
+    "translation": "theory: (n) kaeyrh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-theoretically",
+    "term": "Kaeyrhev",
+    "pos": "Adverb",
+    "translation": "theoretically: (adv) kaeyrhev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-theoretician",
+    "term": "Kaeyrhnen",
+    "pos": "Noun",
+    "translation": "theoretician: (n) kaeyrhnen",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-caitian",
+    "term": "Kah'tan",
+    "pos": "Adjective, Noun",
+    "translation": "Caitian: (adj) Kah'tan ; (n) Kah'tanha",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-aide",
+    "term": "Kaidha",
+    "pos": "Noun",
+    "translation": "aide: (n) kaidha",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-dominant",
+    "term": "Kaifa",
+    "pos": "Adjective",
+    "translation": "dominant: (adj) kaifa",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-dominate",
+    "term": "Kaisha",
+    "pos": "Verb",
+    "translation": "dominate: (v) kaisha",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-dominator",
+    "term": "Kaishaasi",
+    "pos": "Noun",
+    "translation": "dominator: (n) kaishaasi",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-famous",
+    "term": "Kaitum",
+    "pos": "Adjective",
+    "translation": "famous: (adj) kaitum",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-fame",
+    "term": "Kaitum'le",
+    "pos": "Noun",
+    "translation": "fame: (n) kaitum'le",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-sandstorm",
+    "term": "Kalabam",
+    "pos": "Noun",
+    "translation": "sandstorm: (n) kalabam",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-knife",
+    "term": "Kaleh",
+    "pos": "Noun",
+    "translation": "knife: (n) kaleh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-objective",
+    "term": "Kaodt",
+    "pos": "Noun",
+    "translation": "objective: goal (n) kaodt",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-station",
+    "term": "Kaohht",
+    "pos": "Noun",
+    "translation": "station: general sense, incl. e.g. monorail station (n) kaohht ; duty station (n) faeruwa ; space station (n) mniohr",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-transform",
+    "term": "Kaol",
+    "pos": "Verb",
+    "translation": "transform: (v) kaol",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-transformer",
+    "term": "Kaolnen",
+    "pos": "Noun",
+    "translation": "transformer: (n) kaolnen",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-divide",
+    "term": "Kara",
+    "pos": "Verb",
+    "translation": "divide: arithmetic; also, separate (v) kara",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-override",
+    "term": "Kardhae",
+    "pos": "Verb",
+    "translation": "override: (v) kardhae",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-disturb",
+    "term": "Karosha",
+    "pos": "Verb",
+    "translation": "disturb: (v) karosha",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-disturbance",
+    "term": "Karosha'elh",
+    "pos": "Noun",
+    "translation": "disturbance: (n) karosha'elh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-disturbed",
+    "term": "Karosha'eri",
+    "pos": "Adjective",
+    "translation": "disturbed: (adj) karosha'eri",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-dictate",
+    "term": "Kasae",
+    "pos": "Verb",
+    "translation": "dictate: (v) kasae",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-dictatorship",
+    "term": "Kasaema",
+    "pos": "Noun",
+    "translation": "dictatorship: (n) kasaema",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-rihanha",
+    "term": "Ke'rhin",
+    "pos": "Noun",
+    "translation": "Rihanha,: fellow Rihanha (n) ke'rhin",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-nostril",
+    "term": "Kehaele",
+    "pos": "Noun",
+    "translation": "nostril: (n) kehaele",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-holster",
+    "term": "Kehhael",
+    "pos": "Noun",
+    "translation": "holster: (n) kehhael",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-minute",
+    "term": "Kehreh",
+    "pos": "Adjective, Noun",
+    "translation": "minute: (adj) kehreh ; minute 1/100 degree (n) siure ; minute time (n) stei",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-beacon",
+    "term": "Kehsu",
+    "pos": "Noun",
+    "translation": "beacon: (n) kehsu",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-mayday",
+    "term": "Kehsu",
+    "pos": "Noun",
+    "translation": "mayday: distress call (n) kehsu",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-s-o-s",
+    "term": "Kehsu",
+    "pos": "Noun",
+    "translation": "S.O.S.: distress call (n) kehsu",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-kerih",
+    "term": "Kerih",
+    "pos": "Noun",
+    "translation": "Kerih: (n) Romulan given name (male)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI) — Given Names"
+  },
+  {
+    "id": "irli-escape",
+    "term": "Keshall",
+    "pos": "Noun, Verb",
+    "translation": "escape: (v) keshall ; (n) temkeshall",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-escapee",
+    "term": "Keshallnen",
+    "pos": "Noun",
+    "translation": "escapee: (n) keshallnen",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-drug",
+    "term": "Ketaen",
+    "pos": "Noun",
+    "translation": "drug: (n) ketaen",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-sand",
+    "term": "Khaa",
+    "pos": "Noun",
+    "translation": "sand: (n) khaa",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-sandy",
+    "term": "Khaa'ey",
+    "pos": "Adjective",
+    "translation": "sandy: (adj) khaa'ey",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-visual",
+    "term": "Khaei",
+    "pos": "Adjective, Noun",
+    "translation": "visual: (n) khaei ; visual display (n) khaei'chaerh ; (adj) khaei'lho",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-visible",
+    "term": "Khaei'lho",
+    "pos": "Adjective",
+    "translation": "visible: (adj) khaei'lho",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-visibly",
+    "term": "Khaei'lhoev",
+    "pos": "Adverb",
+    "translation": "visibly: (adv) khaei'lhoev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-visibility",
+    "term": "Khaei'lhono",
+    "pos": "Noun",
+    "translation": "visibility: (n) khaei'lhono",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-dock",
+    "term": "Khaelfa",
+    "pos": "Noun, Verb",
+    "translation": "dock: (n) khaelfa ; (v) khaelfa",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-hangar",
+    "term": "Khaelfa",
+    "pos": "Noun",
+    "translation": "hangar: (n) khaelfa",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-parking",
+    "term": "Khaelfa",
+    "pos": "Noun",
+    "translation": "parking: lot (n) khaelfa",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-cloud",
+    "term": "Khaeus",
+    "pos": "Noun",
+    "translation": "cloud: (n) khaeus",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-cloudy",
+    "term": "Khaeusey",
+    "pos": "Adjective",
+    "translation": "cloudy: (adj) khaeusey",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-monthly",
+    "term": "Khaidev",
+    "pos": "Adjective",
+    "translation": "monthly: (adj, adv) khaidev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-month",
+    "term": "Khaidoa",
+    "pos": "Noun",
+    "translation": "month: (n) khaidoa",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-wind",
+    "term": "Khaiell",
+    "pos": "Noun",
+    "translation": "wind: (n) khaiell",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-seeker",
+    "term": "Khallianen",
+    "pos": "Noun",
+    "translation": "seeker: (n) khallianen , galan (uncommon, ususally proper n)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-mediate",
+    "term": "Khamae",
+    "pos": "Verb",
+    "translation": "mediate: (v) khamae",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-mediator",
+    "term": "Khamaenen",
+    "pos": "Noun",
+    "translation": "mediator: (n) khamaenen",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-diplomat",
+    "term": "Kharifv",
+    "pos": "Noun",
+    "translation": "diplomat: mediator (n) kharifv ; ambassador (n) kiitha",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-diplomacy",
+    "term": "Kharnae",
+    "pos": "Noun",
+    "translation": "diplomacy,: tact (n) kharnae ; political, etc (n) kiith",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-tact",
+    "term": "Kharnae",
+    "pos": "Noun",
+    "translation": "tact: (n) kharnae",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-tactful",
+    "term": "Kharnaenhe",
+    "pos": "Adjective",
+    "translation": "tactful: (adj) kharnaenhe",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-cry",
+    "term": "Khasei",
+    "pos": "Noun, Verb",
+    "translation": "cry: (v) khasei ; cry out , chaetoi . (n) temkhasei , temchaetoi",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-face",
+    "term": "Khau",
+    "pos": "Noun, Verb",
+    "translation": "face: anatomy (n) khau ; honor (n) dathe ; (v) koehk",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-source",
+    "term": "Khaud",
+    "pos": "Noun",
+    "translation": "source: (n) khaud",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-embark",
+    "term": "Khawae",
+    "pos": "Verb",
+    "translation": "embark: (v) khawae , nviomn",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-access",
+    "term": "Kheah",
+    "pos": "Noun, Verb",
+    "translation": "access: (n) kheah . (v) kheah",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-accessible",
+    "term": "Kheahlho",
+    "pos": "Adjective",
+    "translation": "accessible: (adj) kheahlho",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-accessibility",
+    "term": "Kheahlhono",
+    "pos": "Noun",
+    "translation": "accessibility: (n) kheahlhono",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-agreeable",
+    "term": "Khedak",
+    "pos": "Adjective",
+    "translation": "agreeable: (adj) amicable , khedak ; willing , rhailho",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-amicable",
+    "term": "Khedak",
+    "pos": "Adjective",
+    "translation": "amicable: (adj) khedak",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-amicably",
+    "term": "Khedakev",
+    "pos": "Adverb",
+    "translation": "amicably: (adv) khedakev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-anytime",
+    "term": "Khefv",
+    "pos": "Adverb",
+    "translation": "anytime: (adv) khefv",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-malt",
+    "term": "Kheh",
+    "pos": "Noun",
+    "translation": "malt: (n) kheh (grain used in Romulan ale)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-ale",
+    "term": "Kheh'irho",
+    "pos": "Noun",
+    "translation": "ale: (n) Romulan ale , kheh'irho",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-more",
+    "term": "Khei",
+    "pos": "Adjective",
+    "translation": "more: (adj, adv) khei , hre",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-bounty",
+    "term": "Khei'le",
+    "pos": "Noun",
+    "translation": "bounty: (n) plenty , khei'le",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-certainty",
+    "term": "Kheid",
+    "pos": "Noun",
+    "translation": "certainty: (n) kheid",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-indigo",
+    "term": "Khein",
+    "pos": "Adjective",
+    "translation": "indigo: (adj) khein",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-bountiful",
+    "term": "Kheinhe",
+    "pos": "Adjective",
+    "translation": "bountiful: (adj) kheinhe",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-counselor",
+    "term": "Kheinsa",
+    "pos": "Noun",
+    "translation": "counselor: (n) kheinsa",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-x-ray",
+    "term": "Kheis'faetor",
+    "pos": "Noun",
+    "translation": "x-ray: (n) kheis'faetor",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-safeguard",
+    "term": "Khelh",
+    "pos": "Noun, Verb",
+    "translation": "safeguard: (v) khelh , deleth ; (n) temkhelh , temdeleth",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-safe",
+    "term": "Khelhaes",
+    "pos": "Adjective",
+    "translation": "safe: (adj) khelhaes",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-legion",
+    "term": "Khellrea",
+    "pos": "Noun",
+    "translation": "legion: military unit (n) khellrea ; Praetorian Guard (n) Rei'kara",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-contentment",
+    "term": "Khent",
+    "pos": "Noun",
+    "translation": "contentment: (n) khent",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-satisfaction",
+    "term": "Khent",
+    "pos": "Noun",
+    "translation": "satisfaction: (n) khent",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-transact",
+    "term": "Kheoil",
+    "pos": "Verb",
+    "translation": "transact: (v) kheoil",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-palace",
+    "term": "Khfau",
+    "pos": "Noun",
+    "translation": "palace: (n) khfau",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-headquarters",
+    "term": "Khfi",
+    "pos": "Noun",
+    "translation": "headquarters: (n) khfi",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-street",
+    "term": "Khfiya",
+    "pos": "Noun",
+    "translation": "street: (n) khfiya",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-communicate",
+    "term": "Khhae",
+    "pos": "Verb",
+    "translation": "communicate: (v) khhae",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-clean",
+    "term": "Khhe",
+    "pos": "Adjective, Verb",
+    "translation": "clean: (adj) khhe . (v) moskhhe (CSDR spelling: mos'khhe)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-cleanliness",
+    "term": "Khhe'le",
+    "pos": "Noun",
+    "translation": "cleanliness: (n) khhe'le",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-landing",
+    "term": "Khhiuelh",
+    "pos": "Noun",
+    "translation": "landing: (n) khhiuelh ; landing party (n) tolmaen",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-exist",
+    "term": "Khhya",
+    "pos": "Verb",
+    "translation": "exist: (v) khhya",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-existing",
+    "term": "Khhyaanh",
+    "pos": "Adjective",
+    "translation": "existing: (adj) khhyaanh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-extant",
+    "term": "Khhyaanh",
+    "pos": "Adjective",
+    "translation": "extant: (adj) khhyaanh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-aggressive",
+    "term": "Khied",
+    "pos": "Adjective",
+    "translation": "aggressive: (adj) khied",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-aggression",
+    "term": "Khiedno",
+    "pos": "Noun",
+    "translation": "aggression: (n) khiedno",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-wear",
+    "term": "Khiiea",
+    "pos": "Verb",
+    "translation": "wear: (v) khiiea",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-less",
+    "term": "Khiil",
+    "pos": "Adjective",
+    "translation": "less: (adj, adv) khiil",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-underachieve",
+    "term": "Khiil'khuae",
+    "pos": "Verb",
+    "translation": "underachieve: (v) khiil'khuae",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-underachiever",
+    "term": "Khiil'khuaenen",
+    "pos": "Noun",
+    "translation": "underachiever: (n) khiil'khuaenen",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-little",
+    "term": "Khiilal",
+    "pos": "Adjective, Adverb",
+    "translation": "little: (adj, n) khiilal ; a little (adv) khiilalev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-least",
+    "term": "Khiilha",
+    "pos": "Adjective",
+    "translation": "least: (adj) khiilha",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-starship",
+    "term": "Khina",
+    "pos": "Noun",
+    "translation": "starship: any spacegoing vessel (n) khina ; warp-capable (n) rrhiet",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-traffic",
+    "term": "Khinain'yhfev",
+    "pos": "Noun",
+    "translation": "traffic: (n) khinain'yhfev ; traffic control (n) esaahenen khinain'yhfev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-here",
+    "term": "Khir",
+    "pos": "Adverb",
+    "translation": "here: (adv) khir ; from here krenn ; to here hrrau'khir",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-anywhere",
+    "term": "Khira",
+    "pos": "Adverb",
+    "translation": "anywhere: (adv) khira",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-sudden",
+    "term": "Khiue",
+    "pos": "Adjective",
+    "translation": "sudden: (adj) khiue",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-suddenly",
+    "term": "Khiue",
+    "pos": "Adverb",
+    "translation": "suddenly: (adv) khiue",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-khiy",
+    "term": "Khiy",
+    "pos": "Noun",
+    "translation": "Khiy: (n) Romulan given name (male)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI) — Given Names"
+  },
+  {
+    "id": "irli-replicate",
+    "term": "Khlen",
+    "pos": "Verb",
+    "translation": "replicate: (v) khlen",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-replicator",
+    "term": "Khlenai",
+    "pos": "Noun",
+    "translation": "replicator: (n) khlenai",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-honored",
+    "term": "Khlinae'eri",
+    "pos": "Adjective",
+    "translation": "honored: (adj) khlinae'eri",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-thank",
+    "term": "Khnai",
+    "pos": "Verb",
+    "translation": "thank: (v) khnai ; thank you (sup-inf phrase) khnai'ra , (sup.-inf., courteous phrase) khnai'ru rhissiuy ; (inf-sup phrase) khlinae arhem ; (informal) hann'yyo",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-thankful",
+    "term": "Khnain",
+    "pos": "Adjective",
+    "translation": "thankful: (adj) khnain",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-thankfully",
+    "term": "Khnainev",
+    "pos": "Adverb",
+    "translation": "thankfully: (adv) khnainev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-khoal",
+    "term": "Khoal",
+    "pos": "Noun",
+    "translation": "Khoal: (n) Romulan given name (male)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI) — Given Names"
+  },
+  {
+    "id": "irli-miscellaneous",
+    "term": "Khoem'le",
+    "pos": "Adjective",
+    "translation": "miscellaneous: (adj) khoem'le",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-orange",
+    "term": "Khoey",
+    "pos": "Adjective",
+    "translation": "orange: (adj) khoey ; orange (reddish) (adj) taemon",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-cease",
+    "term": "Khoi",
+    "pos": "Verb",
+    "translation": "cease: (v) khoi",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-complete",
+    "term": "Khoi",
+    "pos": "Verb",
+    "translation": "complete: (v) khoi",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-finish",
+    "term": "Khoi",
+    "pos": "Noun, Verb",
+    "translation": "finish: cease (v) khoi ; complete (v) eliu ; (n) ikhoi'edh cessation ; ieliu'edh completion",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-completed",
+    "term": "Khoi'eri",
+    "pos": "Adjective",
+    "translation": "completed: (adj) khoi'eri",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-commandant",
+    "term": "Khoilmnriir",
+    "pos": "Noun",
+    "translation": "commandant: (n) khoilmnriir",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-avenge",
+    "term": "Kholh",
+    "pos": "Verb",
+    "translation": "avenge: (v) kholh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-avenger",
+    "term": "Kholhnen",
+    "pos": "Noun",
+    "translation": "avenger: (n) kholhnen ; poetic ra'kholh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-vengeance",
+    "term": "Kholhr",
+    "pos": "Noun",
+    "translation": "vengeance: (n) kholhr",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-clitoris",
+    "term": "Khollhkh",
+    "pos": "Noun",
+    "translation": "clitoris: (n) khollhkh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-commander-general",
+    "term": "Khre'riov",
+    "pos": "Noun",
+    "translation": "commander-general: (n) Starfleet commodore, khre'riov",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-commodore",
+    "term": "Khre'Riov",
+    "pos": "Noun",
+    "translation": "commodore: (n) (UFP) khre'Riov",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-general",
+    "term": "Khrein",
+    "pos": "Adjective, Noun",
+    "translation": "general: (adj) khrein ; general rank (n) daeus",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-nonspecific",
+    "term": "Khrein",
+    "pos": "Adjective",
+    "translation": "nonspecific: (adj) khrein",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-generally",
+    "term": "Khreinev",
+    "pos": "Adverb",
+    "translation": "generally: (adv) khreinev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-generality",
+    "term": "Khreinno",
+    "pos": "Noun",
+    "translation": "generality: (n) khreinno",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-anything",
+    "term": "Khru",
+    "pos": "Pronoun",
+    "translation": "anything: (pron) khru",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-find",
+    "term": "Khruae",
+    "pos": "Verb",
+    "translation": "find: discover (v) khruae ; search out (v) tae",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-hundred",
+    "term": "Khu",
+    "pos": "Numeral",
+    "translation": "hundred: (num) khu",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-grass",
+    "term": "Khuea",
+    "pos": "Noun",
+    "translation": "grass: (n) khuea",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-awake",
+    "term": "Khumæ",
+    "pos": "Adjective",
+    "translation": "awake: (adj) khumæ (Alt. spelling: khumae)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-achieve",
+    "term": "Khuæ",
+    "pos": "Verb",
+    "translation": "achieve: (v) khuæ (Alt. spelling: khuae)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-achiever",
+    "term": "Khuænen",
+    "pos": "Noun",
+    "translation": "achiever: (n) khuænen (Alt. spelling: khuaenen)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-sight",
+    "term": "Khyiinen",
+    "pos": "Noun, Verb",
+    "translation": "sight: on a weapon (n) khyiinen ; (v) khyii",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-clumsy",
+    "term": "Kiehv",
+    "pos": "Adjective",
+    "translation": "clumsy: (adj) kiehv",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-clumsiness",
+    "term": "Kiehv'le",
+    "pos": "Noun",
+    "translation": "clumsiness: (n) kiehv'le",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-clumsily",
+    "term": "Kiehvev",
+    "pos": "Adverb",
+    "translation": "clumsily: (adv) kiehvev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-oath",
+    "term": "Kinaen",
+    "pos": "Noun",
+    "translation": "oath: (n) kinaen",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-every-2",
+    "term": "Kiushad",
+    "pos": "Adverb",
+    "translation": "every: day (adv) kiushad",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-everything",
+    "term": "Kiuu",
+    "pos": "Pronoun",
+    "translation": "everything: (pron) kiuu , kiuu'n , kiu",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-for-5",
+    "term": "Kivoi",
+    "pos": "Adverb",
+    "translation": "for: this reason (adv) kivoi",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-act",
+    "term": "Kla",
+    "pos": "Verb",
+    "translation": "act: (v) kla ; take action , irea",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-behave",
+    "term": "Kla",
+    "pos": "Verb",
+    "translation": "behave: (v) kla",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-sparkle",
+    "term": "Kla'fviafv",
+    "pos": "Verb",
+    "translation": "sparkle: (v) kla'fviafv",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-protect",
+    "term": "Kladeleth",
+    "pos": "Verb",
+    "translation": "protect: (v) kladeleth , khelh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-behaviour",
+    "term": "Klaelh",
+    "pos": "Noun",
+    "translation": "behaviour: (n) klaelh (Alt. spelling: kla'elh)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-track",
+    "term": "Klahathos",
+    "pos": "Verb",
+    "translation": "track: (v) klahathos",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-oppose",
+    "term": "Klaretaen",
+    "pos": "Verb",
+    "translation": "oppose: (v) klaretaen",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-opposing",
+    "term": "Klaretaenanh",
+    "pos": "Adjective",
+    "translation": "opposing: (adj) klaretaenanh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-opposite",
+    "term": "Klaretaenelh",
+    "pos": "Adjective",
+    "translation": "opposite: (adj) klaretaenelh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-tend",
+    "term": "Klhu",
+    "pos": "Verb",
+    "translation": "tend: attend to (v) klhu",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-worm",
+    "term": "Kllhe",
+    "pos": "Noun",
+    "translation": "worm: (n) kllhe",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-crap",
+    "term": "Kllhwnia",
+    "pos": "Noun",
+    "translation": "crap: (n) kllhwnia , hnaev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-excrement",
+    "term": "Kllhwnia",
+    "pos": "Noun",
+    "translation": "excrement: (n) kllhwnia",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-klingon",
+    "term": "Klling'hann",
+    "pos": "Adjective, Noun",
+    "translation": "Klingon: (adj) formal , Klling'hann ; colloquial , Khe'lloann ; derogatory , Klivam . (n) formal , Klling'hanha ; colloquial , Khe'lloann'na ; derogatory , Klivam ; Klingon Empire formal , Klling'hann Nneikha ; colloquial , Khe'lloann-mhehorael ; Klingon Neutral Zone , Stelai Ler'khe'lloann",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-drunkard",
+    "term": "Kneu'ginye",
+    "pos": "Noun",
+    "translation": "drunkard: (n) kneu'ginye",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-lush",
+    "term": "Kneu'ginye",
+    "pos": "Adjective, Noun",
+    "translation": "lush: drunkard (n) kneu'ginye ; (adj) hielkh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-ugly",
+    "term": "Knvuk",
+    "pos": "Adjective",
+    "translation": "ugly: (adj) knvuk",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-cook",
+    "term": "Koahl",
+    "pos": "Noun, Verb",
+    "translation": "cook: (v) koahl ; (n) koahl , koahlasi , hvai'mos",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-get",
+    "term": "Koai",
+    "pos": "Verb",
+    "translation": "get: (v) koai ; get out (v) culaina",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-facing",
+    "term": "Koehkanh",
+    "pos": "Adjective",
+    "translation": "facing: (adj) koehkanh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-another",
+    "term": "Koemæ",
+    "pos": "Pronoun",
+    "translation": "another: (pron) koemæ (Alt. spelling: koemae); hra'- (+ n)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-embassy",
+    "term": "Koihaes",
+    "pos": "Noun",
+    "translation": "embassy: (n) koihaes",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-distance",
+    "term": "Koimae",
+    "pos": "Noun",
+    "translation": "distance: (n) koimae",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-range",
+    "term": "Koimae",
+    "pos": "Noun",
+    "translation": "range: (n) koimae",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-distant",
+    "term": "Koimae'ey",
+    "pos": "Adjective",
+    "translation": "distant: (adj) koimae'ey",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-emissary",
+    "term": "Kolaes",
+    "pos": "Noun",
+    "translation": "emissary: (n) kolaes",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-dissolve",
+    "term": "Komhei",
+    "pos": "Verb",
+    "translation": "dissolve: (v) komhei",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-soluble",
+    "term": "Komheilho",
+    "pos": "Adjective",
+    "translation": "soluble: (adj) komheilho",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-solubility",
+    "term": "Komheilhono",
+    "pos": "Noun",
+    "translation": "solubility: (n) komheilhono",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-solvent",
+    "term": "Komheinen",
+    "pos": "Noun",
+    "translation": "solvent: (n) komheinen",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-demand",
+    "term": "Komne",
+    "pos": "Noun, Verb",
+    "translation": "demand: (v) komne ; (n) komne",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-demanding",
+    "term": "Komneanh",
+    "pos": "Adjective",
+    "translation": "demanding: (adj) komneanh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-superior",
+    "term": "Kon",
+    "pos": "Adjective, Noun",
+    "translation": "superior: (n) kon ; better (adj) eihwai ; highest (adj) vriha",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-dispute",
+    "term": "Konae",
+    "pos": "Noun, Verb",
+    "translation": "dispute: (n) konae ; (v) konae",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-disputed",
+    "term": "Konae'eri",
+    "pos": "Adjective",
+    "translation": "disputed: (adj) konae'eri",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-disregard",
+    "term": "Konaiya",
+    "pos": "Noun, Verb",
+    "translation": "disregard: (v) konaiya ; (n) temkonaiya",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-sadness",
+    "term": "Kraep'le",
+    "pos": "Noun",
+    "translation": "sadness: (n) kraep'le",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-sadly",
+    "term": "Kraepev",
+    "pos": "Adverb",
+    "translation": "sadly: (adv) kraepev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-female",
+    "term": "Kraeter",
+    "pos": "Adjective, Noun",
+    "translation": "female: (n) kraeter ; (adj) ih'kraeter , (colloq. adj, prefix) susse-",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-grainy",
+    "term": "Krataehkh",
+    "pos": "Adjective",
+    "translation": "grainy: (adj) krataehkh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-grain",
+    "term": "Krataen",
+    "pos": "Noun",
+    "translation": "grain: (n) krataen ; a Vulcan grain, ingredient in ale (n) kheh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-two",
+    "term": "Kre",
+    "pos": "Numeral",
+    "translation": "two: (num) kre ; two hundred (num) khru",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-twin",
+    "term": "Kre'ey",
+    "pos": "Adjective",
+    "translation": "twin: (adj) kre'ey",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-bynar",
+    "term": "Krehan",
+    "pos": "Adjective, Noun",
+    "translation": "Bynar: (adj) Krehan . (n) Krehanha",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-something",
+    "term": "Krehii",
+    "pos": "Pronoun",
+    "translation": "something: (pron) krehii ; something else (pron) aeura",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-hence",
+    "term": "Krenn",
+    "pos": "Adverb",
+    "translation": "hence: from here, from this time (adv) krenn",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-twenty",
+    "term": "Krha",
+    "pos": "Numeral",
+    "translation": "twenty: (num) krha",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-building",
+    "term": "Kri",
+    "pos": "Noun",
+    "translation": "building: (n) edifice , kri , æihk (Alt. spelling: aeihk)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-edifice",
+    "term": "Kri",
+    "pos": "Noun",
+    "translation": "edifice: (n) kri",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-stop",
+    "term": "Kroiha",
+    "pos": "Verb",
+    "translation": "stop: (v) kroiha ; cease, switch off, finish (v) khoi ; enough! (v) lhiu",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-soon",
+    "term": "Krowert",
+    "pos": "Adverb",
+    "translation": "soon: in a little while (adv) krowert ; imminently (adv) kha",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-civilization",
+    "term": "Kryrh",
+    "pos": "Noun",
+    "translation": "civilization: (n) kryrh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-civility",
+    "term": "Kryrhno",
+    "pos": "Noun",
+    "translation": "civility: (n) kryrhno (CSDR spelling: kryrh'no)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-finger",
+    "term": "Kuaon",
+    "pos": "Noun",
+    "translation": "finger: (n) kuaon",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-final",
+    "term": "Kuhaos",
+    "pos": "Adjective",
+    "translation": "final: (adj) kuhaos",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-last",
+    "term": "Kuhaos",
+    "pos": "Adjective, Pronoun, Verb",
+    "translation": "last: (adj) kuhaos ; (v) pangaere ; last attained (adj) h'ta ; last one, last among several (pron) heith",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-dinner",
+    "term": "Kuhaos'ellaer",
+    "pos": "Noun",
+    "translation": "dinner: (lastmeal) (n) kuhaos'ellaer",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-finally",
+    "term": "Kuhaosev",
+    "pos": "Adverb",
+    "translation": "finally: (adv) kuhaosev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-lastly",
+    "term": "Kuhaosev",
+    "pos": "Adverb",
+    "translation": "lastly: (adv) kuhaosev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-finality",
+    "term": "Kuhaosno",
+    "pos": "Noun",
+    "translation": "finality: (n) kuhaosno",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-criminal",
+    "term": "Kuhoira",
+    "pos": "Adjective, Noun",
+    "translation": "criminal: (n) kuhoira . (adj) ih'yita , ih'kuhoira",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-kul",
+    "term": "Kul",
+    "pos": "Noun",
+    "translation": "Kul: (n) Romulan given name (female)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI) — Given Names"
+  },
+  {
+    "id": "irli-fact",
+    "term": "Kulai",
+    "pos": "Noun",
+    "translation": "fact: (n) kulai",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-factually",
+    "term": "Kulai'ev",
+    "pos": "Adverb",
+    "translation": "factually: (adv) kulai'ev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-crew",
+    "term": "Kunhri",
+    "pos": "Noun",
+    "translation": "crew: (n) conscripted , kunhri ; volunteer , saevha",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-childishness",
+    "term": "Kuoku'le",
+    "pos": "Noun",
+    "translation": "childishness: (n) kuoku'le",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-factory",
+    "term": "Kuraend",
+    "pos": "Noun",
+    "translation": "factory: (n) kuraend",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-deflect",
+    "term": "Kuram",
+    "pos": "Verb",
+    "translation": "deflect: (v) kuram",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-deflector",
+    "term": "Kuramano",
+    "pos": "Noun",
+    "translation": "deflector: shields (n) kuramano",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-dare",
+    "term": "Kushana",
+    "pos": "Verb",
+    "translation": "dare: (v) kushana",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-forest",
+    "term": "Kustais",
+    "pos": "Noun",
+    "translation": "forest: (n) kustais",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-grove",
+    "term": "Kustais",
+    "pos": "Noun",
+    "translation": "grove: (n) kustais",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-crime",
+    "term": "Kuuraen",
+    "pos": "Noun",
+    "translation": "crime: (n) specific instance , kuuraen ; general , yita",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-lance",
+    "term": "Kveinn",
+    "pos": "Noun",
+    "translation": "lance: (n) kveinn",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-some",
+    "term": "Kyrr'lep",
+    "pos": "Adjective, Adverb",
+    "translation": "some: (adj) kyrr'lep ; some other time (adj) stevha ; some other way (adv) eisaha ; (for) some other reason (adv) votha",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-alliance",
+    "term": "Kæhht",
+    "pos": "Noun",
+    "translation": "alliance: (n) kæhht (Alt. spelling: kaehht)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-allied",
+    "term": "Kæhhteri",
+    "pos": "Adjective",
+    "translation": "allied: (adj) kæhhteri (Alt. spelling: kaehhteri)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-ally",
+    "term": "Kæhhtnen",
+    "pos": "Noun, Verb",
+    "translation": "ally: (n) kæhhtnen (Alt. spelling: kaehhtnen), dhækav (Alt. spelling: dhaekav). (v) kæhht (Alt. spelling: kaehht)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-acquire",
+    "term": "Kæth",
+    "pos": "Verb",
+    "translation": "acquire: (v) kæth (Alt. spelling: kaeth)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-acquired",
+    "term": "Kæth'eri",
+    "pos": "Adjective",
+    "translation": "acquired: (adj) kæth'eri (Alt. spelling: kaetheri)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  }
+]

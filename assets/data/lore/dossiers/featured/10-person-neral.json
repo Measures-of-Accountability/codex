@@ -1,0 +1,19 @@
+{
+  "id": "person-neral",
+  "name": "Praetor Neral",
+  "title": "Praetor of the Shiar ih’Saeihr",
+  "faction": "Shiar Senate & Praetorate",
+  "era": "Era III / IV (2360s–2370s CE)",
+  "continuity": [
+    "alpha",
+    "beta"
+  ],
+  "badges": [
+    "SC",
+    "BC",
+    "Praetorate"
+  ],
+  "quote": "The Empire endures by patience while others spend their blood.",
+  "summary": "Rising from Proconsul during the Unification crisis to Praetor during the Dominion War, Neral presided over the Empire's cautious neutrality and subsequent entry into the Allied coalition.",
+  "details": "Appearing in TNG 'Unification' and DS9 'Inter Arma Enim Silent Leges', Neral navigated intense factional rivalry between the Tal Shiar and the Continuing Committee."
+}

@@ -1,0 +1,63 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../MoA-GitHub"
+		}
+	],
+	"settings": {
+		"terminal.integrated.fontFamily": "'Share Tech Mono', monospace",
+		"notebook.markup.fontFamily": "'Cinzel', serif",
+		"chat.fontFamily": "'Share Tech Mono', monospace",
+		"chat.editor.fontFamily": "'Share Tech Mono', monospace",
+		"debug.console.fontFamily": "'Share Tech Mono', monospace",
+		"workbench.colorCustomizations": {
+			"activityBar.activeBorder": "#906824",
+			"activityBar.background": "#142410",
+			"activityBar.foreground": "#906824",
+			"activityBar.inactiveForeground": "#5F5541",
+			"activityBarBadge.background": "#906824",
+			"activityBarBadge.foreground": "#0B0D0A",
+			"editor.background": "#0B0D0A",
+			"editor.foreground": "#C0A36A",
+			"editor.lineHighlightBackground": "#14241040",
+			"editorGroupHeader.tabsBackground": "#0B0D0A",
+			"editorLineNumber.activeForeground": "#906824",
+			"editorLineNumber.foreground": "#5F5541",
+			"focusBorder": "#906824",
+			"panel.background": "#0B0D0A",
+			"panel.border": "#5F554160",
+			"panelTitle.activeBorder": "#906824",
+			"panelTitle.activeForeground": "#906824",
+			"sideBar.background": "#0D120B",
+			"sideBar.border": "#5F554160",
+			"sideBar.foreground": "#D8D5CA",
+			"sideBarSectionHeader.background": "#142410",
+			"sideBarSectionHeader.foreground": "#906824",
+			"statusBar.background": "#142410",
+			"statusBar.border": "#5F554160",
+			"statusBar.foreground": "#D8D5CA",
+			"statusBarItem.hoverBackground": "#1D3617",
+			"tab.activeBackground": "#142410",
+			"tab.activeBorderTop": "#906824",
+			"tab.activeForeground": "#906824",
+			"tab.border": "#5F554140",
+			"tab.inactiveBackground": "#0B0D0A",
+			"tab.inactiveForeground": "#8A867C",
+			"titleBar.activeBackground": "#0B0D0A",
+			"titleBar.activeForeground": "#906824",
+			"titleBar.border": "#5F554160",
+			"titleBar.inactiveBackground": "#0B0D0A",
+			"titleBar.inactiveForeground": "#5F5541"
+		},
+		"claudeCode.useCtrlEnterToSend": true,
+		"vscode-edge-devtools.browserFlavor": "Stable",
+		"vscode-edge-devtools.headless": false,
+		"workbench.editor.showTabIndex": false,
+		"workbench.editor.tabSizing": "fit",
+		"workbench.editor.wrapTabs": true,
+		"window.density.editorTabHeight": "compact"
+	}
+}

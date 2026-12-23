@@ -1,0 +1,362 @@
+[
+  {
+    "id": "irli-jail",
+    "term": "Gaehl",
+    "pos": "Noun",
+    "translation": "jail: (n) gaehl",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-precede",
+    "term": "Gaelai",
+    "pos": "Verb",
+    "translation": "precede: (v) gaelai",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-okay",
+    "term": "Gaenoh",
+    "pos": "Adjective",
+    "translation": "okay: (adj) gaenoh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-calculator",
+    "term": "Gah'blekiky",
+    "pos": "Noun",
+    "translation": "calculator: (n) gah'blekiky , shienen",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-kidney",
+    "term": "Gahnis",
+    "pos": "Noun",
+    "translation": "kidney: (n) gahnis",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-arch",
+    "term": "Gaih",
+    "pos": "Noun",
+    "translation": "arch: (n) gaih",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-archway",
+    "term": "Gaih",
+    "pos": "Noun",
+    "translation": "archway: (n) gaih",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-fleet",
+    "term": "Galae",
+    "pos": "Noun",
+    "translation": "fleet: (n) galae ; civilian (n) caotai",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-galan",
+    "term": "Galan",
+    "pos": "Noun",
+    "translation": "Galan: (n) Romulan given name (male): seeker",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI) — Given Names"
+  },
+  {
+    "id": "irli-pursue",
+    "term": "Gallhej",
+    "pos": "Verb",
+    "translation": "pursue: (v) gallhej",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-pursuer",
+    "term": "Gallhejnen",
+    "pos": "Noun",
+    "translation": "pursuer: (n) gallhejnen",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-pursuant",
+    "term": "Gallhejolh",
+    "pos": "Adjective",
+    "translation": "pursuant: (adj) gallhejolh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-gehen",
+    "term": "Gehen",
+    "pos": "Noun",
+    "translation": "Gehen: (n) Romulan given name (female)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI) — Given Names"
+  },
+  {
+    "id": "irli-fighter",
+    "term": "Gekha",
+    "pos": "Noun",
+    "translation": "fighter: soldier (n) gekha",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-soldier",
+    "term": "Gekha",
+    "pos": "Noun",
+    "translation": "soldier: (n) gekha ; conscripted soldier (n) allhka",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-mind",
+    "term": "Gemaen",
+    "pos": "Noun",
+    "translation": "mind: (n) gemaen",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-mentality",
+    "term": "Gemaenno",
+    "pos": "Noun",
+    "translation": "mentality: (n) gemaenno",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-stand",
+    "term": "Gen",
+    "pos": "Verb",
+    "translation": "stand: (v) gen ; stand by (v) faehor ; stand out (v) genmhirr ; stand up (v) genmibh ; stand up to {+Dat} (v) thehnh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-ball",
+    "term": "Ghan",
+    "pos": "Noun",
+    "translation": "ball: (n) ghan",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-sex",
+    "term": "Ghau",
+    "pos": "Noun, Verb",
+    "translation": "sex: (n) ghau ; have sex (v) ghau'yhfev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-sexually",
+    "term": "Ghauev",
+    "pos": "Adverb",
+    "translation": "sexually: (adv) ghauev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-sexy",
+    "term": "Ghauey",
+    "pos": "Adjective",
+    "translation": "sexy: (adj) ghauey",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-sexuality",
+    "term": "Ghauno",
+    "pos": "Noun",
+    "translation": "sexuality: (n) ghauno",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-soup",
+    "term": "Ghleten",
+    "pos": "Noun",
+    "translation": "soup: (n) ghleten",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-poison",
+    "term": "Ghoyiph",
+    "pos": "Noun, Verb",
+    "translation": "poison: natural (n) ghoyiph ; synthetic (n) fvaypih ; (v) mosethaon",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-venom",
+    "term": "Ghoyiph",
+    "pos": "Noun",
+    "translation": "venom: (n) ghoyiph",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-giellun",
+    "term": "Giellun",
+    "pos": "Noun",
+    "translation": "Giellun: (n) Romulan given name (male)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI) — Given Names"
+  },
+  {
+    "id": "irli-gielo",
+    "term": "Gielo",
+    "pos": "Noun",
+    "translation": "Gielo: (n) Romulan given name (male)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI) — Given Names"
+  },
+  {
+    "id": "irli-hunt",
+    "term": "Glohha",
+    "pos": "Noun, Verb",
+    "translation": "hunt: (v) glohha ; (n) temglohha",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-hunter",
+    "term": "Glohhanen",
+    "pos": "Noun",
+    "translation": "hunter: (n) glohhanen ; archaic khellian",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-function",
+    "term": "Gohhai",
+    "pos": "Verb",
+    "translation": "function: (v) gohhai",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-work",
+    "term": "Gohhai",
+    "pos": "Noun, Verb",
+    "translation": "work: function (v) gohhai ; toil (v) dhraeu ; labour (n) dhraeu",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-helm",
+    "term": "Gonai",
+    "pos": "Noun",
+    "translation": "helm: (n) gonai",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-helmsman",
+    "term": "Gonaiih (D)",
+    "pos": "Noun",
+    "translation": "helmsman: (n) gonaiih (D)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-kidnap",
+    "term": "Gorhai",
+    "pos": "Verb",
+    "translation": "kidnap: (v) gorhai",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-kidnapper",
+    "term": "Gorhainen",
+    "pos": "Noun",
+    "translation": "kidnapper: (n) gorhainen",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-former",
+    "term": "Graes",
+    "pos": "Adjective",
+    "translation": "former: (adj) graes",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-formerly",
+    "term": "Graesev",
+    "pos": "Adverb",
+    "translation": "formerly: (adv) graesev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-act-2",
+    "term": "Grukhai",
+    "pos": "Noun",
+    "translation": "act: (n) deed , grukhai",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-deed",
+    "term": "Grukhai",
+    "pos": "Noun",
+    "translation": "deed: (n) grukhai",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-gurrhim",
+    "term": "Gurrhim",
+    "pos": "Noun",
+    "translation": "Gurrhim: (n) Romulan given name (male)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI) — Given Names"
+  },
+  {
+    "id": "irli-injure",
+    "term": "Gustai",
+    "pos": "Verb",
+    "translation": "injure: (v) gustai ; physically (v) hiakha",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-injury",
+    "term": "Gustaielh",
+    "pos": "Noun",
+    "translation": "injury: (n) gustaielh ; physical, to a person (n) hiakhifv",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-injured",
+    "term": "Gustaieri",
+    "pos": "Adjective",
+    "translation": "injured: (adj) gustaieri ; physically (adj) hiakha'eri",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-gwiu",
+    "term": "Gwiu",
+    "pos": "Noun",
+    "translation": "Gwiu: (n) Romulan given name (female)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI) — Given Names"
+  }
+]

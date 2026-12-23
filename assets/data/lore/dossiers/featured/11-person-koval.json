@@ -1,0 +1,18 @@
+{
+  "id": "person-koval",
+  "name": "Chairman Koval",
+  "title": "Chairman of the Tal Shiar",
+  "faction": "Tal Shiar & Clandestine Orders",
+  "era": "Era III (2375 CE)",
+  "continuity": [
+    "alpha"
+  ],
+  "badges": [
+    "SC",
+    "Tal Shiar",
+    "Section 31"
+  ],
+  "quote": "Information is only dangerous when it is shared without leverage.",
+  "summary": "Ruthless head of the reconstituted Tal Shiar on the Continuing Committee who secretly collaborated with Section 31 operative Luther Sloan during the Dominion War.",
+  "details": "Featured in DS9 'Inter Arma Enim Silent Leges', Koval's covert dealings with Federation intelligence are a prime subject of audit within the Ra'tar Node 01 files."
+}

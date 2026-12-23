@@ -1,0 +1,38 @@
+{
+  "version": "4.5",
+  "title": "Rihannsu & Romulan Linguistic, Grammatical, and Cultural Handbook",
+  "rosetta": "D'DOAEGE CH'RIHAN V4.5",
+  "subtitle": "Imperial Linguistic Databank // Alpha & Beta Canon Archival Unit",
+  "description": "Comprehensive self-containerized lexicographical, grammatical, cultural, and command hierarchy database spanning Alpha Screen Canon, Diane Duane's Rihannsu corpus, Beta Litverse, FASA/LUG RPG archives, and the complete Imperial Romulan Language Institute (IRLI) corpus.",
+  "canonTiers": [
+    {
+      "id": "Alpha Screen",
+      "name": "Alpha Canon (Screen)"
+    },
+    {
+      "id": "Beta Duane",
+      "name": "Beta Canon (Diane Duane)"
+    },
+    {
+      "id": "Beta Litverse",
+      "name": "Beta Canon (Extended Litverse)"
+    },
+    {
+      "id": "Beta FASA/LUG",
+      "name": "Beta Canon (FASA / LUG RPG)"
+    },
+    {
+      "id": "IRLI / Fan",
+      "name": "IRLI / Fan-Expanded Derivative"
+    }
+  ],
+  "partsOfSpeech": [
+    "Noun",
+    "Verb",
+    "Adjective",
+    "Interjection",
+    "Phrase / Idiom",
+    "Prefix / Suffix"
+  ],
+  "totalEntries": 4164
+}

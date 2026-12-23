@@ -1,0 +1,20 @@
+{
+  "id": "person-moa-arbiter",
+  "name": "Khre'Riov Vaelen s'Ra'tar (Arbiter Prime)",
+  "title": "Director of Ra'tar Node 01 & Measures of Accountability Envoy",
+  "faction": "Measures of Accountability Figures",
+  "era": "Era IV (2376–2384 CE)",
+  "continuity": [
+    "moa"
+  ],
+  "badges": [
+    "MOA",
+    "Trilogy Lead",
+    "Clearance IV"
+  ],
+  "quote": "Secrecy shielded our borders for two centuries; unchecked, it will hollowed out our throne before the sun itself dies.",
+  "summary": "Chief intelligence arbiter aboard ChR Ra'tar tasked with executing the Measures of Accountability mandate across the post-Dominion War Neutral Zone.",
+  "details": "Extensible Trilogy Mode dossier slot for the primary Rihannsu command perspective of Measures of Accountability: A Star Trek Trilogy.",
+  "book": "Book I",
+  "bookNum": 1
+}

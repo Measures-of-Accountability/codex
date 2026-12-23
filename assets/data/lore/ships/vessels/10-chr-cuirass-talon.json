@@ -1,0 +1,14 @@
+{
+  "id": "chr-cuirass-talon",
+  "name": "ChR Cuirass, ChR Talon & Akif-class",
+  "classType": "Outmarch Patrol Cruisers & Flitters",
+  "category": "galae23",
+  "era": "2270s AD",
+  "commander": "Shiar Galae Line Officers",
+  "continuity": "Beta Canon (Rihannsu)",
+  "badge": "Imperial Patrol Fleet",
+  "desc": "Standard patrol and planetary enforcement vessels of the 23rd-century Empire. High Command assigned Ael to the ChR Cuirass to exile her to the Outmarches; ChR Talon and Akif-class starships patrolled imperial sectors, while Varrhan-series flitters provided atmospheric transport across Ra'tleihfi.",
+  "continuityLayers": [
+    "beta"
+  ]
+}

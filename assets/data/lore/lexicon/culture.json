@@ -1,0 +1,744 @@
+{
+  "tenets": [
+    {
+      "id": "mnheisahe",
+      "title": "Mnhei'sahe",
+      "subtitle": "The Ruling Passion & Law of Honor",
+      "description": "The transcendent, unwritten moral code governing all Romulan interpersonal and political relations. Literally 'that which commands one's self', it dictates that every interaction must preserve mutual honor, face, and status without shame."
+    },
+    {
+      "id": "zhal-makh",
+      "title": "Zhal Makh",
+      "subtitle": "Journey of the Mind & Mental Fortitude",
+      "description": "Ancient meditative walk and cognitive discipline through five psychic stages (The Stillness, The Dissolution, The Unfolding, Lifting the Eyes, The Threshold) allowing full emotional intensity without Vulcan psionic suppression."
+    },
+    {
+      "id": "dera",
+      "title": "D'era",
+      "subtitle": "The Manifest Destiny of the Declared",
+      "description": "The cultural ethos of cosmic survival and imperial ascendancy forged during the Sundering: the conviction that the Rihannsu have paid for the stars in blood and will yield them to no one."
+    },
+    {
+      "id": "shaipouin",
+      "title": "Shaipouin Architecture",
+      "subtitle": "The Dual Threshold & Sanctuary",
+      "description": "Traditional Romulan dwellings feature two gates: the ornate front facade (Khov) presented for public inspection, and the secret Shaipouin ('True Door') at the rear, reserved exclusively for sworn allies, trusted bloodlines, and emergency escape."
+    }
+  ],
+  "houseClans": {
+    "title": "House-Clans (Hfihar) & Matrilineal Descent",
+    "description": "Romulan civilization is organized into house-clans (hfihar), extended families governed by matrilineal descent. Men leave their birth clans upon marriage to join their wife's clan. The clan matriarch (hru'hfirh) commands undisputed authority over family honor, property, and voting proxies in the Imperial Senate. Clan names are prefixed with the singular genitive s' ('of the clan').",
+    "clans": [
+      "s'Aanikh",
+      "s'Aimne",
+      "s'Akeidhad",
+      "s'Anierh",
+      "s'Annhwi",
+      "s'Arriufvi",
+      "s'Asenth",
+      "s'Droall",
+      "s'Ehhelih",
+      "s'Ehweia",
+      "s'Ethien",
+      "s'Hei",
+      "s'Hheinia",
+      "s'Hrienteh",
+      "s'Hwersuil",
+      "s'Hwæhrai",
+      "s'Iawaain",
+      "s'Illialhlæ",
+      "s'Jeiai",
+      "s'Keirianh",
+      "s'Khellian",
+      "s'Khev",
+      "s'Khnialmnæ",
+      "s'Khæll",
+      "s'Khæthætreh",
+      "s'Kiell",
+      "s'Kænmie",
+      "s'Laheiin",
+      "s'Lamieh",
+      "s'Lhoell",
+      "s'Liemha",
+      "s'Liun",
+      "s'Llaaseil",
+      "s'Llhweiir",
+      "s'Mahhlie",
+      "s'Meihan",
+      "s'Melanth",
+      "s'Mrian",
+      "s'Nai",
+      "s'Nennien",
+      "s'Phalltei",
+      "s'Radaik",
+      "s'Rehu",
+      "s'Rllaillieu",
+      "s'Rædheol",
+      "s'Sahen",
+      "s'Sathe",
+      "s'Shelhnæ",
+      "s'Siedhri",
+      "s'Tei",
+      "s'Viæn"
+    ]
+  },
+  "givenNames": {
+    "title": "Romulan Given Names & Onomastic Traditions",
+    "description": "Children receive a single given name at birth. Formal address combines Given Name + Locative/Matronymic + House-Clan. Many names reflect warrior virtues, elemental forces, or astronomical phenomena.",
+    "femaleNames": [
+      {
+        "name": "Æl",
+        "meaning": "wing"
+      },
+      {
+        "name": "Areinnye",
+        "meaning": "hell"
+      },
+      {
+        "name": "Arrenhe",
+        "meaning": "skilled"
+      },
+      {
+        "name": "Arrhæ",
+        "meaning": "worthy"
+      },
+      {
+        "name": "Dhæl",
+        "meaning": "bird"
+      },
+      {
+        "name": "Dhiov",
+        "meaning": ""
+      },
+      {
+        "name": "Dhisuia",
+        "meaning": ""
+      },
+      {
+        "name": "Ekkhæ",
+        "meaning": ""
+      },
+      {
+        "name": "Emmiad",
+        "meaning": ""
+      },
+      {
+        "name": "Emni",
+        "meaning": ""
+      },
+      {
+        "name": "Eriufv",
+        "meaning": ""
+      },
+      {
+        "name": "Eviess",
+        "meaning": ""
+      },
+      {
+        "name": "Felæn",
+        "meaning": ""
+      },
+      {
+        "name": "Gehen",
+        "meaning": ""
+      },
+      {
+        "name": "Gwiu",
+        "meaning": ""
+      },
+      {
+        "name": "Jæih",
+        "meaning": "Air [Element]"
+      },
+      {
+        "name": "Hæhwe",
+        "meaning": ""
+      },
+      {
+        "name": "Hannam",
+        "meaning": "message"
+      },
+      {
+        "name": "Hilæ",
+        "meaning": ""
+      },
+      {
+        "name": "Hilæfve",
+        "meaning": ""
+      },
+      {
+        "name": "Hloal",
+        "meaning": ""
+      },
+      {
+        "name": "Hwiamna",
+        "meaning": ""
+      },
+      {
+        "name": "Jisit",
+        "meaning": ""
+      },
+      {
+        "name": "Kul",
+        "meaning": ""
+      },
+      {
+        "name": "Lahæ",
+        "meaning": ""
+      },
+      {
+        "name": "Lais",
+        "meaning": ""
+      },
+      {
+        "name": "Llaiir",
+        "meaning": "flame"
+      },
+      {
+        "name": "Llunih",
+        "meaning": ""
+      },
+      {
+        "name": "Lyirru",
+        "meaning": ""
+      },
+      {
+        "name": "Mheven",
+        "meaning": ""
+      },
+      {
+        "name": "Mijne",
+        "meaning": ""
+      },
+      {
+        "name": "Mirrstul",
+        "meaning": ""
+      },
+      {
+        "name": "Mnheia",
+        "meaning": "ruler"
+      },
+      {
+        "name": "N'alæ",
+        "meaning": ""
+      },
+      {
+        "name": "Nuhir",
+        "meaning": "favorable"
+      },
+      {
+        "name": "Odirne",
+        "meaning": ""
+      },
+      {
+        "name": "Raha",
+        "meaning": ""
+      },
+      {
+        "name": "Rhean",
+        "meaning": ""
+      },
+      {
+        "name": "Rrolsh",
+        "meaning": ""
+      },
+      {
+        "name": "S'anra",
+        "meaning": ""
+      },
+      {
+        "name": "Saeihr",
+        "meaning": "star"
+      },
+      {
+        "name": "Sienæ",
+        "meaning": "talon"
+      },
+      {
+        "name": "Sindari",
+        "meaning": "swarm"
+      },
+      {
+        "name": "Ssædhe",
+        "meaning": "steadfast"
+      },
+      {
+        "name": "T'Eleijha",
+        "meaning": ""
+      },
+      {
+        "name": "T'Mækh",
+        "meaning": "hotheaded"
+      },
+      {
+        "name": "Te'elis",
+        "meaning": "song"
+      },
+      {
+        "name": "Thue",
+        "meaning": ""
+      },
+      {
+        "name": "Tuhellen",
+        "meaning": ""
+      },
+      {
+        "name": "Ussi",
+        "meaning": ""
+      },
+      {
+        "name": "Verelan",
+        "meaning": "graceful"
+      },
+      {
+        "name": "Vriha",
+        "meaning": "one who excels"
+      }
+    ],
+    "maleNames": [
+      {
+        "name": "Æhkhifv",
+        "meaning": "pain"
+      },
+      {
+        "name": "Ameh",
+        "meaning": ""
+      },
+      {
+        "name": "Amin",
+        "meaning": ""
+      },
+      {
+        "name": "Ahrm'n",
+        "meaning": ""
+      },
+      {
+        "name": "Courig",
+        "meaning": ""
+      },
+      {
+        "name": "Ddoya",
+        "meaning": ""
+      },
+      {
+        "name": "Dhiemn",
+        "meaning": ""
+      },
+      {
+        "name": "Dis",
+        "meaning": ""
+      },
+      {
+        "name": "Ejiul",
+        "meaning": ""
+      },
+      {
+        "name": "Eveh",
+        "meaning": ""
+      },
+      {
+        "name": "Ffairrl",
+        "meaning": ""
+      },
+      {
+        "name": "Firh",
+        "meaning": ""
+      },
+      {
+        "name": "Galan",
+        "meaning": "seeker"
+      },
+      {
+        "name": "Giellun",
+        "meaning": ""
+      },
+      {
+        "name": "Gielo",
+        "meaning": ""
+      },
+      {
+        "name": "Gurrhim",
+        "meaning": ""
+      },
+      {
+        "name": "H'dæn",
+        "meaning": ""
+      },
+      {
+        "name": "Hanaj",
+        "meaning": ""
+      },
+      {
+        "name": "Havraha",
+        "meaning": "traveler"
+      },
+      {
+        "name": "Helev",
+        "meaning": ""
+      },
+      {
+        "name": "Hhirl",
+        "meaning": ""
+      },
+      {
+        "name": "Hvaid",
+        "meaning": ""
+      },
+      {
+        "name": "Hvirr",
+        "meaning": ""
+      },
+      {
+        "name": "Imin",
+        "meaning": ""
+      },
+      {
+        "name": "Irekh",
+        "meaning": ""
+      },
+      {
+        "name": "K'hæth",
+        "meaning": ""
+      },
+      {
+        "name": "Kerih",
+        "meaning": ""
+      },
+      {
+        "name": "Khaiell",
+        "meaning": "atmosphere"
+      },
+      {
+        "name": "Khiy",
+        "meaning": ""
+      },
+      {
+        "name": "Khoal",
+        "meaning": ""
+      },
+      {
+        "name": "Lai",
+        "meaning": ""
+      },
+      {
+        "name": "Lhærrh",
+        "meaning": ""
+      },
+      {
+        "name": "Lhæsl",
+        "meaning": ""
+      },
+      {
+        "name": "Lhian",
+        "meaning": ""
+      },
+      {
+        "name": "Liha",
+        "meaning": ""
+      },
+      {
+        "name": "Llhran",
+        "meaning": ""
+      },
+      {
+        "name": "Mæc",
+        "meaning": "tradition-bearer"
+      },
+      {
+        "name": "Mahan",
+        "meaning": ""
+      },
+      {
+        "name": "Maiell",
+        "meaning": ""
+      },
+      {
+        "name": "Maiek",
+        "meaning": ""
+      },
+      {
+        "name": "Merik",
+        "meaning": ""
+      },
+      {
+        "name": "Ndeian",
+        "meaning": ""
+      },
+      {
+        "name": "Niysa",
+        "meaning": ""
+      },
+      {
+        "name": "Nnerhin",
+        "meaning": ""
+      },
+      {
+        "name": "Nniol",
+        "meaning": ""
+      },
+      {
+        "name": "Nveid",
+        "meaning": ""
+      },
+      {
+        "name": "Rai",
+        "meaning": ""
+      },
+      {
+        "name": "Serinn",
+        "meaning": ""
+      },
+      {
+        "name": "S'Harien",
+        "meaning": ""
+      },
+      {
+        "name": "S'Talon",
+        "meaning": ""
+      },
+      {
+        "name": "S'Tarleya",
+        "meaning": ""
+      },
+      {
+        "name": "S'Task",
+        "meaning": ""
+      },
+      {
+        "name": "S'Ten",
+        "meaning": "brave"
+      },
+      {
+        "name": "S'Tokkr",
+        "meaning": ""
+      },
+      {
+        "name": "Sulleen",
+        "meaning": ""
+      },
+      {
+        "name": "Tæv",
+        "meaning": "humorous"
+      },
+      {
+        "name": "Tafv",
+        "meaning": ""
+      },
+      {
+        "name": "Teleb",
+        "meaning": ""
+      },
+      {
+        "name": "Terph",
+        "meaning": ""
+      },
+      {
+        "name": "Terrh",
+        "meaning": "darkness"
+      },
+      {
+        "name": "Triy",
+        "meaning": ""
+      },
+      {
+        "name": "Urellh",
+        "meaning": ""
+      },
+      {
+        "name": "Væbn",
+        "meaning": "sneaky one"
+      },
+      {
+        "name": "Vrih",
+        "meaning": "one who excels"
+      },
+      {
+        "name": "Wræt",
+        "meaning": ""
+      },
+      {
+        "name": "Yhea",
+        "meaning": "agile"
+      }
+    ]
+  },
+  "floraAndFauna": {
+    "title": "Native Flora & Fauna of ch'Rihan & ch'Havran",
+    "description": "Ecosystem survey of the twin homeworlds, documenting indigenous avian raptors, flightless livestock, and resilient flora.",
+    "animals": [
+      {
+        "name": "hlai(in)",
+        "type": "Fauna / Bird",
+        "description": "Flightless, edible, ostrich-like bird native to ch'Rihan. Domesticated variant: hlai'hwy; wild variant: hlai'vna."
+      },
+      {
+        "name": "mogai",
+        "type": "Fauna / Apex Predator Bird",
+        "description": "Carnivorous raptor native to ch'Rihan, Rihannsu-sized and formidable. Namesake of the Mogai-class Valdore warbirds."
+      },
+      {
+        "name": "nei'rrh",
+        "type": "Fauna / Avian",
+        "description": "Small, venomous, hummingbird-like bird with vibrant iridescent plumage, sacred in early Romulan mythology."
+      }
+    ],
+    "plants": [
+      {
+        "name": "lagga",
+        "type": "Flora / Shrub",
+        "description": "Flowering bush noted for its deep crimson, rose-colored blossom with fragrant defensive sap."
+      },
+      {
+        "name": "wagi",
+        "type": "Flora / Hedge",
+        "description": "Type of dense, prickly thornbush cultivated as security fencing and agricultural windbreaks."
+      }
+    ]
+  },
+  "commonWords": {
+    "greetings": [
+      {
+        "term": "Jolan'tru",
+        "ipa": "/dʒoʊ.læn.truː/",
+        "meaning": "Hello / Goodbye (semiformal; standard universal greeting across Romulan space)"
+      },
+      {
+        "term": "Y'hhau",
+        "ipa": "/j.haʊ/",
+        "meaning": "Hello / Goodbye (informal; used exclusively among intimate kin, household, and close friends)"
+      },
+      {
+        "term": "Æfvadh",
+        "ipa": "/eɪf.væð/",
+        "meaning": "Be welcome (formal ceremonial greeting accorded to guests and diplomatic envoys)"
+      },
+      {
+        "term": "Shaoi ben",
+        "ipa": "/ʃaʊ.iː bɛn/",
+        "meaning": "Formal greeting, superior to inferior (command protocol)"
+      },
+      {
+        "term": "Shaoi dan",
+        "ipa": "/ʃaʊ.iː dæn/",
+        "meaning": "Formal greeting, nonmodal (equal standing)"
+      },
+      {
+        "term": "Shaoi kon",
+        "ipa": "/ʃaʊ.iː kɒn/",
+        "meaning": "Formal greeting, inferior to superior (deference protocol)"
+      },
+      {
+        "term": "Bedah",
+        "ipa": "/bɛ.dɑː/",
+        "meaning": "Goodbye (formal departure)"
+      },
+      {
+        "term": "Bed aoi",
+        "ipa": "/bɛd aʊ.iː/",
+        "meaning": "Goodbye forever (solemn or battlefield farewell before final reckoning)"
+      }
+    ],
+    "thankYou": [
+      {
+        "term": "Khnai'ra",
+        "ipa": "/xnaɪ.rɑː/",
+        "meaning": "Thank you (semiformal; nonmodal)"
+      },
+      {
+        "term": "Khnai'ru rhissiuy",
+        "ipa": "/xnaɪ.ruː rɪ.siː.uːi/",
+        "meaning": "Thank you (superior to inferior)"
+      },
+      {
+        "term": "Khlinæ arhem",
+        "ipa": "/xlɪ.neɪ ɑːr.hɛm/",
+        "meaning": "I offer gratitude / thank you (inferior to superior)"
+      }
+    ],
+    "yesNo": [
+      {
+        "term": "Ie",
+        "ipa": "/iː.ɛ/",
+        "meaning": "Yes (standard affirmative)"
+      },
+      {
+        "term": "Daie",
+        "ipa": "/daɪ.ɛ/",
+        "meaning": "Yes (inferior to superior; military acknowledgment)"
+      },
+      {
+        "term": "Au'e",
+        "ipa": "/aʊ.ɛ/",
+        "meaning": "Yes (emphatic assertion; absolute confirmation)"
+      },
+      {
+        "term": "Dhat",
+        "ipa": "/ðæt/",
+        "meaning": "No (standard negative)"
+      }
+    ],
+    "usefulPhrases": [
+      {
+        "rihan": "Vikra temflaiihe'rhe?",
+        "translation": "Where is the facilities / restroom?"
+      },
+      {
+        "rihan": "Narihu-difv hwi?",
+        "translation": "What is your name?"
+      },
+      {
+        "rihan": "Narihu [Name] arhem.",
+        "translation": "My name is [Name]."
+      },
+      {
+        "rihan": "Dochai-difv Ænglish hwi?",
+        "translation": "Do you speak English?"
+      },
+      {
+        "rihan": "Arhem ssuajukhe.",
+        "translation": "I do not understand."
+      },
+      {
+        "rihan": "Ta'krenn!",
+        "translation": "Look! Observe that!"
+      }
+    ]
+  },
+  "chronometry": {
+    "systemName": "Rihannsu Chronometric System (Diane Duane Corpus)",
+    "base": 12,
+    "description": "Rihannsu standard time measurement on ch'Rihan is based on a base-12 chronological division:",
+    "units": [
+      {
+        "name": "Ewa",
+        "standard": "1 Second",
+        "conversion": "4.2 Terran sec"
+      },
+      {
+        "name": "Siuren",
+        "standard": "1 Minute",
+        "conversion": "12 ewa"
+      },
+      {
+        "name": "Kevn",
+        "standard": "1 Period",
+        "conversion": "12 siuren"
+      },
+      {
+        "name": "Tarim",
+        "standard": "1 Hour",
+        "conversion": "12 kevn (~2h)"
+      },
+      {
+        "name": "Tel",
+        "standard": "1 Solar Day",
+        "conversion": "12 tarim (24.24h)"
+      },
+      {
+        "name": "T'ke'Tas",
+        "standard": "Calendar Month",
+        "conversion": "Litverse Era"
+      }
+    ]
+  }
+}

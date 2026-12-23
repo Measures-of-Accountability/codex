@@ -1,0 +1,208 @@
+[
+  {
+    "id": "era0-sargonid-origins",
+    "section": "era-0",
+    "sectionLabel": "0. Pre-Sundering Antiquity",
+    "title": "Proto-Vulcan Origins & The Sargonid Seeding Hypothesis",
+    "sourceLabel": "Pre-Sundering Dossier · File 01",
+    "continuity": [
+      "alpha",
+      "beta"
+    ],
+    "badges": [
+      "SC",
+      "BC",
+      "Era 0"
+    ],
+    "summary": "Archaeological and astrobiological inquiry into how Vulcan became the cradle of Vulcanoid—and later Romulan—civilization.",
+    "facts": [
+      {
+        "heading": "SPOCK'S COLONIZATION HYPOTHESIS (2268)",
+        "body": "Aboard USS Enterprise in 'Return to Tomorrow', Spock notes that half-million-year-old Sargonid survivor colonies could explain certain anomalies in Vulcan prehistory, though later screen canon also grounds Vulcans in native evolutionary and Ancient Humanoid seeding lines ('The Chase').",
+        "chips": [
+          "TOS: Return to Tomorrow",
+          "TNG: The Chase"
+        ]
+      },
+      {
+        "heading": "SHARED VULCANOID GENOME",
+        "body": "Whether shaped by ancient interstellar progenitors or harsh desert selection under 40 Eridani A, pre-Sundering Vulcans possessed copper-based T-negative/T-positive hemoglobin, high bone density, inner eyelids, and potent latent telepathy.",
+        "chips": [
+          "SC: Biology",
+          "BC: Rihannsu"
+        ]
+      },
+      {
+        "heading": "HALLRAE & EARLY SKY-WATCHERS",
+        "body": "In beta-canon Rihannsu tradition, early Vulcan star-farers and astronomers mapped neighboring systems centuries before the Great Awakening, laying navigational foundations later seized by S'task's exiles.",
+        "chips": [
+          "BC: The Romulan Way"
+        ]
+      }
+    ],
+    "notes": "Pre-Sundering history establishes why Romulans never viewed themselves as 'failed Vulcans'—they regard themselves as the unbroken continuation of ancient Vulcan vigor before Surak's ideological Experiment."
+  },
+  {
+    "id": "era0-warrior-city-states",
+    "section": "era-0",
+    "sectionLabel": "0. Pre-Sundering Antiquity",
+    "title": "Old Vulcan Warrior City-States & The Blood-Feud Era",
+    "sourceLabel": "Pre-Sundering Dossier · File 02",
+    "continuity": [
+      "alpha",
+      "beta"
+    ],
+    "badges": [
+      "SC",
+      "BC",
+      "Era 0"
+    ],
+    "summary": "Before cthia, Old Vulcan was governed by rival fortress-citadels, clan blood-oaths, and high-passion martial honor codes.",
+    "facts": [
+      {
+        "heading": "THE PASSIONATE CIVILIZATION",
+        "body": "Screen canon ('Balance of Terror', 'Savage Curtain', 'Unification') repeatedly confirms that ancient Vulcans were fiercely emotional, territorial, and warlike—more volatile even than 20th-century humanity.",
+        "chips": [
+          "TOS: Savage Curtain",
+          "ENT: The Forge"
+        ]
+      },
+      {
+        "heading": "CLAN CITADELS & HOUSE LINEAGES",
+        "body": "Beta-canon chronicles describe fortified desert states and high-caste noble houses whose clan banners, birds-of-prey heraldry, and personal honor obligations prefigured the Romulan mnhei'sahe code.",
+        "chips": [
+          "BC: Rihannsu",
+          "BC: Vulcan's Soul"
+        ]
+      },
+      {
+        "heading": "RITUAL COMBAT & ANCIENT WEAPONS",
+        "body": "The lirpa and ahn-woon—later preserved in Vulcan kal-if-fee ritual—originated as lethal close-quarters battlefield weapons during the pre-Awakening clan wars.",
+        "chips": [
+          "TOS: Amok Time"
+        ]
+      }
+    ],
+    "notes": "When Imperial Romulans study Old Vulcan, they see the architectural and martial prototypes of Ra'tleihfi and the Great Houses."
+  },
+  {
+    "id": "era0-psionic-wars-gol",
+    "section": "era-0",
+    "sectionLabel": "0. Pre-Sundering Antiquity",
+    "title": "Psionic Warfare & The Stone of Gol",
+    "sourceLabel": "Pre-Sundering Dossier · File 03",
+    "continuity": [
+      "alpha"
+    ],
+    "badges": [
+      "SC",
+      "Era 0"
+    ],
+    "summary": "The culminating terror of Pre-Sundering warfare: telepathic resonators capable of turning an adversary's own violent emotions into a lethal weapon.",
+    "facts": [
+      {
+        "heading": "THE STONE OF GOL (PSIONIC RESONATOR)",
+        "body": "Documented in TNG 'Gambit, Part I & II', the Stone of Gol was an ancient three-piece psionic superweapon from Vulcan's pre-Awakening wars that amplified telepathic aggression to kill anyone harboring violent thoughts.",
+        "chips": [
+          "TNG: Gambit, Part II"
+        ]
+      },
+      {
+        "heading": "EXISTENTIAL BRINKMANSHIP",
+        "body": "Combined with thermonuclear and magneto-gravitic bombardments that scarred the Vulcan Forge, psionic warfare brought the species to the edge of mutual extinction by the 4th century CE.",
+        "chips": [
+          "ENT: Awakening",
+          "TNG: Gambit"
+        ]
+      },
+      {
+        "heading": "WHY TELEPATHY DIVERGED",
+        "body": "The trauma of pre-Sundering psionic warfare explains why the Rihannsu exiles largely abandoned open telepathic communion in favor of mental shielding and compartmentalized Zhal Makh introspection.",
+        "chips": [
+          "SC / BC Synthesis"
+        ]
+      }
+    ],
+    "notes": "In Alpha Canon, the Stone of Gol is the most concrete artifact of Pre-Sundering technology and directly illustrates why Surak argued emotion had become an existential threat."
+  },
+  {
+    "id": "era0-pre-awakening-schism",
+    "section": "era-0",
+    "sectionLabel": "0. Pre-Sundering Antiquity",
+    "title": "The Eve of Awakening: Surak's Cthia vs. The Raptor's Wing",
+    "sourceLabel": "Pre-Sundering Dossier · File 04",
+    "continuity": [
+      "alpha",
+      "beta"
+    ],
+    "badges": [
+      "SC",
+      "BC",
+      "Era 0"
+    ],
+    "summary": "How a philosophical remedy for planetary annihilation hardened into an irreconcilable split over the soul of the species.",
+    "facts": [
+      {
+        "heading": "SURAK & MASTER S'TASK",
+        "body": "In Diane Duane's 'The Romulan Way', S'task begins as one of Surak's closest disciples before concluding that total emotional suppression amputates creativity, passion, and survival instinct in a hostile galaxy.",
+        "chips": [
+          "BC: The Romulan Way",
+          "ENT: Kir'Shara"
+        ]
+      },
+      {
+        "heading": "THE ORION PIRATE CATALYST",
+        "body": "When off-world slavers raid Vulcan orbital facilities and Surak's council counsels restraint rather than retaliation, S'task outfits warp-capable hunters, proving to his followers that logic alone cannot defend a people.",
+        "chips": [
+          "BC: The Romulan Way"
+        ]
+      },
+      {
+        "heading": "THOSE WHO MARCH BENEATH THE RAPTOR'S WINGS",
+        "body": "Adopting the predatory bird-of-prey emblem (later connected to the nocturnal Ra'tar of ch'Rihan), the dissenters choose voluntary exile over ideological conformity, ending the Pre-Sundering era.",
+        "chips": [
+          "ENT: Minefield",
+          "PIC: Absolute Candor"
+        ]
+      }
+    ],
+    "notes": "This transition bridges Era 0 (Pre-Sundering Antiquity) and Era I (The Sundering and Voyage of Exile)."
+  },
+  {
+    "id": "era0-moa-proto-codex",
+    "section": "era-0",
+    "sectionLabel": "0. Pre-Sundering Antiquity",
+    "title": "The Ra'tar Proto-Tablets & Pre-Sundering Blood Oaths",
+    "sourceLabel": "Measures of Accountability · File 00-MOA",
+    "continuity": [
+      "moa"
+    ],
+    "badges": [
+      "MOA",
+      "Trilogy Lore",
+      "Era 0"
+    ],
+    "summary": "Declassified Trilogy dossier on the Pre-Sundering accountability covenants carried aboard the flagship Eyiv s'Rea and invoked by Ra'tar Command in the 2370s.",
+    "facts": [
+      {
+        "heading": "THE COVENANT OF ACCOUNTABILITY (PRE-EXODUS)",
+        "body": "Before lifting off from Old Vulcan, the twelve founding commanders under S'task swore the First Measure of Accountability: that no Praetor or Senate could ever surrender sovereign agency to an unexamined dogma—whether Surakian logic or imperial tyranny.",
+        "chips": [
+          "MOA: Book I Appendix",
+          "Ra'tar Vault 00"
+        ]
+      },
+      {
+        "heading": "RELICS IN THE RA'TLEIHFI ARCHIVE",
+        "body": "Basalt and obsidian memory-shards from the pre-Awakening fortress of Gol-Vahr were preserved beneath the Shiar Senate, later decoded by Ra'tar Node 01 analysts during the post-Dominion War reckoning.",
+        "chips": [
+          "MOA: Ra'tar Node 01"
+        ]
+      }
+    ],
+    "notes": "Visible when Trilogy Mode is active: connects the ancient Pre-Sundering philosophical compact directly to the central conflict of Measures of Accountability.",
+    "book": "Book III",
+    "bookNum": 3,
+    "alsoMoa": true
+  }
+]

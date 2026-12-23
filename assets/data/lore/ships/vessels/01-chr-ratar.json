@@ -1,0 +1,14 @@
+{
+  "id": "chr-ratar",
+  "name": "ChR Ra'tar (NCC/IRW Registry Classified)",
+  "classType": "Modified Valdore/Mogai Reconnaissance Warbird",
+  "category": "modern",
+  "era": "2378–2384 CE (SD 54812.4)",
+  "commander": "Ra'tar Command / Node 01 Arbiter",
+  "continuity": "Trilogy Canon (Measures of Accountability)",
+  "continuityLayers": [
+    "moa"
+  ],
+  "badge": "Ra'tar Node 01 Flagship",
+  "desc": "Autonomous deep-reconnaissance and cryptographic command warbird serving as the mobile nexus of the Rihan Codex Database. Fitted with a dual-harmonic singularity core, low-observable hull plating, and an air-gapped Pre-Sundering/Imperial memory vault."
+}

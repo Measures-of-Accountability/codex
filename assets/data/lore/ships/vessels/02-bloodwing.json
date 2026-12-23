@@ -1,0 +1,14 @@
+{
+  "id": "bloodwing",
+  "name": "ChR Bloodwing (ChR 63)",
+  "classType": "Vas Hatham-class Warbird",
+  "category": "galae23",
+  "era": "2270s AD",
+  "commander": "Khre'Riov Ael t'Rllaillieu",
+  "continuity": "Beta Canon (Rihannsu)",
+  "badge": "Free Rihannsu Flagship",
+  "desc": "23rd-century warbird named after a bird native to Romulus and the surviving Exodus ark Aen'rhien. Secretly fitted with Klingon gunnery augmentation conduits; dropped its ChR prefix on Stardate 2816.3, landed on the roof of the Romulan Senate in Ra'tleihfi to rescue Dr. McCoy and seize the Sword of S'task, and led the Free Rihannsu Movement.",
+  "continuityLayers": [
+    "beta"
+  ]
+}

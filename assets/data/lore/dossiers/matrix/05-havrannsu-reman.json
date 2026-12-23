@@ -1,0 +1,704 @@
+[
+  {
+    "id": "rhadai-angarraken",
+    "name": "Angarraken",
+    "aliases": [],
+    "species": "Havrannsu / Reman",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Havrannsu / Reman Personnel & Leaders",
+    "branchKey": "havrannsu",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Angarraken"
+      }
+    ],
+    "summary": "Angarraken was a Reman who lived in the 24th century."
+  },
+  {
+    "id": "rhadai-arranhu",
+    "name": "Arranhu",
+    "aliases": [],
+    "species": "Havrannsu / Reman",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Havrannsu / Reman Personnel & Leaders",
+    "branchKey": "havrannsu",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon (STO)",
+    "isSto": true,
+    "sources": [
+      {
+        "label": "STO Wiki",
+        "url": "https://sto.fandom.com/wiki/Arranhu"
+      }
+    ],
+    "summary": "Commander Arranhu is a Reman who is the captain of Taris's personal guard."
+  },
+  {
+    "id": "rhadai-emek",
+    "name": "E'Mek",
+    "aliases": [],
+    "species": "Havrannsu / Reman",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Havrannsu / Reman Personnel & Leaders",
+    "branchKey": "havrannsu",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/E%27Mek"
+      }
+    ],
+    "summary": "Antecenturion E'Mek was a Reman who served under Shinzon of Remus during the Dominion War."
+  },
+  {
+    "id": "rhadai-frenek-reman",
+    "name": "Frenek (Reman)",
+    "aliases": [],
+    "species": "Havrannsu / Reman",
+    "era": "25th c.",
+    "eraGroup": "25th c.",
+    "group": "Havrannsu / Reman Personnel & Leaders",
+    "branchKey": "havrannsu",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon (STO)",
+    "isSto": true,
+    "sources": [
+      {
+        "label": "STO Wiki",
+        "url": "https://sto.fandom.com/wiki/Frenek_%28Reman%29"
+      }
+    ],
+    "summary": "Frenek is a Reman representative of the Romulan Republic."
+  },
+  {
+    "id": "rhadai-jianuk",
+    "name": "Jianuk",
+    "aliases": [],
+    "species": "Havrannsu / Reman",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Havrannsu / Reman Personnel & Leaders",
+    "branchKey": "havrannsu",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Jianuk"
+      }
+    ],
+    "summary": "Jianuk was a male Reman who in 2380 commanded the Reman Free Vessel Vkruk."
+  },
+  {
+    "id": "rhadai-karatek",
+    "name": "Karatek",
+    "aliases": [
+      "Karatek (Reman)"
+    ],
+    "species": "Havrannsu / Reman",
+    "era": "25th c.",
+    "eraGroup": "25th c.",
+    "group": "Havrannsu / Reman Personnel & Leaders",
+    "branchKey": "havrannsu",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon / Beta-Canon (STO)",
+    "isSto": true,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Karatek_%28Reman%29"
+      },
+      {
+        "label": "STO Wiki",
+        "url": "https://sto.fandom.com/wiki/Karatek"
+      }
+    ],
+    "summary": "Karatek was a male Reman who reached the rank of Commander by the year 2409 and commanded the starship IRW Sithesh."
+  },
+  {
+    "id": "rhadai-khiy",
+    "name": "Khiy",
+    "aliases": [
+      "Khiy (Reman)"
+    ],
+    "species": "Havrannsu / Reman",
+    "era": "25th c.",
+    "eraGroup": "25th c.",
+    "group": "Havrannsu / Reman Personnel & Leaders",
+    "branchKey": "havrannsu",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon / Beta-Canon (STO)",
+    "isSto": true,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Khiy_%28Reman%29"
+      },
+      {
+        "label": "STO Wiki",
+        "url": "https://sto.fandom.com/wiki/Khiy"
+      }
+    ],
+    "summary": "Khiy was a male Reman, a Reman Resistance colonist of Crateris colony."
+  },
+  {
+    "id": "rhadai-lorix",
+    "name": "Lorix",
+    "aliases": [],
+    "species": "Havrannsu / Reman",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Havrannsu / Reman Personnel & Leaders",
+    "branchKey": "havrannsu",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Lorix"
+      }
+    ],
+    "summary": "Lorix was a Reman who lived in the later part of the 24th century."
+  },
+  {
+    "id": "rhadai-lortrix",
+    "name": "Lortrix",
+    "aliases": [],
+    "species": "Havrannsu / Reman",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Havrannsu / Reman Personnel & Leaders",
+    "branchKey": "havrannsu",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon (STO)",
+    "isSto": true,
+    "sources": [
+      {
+        "label": "STO Wiki",
+        "url": "https://sto.fandom.com/wiki/Lortrix"
+      }
+    ],
+    "summary": "Lortrix is the leader of the Chaltok IV colony."
+  },
+  {
+    "id": "rhadai-mekrikuk",
+    "name": "Mekrikuk",
+    "aliases": [],
+    "species": "Havrannsu / Reman",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Havrannsu / Reman Personnel & Leaders",
+    "branchKey": "havrannsu",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Mekrikuk"
+      }
+    ],
+    "summary": "Mekrikuk was a male Reman that lived in the post Dominion War era."
+  },
+  {
+    "id": "rhadai-obisek",
+    "name": "Obisek",
+    "aliases": [],
+    "species": "Havrannsu / Reman",
+    "era": "25th c.",
+    "eraGroup": "25th c.",
+    "group": "Havrannsu / Reman Personnel & Leaders",
+    "branchKey": "havrannsu",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon / Beta-Canon (STO)",
+    "isSto": true,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Obisek"
+      },
+      {
+        "label": "STO Wiki",
+        "url": "https://sto.fandom.com/wiki/Obisek"
+      }
+    ],
+    "summary": "Obisek was the leader of a Reman separatist movement in the 2400s decade."
+  },
+  {
+    "id": "rhadai-rvek",
+    "name": "R'Vek",
+    "aliases": [],
+    "species": "Havrannsu / Reman",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Havrannsu / Reman Personnel & Leaders",
+    "branchKey": "havrannsu",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/R%27Vek"
+      }
+    ],
+    "summary": "R'Vek was a Reman soldier that served under Shinzon during the Dominion War."
+  },
+  {
+    "id": "rhadai-rashna",
+    "name": "Rashna",
+    "aliases": [],
+    "species": "Havrannsu / Reman",
+    "era": "25th c.",
+    "eraGroup": "25th c.",
+    "group": "Havrannsu / Reman Personnel & Leaders",
+    "branchKey": "havrannsu",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon (STO)",
+    "isSto": true,
+    "sources": [
+      {
+        "label": "STO Wiki",
+        "url": "https://sto.fandom.com/wiki/Rashna"
+      }
+    ],
+    "summary": "Commander Rashna is an adjutant of Obisek and member of the Reman Resistance in 2409."
+  },
+  {
+    "id": "rhadai-reman-science-officer-cloaked-intentions",
+    "name": "Reman Science Officer (Cloaked Intentions)",
+    "aliases": [],
+    "species": "Havrannsu / Reman",
+    "era": "25th c.",
+    "eraGroup": "25th c.",
+    "group": "Havrannsu / Reman Personnel & Leaders",
+    "branchKey": "havrannsu",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Reman_Science_Officer_%28Cloaked_Intentions%29"
+      }
+    ],
+    "summary": "The Reman Science Officer, real name unknown, was a male Reman, and member of the Reman Resistance movement led by Obisek, opposing the Tal Shiar, and later a science officer in Starfleet."
+  },
+  {
+    "id": "rhadai-reska",
+    "name": "Reska",
+    "aliases": [],
+    "species": "Rihannsu / Havrannsu (Hybrid)",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Havrannsu / Reman Personnel & Leaders",
+    "branchKey": "havrannsu",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Reska"
+      }
+    ],
+    "summary": "Reska was a part-Reman woman, the daughter of Xenius."
+  },
+  {
+    "id": "rhadai-shanclado",
+    "name": "S'hanclado",
+    "aliases": [],
+    "species": "Havrannsu / Reman",
+    "era": "25th c.",
+    "eraGroup": "25th c.",
+    "group": "Havrannsu / Reman Personnel & Leaders",
+    "branchKey": "havrannsu",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon / Beta-Canon (STO)",
+    "isSto": true,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/S%27hanclado"
+      },
+      {
+        "label": "STO Wiki",
+        "url": "https://sto.fandom.com/wiki/S%27hanclado"
+      }
+    ],
+    "summary": "S'hanclado was a male Reman loyal to Taris, the exiled former Praetor of the Romulan Star Empire, in the early 25th century."
+  },
+  {
+    "id": "rhadai-shravuk",
+    "name": "Shravuk",
+    "aliases": [
+      "Schiesser"
+    ],
+    "species": "Havrannsu / Reman",
+    "era": "25th c.",
+    "eraGroup": "25th c.",
+    "group": "Havrannsu / Reman Personnel & Leaders",
+    "branchKey": "havrannsu",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon / Beta-Canon (STO)",
+    "isSto": true,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Shravuk"
+      },
+      {
+        "label": "STO Wiki",
+        "url": "https://sto.fandom.com/wiki/Schiesser"
+      },
+      {
+        "label": "STO Wiki",
+        "url": "https://sto.fandom.com/wiki/Shravuk"
+      }
+    ],
+    "summary": "Shravuk (also known as Schiesser) was a Reman Romulan Republican Force officer in the early 25th century."
+  },
+  {
+    "id": "rhadai-slamek",
+    "name": "Slamek",
+    "aliases": [],
+    "species": "Havrannsu / Reman",
+    "era": "25th c.",
+    "eraGroup": "25th c.",
+    "group": "Havrannsu / Reman Personnel & Leaders",
+    "branchKey": "havrannsu",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon (STO)",
+    "isSto": true,
+    "sources": [
+      {
+        "label": "STO Wiki",
+        "url": "https://sto.fandom.com/wiki/Slamek"
+      }
+    ],
+    "summary": "Slamek (or Prisoner 1478) is a member of the Reman Resistance who defects to the Tal Shiar in 2409."
+  },
+  {
+    "id": "rhadai-tenakruvek",
+    "name": "Tenakruvek",
+    "aliases": [],
+    "species": "Havrannsu / Reman",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Havrannsu / Reman Personnel & Leaders",
+    "branchKey": "havrannsu",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Tenakruvek"
+      }
+    ],
+    "summary": "Tenakruvek was a legendary Reman whose story is almost mythical among his people."
+  },
+  {
+    "id": "rhadai-tosk-of-borg",
+    "name": "Tosk of Borg",
+    "aliases": [],
+    "species": "Havrannsu / Reman",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Havrannsu / Reman Personnel & Leaders",
+    "branchKey": "havrannsu",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon (STO)",
+    "isSto": true,
+    "sources": [
+      {
+        "label": "STO Wiki",
+        "url": "https://sto.fandom.com/wiki/Tosk_of_Borg"
+      }
+    ],
+    "summary": "Tosk of Borg is an Elite Tactical Drone that used to be a Reman."
+  },
+  {
+    "id": "rhadai-veril",
+    "name": "Veril",
+    "aliases": [],
+    "species": "Havrannsu / Reman",
+    "era": "25th c.",
+    "eraGroup": "25th c.",
+    "group": "Havrannsu / Reman Personnel & Leaders",
+    "branchKey": "havrannsu",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon / Beta-Canon (STO)",
+    "isSto": true,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Veril"
+      },
+      {
+        "label": "STO Wiki",
+        "url": "https://sto.fandom.com/wiki/Veril"
+      }
+    ],
+    "summary": "Veril was a Reman female active as an engineering officer in the Romulan Republican Force in the early 25th century."
+  },
+  {
+    "id": "rhadai-vkruk",
+    "name": "Vkruk",
+    "aliases": [],
+    "species": "Havrannsu / Reman",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Havrannsu / Reman Personnel & Leaders",
+    "branchKey": "havrannsu",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Vkruk"
+      }
+    ],
+    "summary": "Vkruk was a Reman male who served as the Reman Viceroy to Praetor Shinzon in 2379."
+  },
+  {
+    "id": "rhadai-vraxx",
+    "name": "Vraxx",
+    "aliases": [],
+    "species": "Havrannsu / Reman",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Havrannsu / Reman Personnel & Leaders",
+    "branchKey": "havrannsu",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon (STO)",
+    "isSto": true,
+    "sources": [
+      {
+        "label": "STO Wiki",
+        "url": "https://sto.fandom.com/wiki/Vraxx"
+      }
+    ],
+    "summary": "Vraxx is the commanding officer of a Reman D'deridex Battlecruiser, the IRW Xatos."
+  },
+  {
+    "id": "rhadai-vrimek",
+    "name": "Vrimek",
+    "aliases": [],
+    "species": "Havrannsu / Reman",
+    "era": "25th c.",
+    "eraGroup": "25th c.",
+    "group": "Havrannsu / Reman Personnel & Leaders",
+    "branchKey": "havrannsu",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon (STO)",
+    "isSto": true,
+    "sources": [
+      {
+        "label": "STO Wiki",
+        "url": "https://sto.fandom.com/wiki/Vrimek"
+      }
+    ],
+    "summary": "Vrimek is the Reman Maiori of the Delta Corvi colony in 2409."
+  },
+  {
+    "id": "rhadai-xereth",
+    "name": "Xereth",
+    "aliases": [],
+    "species": "Havrannsu / Reman",
+    "era": "25th c.",
+    "eraGroup": "25th c.",
+    "group": "Havrannsu / Reman Personnel & Leaders",
+    "branchKey": "havrannsu",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon (STO)",
+    "isSto": true,
+    "sources": [
+      {
+        "label": "STO Wiki",
+        "url": "https://sto.fandom.com/wiki/Xereth"
+      }
+    ],
+    "summary": "Commander Xereth is a Reman officer serving the Romulan Republic."
+  },
+  {
+    "id": "rhadai-xikalen",
+    "name": "Xikalen",
+    "aliases": [],
+    "species": "Havrannsu / Reman",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Havrannsu / Reman Personnel & Leaders",
+    "branchKey": "havrannsu",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon (STO)",
+    "isSto": true,
+    "sources": [
+      {
+        "label": "STO Wiki",
+        "url": "https://sto.fandom.com/wiki/Xikalen"
+      }
+    ],
+    "summary": "Commander Xikalen is a Reman officer loyal to Taris."
+  },
+  {
+    "id": "rhadai-xiolan",
+    "name": "Xiolan",
+    "aliases": [],
+    "species": "Havrannsu / Reman",
+    "era": "25th c.",
+    "eraGroup": "25th c.",
+    "group": "Havrannsu / Reman Personnel & Leaders",
+    "branchKey": "havrannsu",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon (STO)",
+    "isSto": true,
+    "sources": [
+      {
+        "label": "STO Wiki",
+        "url": "https://sto.fandom.com/wiki/Xiolan"
+      }
+    ],
+    "summary": "Subcommander Xiolan is a Reman officer serving the Romulan Republic."
+  },
+  {
+    "id": "rhadai-xiomek",
+    "name": "Xiomek",
+    "aliases": [],
+    "species": "Havrannsu / Reman",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Havrannsu / Reman Personnel & Leaders",
+    "branchKey": "havrannsu",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon / Beta-Canon (STO)",
+    "isSto": true,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Xiomek"
+      },
+      {
+        "label": "STO Wiki",
+        "url": "https://sto.fandom.com/wiki/Xiomek"
+      }
+    ],
+    "summary": "General Xiomek was the official leader of the Reman people in the aftermath of Praetor Shinzon's short-lived reign and a warrior of the Kepeszuk Battalion."
+  },
+  {
+    "id": "rhadai-xionel",
+    "name": "Xionel",
+    "aliases": [],
+    "species": "Havrannsu / Reman",
+    "era": "25th c.",
+    "eraGroup": "25th c.",
+    "group": "Havrannsu / Reman Personnel & Leaders",
+    "branchKey": "havrannsu",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon / Beta-Canon (STO)",
+    "isSto": true,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Xionel"
+      },
+      {
+        "label": "STO Wiki",
+        "url": "https://sto.fandom.com/wiki/Xionel"
+      }
+    ],
+    "summary": "Xionel was a Romulan Republican Force officer active in the 25th century."
+  },
+  {
+    "id": "rhadai-zden",
+    "name": "Zden",
+    "aliases": [],
+    "species": "Havrannsu / Reman",
+    "era": "25th c.",
+    "eraGroup": "25th c.",
+    "group": "Havrannsu / Reman Personnel & Leaders",
+    "branchKey": "havrannsu",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon (STO)",
+    "isSto": true,
+    "sources": [
+      {
+        "label": "STO Wiki",
+        "url": "https://sto.fandom.com/wiki/Zden"
+      }
+    ],
+    "summary": "Zden is a Reman living on Crateris in 2409, and the father of Veril."
+  }
+]

@@ -1,0 +1,1306 @@
+[
+  {
+    "id": "irli-n-al",
+    "term": "N'alæ",
+    "pos": "Noun",
+    "translation": "N'alæ: (n) Romulan given name (female)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI) — Given Names"
+  },
+  {
+    "id": "irli-the",
+    "term": "Na",
+    "pos": "Word",
+    "translation": "the: (def article) na",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-presidium",
+    "term": "Na'difuorh",
+    "pos": "Noun",
+    "translation": "presidium: (n) na'difuorh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-greed",
+    "term": "Naegar",
+    "pos": "Noun",
+    "translation": "greed: (n) naegar",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-greedy",
+    "term": "Naegare",
+    "pos": "Adjective",
+    "translation": "greedy: (adj) naegare",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-greedily",
+    "term": "Naegare'ev",
+    "pos": "Adverb",
+    "translation": "greedily: (adv) naegare'ev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-crowd",
+    "term": "Naehna",
+    "pos": "Noun, Verb",
+    "translation": "crowd: (v) naehna ; be crowded , ihir'naehna . (n) naehna",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-uninhabited",
+    "term": "Naenu",
+    "pos": "Adjective",
+    "translation": "uninhabited: (adj) naenu",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-nag",
+    "term": "Naetea",
+    "pos": "Noun, Verb",
+    "translation": "nag: (v) naetea ; one who nags (n) naeteanen",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-nagging",
+    "term": "Naetea'enh",
+    "pos": "Adjective",
+    "translation": "nagging: (adj) naetea'enh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-zone",
+    "term": "Naetrh",
+    "pos": "Noun",
+    "translation": "zone: (n) naetrh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-designation",
+    "term": "Nahi",
+    "pos": "Noun",
+    "translation": "designation: false name one may use when it's too dangerous to use a real name (n) nahi",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-hand",
+    "term": "Nai",
+    "pos": "Noun",
+    "translation": "hand: (n) nai",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-manually",
+    "term": "Naiev",
+    "pos": "Adverb",
+    "translation": "manually: (adv) naiev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-roost",
+    "term": "Narvasam",
+    "pos": "Noun, Verb",
+    "translation": "roost: (n) narvasam ; (v) narva",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-birth",
+    "term": "Navassa",
+    "pos": "Noun",
+    "translation": "birth: (n) navassa ; referring to an intelligent being , d'navassa",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-ndeian",
+    "term": "Ndeian",
+    "pos": "Noun",
+    "translation": "Ndeian: (n) Romulan given name (male)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI) — Given Names"
+  },
+  {
+    "id": "irli-deputy",
+    "term": "Ne-",
+    "pos": "Word",
+    "translation": "deputy: as title, e.g. deputy director (prefix) ne- : e.g. Deputy Advisor neAuethnen",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-excite",
+    "term": "Nectrai",
+    "pos": "Verb",
+    "translation": "excite: (v) nectrai",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-exciting",
+    "term": "Nectrai'anh",
+    "pos": "Adjective",
+    "translation": "exciting: (adj) nectrai'anh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-excitingly",
+    "term": "Nectrai'anhev",
+    "pos": "Adjective",
+    "translation": "excitingly: (adj) nectrai'anhev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-excitement",
+    "term": "Nectrai'enh",
+    "pos": "Noun",
+    "translation": "excitement: (n) nectrai'enh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-excited",
+    "term": "Nectrai'eri",
+    "pos": "Adjective",
+    "translation": "excited: (adj) nectrai'eri",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-hummingbird-like",
+    "term": "Nei'rrh",
+    "pos": "Noun",
+    "translation": "hummingbird-like: bird, small and poisonous (n) nei'rrh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-jacket",
+    "term": "Neijh",
+    "pos": "Noun",
+    "translation": "jacket: (n) neijh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-accept",
+    "term": "Neiss",
+    "pos": "Verb",
+    "translation": "accept: (v) neiss",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-accepted",
+    "term": "Neiss'eri",
+    "pos": "Adjective",
+    "translation": "accepted: (adj) neiss'eri (Alt. spelling: neisseri)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-acceptable",
+    "term": "Neisslho",
+    "pos": "Adjective",
+    "translation": "acceptable: (adj) neisslho",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-acceptably",
+    "term": "Neisslhoev",
+    "pos": "Adverb",
+    "translation": "acceptably: (adv) neisslhoev (Alt. spelling: neisslho'ev)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-acceptability",
+    "term": "Neisslhono",
+    "pos": "Noun",
+    "translation": "acceptability: (n) neisslhono",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-against",
+    "term": "Nelle",
+    "pos": "Adverb, Preposition",
+    "translation": "against: (adv) nelle . (prep + D) thaihnhas",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-farm",
+    "term": "Nesthai",
+    "pos": "Noun, Verb",
+    "translation": "farm: (n) nesthai ; (v) nesthai",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-either",
+    "term": "Neth . . . nah'lai",
+    "pos": "Conjunction",
+    "translation": "either: . . . or (conj) neth . . . nah'lai",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-quadrant",
+    "term": "Nfaiistur",
+    "pos": "Noun",
+    "translation": "quadrant: (n) nfaiistur",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-seed",
+    "term": "Nhaai",
+    "pos": "Noun",
+    "translation": "seed: (n) nhaai",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-cockroach",
+    "term": "Nhaidh",
+    "pos": "Noun",
+    "translation": "cockroach: (n) nhaidh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-rock",
+    "term": "Nhaih",
+    "pos": "Noun",
+    "translation": "rock: (n) nhaih",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-stone",
+    "term": "Nhaih",
+    "pos": "Noun",
+    "translation": "stone: (n) nhaih ; in reference to stone as construction material (n) jorreh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-pebble",
+    "term": "Nhaihal",
+    "pos": "Noun",
+    "translation": "pebble: (n) nhaihal",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-suppress",
+    "term": "Nhailha",
+    "pos": "Verb",
+    "translation": "suppress: (v) nhailha",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-nest",
+    "term": "Nharves",
+    "pos": "Noun, Verb",
+    "translation": "nest: (n) nharves ; (v) mosnharves",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-rough",
+    "term": "Nhayrh",
+    "pos": "Adjective",
+    "translation": "rough: (adj) nhayrh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-debate",
+    "term": "Nhnae",
+    "pos": "Noun, Verb",
+    "translation": "debate: (v) nhnae ; (n) temnhnae",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-debatable",
+    "term": "Nhnaelho",
+    "pos": "Adjective",
+    "translation": "debatable: (adj) nhnaelho",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-become",
+    "term": "Nhrai",
+    "pos": "Verb",
+    "translation": "become: (v) nhrai",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-darken",
+    "term": "Nhrai'akhiy",
+    "pos": "Verb",
+    "translation": "darken: become dark (v) nhrai'akhiy ; make darker (v) mos'akhiy",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-tire",
+    "term": "Nhrai'ehraet",
+    "pos": "Verb",
+    "translation": "tire: become tired (v) nhrai'ehraet ; make tired (v) mosehraet",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-corrupted",
+    "term": "Nhrai'euslh",
+    "pos": "Verb",
+    "translation": "corrupted:: (v) become corrupted , nhrai'euslh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-ripen",
+    "term": "Nhrai'fheihh",
+    "pos": "Verb",
+    "translation": "ripen: (v) nhrai'fheihh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-putrefy",
+    "term": "Nhraifaeder",
+    "pos": "Verb",
+    "translation": "putrefy: reflexive verb become putrid (v) nhraifaeder",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-clarify",
+    "term": "Nhraifviafv",
+    "pos": "Verb",
+    "translation": "clarify: (v) become clear , nhraifviafv (CSDR spelling: nhrai'fviafv); make clear , mosfviafv (CSDR spelling: mos'fviafv)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-sprout",
+    "term": "Nhraikhuea",
+    "pos": "Verb",
+    "translation": "sprout: (v) nhraikhuea",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-alert",
+    "term": "Nhyrh",
+    "pos": "Noun, Verb",
+    "translation": "alert: (n) nhyrh . (v) nhyrh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-alerted",
+    "term": "Nhyrheri",
+    "pos": "Adjective",
+    "translation": "alerted: (adj) nhyrheri",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-belly",
+    "term": "Nhæh",
+    "pos": "Noun",
+    "translation": "belly: (n) nhæh (Alt. spelling: nhaeh)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-vibe",
+    "term": "Niaezh",
+    "pos": "Noun",
+    "translation": "vibe: (n) niaezh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-visit",
+    "term": "Niehae",
+    "pos": "Noun, Verb",
+    "translation": "visit: (n) niehae ; (v) niehae",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-visitor",
+    "term": "Niehaenen",
+    "pos": "Noun",
+    "translation": "visitor: (n) niehaenen",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-decrease",
+    "term": "Nihasae",
+    "pos": "Noun, Verb",
+    "translation": "decrease: (v) nihasae ; (n) temnihasae",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-decreasing",
+    "term": "Nihasae'anh",
+    "pos": "Adjective",
+    "translation": "decreasing: (adj) nihasae'anh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-short",
+    "term": "Nihhs",
+    "pos": "Adjective",
+    "translation": "short: (adj) nihhs",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-shortness",
+    "term": "Nihhs'le",
+    "pos": "Noun",
+    "translation": "shortness: (n) nihhs'le",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-conclude",
+    "term": "Nihnak",
+    "pos": "Verb",
+    "translation": "conclude: (v) nihnak",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-conclusive",
+    "term": "Nihnakelh",
+    "pos": "Adjective",
+    "translation": "conclusive: (adj) nihnakelh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-ask",
+    "term": "Nihroi",
+    "pos": "Verb",
+    "translation": "ask: (v) a question , nihroi ; request , stheirhn",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-interrogative",
+    "term": "Nihroielh",
+    "pos": "Adjective",
+    "translation": "interrogative: (adj) nihroielh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-interrogatively",
+    "term": "Nihroielhev",
+    "pos": "Adverb",
+    "translation": "interrogatively: (adv) nihroielhev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-questioning",
+    "term": "Nihroienh",
+    "pos": "Adjective",
+    "translation": "questioning: (adj) nihroienh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-questioningly",
+    "term": "Nihroienhev",
+    "pos": "Adverb",
+    "translation": "questioningly: (adv) nihroienhev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-questionable",
+    "term": "Nihroilho",
+    "pos": "Adjective",
+    "translation": "questionable: (adj) nihroilho",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-questionably",
+    "term": "Nihroilhoev",
+    "pos": "Adverb",
+    "translation": "questionably: (adv) nihroilhoev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-unquestioning",
+    "term": "Nihroiukhi",
+    "pos": "Adjective",
+    "translation": "unquestioning: (adj) nihroiukhi",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-as",
+    "term": "Nim",
+    "pos": "Conjunction, Preposition",
+    "translation": "as: (conj) nim . (prep) as far as , ru",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-treason",
+    "term": "Nirhmn",
+    "pos": "Noun",
+    "translation": "treason: (n) nirhmn",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-niysa",
+    "term": "Niysa",
+    "pos": "Noun",
+    "translation": "Niysa: (n) Romulan given name (male)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI) — Given Names"
+  },
+  {
+    "id": "irli-steal",
+    "term": "Nnaekhan",
+    "pos": "Verb",
+    "translation": "steal: (v) nnaekhan",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-remove",
+    "term": "Nnaen",
+    "pos": "Verb",
+    "translation": "remove: (v) nnaen",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-take",
+    "term": "Nnaen",
+    "pos": "Verb",
+    "translation": "take: remove (v) nnaen ; seize, grab (v) hwiua ; take advantage of (v) mneiyye (+Gen); take care of (v) diae (+Gen)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-embrace",
+    "term": "Nnaltha",
+    "pos": "Noun, Verb",
+    "translation": "embrace: (v) nnaltha ; (n) temnnaltha",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-of",
+    "term": "Nnea",
+    "pos": "Preposition",
+    "translation": "of: made of (prep) nnea",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-tithe",
+    "term": "Nnefi",
+    "pos": "Noun",
+    "translation": "tithe: (n) nnefi",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-toll",
+    "term": "Nnefi",
+    "pos": "Noun",
+    "translation": "toll: (n) nnefi",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-brown",
+    "term": "Nneihe",
+    "pos": "Adjective",
+    "translation": "brown: (adj) yellowish , nneihe",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-dominion",
+    "term": "Nneikha",
+    "pos": "Noun",
+    "translation": "dominion: region controlled by a people (e.g. the Rihan Empire) (n) nneikha ; the Dominion Gamma Quadrant political entity (n) D'Nneikha",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-empire-2",
+    "term": "Nneikha",
+    "pos": "Noun",
+    "translation": "empire: dominion; region controlled by a people (e.g. the Rihan Empire) (n) nneikha",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-nnerhin",
+    "term": "Nnerhin",
+    "pos": "Noun",
+    "translation": "Nnerhin: (n) Romulan given name (male)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI) — Given Names"
+  },
+  {
+    "id": "irli-confer",
+    "term": "Nnhai",
+    "pos": "Verb",
+    "translation": "confer: (v) nnhai",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-cut",
+    "term": "Nnharai",
+    "pos": "Verb",
+    "translation": "cut: (v) nnharai ; hair , nenhrai",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-ready",
+    "term": "Nniehv",
+    "pos": "Adjective",
+    "translation": "ready: prepared (adj) nniehv ; standing by (a person) faehor",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-nniol",
+    "term": "Nniol",
+    "pos": "Noun",
+    "translation": "Nniol: (n) Romulan given name (male)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI) — Given Names"
+  },
+  {
+    "id": "irli-transceiver",
+    "term": "Nniyh",
+    "pos": "Noun",
+    "translation": "transceiver: (n) nniyh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-acid",
+    "term": "Nnoihr",
+    "pos": "Noun",
+    "translation": "acid: (n) nnoihr",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-etch",
+    "term": "Nnoihr'nharai",
+    "pos": "Verb",
+    "translation": "etch: (v) nnoihr'nharai",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-out",
+    "term": "Nnu",
+    "pos": "Preposition",
+    "translation": "out: (prep, adv) nnu",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-fringe",
+    "term": "Nnui",
+    "pos": "Adjective, Noun",
+    "translation": "fringe: (adj) nnui ; (n) nnuino",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-outer",
+    "term": "Nnui",
+    "pos": "Adjective",
+    "translation": "outer: (adj) nnui",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-strong",
+    "term": "Nnuihs",
+    "pos": "Adjective",
+    "translation": "strong: (adj) nnuihs",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-strength",
+    "term": "Nnuihs'le",
+    "pos": "Noun",
+    "translation": "strength: (n) nnuihs'le ; physical (n) mnaudh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-retreat",
+    "term": "Nnuil",
+    "pos": "Noun, Verb",
+    "translation": "retreat: (v) nnuil ; (n) temnnuil",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-incompetent",
+    "term": "Nnulhlle",
+    "pos": "Adjective",
+    "translation": "incompetent: (adj) nnulhlle ; insult (adj) dyypan",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-unskilled",
+    "term": "Nnulhlle",
+    "pos": "Adjective",
+    "translation": "unskilled: (adj) nnulhlle",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-incompetently",
+    "term": "Nnulhlle'ev",
+    "pos": "Adverb",
+    "translation": "incompetently: (adv) nnulhlle'ev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-incompetence",
+    "term": "Nnulhlle'le",
+    "pos": "Noun",
+    "translation": "incompetence: (n) nnulhlle'le",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-vertical",
+    "term": "Nnvoih",
+    "pos": "Adjective",
+    "translation": "vertical: (adj) nnvoih",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-tongue",
+    "term": "Nnyyrh",
+    "pos": "Noun",
+    "translation": "tongue: (n) nnyyrh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-guide",
+    "term": "Nodaire",
+    "pos": "Noun, Verb",
+    "translation": "guide: (v) nodaire ; (n) nodaire",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-lead-2",
+    "term": "Nodaire",
+    "pos": "Verb",
+    "translation": "lead: (v) nodaire",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-crazy",
+    "term": "Nohtho",
+    "pos": "Adjective, Verb",
+    "translation": "crazy: (adj) nohtho . (v) become crazy , nhrai'nohtho ; drive (so) crazy , mos'nohtho",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-insane",
+    "term": "Nohtho",
+    "pos": "Adjective, Verb",
+    "translation": "insane: (adj) nohtho ; drive sb insane (v) mosnohtho",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-madness",
+    "term": "Nohtho'le",
+    "pos": "Noun",
+    "translation": "madness: (n) nohtho'le",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-insanely",
+    "term": "Nohthoev",
+    "pos": "Adverb",
+    "translation": "insanely: (adv) nohthoev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-insanity",
+    "term": "Nohthono",
+    "pos": "Noun",
+    "translation": "insanity: (n) nohthono",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-section",
+    "term": "Noimn",
+    "pos": "Noun",
+    "translation": "section: (n) noimn",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-head",
+    "term": "Nomaes",
+    "pos": "Adjective, Noun",
+    "translation": "head: (n) nomaes ; head administrator (n) aefvriha ; head of civillian service (n) hru'Airifvir ; Head of House, Lord (n) hru'hfirh ; Head of Household, senior servant (n) hru'hfe ; head of, (one) in charge of (adj prefix) hru'-",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-top",
+    "term": "Nomaes",
+    "pos": "Noun",
+    "translation": "top: (n) nomaes",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-welfare",
+    "term": "Notht",
+    "pos": "Noun",
+    "translation": "welfare: (n) notht",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-well-being",
+    "term": "Notht",
+    "pos": "Noun",
+    "translation": "well-being: (n) notht",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-god",
+    "term": "Nouhha",
+    "pos": "Noun",
+    "translation": "god: (n) nouhha",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-close",
+    "term": "Nrai",
+    "pos": "Verb",
+    "translation": "close: (v) nrai ; close in, approach , iurrhi",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-shut",
+    "term": "Nrai",
+    "pos": "Verb",
+    "translation": "shut: (v) nrai",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-closure",
+    "term": "Nrai'elh",
+    "pos": "Noun",
+    "translation": "closure: (n) nrai'elh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-closed",
+    "term": "Nrai'eri",
+    "pos": "Adjective",
+    "translation": "closed: (adj) nrai'eri",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-front",
+    "term": "Nuar",
+    "pos": "Noun, Preposition",
+    "translation": "front: (n) nuar ; in front (of) (prep) hra'nuar",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-expect",
+    "term": "Nuberae",
+    "pos": "Verb",
+    "translation": "expect: (v) nuberae",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-expectant",
+    "term": "Nuberae'asi",
+    "pos": "Adjective",
+    "translation": "expectant: (adj) nuberae'asi",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-expectantly",
+    "term": "Nuberae'asiev",
+    "pos": "Adverb",
+    "translation": "expectantly: (adv) nuberae'asiev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-nuhir",
+    "term": "Nuhir",
+    "pos": "Noun",
+    "translation": "Nuhir: (n) Romulan given name (female): favorable",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI) — Given Names"
+  },
+  {
+    "id": "irli-charismatically",
+    "term": "Nuhirriehkhev",
+    "pos": "Adverb",
+    "translation": "charismatically: (adv) nuhirriehkhev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-charisma",
+    "term": "Nuhirrien",
+    "pos": "Noun",
+    "translation": "charisma: (n) nuhirrien",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-absent",
+    "term": "Nuhur",
+    "pos": "Adjective",
+    "translation": "absent: (adj) nuhur",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-absence",
+    "term": "Nuhur'le",
+    "pos": "Noun",
+    "translation": "absence: (n) nuhur'le",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-inability",
+    "term": "Nuhur'le alehum",
+    "pos": "Noun",
+    "translation": "inability: (n) nuhur'le alehum",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-irregularity",
+    "term": "Nuhur'le dyyhkrain",
+    "pos": "Noun",
+    "translation": "irregularity: (n) nuhur'le dyyhkrain",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-unpleasantness",
+    "term": "Nuhur'le ehaes'le",
+    "pos": "Noun",
+    "translation": "unpleasantness: (n) nuhur'le ehaes'le",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-informality",
+    "term": "Nuhur'le ekhokasin",
+    "pos": "Noun",
+    "translation": "informality: (n) nuhur'le ekhokasin",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-indecision",
+    "term": "Nuhur'le inihnakedhai",
+    "pos": "Noun",
+    "translation": "indecision: (n) nuhur'le inihnakedhai",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-inactivity",
+    "term": "Nuhur'le irea'elhno",
+    "pos": "Noun",
+    "translation": "inactivity: (n) nuhur'le irea'elhno",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-inaction",
+    "term": "Nuhur'le ireaanh",
+    "pos": "Noun",
+    "translation": "inaction: (n) nuhur'le ireaanh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-invisibility",
+    "term": "Nuhur'le khaeilhom",
+    "pos": "Noun",
+    "translation": "invisibility: (n) nuhur'le khaeilhom",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-inaccessibility",
+    "term": "Nuhur'le kheahlhonom",
+    "pos": "Noun",
+    "translation": "inaccessibility: (n) nuhur'le kheahlhonom",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-insolubility",
+    "term": "Nuhur'le komheilhono",
+    "pos": "Noun",
+    "translation": "insolubility: (n) nuhur'le komheilhono",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-inacceptibility",
+    "term": "Nuhur'le neisslhonom",
+    "pos": "Noun",
+    "translation": "inacceptibility: (n) nuhur'le neisslhonom",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-absently",
+    "term": "Nuhurev",
+    "pos": "Adverb",
+    "translation": "absently: (adv) nuhurev",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-initial",
+    "term": "Nuhwir",
+    "pos": "Adjective",
+    "translation": "initial: (adj) nuhwir",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-present",
+    "term": "Nunh",
+    "pos": "Adjective, Noun, Verb",
+    "translation": "present: (adj) nunh ; present time (n) suriuu ; gift (n) pehai ; give; show (v) pehai",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-presence",
+    "term": "Nunh'le",
+    "pos": "Noun",
+    "translation": "presence: (n) nunh'le",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-foil",
+    "term": "Nunn",
+    "pos": "Noun",
+    "translation": "foil: (n) nunn",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-jump",
+    "term": "Nvaih",
+    "pos": "Verb",
+    "translation": "jump: (v) nvaih",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-right",
+    "term": "Nvaimn",
+    "pos": "Adjective",
+    "translation": "right: (side) (adj) nvaimn",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-worsen",
+    "term": "Nvaiyy",
+    "pos": "Verb",
+    "translation": "worsen: (v) nvaiyy",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-suffix",
+    "term": "Nvehh",
+    "pos": "Noun",
+    "translation": "suffix: (n) nvehh",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-nveid",
+    "term": "Nveid",
+    "pos": "Noun",
+    "translation": "Nveid: (n) Romulan given name (male)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI) — Given Names"
+  },
+  {
+    "id": "irli-aid",
+    "term": "Nveim",
+    "pos": "Noun, Verb",
+    "translation": "aid: (v) nveim , solære (Alt. spelling: solaere). (n) solære (Alt. spelling: solaere)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-same",
+    "term": "Nveiss",
+    "pos": "Adjective",
+    "translation": "same: (adj) nveiss",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-sameness",
+    "term": "Nveiss'le",
+    "pos": "Noun",
+    "translation": "sameness: (n) nveiss'le",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-walk",
+    "term": "Nveni",
+    "pos": "Verb",
+    "translation": "walk: (v) nveni",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-woman",
+    "term": "Nviahr",
+    "pos": "Noun",
+    "translation": "woman: (n) nviahr",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-antimatter",
+    "term": "Nvihha",
+    "pos": "Noun",
+    "translation": "antimatter: (n) nvihha",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-worthless",
+    "term": "Nvimn",
+    "pos": "Adjective",
+    "translation": "worthless: (adj) nvimn",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-board",
+    "term": "Nviomn",
+    "pos": "Verb",
+    "translation": "board: (v) nviomn",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-troop",
+    "term": "Nviyn",
+    "pos": "Noun",
+    "translation": "troop: (n) nviyn",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-circle",
+    "term": "Nvæih",
+    "pos": "Noun, Verb",
+    "translation": "circle: (n) nvæih (Alt spelling: nvaeih). (v) kla'nvæih (Alt spelling: kla'nvaeih)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  },
+  {
+    "id": "irli-cage",
+    "term": "Næuul",
+    "pos": "Noun, Verb",
+    "translation": "cage: (n) næuul (Alt. Spelling: naeuul). (v) mosnæuul (Alt. Spelling: mos'naeuul)",
+    "tier": "IRLI / Fan",
+    "source": "Imperial Romulan Language Institute (IRLI)"
+  }
+]

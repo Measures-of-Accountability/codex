@@ -1,0 +1,415 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Share+Tech+Mono&family=Inter:wght@400;500;600;700&display=swap');
+
+/* ==========================================================================
+   RIHAN TACTICAL UXv2 — BASE DESIGN SYSTEM
+   Authentic Romulan LCARS / Okudagram Terminal Environment
+   Strict Obsidian Palette, CRT Phosphor Aesthetics & Multi-State Alert Engine
+   ========================================================================== */
+
+:root {
+  /* Core Romulan Chassis & Obsidian Space */
+  --chassis-black: #050705;
+  --chassis-panel: #0B0D0A;
+  --chassis-border: #141f14;
+  --chassis-elevated: #111812;
+
+  /* Primary Romulan Console Pigments */
+  --rom-cyan: #00e5ff;
+  --rom-cyan-dim: #008899;
+  --rom-cyan-glow: rgba(0, 229, 255, 0.35);
+
+  --rom-emerald: #00cc66;
+  --rom-emerald-bright: #00ff88;
+  --rom-emerald-dark: #004d26;
+  --rom-forest: #13381d;
+  --rom-mint: #52c380;
+  --rom-olive: #3d7a28;
+  --rom-lime: #66cc33;
+
+  /* Accent Highlight Pigments */
+  --rom-pink: #ff2a70;
+  --rom-salmon: #ff5577;
+  --rom-magenta: #e74c6f;
+  --rom-magenta-dim: #882240;
+
+  --rom-gold: #e0bb50;
+  --rom-ochre: #c0a36a;
+  --rom-bronze: #8c7343;
+
+  --rom-purple: #8866aa;
+  --rom-lavender: #b388ff;
+
+  --rom-white: #ffffff;
+  --rom-ice: #eafaff;
+  --rom-silver: #a0b2a6;
+
+  /* Alert States */
+  --alert-color: var(--rom-emerald);
+  --alert-bg: rgba(0, 204, 102, 0.08);
+  --alert-border: var(--rom-emerald);
+
+  /* Typography */
+  --font-display: 'Cinzel', serif;
+  --font-mono: 'Share Tech Mono', monospace;
+  --font-sans: 'Inter', sans-serif;
+}
+
+/* Alert Condition Themes */
+body.alert-green {
+  --alert-color: var(--rom-emerald);
+  --alert-bg: rgba(0, 204, 102, 0.08);
+  --alert-border: var(--rom-emerald);
+}
+
+body.alert-yellow {
+  --alert-color: var(--rom-gold);
+  --alert-bg: rgba(224, 187, 80, 0.12);
+  --alert-border: var(--rom-gold);
+}
+
+body.alert-red {
+  --alert-color: #ff2233;
+  --alert-bg: rgba(255, 34, 51, 0.18);
+  --alert-border: #ff2233;
+}
+
+body.alert-cloaked {
+  --alert-color: #00ffaa;
+  --alert-bg: rgba(0, 255, 170, 0.05);
+  --alert-border: #00ffaa;
+  filter: hue-rotate(25deg) contrast(1.15);
+}
+
+/* Base Reset & Fullscreen Terminal */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  background-color: var(--chassis-black);
+  color: var(--rom-ice);
+  font-family: var(--font-mono);
+  user-select: none;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Hidden Utility for SVG Symbols Definition */
+.svg-symbols-def {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+  pointer-events: none;
+  visibility: hidden;
+}
+
+/* CRT Phosphor Scanline Overlay */
+.crt-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 9999;
+  background: linear-gradient(
+    rgba(18, 16, 16, 0) 50%,
+    rgba(0, 0, 0, 0.28) 50%
+  ),
+  linear-gradient(
+    90deg,
+    rgba(255, 0, 0, 0.02),
+    rgba(0, 255, 0, 0.01),
+    rgba(0, 0, 255, 0.02)
+  );
+  background-size: 100% 3px, 6px 100%;
+  opacity: 0.75;
+}
+
+body.alert-cloaked .crt-overlay {
+  animation: cloakDistortion 3s infinite ease-in-out;
+}
+
+@keyframes cloakDistortion {
+  0%, 100% { opacity: 0.65; transform: scale(1); }
+  50% { opacity: 0.9; transform: scale(1.002); filter: blur(0.4px); }
+}
+
+/* Red Alert Flashing Ambience */
+body.alert-red::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 9990;
+  box-shadow: inset 0 0 100px rgba(255, 0, 40, 0.45);
+  animation: redAlertPulse 1.1s infinite alternate ease-in-out;
+}
+
+@keyframes redAlertPulse {
+  0% { opacity: 0.3; }
+  100% { opacity: 0.85; }
+}
+
+/* ==========================================================================
+   MASTER TERMINAL CONTAINER & HEADER
+   ========================================================================== */
+
+.lcars-terminal-root {
+  display: flex;
+  flex-direction: column;
+  width: 100vw;
+  height: 100vh;
+  position: relative;
+  background-color: var(--chassis-black);
+}
+
+/* Master Top Station Switcher */
+.master-header-strip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6px 14px;
+  background-color: var(--chassis-panel);
+  border-bottom: 2px solid var(--chassis-border);
+  z-index: 100;
+  flex-shrink: 0;
+  gap: 12px;
+}
+
+/* Left Station Selector Pills */
+.station-selector-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  overflow-x: auto;
+  white-space: nowrap;
+}
+
+.station-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--rom-ice);
+  background: var(--chassis-elevated);
+  border: 1px solid var(--rom-emerald-dark);
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.station-pill .pill-number {
+  color: var(--rom-gold);
+  font-weight: 800;
+}
+
+.station-pill:hover {
+  background: var(--rom-forest);
+  border-color: var(--rom-emerald);
+  color: var(--rom-white);
+  box-shadow: 0 0 8px rgba(0, 204, 102, 0.4);
+}
+
+.station-pill.active {
+  background: var(--rom-emerald-dark);
+  border-color: var(--rom-cyan);
+  color: var(--rom-white);
+  box-shadow: 0 0 12px var(--rom-cyan-glow);
+}
+
+.station-pill.active .pill-number {
+  color: var(--rom-cyan);
+}
+
+/* Right Tool Controls */
+.master-tool-group {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.tool-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 11px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--rom-ice);
+  background: var(--chassis-elevated);
+  border: 1px solid var(--chassis-border);
+  border-radius: 3px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  text-decoration: none;
+}
+
+.tool-button:hover {
+  background: var(--rom-forest);
+  border-color: var(--rom-emerald);
+  color: var(--rom-white);
+}
+
+.tool-button.btn-alert {
+  border-color: var(--alert-color);
+  color: var(--alert-color);
+}
+
+.tool-button.btn-alert:hover {
+  background: var(--alert-bg);
+}
+
+.tool-button.btn-database {
+  border-color: var(--rom-cyan);
+  color: var(--rom-cyan);
+}
+
+.tool-button.btn-database:hover {
+  background: rgba(0, 229, 255, 0.15);
+  box-shadow: 0 0 8px var(--rom-cyan-glow);
+}
+
+.tool-button.btn-cloak {
+  border-color: var(--rom-emerald-bright);
+  color: var(--rom-emerald-bright);
+}
+
+.tool-button.btn-cloak.active {
+  background: var(--rom-emerald-dark);
+  color: var(--rom-white);
+  box-shadow: 0 0 10px rgba(0, 255, 136, 0.5);
+}
+
+/* ==========================================================================
+   MAIN CONSOLE VIEWPORT STACK
+   ========================================================================== */
+
+.console-viewport-container {
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.console-station-panel {
+  position: absolute;
+  inset: 0;
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 18px 8px;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+.console-station-panel.active-station {
+  display: flex;
+}
+
+/* Common Console Section Blocks */
+.console-upper-display {
+  width: 100%;
+  max-width: 1600px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.console-lower-deck {
+  width: 100%;
+  max-width: 1540px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  margin-top: 10px;
+  flex-shrink: 0;
+}
+
+/* ==========================================================================
+   BOTTOM MASTER STATUS BAR
+   ========================================================================== */
+
+.master-status-strip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 4px 16px;
+  background-color: var(--chassis-panel);
+  border-top: 1px solid var(--chassis-border);
+  font-size: 11px;
+  color: var(--rom-silver);
+  letter-spacing: 0.1em;
+  z-index: 100;
+  flex-shrink: 0;
+}
+
+.status-telemetry-left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.status-telemetry-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.status-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.status-tag .tag-val {
+  color: var(--rom-gold);
+  font-weight: 700;
+}
+
+.status-tag .tag-val.emerald {
+  color: var(--rom-emerald-bright);
+}
+
+.status-tag .tag-val.cyan {
+  color: var(--rom-cyan);
+}
+
+.status-tag .tag-val.pink {
+  color: var(--rom-salmon);
+}
+
+/* Utility Layout Classes (avoiding inline styles) */
+.flex-row { display: flex; flex-direction: row; }
+.flex-col { display: flex; flex-direction: column; }
+.flex-center { display: flex; align-items: center; justify-content: center; }
+.flex-between { display: flex; align-items: center; justify-content: space-between; }
+.flex-grow { flex: 1; }
+.w-full { width: 100%; }
+.h-full { height: 100%; }
+.text-cyan { color: var(--rom-cyan); }
+.text-emerald { color: var(--rom-emerald-bright); }
+.text-gold { color: var(--rom-gold); }
+.text-pink { color: var(--rom-pink); }
+.text-white { color: var(--rom-white); }
+.hidden { display: none; }
+

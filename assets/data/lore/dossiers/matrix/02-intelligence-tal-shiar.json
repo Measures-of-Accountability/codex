@@ -1,0 +1,1299 @@
+[
+  {
+    "id": "rhadai-almak",
+    "name": "Almak",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Intelligence, Tal Shiar & Zhat Vash",
+    "branchKey": "intelligence",
+    "continuity": [
+      "alpha",
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon / Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Alpha",
+        "url": "https://memory-alpha.fandom.com/wiki/Almak"
+      },
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Almak"
+      }
+    ],
+    "summary": "Subcommander Almak was a male Romulan who served the Romulan Imperial Fleet in the 24th century."
+  },
+  {
+    "id": "rhadai-arai",
+    "name": "Arai",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Intelligence, Tal Shiar & Zhat Vash",
+    "branchKey": "intelligence",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Arai"
+      }
+    ],
+    "summary": "Admiral Arai was a 24th century Romulan woman, an agent of the Tal Shiar that ordered a covert operation to capture the USS Incursion and make use of its holographic masking system for the Romulan Star Empire."
+  },
+  {
+    "id": "rhadai-areth",
+    "name": "Areth",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Intelligence, Tal Shiar & Zhat Vash",
+    "branchKey": "intelligence",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Areth"
+      }
+    ],
+    "summary": "Areth was a 24th century Romulan man, a high-ranking secret intelligence operative in the 2370s decade, circa the year 2378."
+  },
+  {
+    "id": "rhadai-ariennye-tgalatheon",
+    "name": "Ariennye T'Galatheon",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Intelligence, Tal Shiar & Zhat Vash",
+    "branchKey": "intelligence",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Ariennye_T%27Galatheon"
+      }
+    ],
+    "summary": "Ariennye T'Galatheon was a Romulan woman that held the title of Magistrix Mlitium in 2378, which followed her series of careers that involved the military, intelligence and political branches of the Romulan Star Empire."
+  },
+  {
+    "id": "rhadai-belak-romulan",
+    "name": "Belak (Romulan)",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "22nd c.",
+    "eraGroup": "22nd c.",
+    "group": "Rihannsu Intelligence, Tal Shiar & Zhat Vash",
+    "branchKey": "intelligence",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Belak_%28Romulan%29"
+      }
+    ],
+    "summary": "Centurion Belak was a Romulan Tal Shiar officer during the Romulan-Haakonan War."
+  },
+  {
+    "id": "rhadai-charva",
+    "name": "Charva",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th–25th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Intelligence, Tal Shiar & Zhat Vash",
+    "branchKey": "intelligence",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Charva"
+      }
+    ],
+    "summary": "Charva was an officer of the Tal Shiar in the 2400s."
+  },
+  {
+    "id": "rhadai-chavek",
+    "name": "Chavek",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "25th c.",
+    "eraGroup": "25th c.",
+    "group": "Rihannsu Intelligence, Tal Shiar & Zhat Vash",
+    "branchKey": "intelligence",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Chavek"
+      }
+    ],
+    "summary": "Chavek was a 25th century Romulan male, a Romulan Star Empire citizen and officer in the Tal Shiar in the 2400s decade."
+  },
+  {
+    "id": "rhadai-gaius-selan",
+    "name": "Gaius Selan",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "25th c.",
+    "eraGroup": "25th c.",
+    "group": "Rihannsu Intelligence, Tal Shiar & Zhat Vash",
+    "branchKey": "intelligence",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Gaius_Selan"
+      }
+    ],
+    "summary": "Gaius Selan was a Romulan Republican Force officer active in the 25th century."
+  },
+  {
+    "id": "rhadai-hakeev",
+    "name": "Hakeev",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th–25th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Intelligence, Tal Shiar & Zhat Vash",
+    "branchKey": "intelligence",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Hakeev"
+      }
+    ],
+    "summary": "Colonel Hakeev was an officer of the Tal Shiar, the feared secret police of the Romulan Star Empire."
+  },
+  {
+    "id": "rhadai-jal-par",
+    "name": "Jal Par",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Intelligence, Tal Shiar & Zhat Vash",
+    "branchKey": "intelligence",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Jal_Par"
+      }
+    ],
+    "summary": "Jal Par was a Romulan officer within the Tal Shiar organization in the 24th century."
+  },
+  {
+    "id": "rhadai-jano-vellil",
+    "name": "Jano Vellil",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Intelligence, Tal Shiar & Zhat Vash",
+    "branchKey": "intelligence",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Jano_Vellil"
+      }
+    ],
+    "summary": "Jano Vellil was a 24th century Romulan man who led the Technical Directorate of the Tal Shiar."
+  },
+  {
+    "id": "rhadai-jekri-kaleh",
+    "name": "Jekri Kaleh",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Intelligence, Tal Shiar & Zhat Vash",
+    "branchKey": "intelligence",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Jekri_Kaleh"
+      }
+    ],
+    "summary": "Jekri Kaleh was a Romulan individual who was in command of the Tal Shiar organization from 2344 to at least 2356."
+  },
+  {
+    "id": "rhadai-koval",
+    "name": "Koval",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Intelligence, Tal Shiar & Zhat Vash",
+    "branchKey": "intelligence",
+    "continuity": [
+      "alpha",
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon / Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Alpha",
+        "url": "https://memory-alpha.fandom.com/wiki/Koval"
+      },
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Koval"
+      }
+    ],
+    "summary": "Koval was a Romulan male who served as Chairman of the Tal Shiar during the late-24th century.",
+    "featuredDossierId": "person-koval"
+  },
+  {
+    "id": "rhadai-laris",
+    "name": "Laris",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Intelligence, Tal Shiar & Zhat Vash",
+    "branchKey": "intelligence",
+    "continuity": [
+      "alpha",
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon / Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Alpha",
+        "url": "https://memory-alpha.fandom.com/wiki/Laris"
+      },
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Laris"
+      }
+    ],
+    "summary": "Laris was a 24th century Romulan female who worked as a housekeeper in the service of Jean-Luc Picard, alongside her husband Zhaban."
+  },
+  {
+    "id": "rhadai-livara",
+    "name": "Livara",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Intelligence, Tal Shiar & Zhat Vash",
+    "branchKey": "intelligence",
+    "continuity": [
+      "alpha"
+    ],
+    "continuityLabel": "Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Alpha",
+        "url": "https://memory-alpha.fandom.com/wiki/Livara"
+      }
+    ],
+    "summary": "Livara was a Romulan spy who posed as the captain of a Talavian freighter, who started to work in the Cardassian occupied Bajoran sector in 2366."
+  },
+  {
+    "id": "rhadai-livia",
+    "name": "Livia",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "23rd c.",
+    "eraGroup": "23rd c.",
+    "group": "Rihannsu Intelligence, Tal Shiar & Zhat Vash",
+    "branchKey": "intelligence",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Livia"
+      }
+    ],
+    "summary": "In the Kelvin timeline, Livia was a Romulan female who worked for the Tal Shiar as a member of their intelligence guild that represented them to certain individuals of interest."
+  },
+  {
+    "id": "rhadai-lovok",
+    "name": "Lovok",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Intelligence, Tal Shiar & Zhat Vash",
+    "branchKey": "intelligence",
+    "continuity": [
+      "alpha",
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon / Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Alpha",
+        "url": "https://memory-alpha.fandom.com/wiki/Lovok"
+      },
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Lovok"
+      }
+    ],
+    "summary": "Colonel Lovok was an influential member of the Romulan Tal Shiar, who was replaced by a Founder prior to the Battle of the Omarion Nebula in 2371."
+  },
+  {
+    "id": "rhadai-merken-vreenak",
+    "name": "Merken Vreenak",
+    "aliases": [
+      "Vreenak"
+    ],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Intelligence, Tal Shiar & Zhat Vash",
+    "branchKey": "intelligence",
+    "continuity": [
+      "alpha",
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon / Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Alpha",
+        "url": "https://memory-alpha.fandom.com/wiki/Vreenak"
+      },
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Merken_Vreenak"
+      }
+    ],
+    "summary": "Merken Vreenak was a veteran participant in Romulan politics who had a longtime suspicion of the United Federation of Planets.",
+    "featuredDossierId": "person-vreenak"
+  },
+  {
+    "id": "rhadai-merrok",
+    "name": "Merrok",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Intelligence, Tal Shiar & Zhat Vash",
+    "branchKey": "intelligence",
+    "continuity": [
+      "alpha",
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon / Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Alpha",
+        "url": "https://memory-alpha.fandom.com/wiki/Merrok"
+      },
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Merrok"
+      }
+    ],
+    "summary": "Proconsul Merrok was a Romulan male, a keen sponsor of the Tal Shiar and no friend of the Cardassians."
+  },
+  {
+    "id": "rhadai-mirex",
+    "name": "Mirex",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Intelligence, Tal Shiar & Zhat Vash",
+    "branchKey": "intelligence",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Mirex"
+      }
+    ],
+    "summary": "Mirex was a Romulan officer who served the Tal Shiar as a subcommander within their secretive intelligence bureau, overseeing matters related to safeguarding state interests from threats where the Klingon Empire was concerned."
+  },
+  {
+    "id": "rhadai-nvat",
+    "name": "N'Vat",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Intelligence, Tal Shiar & Zhat Vash",
+    "branchKey": "intelligence",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/N%27Vat"
+      }
+    ],
+    "summary": "N'Vat was a male Romulan in the 24th century, an agent of the Tal Shiar posing as an archaeology professor in the 2370s decade."
+  },
+  {
+    "id": "rhadai-nanclus",
+    "name": "Nanclus",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "23rd c.",
+    "eraGroup": "23rd c.",
+    "group": "Rihannsu Intelligence, Tal Shiar & Zhat Vash",
+    "branchKey": "intelligence",
+    "continuity": [
+      "alpha",
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon / Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Alpha",
+        "url": "https://memory-alpha.fandom.com/wiki/Nanclus"
+      },
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Nanclus"
+      }
+    ],
+    "summary": "Nanclus was an identity used by an agent of the Tal Shiar in the late 23rd century when he acted as the Romulan Ambassador to the United Federation of Planets in 2293."
+  },
+  {
+    "id": "rhadai-narek",
+    "name": "Narek",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Intelligence, Tal Shiar & Zhat Vash",
+    "branchKey": "intelligence",
+    "continuity": [
+      "alpha"
+    ],
+    "continuityLabel": "Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Alpha",
+        "url": "https://memory-alpha.fandom.com/wiki/Narek"
+      }
+    ],
+    "summary": "Narek was a male Romulan spy who lived during the late 24th century."
+  },
+  {
+    "id": "rhadai-narissa",
+    "name": "Narissa",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Intelligence, Tal Shiar & Zhat Vash",
+    "branchKey": "intelligence",
+    "continuity": [
+      "alpha"
+    ],
+    "continuityLabel": "Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Alpha",
+        "url": "https://memory-alpha.fandom.com/wiki/Narissa"
+      }
+    ],
+    "summary": "Narissa was a female Romulan Tal Shiar colonel in the late 24th century."
+  },
+  {
+    "id": "rhadai-navok-romulan",
+    "name": "Navok (Romulan)",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Intelligence, Tal Shiar & Zhat Vash",
+    "branchKey": "intelligence",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Navok_%28Romulan%29"
+      }
+    ],
+    "summary": "Navok was a 24th century Romulan man, a Romulan Imperial Fleet officer who served the military of the Romulan Star Empire as a security guard."
+  },
+  {
+    "id": "rhadai-neral",
+    "name": "Neral",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Intelligence, Tal Shiar & Zhat Vash",
+    "branchKey": "intelligence",
+    "continuity": [
+      "alpha",
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon / Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Alpha",
+        "url": "https://memory-alpha.fandom.com/wiki/Neral"
+      },
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Neral"
+      }
+    ],
+    "summary": "Neral was a member of the Romulan government, ascending the higher echelons of it in the 2360s and 2370s.",
+    "featuredDossierId": "person-neral"
+  },
+  {
+    "id": "rhadai-oh",
+    "name": "Oh",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Intelligence, Tal Shiar & Zhat Vash",
+    "branchKey": "intelligence",
+    "continuity": [
+      "alpha",
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon / Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Alpha",
+        "url": "https://memory-alpha.fandom.com/wiki/Oh"
+      },
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Oh"
+      }
+    ],
+    "summary": "Nedar, also known as Oh, was a 24th century half-Romulan half-Vulcan woman, an asset and General of the Tal Shiar who had a position in the Federation Starfleet as a commodore and Chief of Starfleet Security in the 2390s decade."
+  },
+  {
+    "id": "rhadai-parthok",
+    "name": "Parthok",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Intelligence, Tal Shiar & Zhat Vash",
+    "branchKey": "intelligence",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Parthok"
+      }
+    ],
+    "summary": "Parthok was a 24th century Romulan man, an engineer who was trained by the Tal Shiar."
+  },
+  {
+    "id": "rhadai-ptol",
+    "name": "Ptol",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Intelligence, Tal Shiar & Zhat Vash",
+    "branchKey": "intelligence",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Ptol"
+      }
+    ],
+    "summary": "Ptol was a Romulan Tal Shiar operative in the 24th century."
+  },
+  {
+    "id": "rhadai-rai-sahen",
+    "name": "Rai Sahen",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "25th c.",
+    "eraGroup": "25th c.",
+    "group": "Rihannsu Intelligence, Tal Shiar & Zhat Vash",
+    "branchKey": "intelligence",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Rai_Sahen"
+      }
+    ],
+    "summary": "Rai Sahen was a female Romulan who worked for Romulan Republic Intelligence in the early 25th century."
+  },
+  {
+    "id": "rhadai-rakal-major",
+    "name": "Rakal (Major)",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Intelligence, Tal Shiar & Zhat Vash",
+    "branchKey": "intelligence",
+    "continuity": [
+      "alpha"
+    ],
+    "continuityLabel": "Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Alpha",
+        "url": "https://memory-alpha.fandom.com/wiki/Rakal_%28Major%29"
+      }
+    ],
+    "summary": "Major Rakal was an agent in the Romulan Tal Shiar."
+  },
+  {
+    "id": "rhadai-ramdha",
+    "name": "Ramdha",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Intelligence, Tal Shiar & Zhat Vash",
+    "branchKey": "intelligence",
+    "continuity": [
+      "alpha"
+    ],
+    "continuityLabel": "Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Alpha",
+        "url": "https://memory-alpha.fandom.com/wiki/Ramdha"
+      }
+    ],
+    "summary": "Professor Ramdha was a female Romulan who lived during the late 24th century."
+  },
+  {
+    "id": "rhadai-rehaek",
+    "name": "Rehaek",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Intelligence, Tal Shiar & Zhat Vash",
+    "branchKey": "intelligence",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Rehaek"
+      }
+    ],
+    "summary": "Rehaek was a Romulan man who lived in the 24th century."
+  },
+  {
+    "id": "rhadai-rekar",
+    "name": "Rekar",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Intelligence, Tal Shiar & Zhat Vash",
+    "branchKey": "intelligence",
+    "continuity": [
+      "alpha"
+    ],
+    "continuityLabel": "Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Alpha",
+        "url": "https://memory-alpha.fandom.com/wiki/Rekar"
+      }
+    ],
+    "summary": "Rekar was a male Romulan Commander in the 24th century Romulan Star Empire and operative of the Tal Shiar."
+  },
+  {
+    "id": "rhadai-rokan",
+    "name": "Rokan",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "23rd c.",
+    "eraGroup": "23rd c.",
+    "group": "Rihannsu Intelligence, Tal Shiar & Zhat Vash",
+    "branchKey": "intelligence",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Rokan"
+      }
+    ],
+    "summary": "Rokan (aka Rokan the Relentless) was a male Romulan in the 23rd century, a High Examiner in the Tal Shiar, and one of the most notorious interrogators in the Romulan Star Empire."
+  },
+  {
+    "id": "rhadai-ruul",
+    "name": "Ruul",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Intelligence, Tal Shiar & Zhat Vash",
+    "branchKey": "intelligence",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Ruul"
+      }
+    ],
+    "summary": "Ruul was a citizen of the Romulan Star Empire, a male Romulan serving as officer in the Tal Shiar."
+  },
+  {
+    "id": "rhadai-sela",
+    "name": "Sela",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th–25th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Intelligence, Tal Shiar & Zhat Vash",
+    "branchKey": "intelligence",
+    "continuity": [
+      "alpha",
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon / Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Alpha",
+        "url": "https://memory-alpha.fandom.com/wiki/Sela"
+      },
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Sela"
+      }
+    ],
+    "summary": "Sela was the half-Human/half-Romulan daughter of Romulan General Volskiar and his consort, Lieutenant Natasha Yar (a future version from an alternate timeline)."
+  },
+  {
+    "id": "rhadai-selveth",
+    "name": "Selveth",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Intelligence, Tal Shiar & Zhat Vash",
+    "branchKey": "intelligence",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Selveth"
+      }
+    ],
+    "summary": "Selveth was a female Romulan who lived in the 24th century."
+  },
+  {
+    "id": "rhadai-septos",
+    "name": "Septos",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Intelligence, Tal Shiar & Zhat Vash",
+    "branchKey": "intelligence",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Septos"
+      }
+    ],
+    "summary": "Septos, aka Supervisor 146, was a Romulan man, who was a secret agent of the mysterious alien group known as the Aegis."
+  },
+  {
+    "id": "rhadai-seret",
+    "name": "Seret",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Intelligence, Tal Shiar & Zhat Vash",
+    "branchKey": "intelligence",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Seret"
+      }
+    ],
+    "summary": "Seret was the name used by a Romulan agent of the Tal Shiar while impersonating a Vulcan nurse serving on Deep Space 9's medical staff."
+  },
+  {
+    "id": "rhadai-seylok",
+    "name": "Seylok",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Intelligence, Tal Shiar & Zhat Vash",
+    "branchKey": "intelligence",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Seylok"
+      }
+    ],
+    "summary": "Seylok was a Romulan man and a member of the Tal Shiar."
+  },
+  {
+    "id": "rhadai-sicara",
+    "name": "Sicara",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Intelligence, Tal Shiar & Zhat Vash",
+    "branchKey": "intelligence",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Sicara"
+      }
+    ],
+    "summary": "Sicara was a 24th century Romulan woman, a Tal Shiar operative and a scientist."
+  },
+  {
+    "id": "rhadai-tluadh",
+    "name": "T'Luadh",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "22nd c.",
+    "eraGroup": "22nd c.",
+    "group": "Rihannsu Intelligence, Tal Shiar & Zhat Vash",
+    "branchKey": "intelligence",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/T%27Luadh"
+      }
+    ],
+    "summary": "Colonel T'Luadh was a Romulan Tal Shiar operative during the Earth-Romulan War."
+  },
+  {
+    "id": "rhadai-taelus",
+    "name": "Taelus",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Intelligence, Tal Shiar & Zhat Vash",
+    "branchKey": "intelligence",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Taelus"
+      }
+    ],
+    "summary": "Taelus was a Romulan male in the 24th century."
+  },
+  {
+    "id": "rhadai-talok",
+    "name": "Talok",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "22nd c.",
+    "eraGroup": "22nd c.",
+    "group": "Rihannsu Intelligence, Tal Shiar & Zhat Vash",
+    "branchKey": "intelligence",
+    "continuity": [
+      "alpha",
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon / Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Alpha",
+        "url": "https://memory-alpha.fandom.com/wiki/Talok"
+      },
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Talok"
+      }
+    ],
+    "summary": "Talok was the persona that a deep-cover Romulan spy (holding the rank of Major) assumed prior to the 2150s on Vulcan."
+  },
+  {
+    "id": "rhadai-tesitera-levat",
+    "name": "Tesitera Levat",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Intelligence, Tal Shiar & Zhat Vash",
+    "branchKey": "intelligence",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Tesitera_Levat"
+      }
+    ],
+    "summary": "Tesitera Levat was a female Romulan who lived in the 24th century and the head of the Tal Shiar."
+  },
+  {
+    "id": "rhadai-thokol",
+    "name": "Thokol",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Intelligence, Tal Shiar & Zhat Vash",
+    "branchKey": "intelligence",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Thokol"
+      }
+    ],
+    "summary": "Thokol was a Romulan male in the 24th century."
+  },
+  {
+    "id": "rhadai-toral-merrok",
+    "name": "Toral Merrok",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Intelligence, Tal Shiar & Zhat Vash",
+    "branchKey": "intelligence",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Toral_Merrok"
+      }
+    ],
+    "summary": "Toral Merrok was a male Romulan who lived in the 24th century."
+  },
+  {
+    "id": "rhadai-torath-romulan",
+    "name": "Torath (Romulan)",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Intelligence, Tal Shiar & Zhat Vash",
+    "branchKey": "intelligence",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Torath_%28Romulan%29"
+      }
+    ],
+    "summary": "Torath was a 24th century Romulan, by the 2380s decade a member of the Tal Shiar and an ally of Rehaek."
+  },
+  {
+    "id": "rhadai-tovik",
+    "name": "Tovik",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Intelligence, Tal Shiar & Zhat Vash",
+    "branchKey": "intelligence",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Tovik"
+      }
+    ],
+    "summary": "Tovik (codenamed Proteus, then Onar Purse) was a Romulan man who served the Tal Shiar as an undercover operative for their organization during the 24th century."
+  },
+  {
+    "id": "rhadai-vlas",
+    "name": "V'Las",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Intelligence, Tal Shiar & Zhat Vash",
+    "branchKey": "intelligence",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/V%27Las"
+      }
+    ],
+    "summary": "V'Las was a Romulan male alive in the 21st and 22nd centuries."
+  },
+  {
+    "id": "rhadai-valerius",
+    "name": "Valerius",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Intelligence, Tal Shiar & Zhat Vash",
+    "branchKey": "intelligence",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Valerius"
+      }
+    ],
+    "summary": "Valerius was a male Romulan who lived in the 24th century."
+  },
+  {
+    "id": "rhadai-valnor",
+    "name": "Valnor",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Intelligence, Tal Shiar & Zhat Vash",
+    "branchKey": "intelligence",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Valnor"
+      }
+    ],
+    "summary": "General Valnor was a member of the Tal Shiar."
+  },
+  {
+    "id": "rhadai-varak",
+    "name": "Varak",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "Unspecified",
+    "eraGroup": "Unspecified",
+    "group": "Rihannsu Intelligence, Tal Shiar & Zhat Vash",
+    "branchKey": "intelligence",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Varak"
+      }
+    ],
+    "summary": "Varak (also known as Kalenna) was a Romulan woman who served the Tal Shiar."
+  },
+  {
+    "id": "rhadai-zetha",
+    "name": "Zetha",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Intelligence, Tal Shiar & Zhat Vash",
+    "branchKey": "intelligence",
+    "continuity": [
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Zetha"
+      }
+    ],
+    "summary": "Zetha was a young Romulan female, born in Ki Baratan on Romulus in the mid-24th century."
+  },
+  {
+    "id": "rhadai-zhaban",
+    "name": "Zhaban",
+    "aliases": [],
+    "species": "Rihannsu",
+    "era": "24th–25th c.",
+    "eraGroup": "24th c.",
+    "group": "Rihannsu Intelligence, Tal Shiar & Zhat Vash",
+    "branchKey": "intelligence",
+    "continuity": [
+      "alpha",
+      "beta"
+    ],
+    "continuityLabel": "Beta-Canon / Canon",
+    "isSto": false,
+    "sources": [
+      {
+        "label": "Memory Alpha",
+        "url": "https://memory-alpha.fandom.com/wiki/Zhaban"
+      },
+      {
+        "label": "Memory Beta",
+        "url": "https://memory-beta.fandom.com/wiki/Zhaban"
+      }
+    ],
+    "summary": "Zhaban was a Romulan who worked in the vineyards of Yuyat Beta."
+  }
+]

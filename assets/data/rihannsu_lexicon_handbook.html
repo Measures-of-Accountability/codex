@@ -1,0 +1,822 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rihannsu & Romulan Linguistic and Cultural Handbook</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        base: '#0D0121',
+                        surface: '#171124',
+                        card: '#1F1A2E',
+                        bordercolor: '#332f32',
+                        accent: '#ff6d00',
+                        accentblue: '#0078ff',
+                        muted: '#9ca3af'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        mono: ['Courier New', 'monospace']
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0D0121;
+            color: #f3f4f6;
+        }
+        .lcars-border {
+            border-color: #332f32;
+        }
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0D0121;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #332f32;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #ff6d00;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col bg-[#0D0121] text-gray-100 selection:bg-[#ff6d00] selection:text-white">
+
+    <!-- Top LCARS Header Bar -->
+    <header class="bg-[#171124] border-b border-[#332f32] sticky top-0 z-50 px-4 py-3 shadow-lg">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
+            <div class="flex items-center gap-3">
+                <div class="w-4 h-10 bg-[#ff6d00] rounded-sm"></div>
+                <div class="w-2 h-10 bg-[#0078ff] rounded-sm"></div>
+                <div>
+                    <h1 class="text-xl md:text-2xl font-bold tracking-wider text-white flex items-center gap-2">
+                        RIHANNSU <span class="text-[#ff6d00] text-sm md:text-lg font-mono">D'DOAEGE V4.2</span>
+                    </h1>
+                    <p class="text-xs text-gray-400 font-mono">Imperial Linguistic Databank // Alpha & Beta Canon Archival Unit</p>
+                </div>
+            </div>
+            <!-- Navigation Tabs -->
+            <nav class="flex flex-wrap items-center gap-1.5 md:gap-2">
+                <button type="button" onclick="switchTab('lexicon')" id="nav-lexicon" class="px-3 py-1.5 rounded text-xs font-semibold uppercase tracking-wider bg-[#ff6d00] text-white transition shadow">
+                    <i class="fa-solid fa-book mr-1.5"></i> Lexicon
+                </button>
+                <button type="button" onclick="switchTab('grammar')" id="nav-grammar" class="px-3 py-1.5 rounded text-xs font-semibold uppercase tracking-wider bg-[#1F1A2E] hover:bg-[#332f32] text-gray-300 transition border border-[#332f32]">
+                    <i class="fa-solid fa-feather mr-1.5"></i> Grammar
+                </button>
+                <button type="button" onclick="switchTab('military')" id="nav-military" class="px-3 py-1.5 rounded text-xs font-semibold uppercase tracking-wider bg-[#1F1A2E] hover:bg-[#332f32] text-gray-300 transition border border-[#332f32]">
+                    <i class="fa-solid fa-shield-halved mr-1.5"></i> Hierarchy
+                </button>
+                <button type="button" onclick="switchTab('culture')" id="nav-culture" class="px-3 py-1.5 rounded text-xs font-semibold uppercase tracking-wider bg-[#1F1A2E] hover:bg-[#332f32] text-gray-300 transition border border-[#332f32]">
+                    <i class="fa-solid fa-landmark mr-1.5"></i> Culture
+                </button>
+                <button type="button" onclick="switchTab('phrasebook')" id="nav-phrasebook" class="px-3 py-1.5 rounded text-xs font-semibold uppercase tracking-wider bg-[#1F1A2E] hover:bg-[#332f32] text-gray-300 transition border border-[#332f32]">
+                    <i class="fa-solid fa-comments mr-1.5"></i> Phrasebook
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="flex-1 max-w-7xl w-full mx-auto p-4 md:p-6">
+
+        <!-- TAB 1: LEXICON SEARCH & FILTER -->
+        <section id="tab-lexicon" class="space-y-6">
+            <div class="bg-[#171124] border border-[#332f32] rounded-xl p-4 md:p-6 shadow-xl">
+                <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 mb-6">
+                    <div>
+                        <h2 class="text-xl font-bold text-white flex items-center gap-2">
+                            <i class="fa-solid fa-database text-[#ff6d00]"></i> Master Lexicon Database
+                        </h2>
+                        <p class="text-sm text-gray-400">Search over 120+ screened and literary Romulan/Rihannsu terms across all canon tiers.</p>
+                    </div>
+                    <div id="lexicon-stats" class="text-xs font-mono bg-[#0D0121] px-3 py-1.5 rounded border border-[#332f32] text-[#0078ff]">
+                        Loading terms...
+                    </div>
+                </div>
+
+                <!-- Filters & Search Bar -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 mb-6">
+                    <div class="relative">
+                        <span class="absolute inset-y-0 left-0 flex items-center pl-3 pointer-events-none text-gray-400">
+                            <i class="fa-solid fa-search"></i>
+                        </span>
+                        <input type="text" id="lexicon-search" aria-label="Search Rihannsu Lexicon" title="Search Rihannsu Lexicon" oninput="filterLexicon()" placeholder="Search term, translation..." class="w-full bg-[#0D0121] border border-[#332f32] rounded-lg pl-10 pr-4 py-2 text-sm text-gray-200 placeholder-gray-500 focus:outline-none focus:border-[#ff6d00]">
+                    </div>
+                    <div>
+                        <select id="filter-tier" onchange="filterLexicon()" class="w-full bg-[#0D0121] border border-[#332f32] rounded-lg px-3 py-2 text-sm text-gray-200 focus:outline-none focus:border-[#ff6d00]">
+                            <option value="">All Canon Tiers</option>
+                            <option value="Alpha Screen">Alpha Canon (Screen)</option>
+                            <option value="Beta Duane">Beta Canon (Diane Duane)</option>
+                            <option value="Beta Litverse">Beta Canon (Extended Litverse)</option>
+                            <option value="Beta FASA/LUG">Beta Canon (FASA / LUG RPG)</option>
+                            <option value="IRLI / Fan">IRLI / Fan-Expanded Derivative</option>
+                        </select>
+                    </div>
+                    <div>
+                        <select id="filter-pos" onchange="filterLexicon()" class="w-full bg-[#0D0121] border border-[#332f32] rounded-lg px-3 py-2 text-sm text-gray-200 focus:outline-none focus:border-[#ff6d00]">
+                            <option value="">All Parts of Speech</option>
+                            <option value="Noun">Noun</option>
+                            <option value="Verb">Verb</option>
+                            <option value="Adjective">Adjective</option>
+                            <option value="Interjection">Interjection</option>
+                            <option value="Phrase / Idiom">Phrase / Idiom</option>
+                            <option value="Prefix / Suffix">Prefix / Suffix</option>
+                        </select>
+                    </div>
+                    <div>
+                        <button type="button" onclick="resetLexiconFilters()" class="w-full bg-[#1F1A2E] hover:bg-[#332f32] border border-[#332f32] text-gray-300 font-semibold text-sm py-2 rounded-lg transition flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-rotate-right"></i> Reset Filters
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Lexicon Table Container -->
+                <div class="overflow-x-auto rounded-lg border border-[#332f32]">
+                    <table class="w-full text-left border-collapse">
+                        <thead>
+                            <tr class="bg-[#0D0121] text-xs font-mono text-gray-400 uppercase border-b border-[#332f32]">
+                                <th class="p-3">Term</th>
+                                <th class="p-3">Part of Speech</th>
+                                <th class="p-3">Translation / Meaning</th>
+                                <th class="p-3">Canon Tier / Source</th>
+                            </tr>
+                        </thead>
+                        <tbody id="lexicon-table-body" class="divide-y divide-[#332f32] text-sm">
+                            <!-- Populated via JS -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- TAB 2: GRAMMAR & SYNTAX MANUAL -->
+        <section id="tab-grammar" class="hidden space-y-6">
+            <div class="bg-[#171124] border border-[#332f32] rounded-xl p-4 md:p-6 shadow-xl">
+                <div class="border-l-4 border-[#ff6d00] pl-4 mb-6">
+                    <h2 class="text-xl font-bold text-white">Grammar & Syntax Manual</h2>
+                    <p class="text-sm text-gray-400">Morphology, verb conjugations, case declensions, and sentence structures of Rihannsu (Diane Duane Corpus) and Modern Screen Conlang.</p>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                    <!-- Sidebar Navigation for Grammar Topics -->
+                    <div class="space-y-2 lg:col-span-1">
+                        <button type="button" onclick="showGrammarSection('phonology')" id="g-btn-phonology" class="w-full text-left px-4 py-3 rounded-lg bg-[#0D0121] border border-[#ff6d00] text-white font-semibold text-sm flex items-center justify-between transition">
+                            <span><i class="fa-solid fa-volume-high text-[#ff6d00] mr-2"></i> Phonology & Orthography</span>
+                            <i class="fa-solid fa-chevron-right text-xs"></i>
+                        </button>
+                        <button type="button" onclick="showGrammarSection('verbs')" id="g-btn-verbs" class="w-full text-left px-4 py-3 rounded-lg bg-[#1F1A2E] border border-[#332f32] text-gray-300 hover:text-white hover:bg-[#332f32] text-sm flex items-center justify-between transition">
+                            <span><i class="fa-solid fa-bolt text-[#0078ff] mr-2"></i> Verb Conjugations</span>
+                            <i class="fa-solid fa-chevron-right text-xs"></i>
+                        </button>
+                        <button type="button" onclick="showGrammarSection('nouns')" id="g-btn-nouns" class="w-full text-left px-4 py-3 rounded-lg bg-[#1F1A2E] border border-[#332f32] text-gray-300 hover:text-white hover:bg-[#332f32] text-sm flex items-center justify-between transition">
+                            <span><i class="fa-solid fa-box text-[#ff6d00] mr-2"></i> Nouns & Patronymics</span>
+                            <i class="fa-solid fa-chevron-right text-xs"></i>
+                        </button>
+                        <button type="button" onclick="showGrammarSection('syntax')" id="g-btn-syntax" class="w-full text-left px-4 py-3 rounded-lg bg-[#1F1A2E] border border-[#332f32] text-gray-300 hover:text-white hover:bg-[#332f32] text-sm flex items-center justify-between transition">
+                            <span><i class="fa-solid fa-diagram-project text-[#0078ff] mr-2"></i> Sentence Structure (SOV)</span>
+                            <i class="fa-solid fa-chevron-right text-xs"></i>
+                        </button>
+                    </div>
+
+                    <!-- Main Content Panel for Grammar -->
+                    <div class="lg:col-span-2 bg-[#0D0121] border border-[#332f32] rounded-xl p-6">
+                        <!-- Phonology Content -->
+                        <div id="grammar-phonology" class="grammar-content space-y-4">
+                            <h3 class="text-lg font-bold text-white border-b border-[#332f32] pb-2">Phonology & Orthography</h3>
+                            <p class="text-sm text-gray-300 leading-relaxed">
+                                Rihannsu evolved as a direct offshoot of Old High Vulcan (<code class="text-[#ff6d00] bg-[#171124] px-1.5 py-0.5 rounded">Seheik</code>) following the Exiles' departure from Vulcan. While retaining structural similarities in deep root consonants, Rihannsu phonology developed softer glottal stops, geminate consonants (e.g., <code class="text-[#ff6d00]">nn</code>, <code class="text-[#ff6d00]">ll</code>, <code class="text-[#ff6d00]">ss</code>), and apostrophized clitics.
+                            </p>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+                                <div class="bg-[#171124] p-4 rounded-lg border border-[#332f32]">
+                                    <h4 class="font-semibold text-white mb-1 text-sm">Apostrophe Usage</h4>
+                                    <p class="text-xs text-gray-400">Indicates glottal stops, elisions, or kinship possessive links (e.g., <code class="text-[#ff6d00]">ch'Rihan</code> = of Romulus, <code class="text-[#ff6d00]">tr'Khellian</code> = male patronymic).</p>
+                                </div>
+                                <div class="bg-[#171124] p-4 rounded-lg border border-[#332f32]">
+                                    <h4 class="font-semibold text-white mb-1 text-sm">Vowel Harmony</h4>
+                                    <p class="text-xs text-gray-400">Extended diphthongs like <code class="text-[#ff6d00]">ae</code>, <code class="text-[#ff6d00]">ie</code>, and <code class="text-[#ff6d00]">ai</code> carry distinct stress markers, heavily influencing speech cadence.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Verbs Content -->
+                        <div id="grammar-verbs" class="grammar-content hidden space-y-4">
+                            <h3 class="text-lg font-bold text-white border-b border-[#332f32] pb-2">Verb Conjugation & Moods</h3>
+                            <p class="text-sm text-gray-300 leading-relaxed">
+                                Verbs in Rihannsu inflect for tense, aspect, and social register. Imperative commands frequently employ the suffix <code class="text-[#ff6d00] bg-[#171124] px-1.5 py-0.5 rounded">-hna'h</code> (e.g., <code class="text-[#ff6d00]">ta'khoi</code> vs command forms).
+                            </p>
+                            <div class="overflow-x-auto">
+                                <table class="w-full text-xs text-left border border-[#332f32]">
+                                    <tr class="bg-[#171124] text-gray-400 border-b border-[#332f32]">
+                                        <th class="p-2.5">Root Verb</th>
+                                        <th class="p-2.5">Meaning</th>
+                                        <th class="p-2.5">Imperative / Inflected Form</th>
+                                        <th class="p-2.5">Usage Note</th>
+                                    </tr>
+                                    <tr class="border-b border-[#332f32]">
+                                        <td class="p-2.5 font-mono text-[#ff6d00]">hnafiv</td>
+                                        <td class="p-2.5">to hear</td>
+                                        <td class="p-2.5 font-mono">hnafiv-hna'h (listen!)</td>
+                                        <td class="p-2.5 text-gray-400">Direct sensory command</td>
+                                    </tr>
+                                    <tr class="border-b border-[#332f32]">
+                                        <td class="p-2.5 font-mono text-[#ff6d00]">hnafirh</td>
+                                        <td class="p-2.5">to see</td>
+                                        <td class="p-2.5 font-mono">hnafirh-ra</td>
+                                        <td class="p-2.5 text-gray-400">Assertive observation</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="p-2.5 font-mono text-[#ff6d00]">ssuaj</td>
+                                        <td class="p-2.5">to understand / know</td>
+                                        <td class="p-2.5 font-mono">ssuaj-en</td>
+                                        <td class="p-2.5 text-gray-400">Cognitive comprehension</td>
+                                    </tr>
+                                </table>
+                            </div>
+                        </div>
+
+                        <!-- Nouns Content -->
+                        <div id="grammar-nouns" class="grammar-content hidden space-y-4">
+                            <h3 class="text-lg font-bold text-white border-b border-[#332f32] pb-2">Nouns & Patronymic Prefixes</h3>
+                            <p class="text-sm text-gray-300 leading-relaxed">
+                                Rihannsu naming conventions preserve deep ancestral lineage markers. Personal names are prefixed based on maternal/paternal lineage and noble House standing (<code class="text-[#ff6d00]">Hfihar</code>).
+                            </p>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                                <div class="bg-[#171124] p-3.5 rounded-lg border border-[#332f32]">
+                                    <span class="font-mono text-base text-[#ff6d00] font-bold">tr'</span>
+                                    <h4 class="text-white font-semibold text-sm mt-1">Patronymic Prefix</h4>
+                                    <p class="text-xs text-gray-400 mt-1">Indicates male lineage attachment to a House name (e.g., <code class="text-gray-200">Ael t'Khellian</code> vs <code class="text-gray-200">Sveih tr'Khellian</code>).</p>
+                                </div>
+                                <div class="bg-[#171124] p-3.5 rounded-lg border border-[#332f32]">
+                                    <span class="font-mono text-base text-[#ff6d00] font-bold">t'</span>
+                                    <h4 class="text-white font-semibold text-sm mt-1">Matronymic Prefix</h4>
+                                    <p class="text-xs text-gray-400 mt-1">Retained from Vulcan root, indicates female lineage attachment to a noble House.</p>
+                                </div>
+                                <div class="bg-[#171124] p-3.5 rounded-lg border border-[#332f32]">
+                                    <span class="font-mono text-base text-[#ff6d00] font-bold">s'</span>
+                                    <h4 class="text-white font-semibold text-sm mt-1">Lineage Founder Prefix</h4>
+                                    <p class="text-xs text-gray-400 mt-1">Reserved for legendary historical figures and founders of major Houses (e.g., <code class="text-gray-200">S'task</code>, <code class="text-gray-200">S'harien</code>).</p>
+                                </div>
+                                <div class="bg-[#171124] p-3.5 rounded-lg border border-[#332f32]">
+                                    <span class="font-mono text-base text-[#ff6d00] font-bold">ch'</span>
+                                    <h4 class="text-white font-semibold text-sm mt-1">Locative / Planetary Prefix</h4>
+                                    <p class="text-xs text-gray-400 mt-1">Denotes planetary origin (e.g., <code class="text-gray-200">ch'Rihan</code> = Romulus, <code class="text-gray-200">ch'Havran</code> = Remus).</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Syntax Content -->
+                        <div id="grammar-syntax" class="grammar-content hidden space-y-4">
+                            <h3 class="text-lg font-bold text-white border-b border-[#332f32] pb-2">Sentence Structure & Syntax</h3>
+                            <p class="text-sm text-gray-300 leading-relaxed">
+                                Rihannsu primarily adheres to a **Subject-Object-Verb (SOV)** sentence structure in formal registers, though poetic and modern colloquial dialects frequently permit flexible particle placement and postpositional phrasing.
+                            </p>
+                            <div class="bg-[#171124] p-4 rounded-lg border border-[#332f32] space-y-2">
+                                <div class="text-xs font-mono text-[#0078ff]">SAMPLE CLAUSE BREAKDOWN:</div>
+                                <div class="text-sm text-white font-mono bg-[#0D0121] p-3 rounded border border-[#332f32]">
+                                    "Auethn aefvadh, rha." <span class="text-gray-400 text-xs">(Advise [me] formally, indeed.)</span>
+                                </div>
+                                <ul class="text-xs text-gray-300 space-y-1 pl-4 list-disc">
+                                    <li><strong class="text-white">Auethn:</strong> Imperative verb ("Advise / answer")</li>
+                                    <li><strong class="text-white">aefvadh:</strong> Direct object / noun phrase ("Welcome / formal greeting")</li>
+                                    <li><strong class="text-white">rha:</strong> Affirmative modal particle ("Indeed")</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TAB 3: COMPARATIVE MILITARY & CIVIL HIERARCHY -->
+        <section id="tab-military" class="hidden space-y-6">
+            <div class="bg-[#171124] border border-[#332f32] rounded-xl p-4 md:p-6 shadow-xl">
+                <div class="border-l-4 border-[#0078ff] pl-4 mb-6">
+                    <h2 class="text-xl font-bold text-white">Comparative Military & Civil Hierarchy</h2>
+                    <p class="text-sm text-gray-400">Rank structure across the Galae'Rihan (Star Navy), Tal Shiar intelligence apparatus, Imperial Senate, and noble Houses.</p>
+                </div>
+
+                <!-- Hierarchy Category Switcher -->
+                <div class="flex flex-wrap gap-2 mb-6">
+                    <button type="button" onclick="showHierarchy('galae')" id="h-btn-galae" class="px-4 py-2 rounded-lg bg-[#ff6d00] text-white text-xs font-bold uppercase tracking-wider transition">
+                        Galae'Rihan (Star Navy)
+                    </button>
+                    <button type="button" onclick="showHierarchy('talshiar')" id="h-btn-talshiar" class="px-4 py-2 rounded-lg bg-[#0D0121] border border-[#332f32] text-gray-300 text-xs font-bold uppercase tracking-wider transition">
+                        Tal Shiar & Zhat Vash
+                    </button>
+                    <button type="button" onclick="showHierarchy('senate')" id="h-btn-senate" class="px-4 py-2 rounded-lg bg-[#0D0121] border border-[#332f32] text-gray-300 text-xs font-bold uppercase tracking-wider transition">
+                        Imperial Senate & Nobility
+                    </button>
+                </div>
+
+                <!-- Hierarchy Table View -->
+                <div class="overflow-x-auto rounded-lg border border-[#332f32]">
+                    <table class="w-full text-left border-collapse">
+                        <thead>
+                            <tr id="hierarchy-thead" class="bg-[#0D0121] text-xs font-mono text-gray-400 uppercase border-b border-[#332f32]">
+                                <th class="p-3">Rank / Title</th>
+                                <th class="p-3">Starfleet Equivalent</th>
+                                <th class="p-3">Operational Role / Command Level</th>
+                                <th class="p-3">Source / Canon Tier</th>
+                            </tr>
+                        </thead>
+                        <tbody id="hierarchy-tbody" class="divide-y divide-[#332f32] text-sm">
+                            <!-- Populated via JS -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- TAB 4: CULTURAL CONTEXT & PHILOSOPHY -->
+        <section id="tab-culture" class="hidden space-y-6">
+            <div class="bg-[#171124] border border-[#332f32] rounded-xl p-4 md:p-6 shadow-xl">
+                <div class="border-l-4 border-[#ff6d00] pl-4 mb-6">
+                    <h2 class="text-xl font-bold text-white">Cultural Context & Philosophy</h2>
+                    <p class="text-sm text-gray-400">Core philosophical tenets, meditation protocols, planetary calendar systems, and temporal units.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+                    <!-- Mnhei'sahe Card -->
+                    <div class="bg-[#0D0121] border border-[#332f32] rounded-xl p-6 space-y-3">
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-lg bg-[#ff6d00]/20 flex items-center justify-center text-[#ff6d00]">
+                                <i class="fa-solid fa-scale-balanced text-lg"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-bold text-white">Mnhei'sahe</h3>
+                                <p class="text-xs text-[#ff6d00] font-mono">"The Ruling Passion"</p>
+                            </div>
+                        </div>
+                        <p class="text-sm text-gray-300 leading-relaxed">
+                            Derived from <code class="text-white font-mono">mnahe</code> (hate) and <code class="text-white font-mono">heis'he</code> (love), Mnhei'sahe is the foundational Rihannsu honor code. It dictates that all actions—whether in diplomacy, warfare, or personal relationships—must be driven by extreme, focused passion balanced with absolute tactical logic and emotional discipline.
+                        </p>
+                    </div>
+
+                    <!-- Zhal Makh Card -->
+                    <div class="bg-[#0D0121] border border-[#332f32] rounded-xl p-6 space-y-3">
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-lg bg-[#0078ff]/20 flex items-center justify-center text-[#0078ff]">
+                                <i class="fa-solid fa-brain text-lg"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-bold text-white">Zhal Makh</h3>
+                                <p class="text-xs text-[#0078ff] font-mono">"Journey of the Mind"</p>
+                            </div>
+                        </div>
+                        <p class="text-sm text-gray-300 leading-relaxed">
+                            An advanced meditative discipline practiced by Romulan operatives and warriors. Structured in segments (<code class="text-white font-mono">Lu shiar</code>, <code class="text-white font-mono">Qlam wath</code>, <code class="text-white font-mono">Rok khan</code>), it allows practitioners to compartmentalize trauma, defeat telepathic probes, and access deep subconscious tactical memories.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Time Units & Calendar Grid -->
+                <div class="bg-[#0D0121] border border-[#332f32] rounded-xl p-6 space-y-4">
+                    <h3 class="text-base font-bold text-white flex items-center gap-2">
+                        <i class="fa-solid fa-clock text-[#ff6d00]"></i> Rihannsu Chronometric System (Diane Duane Corpus)
+                    </h3>
+                    <p class="text-xs text-gray-400">Rihannsu standard time measurement on ch'Rihan is based on a base-12 chronological division:</p>
+                    
+                    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-3 pt-2">
+                        <div class="bg-[#171124] p-3 rounded-lg border border-[#332f32] text-center">
+                            <div class="text-xs text-gray-400 font-mono">Ewa</div>
+                            <div class="text-sm font-bold text-white mt-1">1 Second</div>
+                            <div class="text-[10px] text-gray-500 mt-0.5">4.2 Terran sec</div>
+                        </div>
+                        <div class="bg-[#171124] p-3 rounded-lg border border-[#332f32] text-center">
+                            <div class="text-xs text-gray-400 font-mono">Siuren</div>
+                            <div class="text-sm font-bold text-white mt-1">1 Minute</div>
+                            <div class="text-[10px] text-gray-500 mt-0.5">12 ewa</div>
+                        </div>
+                        <div class="bg-[#171124] p-3 rounded-lg border border-[#332f32] text-center">
+                            <div class="text-xs text-gray-400 font-mono">Kevn</div>
+                            <div class="text-sm font-bold text-white mt-1">1 Period</div>
+                            <div class="text-[10px] text-gray-500 mt-0.5">12 siuren</div>
+                        </div>
+                        <div class="bg-[#171124] p-3 rounded-lg border border-[#332f32] text-center">
+                            <div class="text-xs text-gray-400 font-mono">Tarim</div>
+                            <div class="text-sm font-bold text-white mt-1">1 Hour</div>
+                            <div class="text-[10px] text-gray-500 mt-0.5">12 kevn (~2h)</div>
+                        </div>
+                        <div class="bg-[#171124] p-3 rounded-lg border border-[#332f32] text-center">
+                            <div class="text-xs text-gray-400 font-mono">Tel</div>
+                            <div class="text-sm font-bold text-white mt-1">1 Solar Day</div>
+                            <div class="text-[10px] text-gray-500 mt-0.5">12 tarim (24.24h)</div>
+                        </div>
+                        <div class="bg-[#171124] p-3 rounded-lg border border-[#332f32] text-center">
+                            <div class="text-xs text-gray-400 font-mono">T'ke'Tas</div>
+                            <div class="text-sm font-bold text-white mt-1">Calendar Month</div>
+                            <div class="text-[10px] text-gray-500 mt-0.5">Litverse Era</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TAB 5: INTERACTIVE PHRASEBOOK & TRANSLATOR SIMULATOR -->
+        <section id="tab-phrasebook" class="hidden space-y-6">
+            <div class="bg-[#171124] border border-[#332f32] rounded-xl p-4 md:p-6 shadow-xl">
+                <div class="border-l-4 border-[#ff6d00] pl-4 mb-6">
+                    <h2 class="text-xl font-bold text-white">Interactive Phrasebook & Translator Simulator</h2>
+                    <p class="text-sm text-gray-400">Quick-reference conversational phrases, tactical bridge commands, insults, and an interactive sentence builder.</p>
+                </div>
+
+                <!-- Phrasebook Category Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 mb-8">
+                    <!-- Card 1: Greetings -->
+                    <div class="bg-[#0D0121] border border-[#332f32] rounded-xl p-4 space-y-3">
+                        <div class="text-xs font-mono text-[#ff6d00] uppercase font-bold flex items-center gap-2">
+                            <i class="fa-solid fa-handshake"></i> Greetings & Farewells
+                        </div>
+                        <div class="space-y-2 text-sm">
+                            <div class="bg-[#171124] p-2.5 rounded border border-[#332f32]">
+                                <div class="font-bold text-white font-mono">Jolan tru</div>
+                                <div class="text-xs text-gray-400">"Hello" / "Goodbye" (Standard Screen)</div>
+                            </div>
+                            <div class="bg-[#171124] p-2.5 rounded border border-[#332f32]">
+                                <div class="font-bold text-white font-mono">Aefvadh</div>
+                                <div class="text-xs text-gray-400">"Be welcome" (Formal Rihannsu greeting)</div>
+                            </div>
+                            <div class="bg-[#171124] p-2.5 rounded border border-[#332f32]">
+                                <div class="font-bold text-white font-mono">Bedah</div>
+                                <div class="text-xs text-gray-400">"Goodbye" (Duane corpus)</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2: Bridge & Tactical -->
+                    <div class="bg-[#0D0121] border border-[#332f32] rounded-xl p-4 space-y-3">
+                        <div class="text-xs font-mono text-[#0078ff] uppercase font-bold flex items-center gap-2">
+                            <i class="fa-solid fa-jet-fighter"></i> Tactical & Bridge
+                        </div>
+                        <div class="space-y-2 text-sm">
+                            <div class="bg-[#171124] p-2.5 rounded border border-[#332f32]">
+                                <div class="font-bold text-white font-mono">Ta'khoi</div>
+                                <div class="text-xs text-gray-400">"Screen off" (Viewer termination)</div>
+                            </div>
+                            <div class="bg-[#171124] p-2.5 rounded border border-[#332f32]">
+                                <div class="font-bold text-white font-mono">Ta krenn</div>
+                                <div class="text-xs text-gray-400">"Check it out" / "Investigate"</div>
+                            </div>
+                            <div class="bg-[#171124] p-2.5 rounded border border-[#332f32]">
+                                <div class="font-bold text-white font-mono">Mnha'lli</div>
+                                <div class="text-xs text-gray-400">Starship attack formation</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 3: Insults & Slang -->
+                    <div class="bg-[#0D0121] border border-[#332f32] rounded-xl p-4 space-y-3">
+                        <div class="text-xs font-mono text-[#ff6d00] uppercase font-bold flex items-center gap-2">
+                            <i class="fa-solid fa-triangle-exclamation"></i> Insults & Profanity
+                        </div>
+                        <div class="space-y-2 text-sm">
+                            <div class="bg-[#171124] p-2.5 rounded border border-[#332f32]">
+                                <div class="font-bold text-white font-mono">Veruul</div>
+                                <div class="text-xs text-gray-400">"Fool" (Common insult)</div>
+                            </div>
+                            <div class="bg-[#171124] p-2.5 rounded border border-[#332f32]">
+                                <div class="font-bold text-white font-mono">Qezhtihn</div>
+                                <div class="text-xs text-gray-400">"Bastard" / "Wretch" (Picard conlang)</div>
+                            </div>
+                            <div class="bg-[#171124] p-2.5 rounded border border-[#332f32]">
+                                <div class="font-bold text-white font-mono">Kllhe</div>
+                                <div class="text-xs text-gray-400">"Worm" / scavenger insult</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 4: Philosophy & Toasts -->
+                    <div class="bg-[#0D0121] border border-[#332f32] rounded-xl p-4 space-y-3">
+                        <div class="text-xs font-mono text-[#0078ff] uppercase font-bold flex items-center gap-2">
+                            <i class="fa-solid fa-wine-glass"></i> Toasts & Proverbs
+                        </div>
+                        <div class="space-y-2 text-sm">
+                            <div class="bg-[#171124] p-2.5 rounded border border-[#332f32]">
+                                <div class="font-bold text-white font-mono text-xs">Sem n'hak kon</div>
+                                <div class="text-xs text-gray-400">"Now is the only moment."</div>
+                            </div>
+                            <div class="bg-[#171124] p-2.5 rounded border border-[#332f32]">
+                                <div class="font-bold text-white font-mono text-xs">Ei e'hraaintuh...</div>
+                                <div class="text-xs text-gray-400">Romulan ale drinking toast</div>
+                            </div>
+                            <div class="bg-[#171124] p-2.5 rounded border border-[#332f32]">
+                                <div class="font-bold text-white font-mono text-xs">Urru Areinnye</div>
+                                <div class="text-xs text-gray-400">"Go to Hell" (Underworld idiom)</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Interactive Sentence Builder Simulator -->
+                <div class="bg-[#0D0121] border border-[#332f32] rounded-xl p-6 space-y-4">
+                    <h3 class="text-base font-bold text-white flex items-center gap-2">
+                        <i class="fa-solid fa-wand-magic-sparkles text-[#ff6d00]"></i> Interactive Rihannsu Sentence Synthesizer
+                    </h3>
+                    <p class="text-xs text-gray-400">Select components to construct a syntactically verified Rihannsu phrase:</p>
+
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                        <div>
+                            <label class="block text-xs font-mono text-gray-400 mb-1">1. Subject / Pronoun / Greeting</label>
+                            <select id="builder-part1" class="w-full bg-[#171124] border border-[#332f32] rounded-lg px-3 py-2 text-sm text-gray-200 focus:outline-none focus:border-[#ff6d00]">
+                                <option value="Jolan tru">Jolan tru (Standard greeting)</option>
+                                <option value="Aefvadh">Aefvadh (Formal welcome)</option>
+                                <option value="Au">Au (You)</option>
+                                <option value="Rihannsu">Rihannsu (The Romulan people)</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-mono text-gray-400 mb-1">2. Action / State / Object</label>
+                            <select id="builder-part2" class="w-full bg-[#171124] border border-[#332f32] rounded-lg px-3 py-2 text-sm text-gray-200 focus:outline-none focus:border-[#ff6d00]">
+                                <option value="ssuaj">ssuaj (understand / know)</option>
+                                <option value="hnafirh">hnafirh (see)</option>
+                                <option value="mnahe">mnahe (hate)</option>
+                                <option value="heis'he">heis'he (love)</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-mono text-gray-400 mb-1">3. Particle / Suffix / Modifier</label>
+                            <select id="builder-part3" class="w-full bg-[#171124] border border-[#332f32] rounded-lg px-3 py-2 text-sm text-gray-200 focus:outline-none focus:border-[#ff6d00]">
+                                <option value="rha.">rha. (Indeed.)</option>
+                                <option value="-hna'h">-hna'h (Imperative command!)</option>
+                                <option value="dhat.">dhat. (Negative / No.)</option>
+                                <option value="qiuu.">qiuu. (Everything / All.)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="pt-2 flex flex-col sm:flex-row items-center justify-between gap-4 bg-[#171124] p-4 rounded-lg border border-[#332f32]">
+                        <div>
+                            <div class="text-xs text-gray-400 font-mono">COMPOSED OUTPUT STRING:</div>
+                            <div id="builder-output" class="text-lg font-mono text-[#ff6d00] font-bold mt-1">Jolan tru ssuaj rha.</div>
+                        </div>
+                        <button type="button" onclick="generateSentence()" class="w-full sm:w-auto px-5 py-2.5 bg-[#ff6d00] hover:bg-[#e05f00] text-white font-semibold text-sm rounded-lg transition shadow">
+                            <i class="fa-solid fa-bolt mr-2"></i> Compile String
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-[#171124] border-t border-[#332f32] py-4 px-6 text-center text-xs text-gray-500 font-mono">
+        Rihannsu & Romulan Linguistic Databank // Compiled from Alpha Screen Canon, Diane Duane Litverse, FASA/LUG RPGs, and Imperial Linguistic Institute Archives.
+    </footer>
+
+    <!-- JavaScript Data & Logic -->
+    <script>
+        // Master Lexicon Database
+        const lexiconData = [
+            // Alpha Canon - Screen
+            { term: "Apnex", pos: "Noun", translation: "Major sea on Romulus", tier: "Alpha Screen", source: "TNG: 'The Defector'" },
+            { term: "Chula", pos: "Noun", translation: "Valley on Romulus; traditional snare/trick", tier: "Alpha Screen", source: "TNG: 'The Defector'" },
+            { term: "D'deridex", pos: "Noun", translation: "Warbird class designation", tier: "Alpha Screen", source: "TNG: 'Tin Man'" },
+            { term: "Gal Gath'thong", pos: "Noun", translation: "Firefalls on Romulus", tier: "Alpha Screen", source: "TNG: 'The Defector'" },
+            { term: "Jolan tru", pos: "Interjection", translation: "Standard greeting and farewell ('Hello' / 'Goodbye')", tier: "Alpha Screen", source: "TNG: 'Unification I'" },
+            { term: "Kali-fal", pos: "Noun", translation: "Potent, bright-blue Romulan liqueur with strong aroma", tier: "Alpha Screen", source: "DS9: 'In the Pale Moonlight'" },
+            { term: "Kheh", pos: "Noun", translation: "Romulan grain / wheat", tier: "Alpha Screen", source: "TNG: 'The Mind's Eye'" },
+            { term: "Ki Baratan", pos: "Noun", translation: "Capital city of the Romulan Star Empire", tier: "Alpha Screen", source: "DS9: 'Inter Arma Enim Silent Leges'" },
+            { term: "Osol", pos: "Noun", translation: "Sour Romulan twist / candy", tier: "Alpha Screen", source: "TNG: 'The Mind's Eye'" },
+            { term: "Rateg", pos: "Noun", translation: "Mountain range or valley region on Romulus", tier: "Alpha Screen", source: "DS9: 'Inter Arma Enim Silent Leges'" },
+            { term: "Tal Shiar", pos: "Noun", translation: "Imperial Intelligence agency", tier: "Alpha Screen", source: "TNG: 'Face of the Enemy'" },
+            { term: "Valdore", pos: "Noun", translation: "Warbird class and historical figure", tier: "Alpha Screen", source: "Star Trek Nemesis" },
+            { term: "Viinerine", pos: "Noun", translation: "Traditional Romulan food dish", tier: "Alpha Screen", source: "TNG: 'Face of the Enemy'" },
+            
+            // Modern Screen Conlang (Picard / Discovery)
+            { term: "Ganmadan", pos: "Noun", translation: "'Day of Annihilation' (ancient apocalyptic prophecy)", tier: "Alpha Screen", source: "PIC: 'The End is the Beginning'" },
+            { term: "Hrai Yan", pos: "Noun", translation: "Example of an inner/secret 'True Name'", tier: "Alpha Screen", source: "PIC: 'The Impossible Box'" },
+            { term: "Lu shiar", pos: "Phrase / Idiom", translation: "'Lifting the eyes'; meditation segment", tier: "Alpha Screen", source: "PIC: 'The Impossible Box'" },
+            { term: "Pixmit", pos: "Noun", translation: "Romulan tarot-like card game", tier: "Alpha Screen", source: "PIC: 'Maps and Legends'" },
+            { term: "Qalankhkai", pos: "Noun", translation: "'Freeblade'; Qowat Milat warrior bound to a cause", tier: "Alpha Screen", source: "PIC: 'Absolute Candor'" },
+            { term: "Qazh / Qezh", pos: "Interjection", translation: "Profanity / expletive", tier: "Alpha Screen", source: "PIC: 'Maps and Legends'" },
+            { term: "Qezhtihn", pos: "Noun", translation: "Derogatory insult ('bastard' / 'wretch')", tier: "Alpha Screen", source: "PIC: 'Maps and Legends'" },
+            { term: "Qlam wath", pos: "Phrase / Idiom", translation: "'The Unfolding'; meditation segment", tier: "Alpha Screen", source: "PIC: 'The Impossible Box'" },
+            { term: "Qowat Milat", pos: "Noun", translation: "Sect of warrior nuns ('Way of Absolute Candor')", tier: "Alpha Screen", source: "PIC: 'Absolute Candor'" },
+            { term: "Revlav", pos: "Noun", translation: "Five-versed form of traditional Romulan poetry", tier: "Alpha Screen", source: "DIS: 'Unification III'" },
+            { term: "Seb-Cheneb", pos: "Noun", translation: "'The Destroyer' in ancient mythology", tier: "Alpha Screen", source: "PIC: 'Broken Pieces'" },
+            { term: "Seb-Natan", pos: "Noun", translation: "'The Foreteller' (twin to Seb-Cheneb)", tier: "Alpha Screen", source: "PIC: 'Broken Pieces'" },
+            { term: "Sem n'hak kon", pos: "Phrase / Idiom", translation: "'Now is the only moment.'", tier: "Alpha Screen", source: "PIC: 'The Impossible Box'" },
+            { term: "Shaipouin", pos: "Noun", translation: "'False door' (architectural feature / computer backdoor)", tier: "Alpha Screen", source: "PIC: 'Maps and Legends'" },
+            { term: "Tan zhekran", pos: "Noun", translation: "Intricate Romulan puzzle box", tier: "Alpha Screen", source: "PIC: 'The Impossible Box'" },
+            { term: "Vash", pos: "Noun", translation: "Deep secret / keeper of dead secrets", tier: "Alpha Screen", source: "PIC: 'Maps and Legends'" },
+            { term: "Yi vi-n' d'tav", pos: "Phrase / Idiom", translation: "Spoken combat challenge phrase", tier: "Alpha Screen", source: "PIC: 'The End is the Beginning'" },
+            { term: "Zhal Makh", pos: "Noun", translation: "'Journey of the Mind'; meditative walk", tier: "Alpha Screen", source: "PIC: 'The Impossible Box'" },
+            { term: "Zhat Vash", pos: "Noun", translation: "Ancient ultra-secretive cabal", tier: "Alpha Screen", source: "PIC: 'Maps and Legends'" },
+
+            // Beta Duane Corpus
+            { term: "Aefvadh", pos: "Interjection", translation: "Formal greeting / 'Be welcome'", tier: "Beta Duane", source: "My Enemy, My Ally" },
+            { term: "Aehallh", pos: "Noun", translation: "Ghost, nightmare, or monstrous illusion", tier: "Beta Duane", source: "The Romulan Way" },
+            { term: "Areinnye", pos: "Noun", translation: "'Hell' (mythological underworld)", tier: "Beta Duane", source: "The Romulan Way" },
+            { term: "Arrhae", pos: "Noun", translation: "Bond-servant worthy of higher station", tier: "Beta Duane", source: "My Enemy, My Ally" },
+            { term: "Ch'Havran", pos: "Noun", translation: "Remus ('Planet of the Travelers')", tier: "Beta Duane", source: "My Enemy, My Ally" },
+            { term: "Ch'Rihan", pos: "Noun", translation: "Romulus ('Planet of the Declared')", tier: "Beta Duane", source: "My Enemy, My Ally" },
+            { term: "Deihu", pos: "Noun", translation: "Elder / Senator of the Imperial Senate", tier: "Beta Duane", source: "The Romulan Way" },
+            { term: "Dhat", pos: "Adjective", translation: "'No' / negative particle", tier: "Beta Duane", source: "The Romulan Way" },
+            { term: "Fvillha", pos: "Noun", translation: "Praetor (head of state)", tier: "Beta Duane", source: "The Romulan Way" },
+            { term: "Galae", pos: "Noun", translation: "Space-fleet / Star Navy", tier: "Beta Duane", source: "The Romulan Way" },
+            { term: "Hteij", pos: "Noun", translation: "Transporter", tier: "Beta Duane", source: "The Romulan Way" },
+            { term: "Kaleh", pos: "Noun", translation: "Ceremonial Rihannsu honor dagger", tier: "Beta Duane", source: "The Romulan Way" },
+            { term: "Mnhei'sahe", pos: "Noun", translation: "'The Ruling Passion' (honor code)", tier: "Beta Duane", source: "My Enemy, My Ally" },
+            { term: "Rihan", pos: "Noun", translation: "The Romulan language", tier: "Beta Duane", source: "The Romulan Way" },
+            { term: "Rihannsu", pos: "Noun", translation: "'The Declared' (the Romulan people)", tier: "Beta Duane", source: "My Enemy, My Ally" },
+            { term: "Veruul", pos: "Noun", translation: "'Fool' (common insult)", tier: "Beta Duane", source: "The Romulan Way" },
+
+            // Beta Litverse & STO
+            { term: "Dha / Kre / Sei", pos: "Noun", translation: "Numbers: Ten (10), One (1), Three (3)", tier: "Beta Litverse", source: "ENT: Beneath the Raptor's Wing" },
+            { term: "Lloann'mhrahel", pos: "Noun", translation: "'Them, from there' (derogatory term for Federation)", tier: "Beta Litverse", source: "A Singular Destiny / STO" },
+            { term: "Llhusra", pos: "Interjection", translation: "Curse word / profanity", tier: "Beta Litverse", source: "ENT: Beneath the Raptor's Wing" },
+            { term: "Ma'l arik", pos: "Noun", translation: "Street slang for 'murder'", tier: "Beta Litverse", source: "TOS: Vulcan's Soul" },
+
+            // FASA & LUG RPGs
+            { term: "Ath'rel'ithar", pos: "Noun", translation: "'Winds of frozen tears' (meteorological phenomenon)", tier: "Beta FASA/LUG", source: "LUG: The Way of D'era" },
+            { term: "Avastam", pos: "Noun", translation: "'Wedge' / The Triangle border region", tier: "Beta FASA/LUG", source: "FASA: Intelligence Manual" },
+            { term: "D'era", pos: "Noun", translation: "Core cultural philosophy of manifest destiny", tier: "Beta FASA/LUG", source: "LUG: The Way of D'era" },
+            { term: "Romlastha", pos: "Noun", translation: "The Romulan language (FASA nomenclature)", tier: "Beta FASA/LUG", source: "FASA: Intelligence Manual" },
+
+            // IRLI / Fan
+            { term: "Di'ranov", pos: "Noun", translation: "Father (v'di'ranov = Adopted Father)", tier: "IRLI / Fan", source: "IRLI Archives" },
+            { term: "Ri'nanov", pos: "Noun", translation: "Mother (v'ri'nanov = Adopted Mother)", tier: "IRLI / Fan", source: "IRLI Archives" },
+            { term: "Dha'rudh", pos: "Noun", translation: "Total idiot (severe insult)", tier: "IRLI / Fan", source: "IRLI Archives" },
+            { term: "Khoi-udt", pos: "Phrase / Idiom", translation: "'Drop dead'", tier: "IRLI / Fan", source: "IRLI Archives" },
+            { term: "Vang'radam", pos: "Noun", translation: "Traitor / Betrayer", tier: "IRLI / Fan", source: "IRLI Archives" }
+        ];
+
+        // Hierarchy Data
+        const hierarchyData = {
+            galae: [
+                { rank: "Uhlan", eq: "Enlisted Crewman / Specialist", role: "Junior enlisted infantry and shipboard rating", source: "Duane Corpus" },
+                { rank: "Erein", eq: "Sub-Lieutenant / Ensign", role: "Ante-centurion junior line officer", source: "Duane Corpus" },
+                { rank: "Arrain / Enarrain", eq: "Lieutenant / Centurion", role: "Senior line officer / Department head", source: "Duane Corpus" },
+                { rank: "Erei'Riov", eq: "Commander / Executive Officer", role: "Subcommander (First Officer of warbird)", source: "Duane Corpus" },
+                { rank: "Riov / Rh'iov", eq: "Captain / Commanding Officer", role: "Starship Commanding Officer", source: "Duane Corpus" },
+                { rank: "Khre'Riov", eq: "Commodore / Fleet Captain", role: "Commander-General / Sector Fleet Commander", source: "Duane Corpus" },
+                { rank: "Khre'rior", eq: "Vice Admiral / Fleet Admiral", role: "High Naval Command flag officer", source: "Litverse (ENT Era)" }
+            ],
+            talshiar: [
+                { rank: "Agent / Operative", eq: "Intelligence Operative", role: "Covert field operative and investigator", source: "Screen Canon" },
+                { rank: "Centurion (Tal Shiar)", eq: "Security Commander", role: "Tactical unit leader within intelligence directorate", source: "TNG" },
+                { rank: "Chairman / Director", eq: "Director of Intelligence", role: "Head of the Tal Shiar or Zhat Vash shadow cabal", source: "PIC / TNG" }
+            ],
+            senate: [
+                { rank: "Deihu (Senator)", eq: "Senator / Legislator", role: "Representative of a provincial or noble House in the Imperial Senate", source: "DS9 / Duane Corpus" },
+                { rank: "Praetor (Fvillha)", eq: "President / Head of State", role: "Supreme executive magistrate of the Romulan Star Empire", source: "Screen Canon & Duane Corpus" },
+                { rank: "Proconsul", eq: "Vice President / Second-in-Command", role: "Deputized head of state and senate president", source: "TNG / DS9" }
+            ]
+        };
+
+        // Hierarchy Switcher Function (Defined before window.onload)
+        function showHierarchy(category) {
+            const cats = ['galae', 'talshiar', 'senate'];
+            cats.forEach(c => {
+                const btn = document.getElementById(`h-btn-${c}`);
+                if (btn) {
+                    if (c === category) {
+                        btn.className = "px-4 py-2 rounded-lg bg-[#ff6d00] text-white text-xs font-bold uppercase tracking-wider transition shadow";
+                    } else {
+                        btn.className = "px-4 py-2 rounded-lg bg-[#0D0121] border border-[#332f32] text-gray-300 text-xs font-bold uppercase tracking-wider transition";
+                    }
+                }
+            });
+
+            const tbody = document.getElementById('hierarchy-tbody');
+            const data = hierarchyData[category];
+            if (tbody && data) {
+                tbody.innerHTML = data.map(row => `
+                    <tr class="hover:bg-[#171124] transition">
+                        <td class="p-3 font-mono font-bold text-white">${row.rank}</td>
+                        <td class="p-3 text-gray-300">${row.eq}</td>
+                        <td class="p-3 text-gray-300">${row.role}</td>
+                        <td class="p-3 text-xs font-mono text-[#ff6d00]">${row.source}</td>
+                    </tr>
+                `).join('');
+            }
+        }
+
+        // Alias renderHierarchy to showHierarchy to prevent any reference mismatch
+        function renderHierarchy(category) {
+            showHierarchy(category);
+        }
+
+        // Initialize App
+        window.onload = function() {
+            renderLexicon(lexiconData);
+            renderHierarchy('galae');
+            updateStats(lexiconData.length);
+        }
+
+        // Tab Switching Logic
+        function switchTab(tabId) {
+            const tabs = ['lexicon', 'grammar', 'military', 'culture', 'phrasebook'];
+            tabs.forEach(t => {
+                const section = document.getElementById(`tab-${t}`);
+                const btn = document.getElementById(`nav-${t}`);
+                if (t === tabId) {
+                    section.classList.remove('hidden');
+                    btn.className = "px-3 py-1.5 rounded text-xs font-semibold uppercase tracking-wider bg-[#ff6d00] text-white transition shadow";
+                } else {
+                    section.classList.add('hidden');
+                    btn.className = "px-3 py-1.5 rounded text-xs font-semibold uppercase tracking-wider bg-[#1F1A2E] hover:bg-[#332f32] text-gray-300 transition border border-[#332f32]";
+                }
+            });
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // Render Lexicon Table
+        function renderLexicon(data) {
+            const tbody = document.getElementById('lexicon-table-body');
+            if (data.length === 0) {
+                tbody.innerHTML = `<tr><td colspan="4" class="p-6 text-center text-gray-400 font-mono">No lexical entries match the specified search criteria.</td></tr>`;
+                return;
+            }
+            tbody.innerHTML = data.map(item => `
+                <tr class="hover:bg-[#171124] transition">
+                    <td class="p-3 font-mono font-bold text-white">${item.term}</td>
+                    <td class="p-3"><span class="px-2 py-0.5 rounded text-xs bg-[#0D0121] border border-[#332f32] text-gray-300">${item.pos}</span></td>
+                    <td class="p-3 text-gray-300">${item.translation}</td>
+                    <td class="p-3 text-xs font-mono text-gray-400">
+                        <span class="text-[#ff6d00]">${item.tier}</span><br>
+                        <span class="text-gray-500">${item.source}</span>
+                    </td>
+                </tr>
+            `).join('');
+            updateStats(data.length);
+        }
+
+        function updateStats(count) {
+            document.getElementById('lexicon-stats').innerText = `Displaying ${count} Lexical Entries`;
+        }
+
+        // Filter Lexicon
+        function filterLexicon() {
+            const query = document.getElementById('lexicon-search').value.toLowerCase();
+            const tier = document.getElementById('filter-tier').value;
+            const pos = document.getElementById('filter-pos').value;
+
+            const filtered = lexiconData.filter(item => {
+                const matchQuery = item.term.toLowerCase().includes(query) || item.translation.toLowerCase().includes(query) || item.source.toLowerCase().includes(query);
+                const matchTier = tier === "" || item.tier === tier;
+                const matchPos = pos === "" || item.pos.includes(pos);
+                return matchQuery && matchTier && matchPos;
+            });
+
+            renderLexicon(filtered);
+        }
+
+        function resetLexiconFilters() {
+            document.getElementById('lexicon-search').value = '';
+            document.getElementById('filter-tier').value = '';
+            document.getElementById('filter-pos').value = '';
+            renderLexicon(lexiconData);
+        }
+
+        // Grammar Section Switcher
+        function showGrammarSection(section) {
+            const sections = ['phonology', 'verbs', 'nouns', 'syntax'];
+            sections.forEach(s => {
+                const el = document.getElementById(`grammar-${s}`);
+                const btn = document.getElementById(`g-btn-${s}`);
+                if (s === section) {
+                    el.classList.remove('hidden');
+                    btn.className = "w-full text-left px-4 py-3 rounded-lg bg-[#0D0121] border border-[#ff6d00] text-white font-semibold text-sm flex items-center justify-between transition";
+                } else {
+                    el.classList.add('hidden');
+                    btn.className = "w-full text-left px-4 py-3 rounded-lg bg-[#1F1A2E] border border-[#332f32] text-gray-300 hover:text-white hover:bg-[#332f32] text-sm flex items-center justify-between transition";
+                }
+            });
+        }
+
+        // Hierarchy Switcher
+        function showHierarchy(category) {
+            renderHierarchy(category);
+        }
+
+        // Sentence Builder Synthesizer
+        function generateSentence() {
+            const p1 = document.getElementById('builder-part1').value;
+            const p2 = document.getElementById('builder-part2').value;
+            const p3 = document.getElementById('builder-part3').value;
+            
+            let sentence = `${p1} ${p2} ${p3}`;
+            document.getElementById('builder-output').innerText = sentence;
+        }
+    </script>
+</body>
+</html>

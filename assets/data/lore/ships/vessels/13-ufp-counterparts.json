@@ -1,0 +1,15 @@
+{
+  "id": "ufp-counterparts",
+  "name": "USS Inaieu, USS Intrepid & NX-Class Fleet",
+  "classType": "Starfleet Defender-, Constitution- & NX-Class",
+  "category": "ufp",
+  "era": "22nd–24th Centuries",
+  "commander": "Capt. Archer / Capt. Kirk / Capt. Riker",
+  "continuity": "Alpha & Beta Canon",
+  "badge": "Federation Counterparts",
+  "desc": "Key Starfleet vessels in Romulan history: Atlantis (NX-05, destroyed over Tau Ceti IV in 2156) and Endeavour (NX-06); the all-Vulcan USS Intrepid (captured at Levaeri V); the mile-long Defender-class destroyer USS Inaieu (four nacelles, 1-km saucer); USS Excalibur, USS Nelson, and USS Valiant; and Captain Riker's flagship USS Zheng He (2399).",
+  "continuityLayers": [
+    "alpha",
+    "beta"
+  ]
+}

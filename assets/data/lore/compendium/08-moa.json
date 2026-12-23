@@ -1,0 +1,119 @@
+[
+  {
+    "id": "moa-ratar-directive",
+    "section": "moa",
+    "sectionLabel": "IV. Measures of Accountability",
+    "title": "The Ra'tar Directive & Node 01 Subspace Architecture",
+    "sourceLabel": "Measures of Accountability · Trilogy Dossier I",
+    "continuity": [
+      "moa"
+    ],
+    "badges": [
+      "MOA",
+      "Trilogy Lore",
+      "SD 54812.4"
+    ],
+    "summary": "Declassified overview of Ra'tar Node 01—the autonomous Imperial intelligence and accountability ledger established after the Dominion War.",
+    "facts": [
+      {
+        "heading": "WHY THE NOCTURNAL RA'TAR?",
+        "body": "Named for the apex nocturnal raptor of ch'Rihan that hunts in total silence, the Ra'tar Directorate was chartered to audit Tal Shiar overreach, Senate corruption, and clandestine Neutral Zone operations following the costly Dominion War.",
+        "chips": [
+          "MOA: Book I",
+          "SD: 54812.4"
+        ]
+      },
+      {
+        "heading": "MEASURES OF ACCOUNTABILITY PROTOCOL",
+        "body": "Triggered when Imperial command decisions threaten the survival of the Rihannsu state, the Protocol grants designated Fleet and Senate arbiters access to unredacted Alpha, Beta, and Black-Vault telemetry.",
+        "chips": [
+          "MOA: Core Protocol",
+          "Ra'tar Node 01"
+        ]
+      },
+      {
+        "heading": "THE POST-ROMULUS PRESERVATION MATRIX",
+        "body": "Encrypted quantum-singularity data cores aboard ChR Ra'tar preserve the unbroken civilizational record from Pre-Sundering Old Vulcan through the 24th-century Senate crisis.",
+        "chips": [
+          "MOA: Book III"
+        ]
+      }
+    ],
+    "notes": "Exclusive Trilogy Mode dossier linking the diegetic interface of this Codex to the narrative spine of Measures of Accountability.",
+    "book": "Book I",
+    "bookNum": 1
+  },
+  {
+    "id": "moa-senate-reckoning-2378",
+    "section": "moa",
+    "sectionLabel": "IV. Measures of Accountability",
+    "title": "The Post-Dominion Reckoning & The Shadow Ledger of 2378",
+    "sourceLabel": "Measures of Accountability · Trilogy Dossier II",
+    "continuity": [
+      "moa"
+    ],
+    "badges": [
+      "MOA",
+      "Trilogy Lore",
+      "2375–2381"
+    ],
+    "summary": "Inside the Shiar Senate's secret inquiry into Senator Vreenak's assassination, the Omarion Nebula catastrophe, and Reman shock-troop casualties.",
+    "facts": [
+      {
+        "heading": "THE VREENAK INQUIRY",
+        "body": "While officially attributed to Dominion sabotage, forensic reconstructions inside Ra'tar Node 01 uncovered anomalous data-rod signatures pointing toward covert Starfleet/Garak fabrication—fueling a quiet faction demanding strategic reckoning.",
+        "chips": [
+          "DS9: In the Pale Moonlight",
+          "MOA: Book I"
+        ]
+      },
+      {
+        "heading": "THE REMAN FAULT LINE",
+        "body": "Having used Reman cohorts as expendable shock troops across the Cardassian front, the Continuing Committee ignored warnings from Galae line commanders of an imminent insurrection in the dilithium mines of ch'Havran.",
+        "chips": [
+          "Star Trek Nemesis",
+          "MOA: Book II"
+        ]
+      }
+    ],
+    "notes": "Trilogy Mode overlay examining the political pressure cooker between the end of the Dominion War (2375) and Shinzon's coup (2379).",
+    "book": "Book I",
+    "bookNum": 1
+  },
+  {
+    "id": "moa-chr-ratar-flagship",
+    "section": "moa",
+    "sectionLabel": "IV. Measures of Accountability",
+    "title": "ChR Ra'tar (Tactical Intelligence Command Vessel)",
+    "sourceLabel": "Measures of Accountability · Trilogy Dossier III",
+    "continuity": [
+      "moa"
+    ],
+    "badges": [
+      "MOA",
+      "Galae Command",
+      "Classified"
+    ],
+    "summary": "Technical and operational profile of ChR Ra'tar—the modified reconnaissance warbird hosting Node 01 of the Shiar Lore Database.",
+    "facts": [
+      {
+        "heading": "DUAL-PHASE SINGULARITY TELEMETRY",
+        "body": "Constructed during the late-Dominion War refit program, ChR Ra'tar combines a low-observable Valdore-type wing geometry with a deep-core cryptographic vault isolated from Tal Shiar subspace overrides.",
+        "chips": [
+          "MOA: Fleet Registry",
+          "Clearance Level IV"
+        ]
+      },
+      {
+        "heading": "THE TERMINAL YOU ARE USING",
+        "body": "Every query executed within the Shiar ih’Saeihr Archives is routed through ChR Ra'tar's bridge database console, cross-referencing Starfleet Memory Alpha intercepts with indigenous Rihannsu records.",
+        "chips": [
+          "Ra'tar Terminal OS"
+        ]
+      }
+    ],
+    "notes": "Bridges the landing page's Warbird Vista directly with the interactive Warbird Terminal in /archives/.",
+    "book": "Book II",
+    "bookNum": 2
+  }
+]

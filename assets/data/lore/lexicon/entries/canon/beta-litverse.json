@@ -1,0 +1,34 @@
+[
+  {
+    "id": "dha-kre-sei",
+    "term": "Dha / Kre / Sei",
+    "pos": "Noun",
+    "translation": "Numbers: Ten (10), One (1), Three (3)",
+    "tier": "Beta Litverse",
+    "source": "ENT: Beneath the Raptor's Wing"
+  },
+  {
+    "id": "llhusra",
+    "term": "Llhusra",
+    "pos": "Interjection",
+    "translation": "Curse word / profanity",
+    "tier": "Beta Litverse",
+    "source": "ENT: Beneath the Raptor's Wing"
+  },
+  {
+    "id": "lloannmhrahel",
+    "term": "Lloann'mhrahel",
+    "pos": "Noun",
+    "translation": "'Them, from there' (derogatory term for Federation)",
+    "tier": "Beta Litverse",
+    "source": "A Singular Destiny / STO"
+  },
+  {
+    "id": "mal-arik",
+    "term": "Ma'l arik",
+    "pos": "Noun",
+    "translation": "Street slang for 'murder'",
+    "tier": "Beta Litverse",
+    "source": "TOS: Vulcan's Soul"
+  }
+]

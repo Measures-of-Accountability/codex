@@ -1,0 +1,162 @@
+[
+  {
+    "id": "pic-sem-nhak-kon",
+    "term": "Sem n'hak kon",
+    "translation": "'Now is the only moment' — foundational philosophical maxim of the Qowat Milat and Romulan mindfulness.",
+    "pos": "Phrase / Idiom",
+    "tier": "Alpha Screen",
+    "source": "PIC: 'Absolute Candor' (Trent Pehrson)"
+  },
+  {
+    "id": "pic-qowat-milat",
+    "term": "Qowat Milat",
+    "translation": "Ancient matriarchal order of Romulan warrior-nuns practicing the Way of Absolute Candor; lit. 'sisterhood/repository of bonded women'.",
+    "pos": "Noun",
+    "tier": "Alpha Screen",
+    "source": "PIC: 'Absolute Candor' / DSC: 'Unification III' (Trent Pehrson)"
+  },
+  {
+    "id": "pic-qalankhkai",
+    "term": "Qalankhkai",
+    "translation": "'Freeblade' (pl. qalankhkan) — a Qowat Milat warrior who binds her single-edged sword to a singular, judged 'lost cause'.",
+    "pos": "Noun",
+    "tier": "Alpha Screen",
+    "source": "PIC: 'Absolute Candor' / 'The Impossible Box' (Trent Pehrson)"
+  },
+  {
+    "id": "pic-tan-qalanq",
+    "term": "Tan qalanq",
+    "translation": "Straight, single-edged Romulan blade with wooden hilt and scabbard wielded by the Qowat Milat.",
+    "pos": "Noun",
+    "tier": "Alpha Screen",
+    "source": "PIC: 'Absolute Candor' / 'Nepenthe' (Trent Pehrson)"
+  },
+  {
+    "id": "pic-tan-zhekran",
+    "term": "Tan zhekran",
+    "translation": "Intricate geometric Romulan puzzle box requiring patience and structural understanding rather than brute force to open.",
+    "pos": "Noun",
+    "tier": "Alpha Screen",
+    "source": "PIC: 'The Impossible Box' (Trent Pehrson)"
+  },
+  {
+    "id": "pic-shaipouin",
+    "term": "Shaipouin (Shaiqouin)",
+    "translation": "The ornate 'false front door' of traditional Romulan homes built to misdirect outsiders, while the true entrance lies concealed at the rear.",
+    "pos": "Noun",
+    "tier": "Alpha Screen",
+    "source": "PIC: 'The End is the Beginning' / DSC: 'Under the Twin Moons'"
+  },
+  {
+    "id": "pic-zhat-vash",
+    "term": "Zhat Vash",
+    "translation": "Ancient matriarchal anti-synthetic cabal operating inside and beneath the Tal Shiar; rooted in an archaic term for 'the dead' / ending of dread.",
+    "pos": "Noun",
+    "tier": "Alpha Screen",
+    "source": "PIC: 'Maps and Legends' / 'Broken Pieces' (Trent Pehrson)"
+  },
+  {
+    "id": "pic-zhal-makh",
+    "term": "Zhal Makh",
+    "translation": "Five-stage Romulan meditational and mnemonic discipline used to compartmentalize and order emotional chambers.",
+    "pos": "Noun",
+    "tier": "Alpha Screen",
+    "source": "PIC: 'Broken Pieces' (Trent Pehrson)"
+  },
+  {
+    "id": "pic-ganmadan",
+    "term": "Ganmadan",
+    "translation": "'Day of Annihilation' — ancient Romulan eschatological myth of total civilizational extinction triggered by artificial life (cognate with Vulcan Gad-ma'toi).",
+    "pos": "Noun",
+    "tier": "Alpha Screen",
+    "source": "PIC: 'The End is the Beginning' / 'Broken Pieces' (Trent Pehrson)"
+  },
+  {
+    "id": "pic-seb-cheneb",
+    "term": "Seb-Cheneb",
+    "translation": "'The Destroyer' — mythological harbinger of Ganmadan in Romulan lore, identified by Ramdha with Soji Asha.",
+    "pos": "Noun",
+    "tier": "Alpha Screen",
+    "source": "PIC: 'The End is the Beginning' / 'Broken Pieces' (Trent Pehrson)"
+  },
+  {
+    "id": "pic-vorta-vor",
+    "term": "Vorta Vor",
+    "translation": "The 'source of all creation' in ancient Romulan creation cosmology.",
+    "pos": "Noun",
+    "tier": "Alpha Screen",
+    "source": "TNG: 'The Chase' / PIC Lore"
+  },
+  {
+    "id": "pic-pixmit",
+    "term": "Pixmit",
+    "translation": "Traditional Romulan divination and mythological storytelling cards used on Vashti and aboard the Artifact.",
+    "pos": "Noun",
+    "tier": "Alpha Screen",
+    "source": "PIC: 'The End is the Beginning' (Trent Pehrson)"
+  },
+  {
+    "id": "pic-revlav",
+    "term": "Revlav",
+    "translation": "Classical Romulan poetic form composed of five structured verses or lines.",
+    "pos": "Noun",
+    "tier": "Alpha Screen",
+    "source": "DSC: 'Under the Twin Moons' (Trent Pehrson)"
+  },
+  {
+    "id": "pic-qezhtihn",
+    "term": "Qezhtihn (root: Qezh)",
+    "translation": "Sharp Romulan profane insult / expletive hurled at enemies or in moments of sudden peril.",
+    "pos": "Interjection",
+    "tier": "Alpha Screen",
+    "source": "PIC: 'The End is the Beginning' / 'Broken Pieces' (Trent Pehrson)"
+  },
+  {
+    "id": "pic-melshat",
+    "term": "MelShat",
+    "translation": "Indigenous Romulan grain distilled into potent alcoholic spirits (Romulan whiskey / kali-fal variants).",
+    "pos": "Noun",
+    "tier": "Alpha Screen",
+    "source": "LD: 'Second Contact' (Trent Pehrson)"
+  },
+  {
+    "id": "pic-sha-set",
+    "term": "Sha-set",
+    "translation": "Constitutional Qowat Milat truth-advocate who represents petitioners in disputes on reunified Ni'Var.",
+    "pos": "Noun",
+    "tier": "Alpha Screen",
+    "source": "DSC: 'Unification III' (Trent Pehrson)"
+  },
+  {
+    "id": "pic-yrrh-mnrrh",
+    "term": "Yrrh Mnrrh",
+    "translation": "Popular post-supernova Romulan broadcast / commentary program.",
+    "pos": "Noun",
+    "tier": "Alpha Screen",
+    "source": "PIC Season 1 (Trent Pehrson)"
+  },
+  {
+    "id": "pic-teraln",
+    "term": "Teral'n",
+    "translation": "Traditional Romulan polearm / bladed staff weapon.",
+    "pos": "Noun",
+    "tier": "Alpha Screen",
+    "source": "PIC / Alpha Screen"
+  },
+  {
+    "id": "pic-veruul",
+    "term": "Veruul",
+    "translation": "Canonical Romulan profane insult denoting a contemptible fool or traitor.",
+    "pos": "Noun",
+    "tier": "Alpha Screen",
+    "source": "TNG: 'Face of the Enemy' / 'The Defector'"
+  },
+  {
+    "id": "pic-jolan-tru",
+    "term": "Jolan tru",
+    "translation": "Canonical universal Romulan salutation used for both greeting and farewell ('May your day be filled with peace').",
+    "pos": "Phrase / Idiom",
+    "tier": "Alpha Screen",
+    "source": "TNG: 'Unification I' / PIC: 'Remembrance'"
+  }
+]

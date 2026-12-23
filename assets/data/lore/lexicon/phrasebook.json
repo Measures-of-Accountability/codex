@@ -1,0 +1,136 @@
+{
+  "categories": [
+    {
+      "id": "greetings",
+      "title": "Greetings & Farewells",
+      "icon": "handshake",
+      "phrases": [
+        {
+          "phrase": "Jolan tru",
+          "meaning": "\"Hello\" / \"Goodbye\" (Standard Screen)"
+        },
+        {
+          "phrase": "Aefvadh",
+          "meaning": "\"Be welcome\" (Formal Rihannsu greeting)"
+        },
+        {
+          "phrase": "Bedah",
+          "meaning": "\"Goodbye\" (Duane corpus)"
+        }
+      ]
+    },
+    {
+      "id": "tactical",
+      "title": "Tactical & Bridge",
+      "icon": "fighter",
+      "phrases": [
+        {
+          "phrase": "Ta'khoi",
+          "meaning": "\"Screen off\" (Viewer termination)"
+        },
+        {
+          "phrase": "Ta krenn",
+          "meaning": "\"Check it out\" / \"Investigate\""
+        },
+        {
+          "phrase": "Mnha'lli",
+          "meaning": "Starship attack formation"
+        }
+      ]
+    },
+    {
+      "id": "insults",
+      "title": "Insults & Profanity",
+      "icon": "warning",
+      "phrases": [
+        {
+          "phrase": "Veruul",
+          "meaning": "\"Fool\" (Common insult)"
+        },
+        {
+          "phrase": "Qezhtihn",
+          "meaning": "\"Bastard\" / \"Wretch\" (Picard conlang)"
+        },
+        {
+          "phrase": "Kllhe",
+          "meaning": "\"Worm\" / scavenger insult"
+        }
+      ]
+    },
+    {
+      "id": "toasts",
+      "title": "Toasts & Proverbs",
+      "icon": "wine",
+      "phrases": [
+        {
+          "phrase": "Sem n'hak kon",
+          "meaning": "\"Now is the only moment.\""
+        },
+        {
+          "phrase": "Ei e'hraaintuh...",
+          "meaning": "Romulan ale drinking toast"
+        },
+        {
+          "phrase": "Urru Areinnye",
+          "meaning": "\"Go to Hell\" (Underworld idiom)"
+        }
+      ]
+    }
+  ],
+  "synthesizer": {
+    "part1": [
+      {
+        "value": "Jolan tru",
+        "label": "Jolan tru (Standard greeting)"
+      },
+      {
+        "value": "Aefvadh",
+        "label": "Aefvadh (Formal welcome)"
+      },
+      {
+        "value": "Au",
+        "label": "Au (You)"
+      },
+      {
+        "value": "Rihannsu",
+        "label": "Rihannsu (The Romulan people)"
+      }
+    ],
+    "part2": [
+      {
+        "value": "ssuaj",
+        "label": "ssuaj (understand / know)"
+      },
+      {
+        "value": "hnafirh",
+        "label": "hnafirh (see)"
+      },
+      {
+        "value": "mnahe",
+        "label": "mnahe (hate)"
+      },
+      {
+        "value": "heis'he",
+        "label": "heis'he (love)"
+      }
+    ],
+    "part3": [
+      {
+        "value": "rha.",
+        "label": "rha. (Indeed.)"
+      },
+      {
+        "value": "-hna'h",
+        "label": "-hna'h (Imperative command!)"
+      },
+      {
+        "value": "dhat.",
+        "label": "dhat. (Negative / No.)"
+      },
+      {
+        "value": "qiuu.",
+        "label": "qiuu. (Everything / All.)"
+      }
+    ]
+  }
+}

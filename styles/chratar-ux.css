@@ -1,0 +1,1921 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Share+Tech+Mono&family=Inter:wght@400;500;600;700&display=swap');
+
+/* ==========================================================================
+   CH'RATAR UX — INTERACTIVE SUB-FRAME & 1-55 BODY TEMPLATE STYLESHEET
+   Coordinate System : 2752 x 1536 Reference Console Stage
+   Default Base Plate: Rihan_interface_clean.png (Transparent Touchscreen)
+   Alt / Ref Plates  : chRatar_interface_clean.jpeg / Rihan_interactionareas.jpeg
+   Exception Note    : Bodies 54 & 55 place their number badges right ABOVE
+                       the two L-shaped bezel conduit interaction bodies.
+   ========================================================================== */
+
+:root {
+  --imperial-green: #142410;
+  --deep-bg: #0B0D0A;
+  --antique-gold: #C0A36A;
+  --parchment: #D8D5CA;
+  --antique-metallic: #5F5541;
+  --imperial-bronze: #906824;
+
+  --terminal-black: #000000;
+  --terminal-panel-bg: #080C07;
+  --terminal-emerald: #4ADE80;
+  --terminal-cyan: #38BDF8;
+  --terminal-blue-line: #1D4ED8;
+  --terminal-red-badge: #DC2626;
+  --terminal-amber: #F59E0B;
+  --terminal-alert-red: #EF4444;
+
+  --terminal-x: 0%;
+  --terminal-y: 0%;
+  --terminal-w: 5%;
+  --terminal-h: 5%;
+  --terminal-clip: polygon(0% 0%, 100% 0%, 100% 100%, 0% 100%);
+  --terminal-accent: #38BDF8;
+  --terminal-badge-x: 50%;
+  --terminal-badge-y: 50%;
+
+  --font-display: 'Cinzel', serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'Share Tech Mono', monospace;
+}
+
+.chratar-subframe-host,
+.chratar-subframe-host *,
+.chratar-subframe-host *::before,
+.chratar-subframe-host *::after {
+  box-sizing: border-box;
+}
+
+.chratar-subframe-host {
+  color: var(--parchment);
+  font-family: var(--font-mono);
+}
+
+.chratar-subframe-host h1,
+.chratar-subframe-host h2,
+.chratar-subframe-host h3,
+.chratar-subframe-host p {
+  margin: 0;
+  padding: 0;
+}
+
+body.chratar-standalone:not(.chratar-shell-integrated) {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at 50% 35%, #142410 0%, #0B0D0A 48%, #000000 100%);
+  color: var(--parchment);
+  font-family: var(--font-mono);
+  overflow-x: hidden;
+}
+
+body.chratar-standalone[data-chratar-plate="clean"]:not(.chratar-shell-integrated) {
+  background: var(--deep-bg);
+}
+
+/* Fallback Warbird Parallax Stage for Standalone & Document PiP Console Mode */
+.chratar-backdrop-parallax {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100vh;
+  z-index: 0;
+  overflow: hidden;
+  background-color: #0B0D0A;
+  pointer-events: none;
+  opacity: 1;
+  transition: opacity 0.25s ease;
+}
+
+body[data-chratar-plate="clean"] .chratar-backdrop-parallax,
+body[data-chratar-plate="annotated"] .chratar-backdrop-parallax {
+  opacity: 0;
+}
+
+.chratar-backdrop-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-size: 100% 100%;
+  background-position: 0 0;
+  background-repeat: no-repeat;
+  will-change: transform;
+  transform: translate3d(0, 0, 0);
+  filter: saturate(1.08) contrast(1.05);
+}
+
+.chratar-backdrop-grid {
+  position: absolute;
+  inset: -65%;
+  background-image:
+    linear-gradient(to right, rgba(192, 163, 106, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(192, 163, 106, 0.045) 1px, transparent 1px);
+  background-size: 64px 64px;
+  will-change: transform;
+}
+
+.chratar-backdrop-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(11, 13, 10, 0.22) 0%,
+    rgba(11, 13, 10, 0.14) 50%,
+    rgba(11, 13, 10, 0.34) 100%
+  );
+}
+
+/* Alert State Modifiers */
+body.alert-yellow .chratar-subframe,
+.chratar-subframe[data-alert="yellow"] {
+  --terminal-emerald: #F59E0B;
+}
+
+body.alert-red .chratar-subframe,
+.chratar-subframe[data-alert="red"] {
+  --terminal-emerald: #EF4444;
+}
+
+body.alert-cloaked .chratar-subframe,
+.chratar-subframe[data-alert="cloaked"] {
+  --terminal-emerald: #38BDF8;
+}
+
+body.alert-cloaked .chratar-console-stage {
+  filter: saturate(0.85) contrast(1.08);
+}
+
+/* ==========================================================================
+   SUB-FRAME SHELL & COMMAND TOOLBAR
+   ========================================================================== */
+.chratar-subframe-host {
+  width: 100%;
+  max-width: min(100%, max(320px, calc((100vh - 68px) * 1.791667)));
+  margin: 0 auto;
+  padding: 6px 10px 8px;
+}
+
+body.chratar-standalone:not(.chratar-shell-integrated) .chratar-subframe-host,
+body.chratar-pip-body .chratar-subframe-host {
+  position: relative;
+  z-index: 1;
+}
+
+body.chratar-standalone:not(.chratar-shell-integrated) .chratar-subframe-host {
+  padding: 4px 10px 6px;
+}
+
+.chratar-subframe-host.chratar-in-shell {
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body.is-embedded-subframe {
+  background: #000000;
+  overflow-x: hidden;
+}
+
+body.is-embedded-subframe[data-chratar-plate="clean"] {
+  background: var(--deep-bg);
+}
+
+body.is-embedded-subframe #parallax-stage,
+body.is-embedded-subframe .codex-top-strip,
+body.is-embedded-subframe .codex-shell-header,
+body.is-embedded-subframe #codex-sidebar-backdrop,
+body.is-embedded-subframe #codex-sidebar,
+body.is-embedded-subframe #top,
+body.is-embedded-subframe #portal-directory,
+body.is-embedded-subframe .chratar-shell-status-bar,
+body.is-embedded-subframe footer,
+body.is-embedded-subframe #search-modal {
+  display: none !important;
+}
+
+body.is-embedded-subframe #directory-frame-view,
+body.is-embedded-subframe #shell-frame-unboxed {
+  max-width: none !important;
+  width: 100% !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  flex: 1 1 auto !important;
+  display: flex !important;
+  flex-direction: column !important;
+}
+
+body.is-embedded-subframe #warbird-terminal-root {
+  max-width: none;
+  padding: 0 !important;
+  margin: 0 !important;
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+}
+
+body.is-embedded-subframe #warbird-terminal-root > .shiar-card {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+}
+
+body.is-embedded-subframe #warbird-terminal-root .chratar-shell-card-body {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+}
+
+body.is-embedded-subframe #warbird-terminal-root > .shiar-card,
+body.is-embedded-subframe #warbird-terminal-root .chratar-shell-card-body {
+  border: 0 !important;
+  border-radius: 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+body.is-embedded-subframe #warbird-terminal-root .bronze-trim-bar,
+body.is-embedded-subframe #warbird-terminal-root .corner-ornament::before,
+body.is-embedded-subframe #warbird-terminal-root .corner-ornament::after {
+  display: none !important;
+}
+
+body.is-embedded-subframe .chratar-subframe-host {
+  max-width: none;
+  padding: 0;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.chratar-subframe {
+  position: relative;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background-color: var(--deep-bg);
+  border: 1px solid rgba(192, 163, 106, 0.45);
+  border-radius: 8px;
+  padding: 8px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.92), inset 0 0 24px rgba(20, 36, 16, 0.55);
+}
+
+.chratar-subframe-host.chratar-in-shell .chratar-subframe,
+.chratar-subframe-host.chratar-in-pip .chratar-subframe,
+.chratar-subframe-host.chratar-in-popout .chratar-subframe,
+body.chratar-standalone:not(.chratar-shell-integrated):not([data-chratar-plate="clean"]):not([data-chratar-plate="annotated"]) .chratar-subframe {
+  background-color: transparent;
+  box-shadow: none;
+}
+
+.chratar-subframe-host.chratar-in-shell .chratar-subframe,
+.chratar-subframe-host.chratar-in-pip .chratar-subframe,
+.chratar-subframe-host.chratar-in-popout .chratar-subframe {
+  border: 0;
+  border-radius: 0;
+  padding: 0;
+  gap: 6px;
+}
+
+/* ==========================================================================
+   DOCUMENT PICTURE-IN-PICTURE & FULL-VIEWPORT CHROMELESS OVERLAY DECK
+   ========================================================================== */
+body.chratar-popout-active {
+  overflow: hidden;
+}
+
+body.chratar-popout-active > :not(#parallax-stage):not(#chratar-popout-overlay):not(#chratar-standalone-parallax) {
+  visibility: hidden !important;
+  pointer-events: none !important;
+}
+
+body.chratar-pip-body {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 4px 8px 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at 50% 35%, #142410 0%, #0B0D0A 48%, #000000 100%);
+  color: var(--parchment);
+  font-family: var(--font-mono);
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+body.chratar-pip-body[data-chratar-plate="clean"] {
+  background: var(--deep-bg);
+}
+
+.chratar-popout-overlay {
+  box-sizing: border-box;
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px 10px 6px;
+  background: transparent;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+body[data-chratar-plate="clean"] .chratar-popout-overlay,
+body[data-chratar-plate="clean"] .chratar-popout-overlay:fullscreen,
+body[data-chratar-plate="clean"] .chratar-popout-overlay:-webkit-full-screen {
+  background: var(--deep-bg);
+}
+
+body[data-chratar-plate="annotated"] .chratar-popout-overlay {
+  background: radial-gradient(circle at 50% 35%, #142410 0%, #0B0D0A 48%, #000000 100%);
+}
+
+body.chratar-fullscreen-active .chratar-popout-overlay {
+  padding: 6px 12px;
+}
+
+.chratar-popout-overlay:fullscreen,
+.chratar-popout-overlay:-webkit-full-screen {
+  padding: 6px 12px;
+  background: radial-gradient(circle at 50% 35%, #142410 0%, #0B0D0A 48%, #000000 100%);
+}
+
+.chratar-subframe-host.chratar-in-popout,
+.chratar-subframe-host.chratar-in-pip {
+  width: 100%;
+  max-width: min(100%, max(320px, calc((100vh - 68px) * 1.791667)));
+  margin: auto;
+  padding: 0;
+}
+
+/* Scale up integrated shell container & tighten bezel body padding so UX fits cleanly */
+body.chratar-shell-integrated #directory-frame-view {
+  max-width: min(98vw, max(80rem, calc((100vh - var(--shell-header-height, 88px) - 88px) * 1.791667 + 44px)));
+  padding-left: clamp(10px, 1.2vw, 20px);
+  padding-right: clamp(10px, 1.2vw, 20px);
+}
+
+#warbird-terminal-root .chratar-shell-card-body {
+  padding: 16px 18px;
+}
+
+/* Transparent Console Mode ('transparent'): let the parallax Warbird stage show through */
+#warbird-terminal-root > .shiar-card.chratar-console-card {
+  width: 100%;
+}
+
+body.chratar-shell-integrated:not([data-chratar-plate="clean"]):not([data-chratar-plate="annotated"]) #warbird-terminal-root > .shiar-card.chratar-console-card {
+  background: transparent;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  box-shadow:
+    0 25px 70px rgba(0, 0, 0, 0.85),
+    inset 0 1px 0 rgba(192, 163, 106, 0.45);
+}
+
+body.chratar-popout-active:not([data-chratar-plate="clean"]):not([data-chratar-plate="annotated"]) #parallax-stage,
+body.chratar-fullscreen-inline:not([data-chratar-plate="clean"]):not([data-chratar-plate="annotated"]) #parallax-stage {
+  z-index: 0;
+}
+
+body.chratar-shell-integrated:not([data-chratar-plate="clean"]):not([data-chratar-plate="annotated"]) #parallax-overlay {
+  opacity: 0.34;
+}
+
+body.chratar-shell-integrated:not([data-chratar-plate="clean"]):not([data-chratar-plate="annotated"]) #parallax-overlay + div {
+  opacity: 0.36;
+}
+
+body.chratar-popout-active:not([data-chratar-plate="clean"]):not([data-chratar-plate="annotated"]) #parallax-overlay,
+body.chratar-fullscreen-inline:not([data-chratar-plate="clean"]):not([data-chratar-plate="annotated"]) #parallax-overlay {
+  opacity: 0.24;
+}
+
+body.chratar-popout-active:not([data-chratar-plate="clean"]):not([data-chratar-plate="annotated"]) #parallax-overlay + div,
+body.chratar-fullscreen-inline:not([data-chratar-plate="clean"]):not([data-chratar-plate="annotated"]) #parallax-overlay + div {
+  opacity: 0.25;
+}
+
+/* Inline Shell Fullscreen: keep #parallax-stage in the top layer for Console mode */
+body.chratar-fullscreen-inline {
+  overflow: hidden;
+}
+
+body.chratar-fullscreen-inline > :not(#parallax-stage):not(#directory-frame-view):not(#warbird-terminal-root) {
+  visibility: hidden !important;
+  pointer-events: none !important;
+}
+
+body.chratar-fullscreen-inline #directory-frame-view,
+body.chratar-fullscreen-inline > #warbird-terminal-root {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  width: 100%;
+  max-width: none !important;
+  height: 100vh;
+  margin: 0 !important;
+  padding: 6px 12px !important;
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  overflow-y: auto;
+  overflow-x: hidden;
+  background: transparent;
+  transition: none;
+}
+
+body.chratar-fullscreen-inline[data-chratar-plate="clean"] #directory-frame-view,
+body.chratar-fullscreen-inline[data-chratar-plate="clean"] > #warbird-terminal-root {
+  background: var(--deep-bg);
+}
+
+body.chratar-fullscreen-inline[data-chratar-plate="annotated"] #directory-frame-view,
+body.chratar-fullscreen-inline[data-chratar-plate="annotated"] > #warbird-terminal-root {
+  background: radial-gradient(circle at 50% 35%, #142410 0%, #0B0D0A 48%, #000000 100%);
+}
+
+body.chratar-fullscreen-inline #directory-frame-view > :not(#shell-frame-unboxed) {
+  display: none !important;
+}
+
+body.chratar-fullscreen-inline #shell-frame-unboxed,
+body.chratar-fullscreen-inline #warbird-terminal-root,
+body.chratar-fullscreen-inline #warbird-terminal-root > .shiar-card.chratar-console-card,
+body.chratar-fullscreen-inline #warbird-terminal-root .chratar-shell-card-body {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+  overflow: visible;
+  transition: none;
+}
+
+body.chratar-fullscreen-inline #warbird-terminal-root .bronze-trim-bar,
+body.chratar-fullscreen-inline #warbird-terminal-root .corner-ornament::before,
+body.chratar-fullscreen-inline #warbird-terminal-root .corner-ornament::after {
+  display: none !important;
+}
+
+body.chratar-fullscreen-inline .chratar-subframe-host.chratar-in-shell {
+  width: 100%;
+  max-width: min(100%, max(320px, calc((100vh - 68px) * 1.791667)));
+  margin: auto;
+  padding: 0;
+}
+
+body.chratar-fullscreen-inline .chratar-subframe-host.chratar-in-shell .chratar-subframe {
+  background-color: transparent;
+  border: 0;
+  border-radius: 0;
+  padding: 0;
+  box-shadow: none;
+  gap: 6px;
+}
+
+body.is-embedded-subframe .chratar-subframe {
+  flex: 1;
+  border-radius: 0;
+  border-width: 0;
+  padding: 4px;
+  justify-content: center;
+}
+
+.chratar-toolbar {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 4px;
+  padding: 2px 4px;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  font-size: 11px;
+}
+
+.chratar-toolbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  width: 100%;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.9);
+}
+
+.chratar-beacon {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--terminal-emerald);
+  box-shadow: 0 0 10px var(--terminal-emerald);
+  flex-shrink: 0;
+}
+
+.chratar-toolbar-title {
+  font-family: var(--font-display);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--antique-gold);
+  white-space: nowrap;
+}
+
+.chratar-toolbar-readout {
+  color: var(--terminal-cyan);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.chratar-toolbar-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px;
+  width: 100%;
+}
+
+.chratar-ctrl-btn {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  padding: 4px 9px;
+  border-radius: 3px;
+  border: 1px solid var(--antique-metallic);
+  background-color: var(--deep-bg);
+  color: var(--parchment);
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  text-decoration: none;
+  transition: border-color 0.15s ease, background-color 0.15s ease, color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.chratar-ctrl-btn:hover,
+.chratar-ctrl-btn:focus-visible {
+  border-color: var(--antique-gold);
+  color: var(--antique-gold);
+  outline: none;
+}
+
+.chratar-ctrl-btn.is-on {
+  background-color: var(--imperial-green);
+  border-color: var(--terminal-cyan);
+  color: var(--terminal-cyan);
+  box-shadow: 0 0 8px rgba(56, 189, 248, 0.35);
+}
+
+.chratar-ctrl-btn.is-gold {
+  border-color: var(--antique-gold);
+  color: var(--antique-gold);
+}
+
+.chratar-ctrl-btn.is-gold.is-on {
+  background-color: var(--antique-gold);
+  color: var(--deep-bg);
+}
+
+.chratar-rihan-link {
+  margin-left: auto;
+  border-color: rgba(144, 104, 36, 0.85);
+  color: var(--antique-gold);
+}
+
+.chratar-rihan-link:hover,
+.chratar-rihan-link:focus-visible {
+  background-color: var(--imperial-green);
+  border-color: var(--terminal-emerald);
+  color: var(--terminal-emerald);
+  box-shadow: 0 0 8px rgba(74, 222, 128, 0.3);
+}
+
+/* ==========================================================================
+   CONSOLE STAGE (EXACT 2752 : 1536 COORDINATE CANVAS)
+   ========================================================================== */
+.chratar-stage-wrap {
+  position: relative;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: transparent;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.chratar-console-stage {
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+  aspect-ratio: 2752 / 1536;
+  container-type: inline-size;
+  background-color: transparent;
+  overflow: hidden;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+}
+
+.chratar-subframe[data-plate="clean"] .chratar-stage-wrap,
+.chratar-console-stage[data-plate="clean"] {
+  background-color: var(--deep-bg);
+  background-image: none;
+  isolation: isolate;
+}
+
+.chratar-subframe[data-plate="annotated"] .chratar-stage-wrap,
+.chratar-console-stage[data-plate="annotated"] {
+  background-color: var(--terminal-black);
+  background-image:
+    linear-gradient(to right, rgba(192, 163, 106, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(192, 163, 106, 0.04) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+.chratar-console-stage[data-plate="transparent"] .chratar-scanlines {
+  opacity: 0.25;
+}
+
+body.is-embedded-subframe .chratar-console-stage {
+  max-height: calc(100vh - 54px);
+  width: auto;
+  max-width: 100%;
+}
+
+.chratar-plate-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+  pointer-events: none;
+  z-index: 1;
+  transition: opacity 0.2s ease;
+}
+
+.chratar-console-stage[data-plate="clean"] .chratar-plate-img {
+  mix-blend-mode: lighten;
+}
+
+.chratar-scanlines {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 45;
+  background: linear-gradient(
+    rgba(18, 16, 16, 0) 50%,
+    rgba(0, 0, 0, 0.22) 50%
+  );
+  background-size: 100% 3px;
+  opacity: 0.55;
+}
+
+/* ==========================================================================
+   MAIN VIEWPORT: EXPANDED BAY INFORMATION & INTERACTIVITY
+   Positioned inside the large central dark trapezoidal cavity
+   ========================================================================== */
+.chratar-viewport-mask {
+  position: absolute;
+  left: 16.64%;
+  top: 15.36%;
+  width: 64.90%;
+  height: 31.64%;
+  clip-path: polygon(0.00% 0.00%, 100.00% 0.00%, 90.37% 100.00%, 9.52% 100.00%);
+  z-index: 12;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.chratar-viewport-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0.72;
+}
+
+.chratar-viewport-safe {
+  position: absolute;
+  left: 23.26%;
+  top: 16.28%;
+  width: 51.60%;
+  height: 27.21%;
+  z-index: 15;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.35cqw;
+  padding: 0.45cqw 0.75cqw;
+  pointer-events: auto;
+  color: var(--parchment);
+  overflow: hidden;
+}
+
+/* Reference plate mode fades interactive viewport content so raw plate stays visible */
+.chratar-console-stage[data-plate="annotated"] .chratar-viewport-safe,
+.chratar-console-stage[data-plate="annotated"] .chratar-triangle-safe {
+  background: rgba(11, 13, 10, 0.55);
+  border: 1px dashed rgba(56, 189, 248, 0.4);
+  border-radius: 4px;
+}
+
+.vp-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.8cqw;
+  border-bottom: 1px solid rgba(192, 163, 106, 0.45);
+  padding-bottom: 0.28cqw;
+}
+
+.vp-bay-tag {
+  font-size: 0.75cqw;
+  line-height: 1.15;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: var(--terminal-emerald);
+  text-transform: uppercase;
+}
+
+.vp-bay-title {
+  font-family: var(--font-display);
+  font-size: 1.02cqw;
+  line-height: 1.15;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--antique-gold);
+  text-transform: uppercase;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.vp-status-pill {
+  font-size: 0.72cqw;
+  line-height: 1.15;
+  padding: 0.16cqw 0.5cqw;
+  border: 1px solid var(--terminal-cyan);
+  border-radius: 3px;
+  color: var(--terminal-cyan);
+  background: rgba(56, 189, 248, 0.1);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.vp-grid {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: 0.6cqw;
+}
+
+.vp-card {
+  background: rgba(8, 12, 7, 0.78);
+  border: 1px solid rgba(95, 85, 65, 0.55);
+  border-radius: 4px;
+  padding: 0.42cqw 0.6cqw;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.22cqw;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.vp-card-label {
+  font-size: 0.65cqw;
+  line-height: 1.15;
+  letter-spacing: 0.06em;
+  color: var(--antique-gold);
+  text-transform: uppercase;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.vp-body-headline {
+  font-family: var(--font-display);
+  font-size: 1.05cqw;
+  font-weight: 700;
+  color: #FFFFFF;
+  line-height: 1.12;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.vp-body-code {
+  font-size: 0.72cqw;
+  line-height: 1.15;
+  color: var(--terminal-cyan);
+  letter-spacing: 0.06em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.vp-body-meta {
+  font-size: 0.68cqw;
+  color: var(--parchment);
+  line-height: 1.2;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+.vp-selector-box {
+  font-size: 0.64cqw;
+  line-height: 1.2;
+  color: var(--terminal-emerald);
+  background: rgba(20, 36, 16, 0.7);
+  border: 1px solid rgba(74, 222, 128, 0.35);
+  border-radius: 3px;
+  padding: 0.22cqw 0.4cqw;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.vp-matrix-grid {
+  display: grid;
+  grid-template-columns: repeat(11, minmax(0, 1fr));
+  gap: 0.16cqw;
+  align-content: start;
+}
+
+.vp-matrix-cell {
+  appearance: none;
+  font-family: var(--font-mono);
+  font-size: 0.65cqw;
+  line-height: 1.1;
+  font-weight: 700;
+  padding: 0.14cqw 0;
+  text-align: center;
+  border-radius: 2px;
+  border: 1px solid rgba(95, 85, 65, 0.6);
+  background: rgba(11, 13, 10, 0.88);
+  color: var(--parchment);
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  transition: all 0.12s ease;
+}
+
+.vp-matrix-cell:hover {
+  border-color: var(--terminal-cyan);
+  color: var(--terminal-cyan);
+}
+
+.vp-matrix-cell.is-selected {
+  background: var(--terminal-cyan);
+  color: #000000;
+  border-color: #FFFFFF;
+}
+
+.vp-matrix-cell.is-engaged {
+  background: rgba(74, 222, 128, 0.25);
+  border-color: var(--terminal-emerald);
+  color: var(--terminal-emerald);
+}
+
+.vp-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6cqw;
+  font-size: 0.66cqw;
+  line-height: 1.15;
+  color: rgba(216, 213, 202, 0.82);
+  border-top: 1px solid rgba(95, 85, 65, 0.45);
+  padding-top: 0.22cqw;
+}
+
+/* ==========================================================================
+   LOWER TRIANGULAR BAY: TERMINAL BAY INFOGRAPHICS
+   ========================================================================== */
+.chratar-triangle-mask {
+  position: absolute;
+  left: 39.46%;
+  top: 67.97%;
+  width: 19.91%;
+  height: 20.05%;
+  clip-path: polygon(0.00% 0.00%, 100.00% 0.00%, 55.11% 100.00%, 44.53% 100.00%);
+  z-index: 12;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.chratar-triangle-safe {
+  position: absolute;
+  left: 41.97%;
+  top: 69.79%;
+  width: 14.90%;
+  height: 12.57%;
+  z-index: 15;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 0.3cqw;
+  padding: 0.4cqw;
+  pointer-events: none;
+}
+
+.tri-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0.85;
+}
+
+.tri-title {
+  font-size: 0.72cqw;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: var(--antique-gold);
+  text-transform: uppercase;
+  text-shadow: 0 1px 4px #000000;
+}
+
+.tri-readout {
+  font-size: 1.08cqw;
+  font-weight: 700;
+  color: var(--terminal-emerald);
+  text-shadow: 0 1px 6px #000000;
+}
+
+.tri-sub {
+  font-size: 0.68cqw;
+  color: var(--terminal-cyan);
+  text-shadow: 0 1px 4px #000000;
+}
+
+/* ==========================================================================
+   INTERACTIVE SVG OUTLINE LAYER & HTML HIT TARGET LAYER (1-55)
+   ========================================================================== */
+.chratar-svg-layer {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 20;
+  pointer-events: none;
+}
+
+.chratar-svg-poly {
+  fill: transparent;
+  stroke: transparent;
+  stroke-width: 3;
+  stroke-linejoin: round;
+  transition: fill 0.14s ease, stroke 0.14s ease, stroke-width 0.14s ease, filter 0.14s ease;
+}
+
+/* Blueprint / Demo mode draws crisp outlines around all 55 bodies */
+.chratar-console-stage.show-outlines .chratar-svg-poly {
+  fill: rgba(56, 189, 248, 0.08);
+  stroke: rgba(37, 99, 235, 0.92);
+  stroke-width: 3.2;
+}
+
+.chratar-svg-poly.is-hovered {
+  fill: rgba(56, 189, 248, 0.24) !important;
+  stroke: #38BDF8 !important;
+  stroke-width: 4.5 !important;
+  filter: drop-shadow(0 0 8px rgba(56, 189, 248, 0.85));
+}
+
+.chratar-svg-poly.is-pressed {
+  fill: rgba(56, 189, 248, 0.42) !important;
+  stroke: #FFFFFF !important;
+  stroke-width: 5.5 !important;
+  filter: drop-shadow(0 0 12px rgba(56, 189, 248, 0.95));
+}
+
+.chratar-svg-poly.is-selected {
+  fill: rgba(192, 163, 106, 0.28) !important;
+  stroke: #C0A36A !important;
+  stroke-width: 5 !important;
+  filter: drop-shadow(0 0 10px rgba(192, 163, 106, 0.9));
+}
+
+.chratar-svg-poly.is-engaged {
+  fill: rgba(74, 222, 128, 0.24) !important;
+  stroke: #4ADE80 !important;
+  stroke-width: 4.2 !important;
+  filter: drop-shadow(0 0 9px rgba(74, 222, 128, 0.85));
+}
+
+.chratar-svg-poly.is-conduit.is-engaged {
+  fill: rgba(74, 222, 128, 0.36) !important;
+  stroke: #4ADE80 !important;
+  animation: chratarConduitPulse 1.6s ease-in-out infinite;
+}
+
+@keyframes chratarConduitPulse {
+  0%, 100% {
+    stroke-opacity: 0.75;
+    fill-opacity: 0.28;
+  }
+  50% {
+    stroke-opacity: 1;
+    fill-opacity: 0.55;
+  }
+}
+
+/* Interactive Hit Buttons Layer */
+.chratar-hit-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 25;
+  pointer-events: none;
+}
+
+.chratar-body {
+  position: absolute;
+  left: var(--terminal-x);
+  top: var(--terminal-y);
+  width: var(--terminal-w);
+  height: var(--terminal-h);
+  clip-path: var(--terminal-clip);
+  background: transparent;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  pointer-events: auto;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  appearance: none;
+  outline: none;
+  transition: background-color 0.14s ease, opacity 0.14s ease;
+}
+
+.chratar-body:hover,
+.chratar-body:focus-visible {
+  background-color: rgba(56, 189, 248, 0.18);
+}
+
+.chratar-body:active,
+.chratar-body.is-pressed {
+  background-color: rgba(56, 189, 248, 0.36);
+}
+
+.chratar-body.is-selected {
+  background-color: rgba(192, 163, 106, 0.22);
+}
+
+.chratar-body.is-engaged {
+  background-color: rgba(74, 222, 128, 0.20);
+}
+
+/* ==========================================================================
+   NUMBERED ANNOTATION BADGE LAYER (1-55)
+   Bodies 54 & 55 position their badge right ABOVE their interaction bodies
+   ========================================================================== */
+.chratar-badge-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 30;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.18s ease;
+}
+
+.chratar-console-stage.show-badges .chratar-badge-layer {
+  opacity: 1;
+}
+
+.chratar-badge {
+  position: absolute;
+  left: var(--terminal-badge-x);
+  top: var(--terminal-badge-y);
+  transform: translate(-50%, -50%);
+  width: 1.55cqw;
+  height: 1.55cqw;
+  min-width: 14px;
+  min-height: 14px;
+  border-radius: 50%;
+  background-color: var(--terminal-red-badge);
+  color: #FFFFFF;
+  border: 1.5px solid rgba(255, 255, 255, 0.85);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.85);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-sans);
+  font-size: 0.72cqw;
+  font-weight: 700;
+  line-height: 1;
+  transition: transform 0.14s ease, background-color 0.14s ease, border-color 0.14s ease;
+}
+
+.chratar-badge.is-hovered {
+  transform: translate(-50%, -50%) scale(1.22);
+  background-color: #0284C7;
+  border-color: #FFFFFF;
+  z-index: 35;
+}
+
+.chratar-badge.is-selected {
+  transform: translate(-50%, -50%) scale(1.25);
+  background-color: #906824;
+  border-color: #D8D5CA;
+  z-index: 36;
+}
+
+.chratar-badge.is-engaged {
+  background-color: #15803D;
+  border-color: #4ADE80;
+}
+
+/* Special visual pointer tick for 54 & 55 placed right above the 2 conduit bodies */
+.chratar-badge[data-badge-pos="above"]::after {
+  content: '';
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 2px;
+  height: 0.45cqw;
+  background-color: var(--terminal-cyan);
+}
+
+/* ==========================================================================
+   TEMPLATE CSS STYLE SHEET: INTERACTIVE BODIES 01 - 55
+   Customize any single body's bounds, clip-path polygon, badge anchor, or
+   --terminal-accent color below. All coordinates map to 2752 x 1536 stage.
+   ========================================================================== */
+
+/* [01] Crown Mode 01 — Bay 01 Selector */
+.chratar-body-01 {
+  --terminal-x: 46.0029%;
+  --terminal-y: 3.4505%;
+  --terminal-w: 1.3445%;
+  --terminal-h: 4.2318%;
+  --terminal-clip: polygon(0.00% 0.00%, 100.00% 0.00%, 100.00% 100.00%, 0.00% 100.00%);
+  --terminal-accent: #4ADE80;
+}
+.chratar-badge-01 {
+  --terminal-badge-x: 46.6751%;
+  --terminal-badge-y: 5.5664%;
+}
+/* [02] Crown Mode 02 — Bay 02 Selector */
+.chratar-body-02 {
+  --terminal-x: 47.3474%;
+  --terminal-y: 3.4505%;
+  --terminal-w: 1.3445%;
+  --terminal-h: 4.2318%;
+  --terminal-clip: polygon(0.00% 0.00%, 100.00% 0.00%, 100.00% 100.00%, 0.00% 100.00%);
+  --terminal-accent: #D8D5CA;
+}
+.chratar-badge-02 {
+  --terminal-badge-x: 48.0196%;
+  --terminal-badge-y: 5.5664%;
+}
+/* [03] Crown Mode 03 — Bay 03 Selector (Default Active) */
+.chratar-body-03 {
+  --terminal-x: 48.6919%;
+  --terminal-y: 3.4505%;
+  --terminal-w: 1.3445%;
+  --terminal-h: 4.2318%;
+  --terminal-clip: polygon(0.00% 0.00%, 100.00% 0.00%, 100.00% 100.00%, 0.00% 100.00%);
+  --terminal-accent: #D8D5CA;
+}
+.chratar-badge-03 {
+  --terminal-badge-x: 49.3641%;
+  --terminal-badge-y: 5.5664%;
+}
+/* [04] Crown Mode 04 — Bay 04 Selector */
+.chratar-body-04 {
+  --terminal-x: 50.0363%;
+  --terminal-y: 3.4505%;
+  --terminal-w: 1.3445%;
+  --terminal-h: 4.2318%;
+  --terminal-clip: polygon(0.00% 0.00%, 100.00% 0.00%, 100.00% 100.00%, 0.00% 100.00%);
+  --terminal-accent: #4ADE80;
+}
+.chratar-badge-04 {
+  --terminal-badge-x: 50.7086%;
+  --terminal-badge-y: 5.5664%;
+}
+/* [05] Crown Mode 05 — Bay 05 Selector */
+.chratar-body-05 {
+  --terminal-x: 51.3808%;
+  --terminal-y: 3.4505%;
+  --terminal-w: 1.4172%;
+  --terminal-h: 4.2318%;
+  --terminal-clip: polygon(0.00% 0.00%, 100.00% 0.00%, 100.00% 100.00%, 0.00% 100.00%);
+  --terminal-accent: #4ADE80;
+}
+.chratar-badge-05 {
+  --terminal-badge-x: 52.0894%;
+  --terminal-badge-y: 5.5664%;
+}
+/* [06] Crown Emblem Deck — Master Alert & Crest Toggle */
+.chratar-body-06 {
+  --terminal-x: 45.9666%;
+  --terminal-y: 8.5286%;
+  --terminal-w: 6.8314%;
+  --terminal-h: 4.7526%;
+  --terminal-clip: polygon(0.00% 0.00%, 100.00% 0.00%, 100.00% 100.00%, 0.00% 100.00%);
+  --terminal-accent: #C0A36A;
+}
+.chratar-badge-06 {
+  --terminal-badge-x: 49.3823%;
+  --terminal-badge-y: 10.9049%;
+}
+/* [07] Bezel Scroll Left — Step / Scroll Previous */
+.chratar-body-07 {
+  --terminal-x: 35.3198%;
+  --terminal-y: 50.5208%;
+  --terminal-w: 8.7209%;
+  --terminal-h: 3.3854%;
+  --terminal-clip: polygon(0.00% 0.00%, 100.00% 0.00%, 100.00% 100.00%, 11.67% 100.00%);
+  --terminal-accent: #38BDF8;
+}
+.chratar-badge-07 {
+  --terminal-badge-x: 39.9346%;
+  --terminal-badge-y: 52.2135%;
+}
+/* [08] Bezel Scroll Right — Step / Scroll Next */
+.chratar-body-08 {
+  --terminal-x: 54.5785%;
+  --terminal-y: 50.5208%;
+  --terminal-w: 8.8299%;
+  --terminal-h: 3.3854%;
+  --terminal-clip: polygon(0.00% 0.00%, 100.00% 0.00%, 88.07% 100.00%, 0.00% 100.00%);
+  --terminal-accent: #38BDF8;
+}
+.chratar-badge-08 {
+  --terminal-badge-x: 58.7300%;
+  --terminal-badge-y: 52.2135%;
+}
+/* [09] Micro Channel 09 — Power Telemetry Filter */
+.chratar-body-09 {
+  --terminal-x: 46.0029%;
+  --terminal-y: 55.9896%;
+  --terminal-w: 1.3445%;
+  --terminal-h: 3.8411%;
+  --terminal-clip: polygon(0.00% 0.00%, 100.00% 0.00%, 100.00% 100.00%, 0.00% 100.00%);
+  --terminal-accent: #4ADE80;
+}
+.chratar-badge-09 {
+  --terminal-badge-x: 46.6751%;
+  --terminal-badge-y: 57.9102%;
+}
+/* [10] Micro Channel 10 — Sensor Array Filter */
+.chratar-body-10 {
+  --terminal-x: 47.3474%;
+  --terminal-y: 55.9896%;
+  --terminal-w: 1.4172%;
+  --terminal-h: 3.8411%;
+  --terminal-clip: polygon(0.00% 0.00%, 100.00% 0.00%, 100.00% 100.00%, 0.00% 100.00%);
+  --terminal-accent: #4ADE80;
+}
+.chratar-badge-10 {
+  --terminal-badge-x: 48.0560%;
+  --terminal-badge-y: 57.9102%;
+}
+/* [11] Micro Channel 11 — Shield Grid Filter */
+.chratar-body-11 {
+  --terminal-x: 48.7645%;
+  --terminal-y: 55.9896%;
+  --terminal-w: 1.3445%;
+  --terminal-h: 3.8411%;
+  --terminal-clip: polygon(0.00% 0.00%, 100.00% 0.00%, 100.00% 100.00%, 0.00% 100.00%);
+  --terminal-accent: #4ADE80;
+}
+.chratar-badge-11 {
+  --terminal-badge-x: 49.4368%;
+  --terminal-badge-y: 57.9102%;
+}
+/* [12] Micro Channel 12 — Weapons Capacitor Filter */
+.chratar-body-12 {
+  --terminal-x: 50.1090%;
+  --terminal-y: 55.9896%;
+  --terminal-w: 1.3445%;
+  --terminal-h: 3.8411%;
+  --terminal-clip: polygon(0.00% 0.00%, 100.00% 0.00%, 100.00% 100.00%, 0.00% 100.00%);
+  --terminal-accent: #4ADE80;
+}
+.chratar-badge-12 {
+  --terminal-badge-x: 50.7812%;
+  --terminal-badge-y: 57.9102%;
+}
+/* [13] Micro Channel 13 — Subspace Relay Filter */
+.chratar-body-13 {
+  --terminal-x: 51.4535%;
+  --terminal-y: 55.9896%;
+  --terminal-w: 1.3808%;
+  --terminal-h: 3.8411%;
+  --terminal-clip: polygon(0.00% 0.00%, 100.00% 0.00%, 100.00% 100.00%, 0.00% 100.00%);
+  --terminal-accent: #4ADE80;
+}
+.chratar-badge-13 {
+  --terminal-badge-x: 52.1439%;
+  --terminal-badge-y: 57.9102%;
+}
+/* [14] Port Key 14 — Port Upper Bank Key 01 */
+.chratar-body-14 {
+  --terminal-x: 12.2820%;
+  --terminal-y: 76.1719%;
+  --terminal-w: 6.2500%;
+  --terminal-h: 5.5990%;
+  --terminal-clip: polygon(0.00% 0.00%, 57.56% 0.00%, 100.00% 100.00%, 41.86% 100.00%);
+  --terminal-accent: #C0A36A;
+}
+.chratar-badge-14 {
+  --terminal-badge-x: 15.3979%;
+  --terminal-badge-y: 78.9714%;
+}
+/* [15] Port Key 15 — Port Upper Bank Key 02 */
+.chratar-body-15 {
+  --terminal-x: 16.4244%;
+  --terminal-y: 76.1719%;
+  --terminal-w: 6.2863%;
+  --terminal-h: 5.5990%;
+  --terminal-clip: polygon(0.00% 0.00%, 57.80% 0.00%, 100.00% 100.00%, 42.20% 100.00%);
+  --terminal-accent: #D97706;
+}
+.chratar-badge-15 {
+  --terminal-badge-x: 19.5676%;
+  --terminal-badge-y: 78.9714%;
+}
+/* [16] Port Key 16 — Port Upper Bank Key 03 */
+.chratar-body-16 {
+  --terminal-x: 20.5669%;
+  --terminal-y: 76.1719%;
+  --terminal-w: 6.3227%;
+  --terminal-h: 5.5990%;
+  --terminal-clip: polygon(0.00% 0.00%, 58.62% 0.00%, 100.00% 100.00%, 41.95% 100.00%);
+  --terminal-accent: #D8D5CA;
+}
+.chratar-badge-16 {
+  --terminal-badge-x: 23.7373%;
+  --terminal-badge-y: 78.9714%;
+}
+/* [17] Port Key 17 — Port Upper Bank Key 04 */
+.chratar-body-17 {
+  --terminal-x: 24.7456%;
+  --terminal-y: 76.1719%;
+  --terminal-w: 6.2863%;
+  --terminal-h: 5.5990%;
+  --terminal-clip: polygon(0.00% 0.00%, 58.38% 0.00%, 100.00% 100.00%, 42.77% 100.00%);
+  --terminal-accent: #D8D5CA;
+}
+.chratar-badge-17 {
+  --terminal-badge-x: 27.9070%;
+  --terminal-badge-y: 78.9714%;
+}
+/* [18] Port Key 18 [AUX] — Port Upper Bank Dark Aux Socket */
+.chratar-body-18 {
+  --terminal-x: 28.9244%;
+  --terminal-y: 76.1719%;
+  --terminal-w: 6.2500%;
+  --terminal-h: 5.5990%;
+  --terminal-clip: polygon(0.00% 0.00%, 58.14% 0.00%, 100.00% 100.00%, 41.86% 100.00%);
+  --terminal-accent: #38BDF8;
+}
+.chratar-badge-18 {
+  --terminal-badge-x: 32.0494%;
+  --terminal-badge-y: 78.9714%;
+}
+/* [19] Port Key 19 — Port Upper Bank Key 06 */
+.chratar-body-19 {
+  --terminal-x: 33.1395%;
+  --terminal-y: 76.1719%;
+  --terminal-w: 6.2137%;
+  --terminal-h: 5.5990%;
+  --terminal-clip: polygon(0.00% 0.00%, 57.31% 0.00%, 100.00% 100.00%, 40.94% 100.00%);
+  --terminal-accent: #6EE7B7;
+}
+.chratar-badge-19 {
+  --terminal-badge-x: 36.2191%;
+  --terminal-badge-y: 78.9714%;
+}
+/* [20] Port Key 20 — Port Upper Bank Key 07 */
+.chratar-body-20 {
+  --terminal-x: 37.2820%;
+  --terminal-y: 76.1719%;
+  --terminal-w: 6.2137%;
+  --terminal-h: 5.5990%;
+  --terminal-clip: polygon(0.00% 0.00%, 57.89% 0.00%, 100.00% 100.00%, 42.11% 100.00%);
+  --terminal-accent: #6EE7B7;
+}
+.chratar-badge-20 {
+  --terminal-badge-x: 40.3888%;
+  --terminal-badge-y: 78.9714%;
+}
+/* [21] Port Key 21 — Port Mid Bank Key 01 */
+.chratar-body-21 {
+  --terminal-x: 15.1890%;
+  --terminal-y: 82.6823%;
+  --terminal-w: 6.2500%;
+  --terminal-h: 5.4688%;
+  --terminal-clip: polygon(0.00% 0.00%, 58.14% 0.00%, 100.00% 100.00%, 42.44% 100.00%);
+  --terminal-accent: #C0A36A;
+}
+.chratar-badge-21 {
+  --terminal-badge-x: 18.3230%;
+  --terminal-badge-y: 85.4167%;
+}
+/* [22] Port Key 22 — Port Mid Bank Key 02 */
+.chratar-body-22 {
+  --terminal-x: 19.4041%;
+  --terminal-y: 82.6823%;
+  --terminal-w: 6.2137%;
+  --terminal-h: 5.4688%;
+  --terminal-clip: polygon(0.00% 0.00%, 58.48% 0.00%, 100.00% 100.00%, 42.11% 100.00%);
+  --terminal-accent: #D8D5CA;
+}
+.chratar-badge-22 {
+  --terminal-badge-x: 22.5200%;
+  --terminal-badge-y: 85.4167%;
+}
+/* [23] Port Key 23 [AUX] — Port Mid Bank Dark Aux Socket */
+.chratar-body-23 {
+  --terminal-x: 23.5465%;
+  --terminal-y: 82.6823%;
+  --terminal-w: 6.2500%;
+  --terminal-h: 5.4688%;
+  --terminal-clip: polygon(0.00% 0.00%, 58.14% 0.00%, 100.00% 100.00%, 41.86% 100.00%);
+  --terminal-accent: #38BDF8;
+}
+.chratar-badge-23 {
+  --terminal-badge-x: 26.6715%;
+  --terminal-badge-y: 85.4167%;
+}
+/* [24] Port Key 24 — Port Mid Bank Key 04 */
+.chratar-body-24 {
+  --terminal-x: 27.7253%;
+  --terminal-y: 82.6823%;
+  --terminal-w: 6.2137%;
+  --terminal-h: 5.4688%;
+  --terminal-clip: polygon(0.00% 0.00%, 57.31% 0.00%, 100.00% 100.00%, 41.52% 100.00%);
+  --terminal-accent: #D97706;
+}
+.chratar-badge-24 {
+  --terminal-badge-x: 30.8140%;
+  --terminal-badge-y: 85.4167%;
+}
+/* [25] Port Key 25 — Port Mid Bank Key 05 */
+.chratar-body-25 {
+  --terminal-x: 31.8677%;
+  --terminal-y: 82.6823%;
+  --terminal-w: 6.2500%;
+  --terminal-h: 5.4688%;
+  --terminal-clip: polygon(0.00% 0.00%, 58.14% 0.00%, 100.00% 100.00%, 41.86% 100.00%);
+  --terminal-accent: #C0A36A;
+}
+.chratar-badge-25 {
+  --terminal-badge-x: 34.9927%;
+  --terminal-badge-y: 85.4167%;
+}
+/* [26] Port Key 26 — Port Mid Bank Key 06 */
+.chratar-body-26 {
+  --terminal-x: 36.0102%;
+  --terminal-y: 82.6823%;
+  --terminal-w: 6.2500%;
+  --terminal-h: 5.4688%;
+  --terminal-clip: polygon(0.00% 0.00%, 58.14% 0.00%, 100.00% 100.00%, 43.02% 100.00%);
+  --terminal-accent: #6EE7B7;
+}
+.chratar-badge-26 {
+  --terminal-badge-x: 39.1533%;
+  --terminal-badge-y: 85.4167%;
+}
+/* [27] Port Key 27 — Port Mid Bank Key 07 */
+.chratar-body-27 {
+  --terminal-x: 40.1890%;
+  --terminal-y: 82.6823%;
+  --terminal-w: 6.2863%;
+  --terminal-h: 5.4688%;
+  --terminal-clip: polygon(0.00% 0.00%, 58.38% 0.00%, 100.00% 100.00%, 41.62% 100.00%);
+  --terminal-accent: #D8D5CA;
+}
+.chratar-badge-27 {
+  --terminal-badge-x: 43.3321%;
+  --terminal-badge-y: 85.4167%;
+}
+/* [28] Port Sub-Key 28 — Port Lower Strip Key 01 */
+.chratar-body-28 {
+  --terminal-x: 16.0974%;
+  --terminal-y: 93.4245%;
+  --terminal-w: 6.2137%;
+  --terminal-h: 4.0365%;
+  --terminal-clip: polygon(0.00% 0.00%, 58.48% 0.00%, 100.00% 100.00%, 42.11% 100.00%);
+  --terminal-accent: #6EE7B7;
+}
+.chratar-badge-28 {
+  --terminal-badge-x: 19.2133%;
+  --terminal-badge-y: 95.4427%;
+}
+/* [29] Port Sub-Key 29 — Port Lower Strip Key 02 */
+.chratar-body-29 {
+  --terminal-x: 20.4215%;
+  --terminal-y: 93.4245%;
+  --terminal-w: 6.2500%;
+  --terminal-h: 4.0365%;
+  --terminal-clip: polygon(0.00% 0.00%, 59.30% 0.00%, 100.00% 100.00%, 42.44% 100.00%);
+  --terminal-accent: #6EE7B7;
+}
+.chratar-badge-29 {
+  --terminal-badge-x: 23.5738%;
+  --terminal-badge-y: 95.4427%;
+}
+/* [30] Port Sub-Key 30 — Port Lower Strip Key 03 */
+.chratar-body-30 {
+  --terminal-x: 24.7820%;
+  --terminal-y: 93.4245%;
+  --terminal-w: 6.2137%;
+  --terminal-h: 4.0365%;
+  --terminal-clip: polygon(0.00% 0.00%, 58.48% 0.00%, 100.00% 100.00%, 41.52% 100.00%);
+  --terminal-accent: #D8D5CA;
+}
+.chratar-badge-30 {
+  --terminal-badge-x: 27.8888%;
+  --terminal-badge-y: 95.4427%;
+}
+/* [31] Port Sub-Key 31 — Port Lower Strip Key 04 */
+.chratar-body-31 {
+  --terminal-x: 29.0698%;
+  --terminal-y: 93.4245%;
+  --terminal-w: 6.2500%;
+  --terminal-h: 4.0365%;
+  --terminal-clip: polygon(0.00% 0.00%, 58.72% 0.00%, 100.00% 100.00%, 42.44% 100.00%);
+  --terminal-accent: #D8D5CA;
+}
+.chratar-badge-31 {
+  --terminal-badge-x: 32.2129%;
+  --terminal-badge-y: 95.4427%;
+}
+/* [32] Port Sub-Key 32 — Port Lower Strip Key 05 */
+.chratar-body-32 {
+  --terminal-x: 33.4302%;
+  --terminal-y: 93.4245%;
+  --terminal-w: 6.2500%;
+  --terminal-h: 4.0365%;
+  --terminal-clip: polygon(0.00% 0.00%, 58.72% 0.00%, 100.00% 100.00%, 41.86% 100.00%);
+  --terminal-accent: #D97706;
+}
+.chratar-badge-32 {
+  --terminal-badge-x: 36.5643%;
+  --terminal-badge-y: 95.4427%;
+}
+/* [33] Port Sub-Key 33 — Port Lower Strip Key 06 */
+.chratar-body-33 {
+  --terminal-x: 37.7907%;
+  --terminal-y: 93.4245%;
+  --terminal-w: 6.2863%;
+  --terminal-h: 4.0365%;
+  --terminal-clip: polygon(0.00% 0.00%, 57.80% 0.00%, 100.00% 100.00%, 42.20% 100.00%);
+  --terminal-accent: #C0A36A;
+}
+.chratar-badge-33 {
+  --terminal-badge-x: 40.9339%;
+  --terminal-badge-y: 95.4427%;
+}
+/* [34] Stbd Key 34 [AUX] — Starboard Upper Bank Dark Aux Socket */
+.chratar-body-34 {
+  --terminal-x: 55.1599%;
+  --terminal-y: 76.1719%;
+  --terminal-w: 6.3953%;
+  --terminal-h: 5.5990%;
+  --terminal-clip: polygon(42.05% 0.00%, 100.00% 0.00%, 57.95% 100.00%, 0.00% 100.00%);
+  --terminal-accent: #38BDF8;
+}
+.chratar-badge-34 {
+  --terminal-badge-x: 58.3576%;
+  --terminal-badge-y: 78.9714%;
+}
+/* [35] Stbd Key 35 — Starboard Upper Bank Key 02 */
+.chratar-body-35 {
+  --terminal-x: 59.4113%;
+  --terminal-y: 76.1719%;
+  --terminal-w: 6.4317%;
+  --terminal-h: 5.5990%;
+  --terminal-clip: polygon(41.81% 0.00%, 100.00% 0.00%, 58.19% 100.00%, 0.00% 100.00%);
+  --terminal-accent: #6EE7B7;
+}
+.chratar-badge-35 {
+  --terminal-badge-x: 62.6272%;
+  --terminal-badge-y: 78.9714%;
+}
+/* [36] Stbd Key 36 — Starboard Upper Bank Key 03 */
+.chratar-body-36 {
+  --terminal-x: 63.6628%;
+  --terminal-y: 76.1719%;
+  --terminal-w: 6.3953%;
+  --terminal-h: 5.5990%;
+  --terminal-clip: polygon(42.61% 0.00%, 100.00% 0.00%, 57.95% 100.00%, 0.00% 100.00%);
+  --terminal-accent: #6EE7B7;
+}
+.chratar-badge-36 {
+  --terminal-badge-x: 66.8695%;
+  --terminal-badge-y: 78.9714%;
+}
+/* [37] Stbd Key 37 — Starboard Upper Bank Key 04 */
+.chratar-body-37 {
+  --terminal-x: 67.9142%;
+  --terminal-y: 76.1719%;
+  --terminal-w: 6.3953%;
+  --terminal-h: 5.5990%;
+  --terminal-clip: polygon(42.05% 0.00%, 100.00% 0.00%, 57.39% 100.00%, 0.00% 100.00%);
+  --terminal-accent: #C0A36A;
+}
+.chratar-badge-37 {
+  --terminal-badge-x: 71.1028%;
+  --terminal-badge-y: 78.9714%;
+}
+/* [38] Stbd Key 38 — Starboard Upper Bank Key 05 */
+.chratar-body-38 {
+  --terminal-x: 72.1294%;
+  --terminal-y: 76.1719%;
+  --terminal-w: 6.4317%;
+  --terminal-h: 5.5990%;
+  --terminal-clip: polygon(42.37% 0.00%, 100.00% 0.00%, 58.19% 100.00%, 0.00% 100.00%);
+  --terminal-accent: #C0A36A;
+}
+.chratar-badge-38 {
+  --terminal-badge-x: 75.3543%;
+  --terminal-badge-y: 78.9714%;
+}
+/* [39] Stbd Key 39 — Starboard Upper Bank Key 06 */
+.chratar-body-39 {
+  --terminal-x: 76.4172%;
+  --terminal-y: 76.1719%;
+  --terminal-w: 6.3953%;
+  --terminal-h: 5.5990%;
+  --terminal-clip: polygon(42.05% 0.00%, 100.00% 0.00%, 58.52% 100.00%, 0.00% 100.00%);
+  --terminal-accent: #6EE7B7;
+}
+.chratar-badge-39 {
+  --terminal-badge-x: 79.6239%;
+  --terminal-badge-y: 78.9714%;
+}
+/* [40] Stbd Key 40 — Starboard Upper Bank Key 07 */
+.chratar-body-40 {
+  --terminal-x: 80.6686%;
+  --terminal-y: 76.1719%;
+  --terminal-w: 6.3953%;
+  --terminal-h: 5.5990%;
+  --terminal-clip: polygon(42.05% 0.00%, 100.00% 0.00%, 57.39% 100.00%, 0.00% 100.00%);
+  --terminal-accent: #6EE7B7;
+}
+.chratar-badge-40 {
+  --terminal-badge-x: 83.8572%;
+  --terminal-badge-y: 78.9714%;
+}
+/* [41] Stbd Key 41 — Starboard Mid Bank Key 01 */
+.chratar-body-41 {
+  --terminal-x: 52.3256%;
+  --terminal-y: 82.6823%;
+  --terminal-w: 6.2500%;
+  --terminal-h: 5.4688%;
+  --terminal-clip: polygon(41.28% 0.00%, 100.00% 0.00%, 57.56% 100.00%, 0.00% 100.00%);
+  --terminal-accent: #C0A36A;
+}
+.chratar-badge-41 {
+  --terminal-badge-x: 55.4324%;
+  --terminal-badge-y: 85.4167%;
+}
+/* [42] Stbd Key 42 — Starboard Mid Bank Key 02 */
+.chratar-body-42 {
+  --terminal-x: 56.5044%;
+  --terminal-y: 82.6823%;
+  --terminal-w: 6.2863%;
+  --terminal-h: 5.4688%;
+  --terminal-clip: polygon(41.62% 0.00%, 100.00% 0.00%, 57.80% 100.00%, 0.00% 100.00%);
+  --terminal-accent: #D97706;
+}
+.chratar-badge-42 {
+  --terminal-badge-x: 59.6384%;
+  --terminal-badge-y: 85.4167%;
+}
+/* [43] Stbd Key 43 — Starboard Mid Bank Key 03 */
+.chratar-body-43 {
+  --terminal-x: 60.6831%;
+  --terminal-y: 82.6823%;
+  --terminal-w: 6.3590%;
+  --terminal-h: 5.4688%;
+  --terminal-clip: polygon(41.71% 0.00%, 100.00% 0.00%, 58.29% 100.00%, 0.00% 100.00%);
+  --terminal-accent: #D8D5CA;
+}
+.chratar-badge-43 {
+  --terminal-badge-x: 63.8626%;
+  --terminal-badge-y: 85.4167%;
+}
+/* [44] Stbd Key 44 — Starboard Mid Bank Key 04 */
+.chratar-body-44 {
+  --terminal-x: 64.8983%;
+  --terminal-y: 82.6823%;
+  --terminal-w: 6.3953%;
+  --terminal-h: 5.4688%;
+  --terminal-clip: polygon(42.61% 0.00%, 100.00% 0.00%, 57.95% 100.00%, 0.00% 100.00%);
+  --terminal-accent: #D97706;
+}
+.chratar-badge-44 {
+  --terminal-badge-x: 68.1050%;
+  --terminal-badge-y: 85.4167%;
+}
+/* [45] Stbd Key 45 — Starboard Mid Bank Key 05 */
+.chratar-body-45 {
+  --terminal-x: 69.1497%;
+  --terminal-y: 82.6823%;
+  --terminal-w: 6.3953%;
+  --terminal-h: 5.4688%;
+  --terminal-clip: polygon(42.05% 0.00%, 100.00% 0.00%, 57.39% 100.00%, 0.00% 100.00%);
+  --terminal-accent: #C0A36A;
+}
+.chratar-badge-45 {
+  --terminal-badge-x: 72.3383%;
+  --terminal-badge-y: 85.4167%;
+}
+/* [46] Stbd Key 46 — Starboard Mid Bank Key 06 */
+.chratar-body-46 {
+  --terminal-x: 73.4012%;
+  --terminal-y: 82.6823%;
+  --terminal-w: 6.3953%;
+  --terminal-h: 5.4688%;
+  --terminal-clip: polygon(41.48% 0.00%, 100.00% 0.00%, 58.52% 100.00%, 0.00% 100.00%);
+  --terminal-accent: #C0A36A;
+}
+.chratar-badge-46 {
+  --terminal-badge-x: 76.5988%;
+  --terminal-badge-y: 85.4167%;
+}
+/* [47] Stbd Key 47 — Starboard Mid Bank Key 07 */
+.chratar-body-47 {
+  --terminal-x: 77.6526%;
+  --terminal-y: 82.6823%;
+  --terminal-w: 6.3953%;
+  --terminal-h: 5.4688%;
+  --terminal-clip: polygon(42.05% 0.00%, 100.00% 0.00%, 57.95% 100.00%, 0.00% 100.00%);
+  --terminal-accent: #C0A36A;
+}
+.chratar-badge-47 {
+  --terminal-badge-x: 80.8503%;
+  --terminal-badge-y: 85.4167%;
+}
+/* [48] Stbd Sub-Key 48 — Starboard Lower Strip Key 01 */
+.chratar-body-48 {
+  --terminal-x: 54.0698%;
+  --terminal-y: 93.4245%;
+  --terminal-w: 6.2500%;
+  --terminal-h: 4.0365%;
+  --terminal-clip: polygon(41.86% 0.00%, 100.00% 0.00%, 57.56% 100.00%, 0.00% 100.00%);
+  --terminal-accent: #C0A36A;
+}
+.chratar-badge-48 {
+  --terminal-badge-x: 57.1857%;
+  --terminal-badge-y: 95.4427%;
+}
+/* [49] Stbd Sub-Key 49 — Starboard Lower Strip Key 02 */
+.chratar-body-49 {
+  --terminal-x: 58.4302%;
+  --terminal-y: 93.4245%;
+  --terminal-w: 6.1773%;
+  --terminal-h: 4.0365%;
+  --terminal-clip: polygon(41.76% 0.00%, 100.00% 0.00%, 57.65% 100.00%, 0.00% 100.00%);
+  --terminal-accent: #6EE7B7;
+}
+.chratar-badge-49 {
+  --terminal-badge-x: 61.5098%;
+  --terminal-badge-y: 95.4427%;
+}
+/* [50] Stbd Sub-Key 50 — Starboard Lower Strip Key 03 */
+.chratar-body-50 {
+  --terminal-x: 62.7544%;
+  --terminal-y: 93.4245%;
+  --terminal-w: 6.2500%;
+  --terminal-h: 4.0365%;
+  --terminal-clip: polygon(41.86% 0.00%, 100.00% 0.00%, 57.56% 100.00%, 0.00% 100.00%);
+  --terminal-accent: #D8D5CA;
+}
+.chratar-badge-50 {
+  --terminal-badge-x: 65.8703%;
+  --terminal-badge-y: 95.4427%;
+}
+/* [51] Stbd Sub-Key 51 [AUX] — Starboard Lower Strip Dark Aux Socket */
+.chratar-body-51 {
+  --terminal-x: 67.1148%;
+  --terminal-y: 93.4245%;
+  --terminal-w: 6.2863%;
+  --terminal-h: 4.0365%;
+  --terminal-clip: polygon(41.62% 0.00%, 100.00% 0.00%, 57.23% 100.00%, 0.00% 100.00%);
+  --terminal-accent: #38BDF8;
+}
+.chratar-badge-51 {
+  --terminal-badge-x: 70.2398%;
+  --terminal-badge-y: 95.4427%;
+}
+/* [52] Stbd Sub-Key 52 — Starboard Lower Strip Key 05 */
+.chratar-body-52 {
+  --terminal-x: 71.4753%;
+  --terminal-y: 93.4245%;
+  --terminal-w: 6.2863%;
+  --terminal-h: 4.0365%;
+  --terminal-clip: polygon(41.62% 0.00%, 100.00% 0.00%, 57.80% 100.00%, 0.00% 100.00%);
+  --terminal-accent: #C0A36A;
+}
+.chratar-badge-52 {
+  --terminal-badge-x: 74.6094%;
+  --terminal-badge-y: 95.4427%;
+}
+/* [53] Stbd Sub-Key 53 — Starboard Lower Strip Key 06 */
+.chratar-body-53 {
+  --terminal-x: 75.8358%;
+  --terminal-y: 93.4245%;
+  --terminal-w: 6.2137%;
+  --terminal-h: 4.0365%;
+  --terminal-clip: polygon(42.11% 0.00%, 100.00% 0.00%, 57.89% 100.00%, 0.00% 100.00%);
+  --terminal-accent: #C0A36A;
+}
+.chratar-badge-53 {
+  --terminal-badge-x: 78.9426%;
+  --terminal-badge-y: 95.4427%;
+}
+/* [54] Port Conduit 54 — Left Stepped Conduit (Number Above Body) */
+.chratar-body-54 {
+  --terminal-x: 47.5654%;
+  --terminal-y: 47.3958%;
+  --terminal-w: 1.5262%;
+  --terminal-h: 7.1615%;
+  --terminal-clip: polygon(0.00% 0.00%, 42.86% 0.00%, 42.86% 33.64%, 100.00% 33.64%, 100.00% 100.00%, 54.76% 100.00%, 54.76% 50.00%, 0.00% 50.00%);
+  --terminal-accent: #4ADE80;
+}
+.chratar-badge-54 {
+  --terminal-badge-x: 47.8924%;
+  --terminal-badge-y: 45.2474%;
+}
+/* [55] Stbd Conduit 55 — Right Stepped Conduit (Number Above Body) */
+.chratar-body-55 {
+  --terminal-x: 49.6730%;
+  --terminal-y: 47.3958%;
+  --terminal-w: 1.5625%;
+  --terminal-h: 7.1615%;
+  --terminal-clip: polygon(58.14% 0.00%, 100.00% 0.00%, 100.00% 50.00%, 46.51% 50.00%, 46.51% 100.00%, 0.00% 100.00%, 0.00% 33.64%, 58.14% 33.64%);
+  --terminal-accent: #4ADE80;
+}
+.chratar-badge-55 {
+  --terminal-badge-x: 50.9084%;
+  --terminal-badge-y: 45.2474%;
+}
+
+/* ==========================================================================
+   RESPONSIVE ADJUSTMENTS FOR SMALL SCREENS / NARROW SUB-FRAMES
+   ========================================================================== */
+@media (max-width: 768px) {
+  #warbird-terminal-root .chratar-shell-card-body {
+    padding: 12px 14px;
+  }
+  .chratar-popout-overlay {
+    padding: 8px;
+  }
+  .chratar-subframe-host.chratar-in-popout,
+  .chratar-subframe-host.chratar-in-pip {
+    max-width: 100%;
+  }
+  .chratar-toolbar {
+    padding: 5px 7px;
+  }
+  .chratar-toolbar-title {
+    font-size: 10px;
+  }
+  .chratar-badge {
+    border-width: 1px;
+  }
+}

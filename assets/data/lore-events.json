@@ -1,0 +1,269 @@
+[
+  {
+    "id": "tl-era0-seeding",
+    "epochId": "era-0",
+    "epochLabel": "0. Pre-Sundering Antiquity",
+    "year": "c. 600,000–500,000 BCE",
+    "title": "Ancient Progenitor Seeding & Sargonid Colonization Hypothesis",
+    "desc": "Ancient humanoid genetic seeding across the Alpha/Beta Quadrants ('The Chase') and Spock's hypothesis ('Return to Tomorrow') that Sargon's civilization established early outposts on prehistoric Vulcan.",
+    "canon": "Screen Canon (TOS: Return to Tomorrow / TNG: The Chase)",
+    "continuity": [
+      "alpha"
+    ]
+  },
+  {
+    "id": "tl-era0-city-states",
+    "epochId": "era-0",
+    "epochLabel": "0. Pre-Sundering Antiquity",
+    "year": "c. 2500–500 BCE",
+    "title": "Rise of Old Vulcan Warrior-Philosopher City-States",
+    "desc": "Fortified desert citadels, blood-oath noble clans, and bird-of-prey martial heraldry dominate pre-reform Vulcan. Passionate honor codes and ritual combat with lirpa and ahn-woon shape early Vulcanoid society.",
+    "canon": "Screen & Beta Canon (TOS: Amok Time / BC: The Romulan Way)",
+    "continuity": [
+      "alpha",
+      "beta"
+    ]
+  },
+  {
+    "id": "tl-era0-stone-of-gol",
+    "epochId": "era-0",
+    "epochLabel": "0. Pre-Sundering Antiquity",
+    "year": "c. 1st–3rd Century CE",
+    "title": "The Psionic Wars & Creation of the Stone of Gol",
+    "desc": "Pre-Sundering warfare escalates to thermonuclear strikes across the Vulcan Forge and telepathic superweapons such as the Stone of Gol, amplifying aggressive emotions into lethal psionic feedback.",
+    "canon": "Screen Canon (TNG: Gambit, Part II / ENT: The Forge)",
+    "continuity": [
+      "alpha"
+    ]
+  },
+  {
+    "id": "tl-era0-orion-raid",
+    "epochId": "era-0",
+    "epochLabel": "0. Pre-Sundering Antiquity",
+    "year": "c. 350 CE (Pre-Exodus)",
+    "title": "The Off-World Slaver Crisis & The Defense of Vulcan Orbit",
+    "desc": "When off-world pirates raid Vulcan orbital stations and Surak's nascent council advocates passive non-escalation, S'task leads armed orbital counter-strikes—crystallizing the philosophical divide.",
+    "canon": "Beta Canon (Diane Duane: The Romulan Way)",
+    "continuity": [
+      "beta"
+    ]
+  },
+  {
+    "id": "tl-era0-moa-covenant",
+    "epochId": "era-0",
+    "epochLabel": "0. Pre-Sundering Antiquity",
+    "year": "c. 368 CE (Eve of Departure)",
+    "title": "The First Covenant of Accountability at Gol-Vahr",
+    "desc": "Twelve dissenter fleet captains swear the Pre-Sundering Covenant beneath S'task's banner—binding future rulers of the Rihannsu to personal accountability before the Elements and the people.",
+    "canon": "Trilogy Canon (Measures of Accountability)",
+    "continuity": [
+      "moa"
+    ],
+    "book": "Book III",
+    "bookNum": 3
+  },
+  {
+    "id": "tl-era1-awakening-sundering",
+    "epochId": "era-i",
+    "epochLabel": "I. The Awakening & Sundering",
+    "year": "c. 370 CE (4th Century CE)",
+    "title": "The Time of Awakening & Departure of the 17 Exodus Arks",
+    "desc": "Rejecting Surak's mandatory emotional suppression (cthia), 'Those Who March Beneath the Raptor's Wings' depart Vulcan aboard 17 sub-light/early-warp generation arks led by Rea's Helm (Eyiv s'Rea) and Bloodwing (Aen'rhien).",
+    "canon": "Alpha & Beta Canon (ENT: Kir'Shara / PIC / The Romulan Way)",
+    "continuity": [
+      "alpha",
+      "beta"
+    ]
+  },
+  {
+    "id": "tl-era1-void-transit",
+    "epochId": "era-i",
+    "epochLabel": "I. The Awakening & Sundering",
+    "year": "5th Century CE",
+    "title": "The Long Void Transit & Telepathic Trauma of the Lost Arks",
+    "desc": "During the decades-long relativistic voyage, several arks are lost to singularities and spatial hazards; the telepathic death-screams of perished crews scar the survivors and accelerate Rihannsu mental shielding.",
+    "canon": "Beta Canon (The Romulan Way / Vulcan's Heart)",
+    "continuity": [
+      "beta"
+    ]
+  },
+  {
+    "id": "tl-era1-twin-worlds",
+    "epochId": "era-i",
+    "epochLabel": "I. The Awakening & Sundering",
+    "year": "Late 5th Century CE",
+    "title": "Landfall on ch'Rihan (Romulus) and ch'Havran (Remus)",
+    "desc": "The surviving five Exodus arks reach 128 Trianguli, dismantling their hulls to build the first Senate halls of Ra'tleihfi and establishing the twin-world civilization.",
+    "canon": "Alpha & Beta Canon",
+    "continuity": [
+      "alpha",
+      "beta"
+    ]
+  },
+  {
+    "id": "tl-era2-foundation-senate",
+    "epochId": "era-ii",
+    "epochLabel": "II. Star Empire & Earth War",
+    "year": "6th–21st Century CE",
+    "title": "Consolidation of the Praetorate, Senate & Mnhei'sahe",
+    "desc": "Evolution of the Shiar Senate, the Continuing Committee, the Great Houses (hfihrnn), and the mnhei'sahe honor system as the Rihannsu expand into a regional interstellar empire.",
+    "canon": "Alpha & Beta Canon",
+    "continuity": [
+      "alpha",
+      "beta"
+    ]
+  },
+  {
+    "id": "tl-era2-earth-romulan-war",
+    "epochId": "era-ii",
+    "epochLabel": "II. Star Empire & Earth War",
+    "year": "2156–2160 CE",
+    "title": "The Earth–Romulan War & Establishment of the Neutral Zone",
+    "desc": "Fought without visual ship-to-ship communication using early Birds-of-Prey, drone tele-presence, and atomic/spatial weaponry, culminating in the Battle of Cheron and the creation of the Romulan Neutral Zone.",
+    "canon": "Screen Canon (TOS: Balance of Terror / ENT: Minefield)",
+    "continuity": [
+      "alpha"
+    ]
+  },
+  {
+    "id": "tl-era2-balance-of-terror",
+    "epochId": "era-ii",
+    "epochLabel": "II. Star Empire & Earth War",
+    "year": "2266 CE",
+    "title": "First Visual Contact — ChR Gal Gath'thong vs. USS Enterprise",
+    "desc": "A cloaked Bird-of-Prey armed with a devastating plasma torpedo crosses the Neutral Zone, revealing to Starfleet for the first time that Romulans share biological ancestry with Vulcans.",
+    "canon": "Screen Canon (TOS: Balance of Terror)",
+    "continuity": [
+      "alpha",
+      "beta"
+    ]
+  },
+  {
+    "id": "tl-era2-bloodwing-rebellion",
+    "epochId": "era-ii",
+    "epochLabel": "II. Star Empire & Earth War",
+    "year": "2268–2270s CE (SD 2816.3)",
+    "title": "Commander Ael t'Rllaillieu & The Flight of Bloodwing",
+    "desc": "Refusing dishonorable orders during the Enterprise incident and later rescuing Dr. McCoy from Ra'tleihfi, Khre'Riov Ael seizes the Sword of S'task and leads ChR Bloodwing to found the Free Rihannsu.",
+    "canon": "Beta Canon (Diane Duane: My Enemy, My Ally / The Romulan Way)",
+    "continuity": [
+      "beta"
+    ]
+  },
+  {
+    "id": "tl-era3-tomed-algeron",
+    "epochId": "era-iii",
+    "epochLabel": "III. Tomed & 24th Century",
+    "year": "2311 CE",
+    "title": "The Tomed Incident & Signing of the Treaty of Algeron",
+    "desc": "A catastrophic confrontation costing thousands of lives leads to the Treaty of Algeron—reaffirming the Neutral Zone, prohibiting Federation cloaking technology, and beginning a 53-year Romulan withdrawal.",
+    "canon": "Screen & Beta Canon (TNG: The Neutral Zone / The Pegasus / Serpents Among the Ruins)",
+    "continuity": [
+      "alpha",
+      "beta"
+    ]
+  },
+  {
+    "id": "tl-era3-narendra-khitomer",
+    "epochId": "era-iii",
+    "epochLabel": "III. Tomed & 24th Century",
+    "year": "2344–2346 CE",
+    "title": "The Battle of Narendra III & The Khitomer Massacre",
+    "desc": "Romulan forces assault the Klingon outpost at Narendra III (engaged by USS Enterprise-C) and two years later strike the Klingon colony at Khitomer through Duras family treachery.",
+    "canon": "Screen Canon (TNG: Yesterday's Enterprise / Sins of the Father)",
+    "continuity": [
+      "alpha"
+    ]
+  },
+  {
+    "id": "tl-era3-neutral-zone-return",
+    "epochId": "era-iii",
+    "epochLabel": "III. Tomed & 24th Century",
+    "year": "2364–2368 CE",
+    "title": "End of Isolation & Ambassador Spock's Unification Underground",
+    "desc": "Commander Tebok's D'deridex warbird re-establishes contact with the Federation ('We are back'); by 2368, Ambassador Spock travels clandestinely to Romulus to support Senator Pardek's underground reunification movement.",
+    "canon": "Screen Canon (TNG: The Neutral Zone / Unification I & II)",
+    "continuity": [
+      "alpha"
+    ]
+  },
+  {
+    "id": "tl-era3-dominion-war",
+    "epochId": "era-iii",
+    "epochLabel": "III. Tomed & 24th Century",
+    "year": "2371–2375 CE",
+    "title": "The Omarion Nebula Disaster & Entry into the Dominion War",
+    "desc": "After the Tal Shiar-Obsidian Order fleet is ambushed at the Founders' homeworld (2371), the assassination of Senator Vreenak (2374) brings the Shiar ih’Saeihr into the Dominion War alongside the Federation and Klingons.",
+    "canon": "Screen Canon (DS9: The Die is Cast / In the Pale Moonlight)",
+    "continuity": [
+      "alpha"
+    ]
+  },
+  {
+    "id": "tl-era4-moa-charter",
+    "epochId": "era-iv",
+    "epochLabel": "IV. Measures of Accountability",
+    "year": "2376–2378 CE (SD 54812.4)",
+    "title": "Activation of Ra'tar Node 01 & The Accountability Tribunals",
+    "desc": "Amidst post-Dominion War exhaustion and covert Senate inquiries into wartime intelligence failures, ChR Ra'tar activates Node 01—compiling unredacted imperial dossiers across the Neutral Zone.",
+    "canon": "Trilogy Canon (Measures of Accountability)",
+    "continuity": [
+      "moa"
+    ],
+    "book": "Book I",
+    "bookNum": 1
+  },
+  {
+    "id": "tl-era4-shinzon-coup",
+    "epochId": "era-iv",
+    "epochLabel": "IV. Measures of Accountability",
+    "year": "2379 CE",
+    "title": "Shinzon's Thalaron Coup & Battle of the Bassen Rift",
+    "desc": "Backed by disaffected Galae officers and Reman shock troops aboard the dreadnought Scimitar, Shinzon assassinates the Shiar Senate before being defeated by USS Enterprise-E and Commander Donatra's Valdore warbirds.",
+    "canon": "Screen Canon (Star Trek Nemesis)",
+    "continuity": [
+      "alpha",
+      "moa"
+    ],
+    "book": "Book II",
+    "bookNum": 2
+  },
+  {
+    "id": "tl-era4-moa-concordat",
+    "epochId": "era-iv",
+    "epochLabel": "IV. Measures of Accountability",
+    "year": "2380–2384 CE",
+    "title": "The Post-Praetorian Fracture & The Ra'tar Counter-Insurgency",
+    "desc": "Following the fall of Shinzon, rival Senate blocs, Tal Shiar remnants, and Galae commanders contest the soul of the Empire as early stellar instabilities are detected in the Romulan sun.",
+    "canon": "Trilogy Canon (Measures of Accountability: Books II & III)",
+    "continuity": [
+      "moa"
+    ],
+    "book": "Book III",
+    "bookNum": 3
+  },
+  {
+    "id": "tl-era5-supernova-diaspora",
+    "epochId": "era-v",
+    "epochLabel": "V. Supernova & Ni'Var",
+    "year": "2385–2387 CE",
+    "title": "The Mars Attack & The Romulan Supernova",
+    "desc": "Zhat Vash sabotage of the Utopia Planitia rescue armada (2385) cripples evacuation efforts; in 2387, the Romulan star goes supernova despite Ambassador Spock's Jellyfish mission, shattering the old Star Empire into the Diaspora and Romulan Free State.",
+    "canon": "Screen Canon (Star Trek 2009 / Star Trek: Picard)",
+    "continuity": [
+      "alpha"
+    ]
+  },
+  {
+    "id": "tl-era5-nivar",
+    "epochId": "era-v",
+    "epochLabel": "V. Supernova & Ni'Var",
+    "year": "c. 3189 CE",
+    "title": "Reunification Achieved — The World of Ni'Var",
+    "desc": "Centuries after Spock's seed on Romulus, Vulcans and Romulans share their ancestral homeworld renamed Ni'Var, balancing cthia logic, Qowat Milat Absolute Candor, and Rihannsu passion.",
+    "canon": "Screen Canon (DSC: Unification III)",
+    "continuity": [
+      "alpha"
+    ]
+  }
+]

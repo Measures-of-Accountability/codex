@@ -1,0 +1,171 @@
+[
+  {
+    "id": "orientation-guide-2",
+    "section": "orientation",
+    "sectionLabel": "Orientation",
+    "title": "How to read this guide",
+    "sourceLabel": "Field guide · slide 2",
+    "continuity": [
+      "alpha",
+      "beta"
+    ],
+    "badges": [
+      "Prime screen",
+      "Beta / expanded",
+      "Production research"
+    ],
+    "summary": "Episodes and films. These are the fixed points: the shared ancestry, the wars, the Senate, the Tal Shiar, the supernova, the diaspora, and Ni’Var.",
+    "facts": [
+      {
+        "heading": "SCREEN CANON / SC",
+        "body": "Episodes and films. These are the fixed points: the shared ancestry, the wars, the Senate, the Tal Shiar, the supernova, the diaspora, and Ni’Var.",
+        "chips": []
+      },
+      {
+        "heading": "BETA CANON / BC",
+        "body": "Licensed novels, comics, and games. They fill gaps with useful detail, but do not form one perfectly consistent timeline and can conflict with later screen stories.",
+        "chips": []
+      },
+      {
+        "heading": "PRODUCTION / RESEARCH / PR",
+        "body": "Creator commentary, costume and emblem research, and language scholarship. Helpful for interpreting the screen record; not always in-universe fact.",
+        "chips": []
+      },
+      {
+        "heading": "THE RULE OF THIS COMPENDIUM",
+        "body": "When the screen record is silent, the guide says so. When a novel supplies an answer, the answer is tagged as beta canon. When a production designer or showrunner explains a visual choice, that is treated as production context—not automatically dialogue-level canon.",
+        "chips": []
+      }
+    ],
+    "notes": "“Beta canon” is a fan shorthand, not a single official continuity tier with one governing authority. The Star Trek novel line, comics, tabletop games, and Star Trek Online each contain licensed or officially published material that can contradict one another and later screen canon. In this guide, screen canon means what appears in released Star Trek episodes and films. Licensed fiction is grouped as beta/expanded continuity, with individual works named so readers can assess them separately. This distinction is particularly important for the ancient Sundering, Rihannsu culture and language, the 2311 Tomed Incident, and the Hobus supernova story. A few details are explained by official franchise articles or creator commentary; these are useful editorial aids but do not add new dialogue to the shows."
+  },
+  {
+    "id": "orientation-guide-3",
+    "section": "orientation",
+    "sectionLabel": "Orientation",
+    "title": "Romulans at a glance",
+    "sourceLabel": "Field guide · slide 3",
+    "continuity": [
+      "alpha"
+    ],
+    "badges": [
+      "Prime screen"
+    ],
+    "summary": "An offshoot of ancient Vulcans. Their split belongs to Vulcan’s violent pre-logical past; the exact date and route remain uncertain in screen canon.",
+    "facts": [
+      {
+        "heading": "ANCESTRY",
+        "body": "An offshoot of ancient Vulcans. Their split belongs to Vulcan’s violent pre-logical past; the exact date and route remain uncertain in screen canon.",
+        "chips": []
+      },
+      {
+        "heading": "HOMEWORLD",
+        "body": "Romulus and its sister world Remus anchor the civilization. Remus is associated with mining and the oppressed Reman population.",
+        "chips": []
+      },
+      {
+        "heading": "STATE",
+        "body": "For centuries, the dominant interstellar polity is the Shiar ih’Saeihr: Senate, Praetor, military fleet, and a formidable intelligence service.",
+        "chips": []
+      },
+      {
+        "heading": "CULTURAL REPUTATION",
+        "body": "Guarded, proud, strategic, and suspicious of outsiders—but not emotionally inert, uniformly cruel, or incapable of dissent.",
+        "chips": []
+      },
+      {
+        "heading": "HISTORICAL WOUND",
+        "body": "The 2387 supernova destroys Romulus and displaces its people; the abandoned rescue effort becomes a lasting political trauma.",
+        "chips": []
+      },
+      {
+        "heading": "FUTURE",
+        "body": "The Empire fractures. Romulan communities survive across successor polities and, centuries later, share a world with Vulcans on Ni’Var.",
+        "chips": []
+      }
+    ],
+    "notes": "The Romulans should not be reduced to “evil Vulcans.” Their shared ancestry is established, but centuries of separate evolution and radically different political history mean the two peoples are not simply one species with different opinions. The Star Trek official primer explicitly says the split’s precise origin is unclear: a departing faction is plausible, but so is the possibility that a distant colony became isolated and was forgotten during Vulcan collapse. The Star Trek: Picard era then adds a Romulan refugee population with distinct regional, religious, and political traditions. The Empire is a dominant historical state, not a complete definition of Romulan identity. [A1, A4, A5]"
+  },
+  {
+    "id": "orientation-guide-4",
+    "section": "orientation",
+    "sectionLabel": "Orientation",
+    "title": "The long arc: one people, three historical lives",
+    "sourceLabel": "Field guide · slide 4",
+    "continuity": [
+      "alpha"
+    ],
+    "badges": [
+      "Field guide"
+    ],
+    "summary": "c. 3rd–5th c.",
+    "facts": [
+      {
+        "heading": "ARCHIVE RECORD",
+        "body": "c. 3rd–5th c.",
+        "chips": []
+      },
+      {
+        "heading": "ARCHIVE RECORD",
+        "body": "Awakening & Sundering",
+        "chips": []
+      },
+      {
+        "heading": "ARCHIVE RECORD",
+        "body": "2152",
+        "chips": []
+      },
+      {
+        "heading": "ARCHIVE RECORD",
+        "body": "First contact with Earth",
+        "chips": []
+      },
+      {
+        "heading": "2156–2160",
+        "body": "Earth–Romulan War",
+        "chips": []
+      },
+      {
+        "heading": "ARCHIVE RECORD",
+        "body": "2311",
+        "chips": []
+      },
+      {
+        "heading": "ARCHIVE RECORD",
+        "body": "Tomed & Algeron",
+        "chips": []
+      },
+      {
+        "heading": "2364–2379",
+        "body": "Return, War, Shinzon",
+        "chips": []
+      },
+      {
+        "heading": "2385–2387",
+        "body": "Mars / Supernova",
+        "chips": []
+      },
+      {
+        "heading": "ARCHIVE RECORD",
+        "body": "2399–32nd c.",
+        "chips": []
+      },
+      {
+        "heading": "ARCHIVE RECORD",
+        "body": "Diaspora / Ni’Var",
+        "chips": []
+      },
+      {
+        "heading": "ERA I / THE SCHISM",
+        "body": "Ancient Vulcan, Surak’s Awakening, and the departure that becomes Romulan identity.",
+        "chips": []
+      },
+      {
+        "heading": "ERA II / THE EMPIRE",
+        "body": "Expansion, diplomacy, war, and imperial institutions through the 2311 rupture.",
+        "chips": []
+      }
+    ],
+    "notes": "Timeline note: the exact ancient dates vary among sources. The show describes an ancient Vulcan split and the Time of Awakening, but StarTrek.com stresses that the exact moment and mechanism of the Romulan offshoot are unclear. Rough ancient dates commonly used in reference chronologies should therefore be treated as estimates rather than firm screen-canon dates. The dates after 2150 are firmer: first contact between Earth and Romulans is established in Enterprise’s “Minefield” (2152); the Earth–Romulan War begins in 2156 and ends in 2160; the Tomed Incident is dated to 2311; the 53-year period of isolation ends in 2364; the Romulan supernova occurs in 2387; the Mars attack is in 2385; and Picard’s 2399 setting follows the disaster. The long-term reunification is depicted in the 32nd-century Discovery episode “Unification III.”"
+  }
+]
